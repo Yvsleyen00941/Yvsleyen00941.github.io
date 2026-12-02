@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac Guides: Windows, Music, Stocks and PDFs — Yorben</title>
+  <meta name="description" content="Short, plain guides for the Mac: hide background windows, see what’s playing, follow stock prices and read PDFs in peace. Built-in ways first, then free apps.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/">
+  <meta property="og:title" content="Mac Guides: Windows, Music, Stocks and PDFs">
+  <meta property="og:description" content="Short, plain guides for the Mac: hide background windows, see what’s playing, follow stock prices and read PDFs in peace. Built-in ways first, then free apps.">
+  <meta property="og:image" content="https://yorben.me/assets/og/home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac Guides: Windows, Music, Stocks and PDFs">
+  <meta name="twitter:description" content="Short, plain guides for the Mac: hide background windows, see what’s playing, follow stock prices and read PDFs in peace. Built-in ways first, then free apps.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/home.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Mac Guides: Windows, Music, Stocks and PDFs",
+      "description": "Short, plain guides for the Mac: hide background windows, see what’s playing, follow stock prices and read PDFs in peace. Built-in ways first, then free apps.",
+      "url": "https://yorben.me/guides/",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/" class="back-nav"><span aria-hidden="true">←</span> yorben.me</a>
+    <header class="article-header">
+      <div class="article-kicker">Guides</div>
+      <h1 class="article-title">Short guides for your Mac</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft)">Each one starts with what your Mac can already do. Then come the free apps that go further, some of them mine.</p>
+    </header>
+    <main class="more"><a href="/guides/dim-background-windows-mac/">How to dim or hide background windows on a Mac →<span style="display:block;margin-top:4px;font-size:15px;font-weight:400;color:var(--muted)">Hide every window but the one you need: built-in tricks, plus Veil, HazeOver and Monocle compared.</span></a><a href="/guides/stock-ticker-mac-desktop/">How to get a stock ticker on your Mac desktop, free →<span style="display:block;margin-top:4px;font-size:15px;font-weight:400;color:var(--muted)">Prices on your Mac without a browser tab: the Stocks widget, the menu bar and Tape.</span></a><a href="/guides/now-playing-mac-desktop/">How to see what’s playing on your Mac, always in view →<span style="display:block;margin-top:4px;font-size:15px;font-weight:400;color:var(--muted)">Song and cover always in sight: the menu bar, the MiniPlayer and Needle.</span></a><a href="/guides/distraction-free-pdf-reader-mac/">How to read PDFs on a Mac without distractions →<span style="display:block;margin-top:4px;font-size:15px;font-weight:400;color:var(--muted)">One document and nothing else: Preview’s hidden modes, Skim and Rime.</span></a></main>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

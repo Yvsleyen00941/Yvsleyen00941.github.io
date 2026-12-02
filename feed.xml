@@ -5,8 +5,40 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native Apple ecosystem applications: Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:00:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: How to Dim or Hide Background Windows on a Mac</title>
+      <link>https://yorben.me/guides/dim-background-windows-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/dim-background-windows-mac/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: A Free Stock Ticker for Your Mac Desktop</title>
+      <link>https://yorben.me/guides/stock-ticker-mac-desktop/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/stock-ticker-mac-desktop/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[See stock and crypto prices on your Mac without opening a browser: Apple’s own Stocks widget, the menu bar, and Tape, a free ticker that sits beside the Dock.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: See What’s Playing on Your Mac, Always in View</title>
+      <link>https://yorben.me/guides/now-playing-mac-desktop/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/now-playing-mac-desktop/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[Keep the song title and album cover in sight on a Mac: Now Playing in the menu bar, the Music MiniPlayer, and Needle, a free app that puts the cover beside the Dock.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: How to Read PDFs on a Mac Without Distractions</title>
+      <link>https://yorben.me/guides/distraction-free-pdf-reader-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/distraction-free-pdf-reader-mac/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 GMT</pubDate>
+      <description><![CDATA[Read a PDF on a Mac with nothing else on screen: Preview in full screen, slideshow mode, the free reader Skim, and Rime, a free app that freezes the rest of the screen.]]></description>
+    </item>
 
     <item>
       <title>Veil: Only What You're Working On. Everything Else Freezes Over.</title>

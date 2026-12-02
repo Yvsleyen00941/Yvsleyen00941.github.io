@@ -23,7 +23,7 @@
     <Program_Type>Freeware</Program_Type>
     <Program_Release_Status>New Release</Program_Release_Status>
     <Program_Install_Support>No Install Support</Program_Install_Support>
-    <Program_OS_Support>macOS 14.0 Sonoma, macOS 15.0 Sequoia</Program_OS_Support>
+    <Program_OS_Support>macOS 26 Tahoe, macOS 27 Golden Gate</Program_OS_Support>
     <Program_Language>English</Program_Language>
     <Program_Change_Info>Initial release of Needle now-playing dock companion.</Program_Change_Info>
     <Program_Categories>Multimedia, Audio Players, Spotify, Apple Music, Desktop Enhancements</Program_Categories>

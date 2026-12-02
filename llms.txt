@@ -11,6 +11,13 @@
 - [Veil](https://yorben.me/veil/): Focus app for macOS 26+. The whole screen freezes over, except the one or two apps you're working in. Needs no Accessibility or Screen Recording permission.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 
+## Guides
+
+- [How to dim or hide background windows on a Mac](https://yorben.me/guides/dim-background-windows-mac/): Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.
+- [How to get a stock ticker on your Mac desktop, free](https://yorben.me/guides/stock-ticker-mac-desktop/): See stock and crypto prices on your Mac without opening a browser: Apple’s own Stocks widget, the menu bar, and Tape, a free ticker that sits beside the Dock.
+- [How to see what’s playing on your Mac, always in view](https://yorben.me/guides/now-playing-mac-desktop/): Keep the song title and album cover in sight on a Mac: Now Playing in the menu bar, the Music MiniPlayer, and Needle, a free app that puts the cover beside the Dock.
+- [How to read PDFs on a Mac without distractions](https://yorben.me/guides/distraction-free-pdf-reader-mac/): Read a PDF on a Mac with nothing else on screen: Preview in full screen, slideshow mode, the free reader Skim, and Rime, a free app that freezes the rest of the screen.
+
 ## Distribution & Installation
 
 All software is free, open source under the MIT license, and distributed without paywalls:

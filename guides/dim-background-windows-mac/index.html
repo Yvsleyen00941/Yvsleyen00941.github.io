@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to Dim or Hide Background Windows on a Mac — Yorben</title>
+  <meta name="description" content="Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/dim-background-windows-mac/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/dim-background-windows-mac/">
+  <meta property="og:title" content="How to Dim or Hide Background Windows on a Mac">
+  <meta property="og:description" content="Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.">
+  <meta property="og:image" content="https://yorben.me/assets/og/veil.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Dim or Hide Background Windows on a Mac">
+  <meta name="twitter:description" content="Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/veil.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to dim or hide background windows on a Mac",
+      "description": "Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "image": "https://yorben.me/assets/og/veil.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/dim-background-windows-mac/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Veil free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It’s free and open source under the MIT license."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it see what’s on my screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Veil only asks macOS where windows are and which app owns them. It doesn’t read their contents or titles, and it doesn’t use the internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why only two apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because most work needs one or two: a text and its source, code and a browser. There’s no setting to raise the limit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to dim or hide background windows on a Mac",
+          "item": "https://yorben.me/guides/dim-background-windows-mac/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to dim or hide background windows on a Mac</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Too many windows make it hard to stay with one task. Your Mac can already hide the rest, and a few apps go further. Here is what each way does, and when to pick it.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/veil/pair.webp" width="2000" height="1299" alt="Two documents stay clear while frost covers the rest of the screen" decoding="async"></figure>
+    <main class="article-body">
+<h2>What your Mac can already do</h2>
+<ul>
+<li><strong>Hide every other app:</strong> press ⌥⌘H. Windows of all other apps disappear until you click their Dock icon. It’s the quickest fix, but the next app you open comes back on top.</li>
+<li><strong>Full screen:</strong> press ⌃⌘F, or click the green button in the window’s corner. One window fills the screen. To put two side by side, hold the pointer over the green button and pick a split.</li>
+<li><strong>Stage Manager:</strong> turn it on in Control Center. One window, or one group, sits in the middle and the others wait at the side. You still see them there.</li>
+<li><strong>Focus:</strong> stops notifications. It doesn’t hide windows.</li>
+</ul>
+<h2>When an app helps</h2>
+<p>The built-in ways either move your windows or let you drift back. These apps leave your windows where they are and cover the rest.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Veil</th><th>HazeOver</th><th>Monocle</th></tr></thead>
+<tbody>
+<tr><th>What it does</th><td>Covers the screen in frost, except the apps you pick</td><td>Dims the windows behind the front one</td><td>Blurs the windows behind the front one</td></tr>
+<tr><th>Stays clear</th><td>One or two apps, never three</td><td>Front window</td><td>Front window</td></tr>
+<tr><th>Switching apps</th><td>A third app has to be let in</td><td>Follows you</td><td>Follows you</td></tr>
+<tr><th>Price</th><td>Free, open source</td><td>Paid once, on the Mac App Store</td><td>Paid once, with a trial</td></tr>
+<tr><th>Needs</th><td>macOS 26</td><td>macOS 13</td><td>macOS 14.6</td></tr>
+</tbody></table></div>
+<p>I made Veil, so read this with that in mind. Prices and features of the other two can change: check <a href="https://hazeover.com" rel="noopener">HazeOver</a> and <a href="https://trymonocle.app" rel="noopener">Monocle</a>.</p>
+<h2>Which one to pick</h2>
+<ul>
+<li><strong>You want gentle help all day:</strong> HazeOver. It fades what’s behind and stays out of the way.</li>
+<li><strong>You like the look of blur:</strong> Monocle.</li>
+<li><strong>You keep switching apps and want something to stop you:</strong> Veil. You choose two apps. Open a third and it stays frozen until you decide which one it replaces.</li>
+</ul>
+<h2>How to use Veil</h2>
+<ul>
+<li>Press ⌥ Space. Everything freezes over, except the app you’re in.</li>
+<li>Pick a second app from the small menu at the top, or press 1 to 4.</li>
+<li>Press ⌥ Space again and the ice melts.</li>
+</ul>
+<p>Veil never moves your windows. It covers the menu bar and the Dock too. It needs no Accessibility or Screen Recording permission and no internet.</p>
+      <h2>Questions</h2>
+      <h3>Is Veil free?</h3><p>Yes. It’s free and open source under the MIT license.</p><h3>Can it see what’s on my screen?</h3><p>No. Veil only asks macOS where windows are and which app owns them. It doesn’t read their contents or titles, and it doesn’t use the internet.</p><h3>Why only two apps?</h3><p>Because most work needs one or two: a text and its source, code and a browser. There’s no setting to raise the limit.</p>
+      <h2>Get Veil</h2>
+      <p>Download it below, or with Homebrew:</p>
+      <p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/veil">brew install --cask Yvsleyen00941/tap/veil</button></p>
+      <p>Veil isn’t notarized by Apple, so macOS blocks it the first time. Go to System Settings → Privacy &amp; Security and click Open Anyway.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Veil for Mac</strong>
+        <p>Free and open source. Needs macOS 26 or later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip">Download for Mac</a>
+        <a class="btn btn-glass btn-sm" href="/veil/">See Veil</a>
+      </div>
+    </div>
+
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/stock-ticker-mac-desktop/">How to get a stock ticker on your Mac desktop, free →</a><a href="/guides/now-playing-mac-desktop/">How to see what’s playing on your Mac, always in view →</a><a href="/guides/distraction-free-pdf-reader-mac/">How to read PDFs on a Mac without distractions →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/veil.webp" width="56" height="56" alt="Veil icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

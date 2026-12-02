@@ -24,7 +24,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 
 ### 2. Tape — Dock Corner Financial Ticker
 - **Category**: Finance, Investing, Menu Bar & Dock Utility
-- **Platform**: macOS 14.0+ (Apple Silicon & Intel)
+- **Platform**: macOS 26+
 - **Tech Stack**: Swift, SwiftUI, CoreGraphics
 - **Description**: Tape solves the problem of clunky financial dashboards by utilizing the dead space in the corner beside the macOS Dock.
 - **Key Features**:
@@ -37,7 +37,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 
 ### 3. Needle — Dock Corner Now Playing Companion
 - **Category**: Music, Audio, Multimedia
-- **Platform**: macOS 14.0+
+- **Platform**: macOS 26+
 - **Tech Stack**: Swift, SwiftUI, ScriptingBridge / MediaPlayer
 - **Description**: The musical counterpart to Tape. While Tape sits on one side of the Dock, Needle occupies the opposite corner to show currently playing tracks.
 - **Key Features**:
@@ -50,7 +50,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 
 ### 4. Rime — Zero-Distraction PDF Engine
 - **Category**: Utilities, Productivity, Reading
-- **Platform**: macOS 14.0+
+- **Platform**: macOS 27+
 - **Tech Stack**: Swift, PDFKit, SwiftUI
 - **Description**: Designed for deep reading and research. When active, Rime freezes out distracting background windows with an icy, frosted glass backdrop.
 - **Key Features**:

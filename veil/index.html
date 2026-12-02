@@ -17,13 +17,13 @@
   <meta property="og:url" content="https://yorben.me/veil/">
   <meta property="og:title" content="Veil — Focus App for macOS That Freezes Everything but Two Apps">
   <meta property="og:description" content="Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you’re working in. Free, open source and native, with no permissions needed.">
-  <meta property="og:image" content="https://yorben.me/assets/work/veil/pair.webp">
+  <meta property="og:image" content="https://yorben.me/assets/og/veil.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Veil — Focus App for macOS That Freezes Everything but Two Apps">
   <meta name="twitter:description" content="Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you’re working in. Free, open source and native, with no permissions needed.">
-  <meta name="twitter:image" content="https://yorben.me/assets/work/veil/pair.webp">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/veil.jpg">
 
   <!-- Fonts & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,6 +67,15 @@
           "name": "Yorben Vander Sleyen",
           "url": "https://yorben.me"
         }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Veil: everything freezes over, except two apps",
+        "description": "Eleven seconds of Veil: the screen freezes over, one more app stays clear, and a third app has to knock.",
+        "thumbnailUrl": "https://yorben.me/assets/work/veil/video-poster.jpg",
+        "contentUrl": "https://yorben.me/assets/work/veil/veil.mp4",
+        "uploadDate": "2026-12-02T18:00:00Z",
+        "duration": "PT11S"
       },
       {
         "@type": "BreadcrumbList",
@@ -127,6 +136,13 @@
           <figcaption>Two apps stay clear. The Dock, the menu bar and every other window are under the ice.</figcaption>
         </figure>
 
+        <figure class="shot shot-hero">
+          <video id="veil-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1280" height="832" poster="../assets/work/veil/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Veil in eleven seconds: the screen freezes over, one more app stays clear, a third app knocks">
+            <source src="../assets/work/veil/veil.mp4" type="video/mp4">
+          </video>
+          <figcaption>Veil in eleven seconds, no sound.</figcaption>
+        </figure>
+
         <ul class="facts">
           <li><strong>Two apps, never three.</strong> Press ⌥ Space and everything freezes over, except the app I’m in. I can thaw one more. There’s no setting to raise the limit.</li>
           <li><strong>Every window of an app.</strong> The limit counts apps, so two documents side by side in Preview are both readable.</li>
@@ -151,6 +167,8 @@
         </div>
       </article>
 
+    <p style="margin:40px 0 0;font-size:15px;color:var(--muted)">Guide: <a href="/guides/dim-background-windows-mac/" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">How to dim or hide background windows on a Mac</a></p>
+
     <div class="download-card">
       <h3>Get Veil</h3>
       <p>Free, native and open source. Veil needs macOS 26 and isn’t notarized: the first time, go to System Settings → Privacy &amp; Security and click Open Anyway.</p>
@@ -165,6 +183,11 @@
   </div>
 
   <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('veil-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
     document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
       const label = btn.textContent;
       navigator.clipboard?.writeText(btn.dataset.copy).then(() => {

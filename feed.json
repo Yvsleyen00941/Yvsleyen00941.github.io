@@ -10,6 +10,34 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/dim-background-windows-mac/",
+      "url": "https://yorben.me/guides/dim-background-windows-mac/",
+      "title": "Guide: How to Dim or Hide Background Windows on a Mac",
+      "content_text": "Hide every window but the one you’re working in on a Mac: what’s already built in, and three apps (Veil, HazeOver and Monocle) compared.",
+      "date_published": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "https://yorben.me/guides/stock-ticker-mac-desktop/",
+      "url": "https://yorben.me/guides/stock-ticker-mac-desktop/",
+      "title": "Guide: A Free Stock Ticker for Your Mac Desktop",
+      "content_text": "See stock and crypto prices on your Mac without opening a browser: Apple’s own Stocks widget, the menu bar, and Tape, a free ticker that sits beside the Dock.",
+      "date_published": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "https://yorben.me/guides/now-playing-mac-desktop/",
+      "url": "https://yorben.me/guides/now-playing-mac-desktop/",
+      "title": "Guide: See What’s Playing on Your Mac, Always in View",
+      "content_text": "Keep the song title and album cover in sight on a Mac: Now Playing in the menu bar, the Music MiniPlayer, and Needle, a free app that puts the cover beside the Dock.",
+      "date_published": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "https://yorben.me/guides/distraction-free-pdf-reader-mac/",
+      "url": "https://yorben.me/guides/distraction-free-pdf-reader-mac/",
+      "title": "Guide: How to Read PDFs on a Mac Without Distractions",
+      "content_text": "Read a PDF on a Mac with nothing else on screen: Preview in full screen, slideshow mode, the free reader Skim, and Rime, a free app that freezes the rest of the screen.",
+      "date_published": "2026-12-02T19:00:00Z"
+    },
+    {
       "id": "https://yorben.me/veil/",
       "url": "https://yorben.me/veil/",
       "title": "Veil: Only What You're Working On. Everything Else Freezes Over.",
