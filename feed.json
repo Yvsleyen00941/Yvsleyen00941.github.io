@@ -3,12 +3,19 @@
   "title": "Yorben Vandersleyen — Engineering & Apps",
   "home_page_url": "https://yorben.me/",
   "feed_url": "https://yorben.me/feed.json",
-  "description": "Engineering logs and releases for native Apple applications: Cockpit, Tape, Needle, Rime, and Waybill.",
+  "description": "Engineering logs and releases for native Apple applications: Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
   "author": {
     "name": "Yorben Vander Sleyen",
     "url": "https://yorben.me"
   },
   "items": [
+    {
+      "id": "https://yorben.me/veil/",
+      "url": "https://yorben.me/veil/",
+      "title": "Veil: Only What You're Working On. Everything Else Freezes Over.",
+      "content_text": "Veil is a focus app for macOS. Press Option-Space and the whole screen freezes over, except the app you're working in. You can keep one more app clear, never a third. The frost is Rime's, made from your wallpaper, and it covers the menu bar and the Dock too. No permissions, no network access, no tracking. Free and open source under MIT.",
+      "date_published": "2026-12-02T18:00:00Z"
+    },
     {
       "id": "https://yorben.me/cockpit/",
       "url": "https://yorben.me/cockpit/",

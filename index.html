@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <title>Yorben Vander Sleyen — Native macOS &amp; iOS Apps | Cockpit &amp; Rime</title>
-  <meta name="description" content="I design and build native apps for the way I live: Rime, Cockpit, Tape and Needle for the Mac, Waybill and AeroCommand for iPad, and the Home Hub in our living room.">
+  <title>Yorben Vander Sleyen — Native macOS &amp; iOS Apps | Veil, Cockpit &amp; Rime</title>
+  <meta name="description" content="I design and build native apps for the way I live: Veil, Rime, Cockpit, Tape and Needle for the Mac, Waybill and AeroCommand for iPad, and the Home Hub in our living room.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="Z_RtTBpZtgyaPvrGHRmG_qd2ILT0IXAozDNLmGOcXIw">
@@ -27,7 +27,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/">
   <meta property="og:title" content="Yorben — apps for the way I live">
-  <meta property="og:description" content="Native apps for iPhone, iPad and Mac: Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
+  <meta property="og:description" content="Native apps for iPhone, iPad and Mac: Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
   <meta property="og:image" content="https://yorben.me/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,7 +35,7 @@
   <meta property="og:site_name" content="Yorben">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yorben — apps for the way I live">
-  <meta name="twitter:description" content="Native apps for iPhone, iPad and Mac: Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
+  <meta name="twitter:description" content="Native apps for iPhone, iPad and Mac: Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
   <meta name="twitter:image" content="https://yorben.me/assets/og-image.png">
 
 
@@ -82,6 +82,24 @@
           "priceCurrency": "EUR"
         },
         "image": "https://yorben.me/assets/work/cockpit/cover.webp",
+        "author": { "@id": "https://yorben.me/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://yorben.me/#veil",
+        "name": "Veil",
+        "operatingSystem": "macOS 26.0 or later",
+        "applicationCategory": "ProductivityApplication",
+        "description": "Focus app for macOS: the whole screen freezes over, except the one or two apps you're working in. Frost made from your wallpaper, a small menu for the second app, no permissions needed.",
+        "url": "https://yorben.me/veil/",
+        "downloadUrl": "https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip",
+        "softwareVersion": "0.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "EUR"
+        },
+        "image": "https://yorben.me/assets/work/veil/cover.webp",
         "author": { "@id": "https://yorben.me/#person" }
       },
       {
@@ -169,6 +187,14 @@
           },
           {
             "@type": "Question",
+            "name": "What is Veil for macOS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Veil is a free, open-source focus app for macOS. Press Option-Space and the whole screen freezes over, except the app you're working in. You can keep one more app clear, never a third. It needs no Accessibility or Screen Recording permission."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "What is Rime PDF Reader?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -193,18 +219,18 @@
           },
           {
             "@type": "Question",
-            "name": "How can I install Cockpit, Rime, Tape and Needle via Homebrew?",
+            "name": "How can I install Cockpit, Rime, Veil, Tape and Needle via Homebrew?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "All four apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
+              "text": "All five apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
             }
           },
           {
             "@type": "Question",
-            "name": "Are Cockpit, Rime, Tape and Needle completely free and open source?",
+            "name": "Are Cockpit, Rime, Veil, Tape and Needle completely free and open source?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Cockpit, Rime, Tape and Needle are 100% free, MIT licensed, and open source with source code available on GitHub."
+              "text": "Yes, Cockpit, Rime, Veil, Tape and Needle are 100% free, MIT licensed, and open source with source code available on GitHub."
             }
           }
         ]
@@ -254,7 +280,7 @@
     <section class="hero shell">
       <div class="hero-copy">
         <h1 class="display" data-reveal>I build apps for<br>the way I live.</h1>
-        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
+        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
         <div class="hero-actions" data-reveal>
           <a class="btn btn-ink" href="#work">See the work</a>
           <a class="btn btn-glass" href="#contact">Say hi</a>
@@ -279,11 +305,28 @@
     <section id="work" class="section shell">
       <div class="section-head" data-reveal>
         <p class="eyebrow">Work</p>
-        <h2 class="title">Eight apps, all in daily use.</h2>
+        <h2 class="title">Nine apps, all in daily use.</h2>
         <p class="sub">Tap one to see what it does and how it looks up close.</p>
       </div>
 
       <div class="bento">
+        <a href="#veil" class="card glass c-veil span-12 card-wide" data-project="veil" data-reveal>
+          <div class="card-text">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/icons/veil.webp" width="256" height="256" alt="">
+              <div>
+                <h3>Veil</h3>
+                <p class="platform">macOS · focus · new</p>
+              </div>
+            </div>
+            <p class="card-line">Only what you’re working on. Two apps stay clear, and everything else on the screen freezes over.</p>
+          </div>
+          <div class="card-media media-mac">
+            <img src="assets/work/veil/cover.webp" width="1600" height="1039" alt="Two documents side by side on frosted ice, with Veil’s small pill above them" loading="lazy" decoding="async">
+          </div>
+          <span class="card-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+
         <a href="#rime" class="card glass c-rime span-12 card-wide" data-project="rime" data-reveal>
           <div class="card-text">
             <div class="card-title-row">
@@ -515,6 +558,55 @@
           <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
+
+      <!-- Veil -->
+      <article class="detail c-veil" id="detail-veil" data-detail="veil" hidden>
+        <header class="detail-head">
+          <img class="app-icon lg" src="assets/icons/veil.webp" width="256" height="256" alt="Veil app icon">
+          <div>
+            <h2 class="detail-title">Veil</h2>
+            <p class="detail-tag">Only what you’re working on. Everything else freezes over.</p>
+          </div>
+        </header>
+        <div class="detail-meta">
+          <span class="chip">macOS 26</span><span class="chip">AppKit · Core Animation</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip">Download for Mac (.zip)</a>
+          <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Veil" target="_blank" rel="noopener">★ Star on GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/veil/">Share link</button>
+        </div>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/veil">brew install --cask Yvsleyen00941/tap/veil 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="assets/work/veil/pair.webp" width="2000" height="1299" alt="Two documents side by side on frosted ice, with Veil’s small pill above them">
+          <figcaption>Two apps stay clear. The Dock, the menu bar and every other window are under the ice.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Two apps, never three.</strong> Press ⌥ Space and everything freezes over, except the app I’m in. I can thaw one more. There’s no setting to raise the limit.</li>
+          <li><strong>Every window of an app.</strong> The limit counts apps, so two documents side by side in Preview are both readable.</li>
+          <li><strong>Rime’s ice, for the whole screen.</strong> Frost from the wallpaper grows in from the edges and melts back to them. Push the pointer against an edge to thaw the menu bar or the Dock.</li>
+          <li><strong>A third app has to knock.</strong> Switch to another app and it stays frozen. Veil asks which of the two it should replace.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.540"><img loading="lazy" decoding="async" src="assets/work/veil/freezing.webp" width="1800" height="1169" alt="Frost growing in from the screen edges over a news window and a shopping list, around one clear document"><figcaption>Ice grows in over everything but the page.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.540"><img loading="lazy" decoding="async" src="assets/work/veil/dark.webp" width="1800" height="1169" alt="Veil in Dark Mode"><figcaption>In Dark Mode the ice turns dusky.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 4.224"><img loading="lazy" decoding="async" src="assets/work/veil/menu-pick.webp" width="904" height="214" alt="The Thaw menu: one app clear, open apps and suggested apps beside it"><figcaption>Thaw, the menu: open apps first, then the ones I usually pair.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 4.224"><img loading="lazy" decoding="async" src="assets/work/veil/menu-knock.webp" width="904" height="214" alt="Messages is frozen and asks to be swapped in for one of the two clear apps"><figcaption>Messages knocks: swap it in, or keep both.</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="detail-foot">
+          <p class="built">Built with AppKit, SwiftUI, Core Image and Core Animation. It needs no Accessibility or Screen Recording permission and no network. The ice and the menu are Veil’s own; the documents in these pictures are made up.</p>
+          <a class="next" href="#rime">Next: Rime <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
 
       <!-- Rime -->
       <article class="detail c-rime" id="detail-rime" data-detail="rime" hidden>
@@ -883,7 +975,7 @@
 
         <div class="detail-foot">
           <p class="built">Built with SwiftUI for iOS 15 and the local APIs of the devices in the house.</p>
-          <a class="next" href="#rime">Next: Rime <span aria-hidden="true">→</span></a>
+          <a class="next" href="#veil">Next: Veil <span aria-hidden="true">→</span></a>
         </div>
       </article>
     </div>

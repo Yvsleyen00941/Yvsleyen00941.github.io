@@ -1,7 +1,7 @@
 {
   "name": "Yorben Vander Sleyen — Apps for iPhone, iPad and Mac",
   "short_name": "Yorben",
-  "description": "Native apps for iPhone, iPad and Mac: Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.",
+  "description": "Native apps for iPhone, iPad and Mac: Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F4F4F2",
@@ -46,6 +46,13 @@
       "short_name": "Rime",
       "description": "Distraction-Free Focus PDF Reader",
       "url": "/rime/",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Veil",
+      "short_name": "Veil",
+      "description": "Freezes Everything but Two Apps",
+      "url": "/veil/",
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     }
   ]

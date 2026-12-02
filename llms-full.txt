@@ -60,7 +60,20 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 - **Download**: https://github.com/Yvsleyen00941/Rime/releases/latest/download/Rime-macOS-v1.0.0.zip
 - **Landing Page**: https://yorben.me/rime/
 
-### 5. Waybill — 3D Logistics Idle Diorama
+### 5. Veil — System-Wide Frost for Two Apps
+- **Category**: Productivity, Focus, Menu Bar Utility
+- **Platform**: macOS 26.0+ (universal build, tested on Apple silicon)
+- **Tech Stack**: Swift, AppKit, SwiftUI, Core Image, Core Animation
+- **Description**: Press Option-Space and the whole screen freezes over, except the app you're working in. One more app can stay clear, never a third.
+- **Key Features**:
+  - Frost rendered from the wallpaper; it also covers the menu bar and the Dock, which thaw when the pointer is pushed against the screen edge.
+  - The limit counts apps: every window of a clear app stays readable.
+  - A small menu offers open apps and the ones you usually pair. A third app stays frozen until you swap it in.
+  - No Accessibility or Screen Recording permission, no network access, no tracking.
+- **Download**: https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
+- **Landing Page**: https://yorben.me/veil/
+
+### 6. Waybill — 3D Logistics Idle Diorama
 - **Category**: Games, Simulation, 3D Graphics
 - **Platform**: iPadOS 17.0+
 - **Tech Stack**: RealityKit, SwiftUI, Metal
@@ -73,7 +86,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 All macOS applications are indexed and installable via Homebrew:
 ```bash
 brew tap Yvsleyen00941/tap
-brew install --cask cockpit tape needle rime
+brew install --cask cockpit tape needle rime veil
 ```
 
 ## Licensing & Privacy
