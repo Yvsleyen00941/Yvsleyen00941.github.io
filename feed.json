@@ -3,12 +3,19 @@
   "title": "Yorben Vandersleyen — Engineering & Apps",
   "home_page_url": "https://yorben.me/",
   "feed_url": "https://yorben.me/feed.json",
-  "description": "Engineering logs and releases for native Apple applications: Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
+  "description": "Engineering logs and releases for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
   "author": {
     "name": "Yorben Vander Sleyen",
     "url": "https://yorben.me"
   },
   "items": [
+    {
+      "id": "https://yorben.me/frostline/",
+      "url": "https://yorben.me/frostline/",
+      "title": "Frostline: Snow Piles Up on Your Windows. A Little Red Plow Comes to Clear It.",
+      "content_text": "Snow falls on your desktop and piles up on top of every open window. A little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons. Free and open source for Mac and Windows. It needs no Screen Recording or Accessibility permission and never goes online. MIT licensed.",
+      "date_published": "2026-12-04T12:00:00Z"
+    },
     {
       "id": "https://yorben.me/guides/dim-background-windows-mac/",
       "url": "https://yorben.me/guides/dim-background-windows-mac/",

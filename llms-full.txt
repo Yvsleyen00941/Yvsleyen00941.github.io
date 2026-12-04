@@ -73,7 +73,21 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 - **Download**: https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
 - **Landing Page**: https://yorben.me/veil/
 
-### 6. Waybill — 3D Logistics Idle Diorama
+### 6. Frostline — Snow on the Desktop, With a Little Snowplow
+- **Category**: Desktop Enhancement, Seasonal, Menu Bar Utility
+- **Platform**: macOS 12.0+ (Apple silicon and Intel), Windows 10/11 (x64)
+- **Tech Stack**: Electron, WebGL2, koffi FFI (CoreGraphics on macOS, user32 + DWM on Windows)
+- **Description**: Snow falls on the desktop and piles up on the top edge of every open window. A little red snowplow comes by on a schedule, or on request, to push it off.
+- **Key Features**:
+  - A height-field per window: snow settles at its angle of repose, hangs over the front edge, slides off rounded corners and is thrown off when a window is flung.
+  - The plow bulldozes the real snow: it pushes a heap, sprays powder off the blade and dumps it over the edge, away from windows below.
+  - "Bury my desktop": a 20-second blizzard with rolling drifts and frost in the corners, followed by the plows.
+  - Eight winter folder icons (NSWorkspace on macOS, desktop.ini on Windows), restorable in one click.
+  - Full refresh rate, no Screen Recording or Accessibility permission, no network access.
+- **Download**: https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg (Apple silicon), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg (Intel), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe (Windows)
+- **Landing Page**: https://yorben.me/frostline/
+
+### 7. Waybill — 3D Logistics Idle Diorama
 - **Category**: Games, Simulation, 3D Graphics
 - **Platform**: iPadOS 17.0+
 - **Tech Stack**: RealityKit, SwiftUI, Metal
@@ -86,7 +100,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 All macOS applications are indexed and installable via Homebrew:
 ```bash
 brew tap Yvsleyen00941/tap
-brew install --cask cockpit tape needle rime veil
+brew install --cask cockpit tape needle rime veil frostline
 ```
 
 ## Licensing & Privacy

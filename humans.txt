@@ -6,7 +6,7 @@ Location: Belgium
 
 /* SITE */
 Standards: HTML5, CSS3, Vanilla JS
-Software: Veil, Rime, Cockpit, Tape, Needle, Waybill
+Software: Frostline, Veil, Rime, Cockpit, Tape, Needle, Waybill
 Hosting: Cloudflare Pages / Edge CDN
 Typeface: Geist, Geist Mono
 Language: English

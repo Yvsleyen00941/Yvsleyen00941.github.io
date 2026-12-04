@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <PAD_VERSION>4.0</PAD_VERSION>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Yorben Vander Sleyen</Company_Name>
+    <Company_WebSite_URL>https://yorben.me</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Yorben</Author_First_Name>
+      <Author_Last_Name>Vander Sleyen</Author_Last_Name>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Frostline</Program_Name>
+    <Program_Version>0.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>04</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>EUR</Program_Cost_Other_Code>
+    <Program_Cost_Other>0.00</Program_Cost_Other>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>macOS 12.0 or later, Windows 10, Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>First release of Frostline.</Program_Change_Info>
+    <Program_Categories>Desktop Enhancements, Seasonal, Fun</Program_Categories>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>snow, desktop snow, christmas, winter, snowplow, macOS, Windows, menu bar, folder icons, open source</Keywords>
+      <Char_Desc_45>Snow on your windows, and a little red plow</Char_Desc_45>
+      <Char_Desc_80>Snow piles up on your windows. A little red plow comes to clear it.</Char_Desc_80>
+      <Char_Desc_250>Snow falls on your desktop and piles up on top of every open window. A little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons. For Mac and Windows.</Char_Desc_250>
+      <Char_Desc_2000>Frostline lets it snow on your desktop. Flakes land on the top edge of every open window and pile up into soft drifts that hang over the edge; they slide off rounded corners, fly off when you fling a window and get brushed away by your cursor. Every hour, or whenever you ask, a little red snowplow drives along each ledge and shoves the snow over the side. Bury my desktop starts a 20-second blizzard with rolling drifts and frost in the corners. Eight winter folder icons, restorable in one click. Runs at full refresh rate, needs no Screen Recording or Accessibility permission and never goes online. Free and open source under MIT, for macOS 12+ and Windows 10/11.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://yorben.me/frostline/</Application_Info_URL>
+      <Application_Screenshot_URL>https://yorben.me/assets/work/frostline/cover.webp</Application_Screenshot_URL>
+      <Application_Icon_URL>https://yorben.me/favicon.svg</Application_Icon_URL>
+      <Application_XML_File_URL>https://yorben.me/frostline-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>

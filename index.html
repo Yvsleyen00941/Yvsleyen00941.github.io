@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <title>Yorben Vander Sleyen — Native macOS &amp; iOS Apps | Veil, Cockpit &amp; Rime</title>
-  <meta name="description" content="I design and build native apps for the way I live: Veil, Rime, Cockpit, Tape and Needle for the Mac, Waybill and AeroCommand for iPad, and the Home Hub in our living room.">
+  <title>Yorben Vander Sleyen — Native macOS &amp; iOS Apps | Frostline, Veil, Cockpit &amp; Rime</title>
+  <meta name="description" content="I design and build native apps for the way I live: Frostline for Mac and Windows, Veil, Rime, Cockpit, Tape and Needle for the Mac, Waybill and AeroCommand for iPad, and the Home Hub in our living room.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="google-site-verification" content="Z_RtTBpZtgyaPvrGHRmG_qd2ILT0IXAozDNLmGOcXIw">
@@ -27,7 +27,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/">
   <meta property="og:title" content="Yorben — apps for the way I live">
-  <meta property="og:description" content="Native apps for iPhone, iPad and Mac: Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
+  <meta property="og:description" content="Native apps for iPhone, iPad, Mac and Windows: Frostline, Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
   <meta property="og:image" content="https://yorben.me/assets/og/home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,7 +35,7 @@
   <meta property="og:site_name" content="Yorben">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yorben — apps for the way I live">
-  <meta name="twitter:description" content="Native apps for iPhone, iPad and Mac: Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
+  <meta name="twitter:description" content="Native apps for iPhone, iPad, Mac and Windows: Frostline, Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/home.jpg">
 
 
@@ -82,6 +82,24 @@
           "priceCurrency": "EUR"
         },
         "image": "https://yorben.me/assets/work/cockpit/cover.webp",
+        "author": { "@id": "https://yorben.me/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://yorben.me/#frostline",
+        "name": "Frostline",
+        "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+        "applicationCategory": "DesktopEnhancementApplication",
+        "description": "Snow falls on your desktop and piles up on top of every open window. A little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons.",
+        "url": "https://yorben.me/frostline/",
+        "downloadUrl": "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg",
+        "softwareVersion": "0.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "EUR"
+        },
+        "image": "https://yorben.me/assets/work/frostline/cover.webp",
         "author": { "@id": "https://yorben.me/#person" }
       },
       {
@@ -187,6 +205,14 @@
           },
           {
             "@type": "Question",
+            "name": "What is Frostline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Frostline is a free, open-source app for Mac and Windows that lets it snow on your desktop. Snow piles up on top of every open window, and a little red snowplow comes by every hour, or when you ask, to push it off. It has a 20-second blizzard called Bury my desktop and eight winter folder icons, and it needs no Screen Recording or Accessibility permission."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "What is Veil for macOS?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -219,18 +245,18 @@
           },
           {
             "@type": "Question",
-            "name": "How can I install Cockpit, Rime, Veil, Tape and Needle via Homebrew?",
+            "name": "How can I install Cockpit, Rime, Veil, Frostline, Tape and Needle via Homebrew?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "All five apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
+              "text": "All six apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/frostline, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
             }
           },
           {
             "@type": "Question",
-            "name": "Are Cockpit, Rime, Veil, Tape and Needle completely free and open source?",
+            "name": "Are Cockpit, Rime, Veil, Frostline, Tape and Needle completely free and open source?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Cockpit, Rime, Veil, Tape and Needle are 100% free, MIT licensed, and open source with source code available on GitHub."
+              "text": "Yes, Cockpit, Rime, Veil, Frostline, Tape and Needle are 100% free, MIT licensed, and open source with source code available on GitHub."
             }
           }
         ]
@@ -280,7 +306,7 @@
     <section class="hero shell">
       <div class="hero-copy">
         <h1 class="display" data-reveal>I build apps for<br>the way I live.</h1>
-        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
+        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
         <div class="hero-actions" data-reveal>
           <a class="btn btn-ink" href="#work">See the work</a>
           <a class="btn btn-glass" href="#contact">Say hi</a>
@@ -305,11 +331,28 @@
     <section id="work" class="section shell">
       <div class="section-head" data-reveal>
         <p class="eyebrow">Work</p>
-        <h2 class="title">Nine apps, all in daily use.</h2>
+        <h2 class="title">Ten apps, all in daily use.</h2>
         <p class="sub">Tap one to see what it does and how it looks up close.</p>
       </div>
 
       <div class="bento">
+        <a href="#frostline" class="card glass c-frostline span-12 card-wide" data-project="frostline" data-reveal>
+          <div class="card-text">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/icons/frostline.webp" width="256" height="256" alt="">
+              <div>
+                <h3>Frostline</h3>
+                <p class="platform">macOS · Windows · new</p>
+              </div>
+            </div>
+            <p class="card-line">Snow piles up on my windows, and a little red plow comes by to clear it.</p>
+          </div>
+          <div class="card-media media-mac">
+            <img src="assets/work/frostline/cover.webp" width="1600" height="1000" alt="A desktop after a blizzard, with little red snowplows pushing the snow off every window" loading="lazy" decoding="async">
+          </div>
+          <span class="card-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+
         <a href="#veil" class="card glass c-veil span-12 card-wide" data-project="veil" data-reveal>
           <div class="card-text">
             <div class="card-title-row">
@@ -604,6 +647,57 @@
           <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
         </button>
       </div>
+
+      <!-- Frostline -->
+      <article class="detail c-frostline" id="detail-frostline" data-detail="frostline" hidden>
+        <header class="detail-head">
+          <img class="app-icon lg" src="assets/icons/frostline.webp" width="256" height="256" alt="Frostline app icon">
+          <div>
+            <h2 class="detail-title">Frostline</h2>
+            <p class="detail-tag">Snow piles up on your windows. A little red plow comes to clear it.</p>
+          </div>
+        </header>
+        <div class="detail-meta">
+          <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">WebGL2 · Electron</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Download for Mac (.dmg)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Download for Windows (.exe)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">★ Star on GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/frostline/">Share link</button>
+        </div>
+        <p class="alt-links">Mac with an Intel chip? <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Get the Intel version</a>. Rather not install anything on Windows? <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">Get the portable .exe</a>.</p>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="assets/work/frostline/plows.webp" width="2000" height="1250" alt="A desktop after a blizzard: deep drifts along the bottom, snow on every window, and four little red snowplows pushing it off">
+          <figcaption>After a blizzard, the plows come out: one on every window, and a big one for the ground.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Snow where it would land.</strong> Flakes settle on the top edge of every open window and pile up into soft drifts that hang over the front. Snow on a window behind another one stays behind it.</li>
+          <li><strong>A plow that really pushes.</strong> Every hour, or when I ask, a little red plow drives along each ledge. The snow heaps up against its blade, sprays off the top and goes over the edge, away from the windows below.</li>
+          <li><strong>Bury my desktop.</strong> Twenty seconds of blizzard: drifts roll up along the bottom of the screen and frost grows over the corners. Then the plows roll in.</li>
+          <li><strong>Snow you can touch.</strong> Swipe the pointer through a drift and it flies off. Fling a window and its snow is thrown off. It piles up faster while I’m away.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Windows with snow along their top edges and a little frost in the corners of the screen"><figcaption>A quarter of an hour in: snow on every window.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="assets/work/frostline/blizzard.webp" width="1800" height="1125" alt="Deep, rolling snow drifts along the bottom of the screen during the blizzard"><figcaption>Bury my desktop: twenty seconds of blizzard.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.349"><img loading="lazy" decoding="async" src="assets/work/frostline/folders.webp" width="1160" height="860" alt="A Finder window with winter folder icons: snowcap, gift wrap, gingerbread, cabin, fairy lights, evergreen, frost and candy cane"><figcaption>Eight winter folder icons. One click puts the original back.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.625"><img loading="lazy" decoding="async" src="assets/work/frostline/panel.webp" width="2000" height="1231" alt="The Frostline panel with its Weather, Folders and Settings tabs"><figcaption>The panel, from the snowflake in the menu bar.</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="detail-foot">
+          <p class="built">Built with Electron and WebGL2, with a small native layer that reads where the windows are (CoreGraphics on the Mac, Win32 and DWM on Windows). It runs at the display’s full refresh rate, needs no Screen Recording or Accessibility permission and never goes online. The desktop in these pictures is made up; the snow, the plows and the folder icons are Frostline’s own.</p>
+          <a class="next" href="#veil">Next: Veil <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
 
       <!-- Veil -->
       <article class="detail c-veil" id="detail-veil" data-detail="veil" hidden>
@@ -1021,7 +1115,7 @@
 
         <div class="detail-foot">
           <p class="built">Built with SwiftUI for iOS 15 and the local APIs of the devices in the house.</p>
-          <a class="next" href="#veil">Next: Veil <span aria-hidden="true">→</span></a>
+          <a class="next" href="#frostline">Next: Frostline <span aria-hidden="true">→</span></a>
         </div>
       </article>
     </div>

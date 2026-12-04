@@ -1,6 +1,6 @@
 # Yorben Vander Sleyen — Native Apple Ecosystem & Desktop Software
 
-> High-performance, distraction-free native desktop utilities for macOS and cross-platform desktop environments. Built exclusively in Swift, SwiftUI, AppKit, and native C/C++ backends with zero Electron, zero webviews, zero tracking, and minimal memory footprints.
+> High-performance, distraction-free native desktop utilities for macOS and cross-platform desktop environments. The Mac apps are built in Swift, SwiftUI, AppKit and native C/C++ backends with zero webviews and minimal memory footprints; Frostline, for Mac and Windows, renders with WebGL2 in Electron. Zero tracking throughout.
 
 ## Core Applications
 
@@ -9,6 +9,7 @@
 - [Needle](https://yorben.me/needle/): Now Playing companion sitting in the empty corner beside the macOS Dock. Dynamically extracts dominant colors from album artwork across Spotify, Apple Music, and web audio.
 - [Rime](https://yorben.me/rime/): Distraction-free minimalist PDF reader engine featuring frosted-ice reading modes, multi-tab layout, and persistent research bookmarks.
 - [Veil](https://yorben.me/veil/): Focus app for macOS 26+. The whole screen freezes over, except the one or two apps you're working in. Needs no Accessibility or Screen Recording permission.
+- [Frostline](https://yorben.me/frostline/): Snow on the desktop for macOS 12+ and Windows 10/11. Snow piles up on top of every open window and a little red snowplow comes to push it off; with a 20-second blizzard and winter folder icons. No Screen Recording or Accessibility permission, no network.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 
 ## Guides
@@ -30,6 +31,7 @@ brew install --cask tape
 brew install --cask needle
 brew install --cask rime
 brew install --cask veil
+brew install --cask frostline
 ```
 
 ### Direct Download Mirrors
@@ -40,6 +42,9 @@ brew install --cask veil
 - Needle (macOS): https://github.com/Yvsleyen00941/Needle/releases/latest/download/Needle-macOS-v1.0.0.zip
 - Rime (macOS): https://github.com/Yvsleyen00941/Rime/releases/latest/download/Rime-macOS-v1.0.0.zip
 - Veil (macOS): https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
+- Frostline (macOS, Apple silicon): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg
+- Frostline (macOS, Intel): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg
+- Frostline (Windows x64): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe
 
 ## Developer & Links
 - Website: https://yorben.me

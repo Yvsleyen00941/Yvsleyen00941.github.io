@@ -3,10 +3,18 @@
   <channel>
     <title>Yorben Vandersleyen — Engineering &amp; Apps</title>
     <link>https://yorben.me/</link>
-    <description>Engineering logs and release announcements for native Apple ecosystem applications: Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
+    <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Frostline: Snow Piles Up on Your Windows. A Little Red Plow Comes to Clear It.</title>
+      <link>https://yorben.me/frostline/</link>
+      <guid isPermaLink="true">https://yorben.me/frostline/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[Snow falls on your desktop and piles up on top of every open window. A little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons. Free and open source for Mac and Windows. It needs no Screen Recording or Accessibility permission and never goes online. MIT licensed.]]></description>
+    </item>
 
     <item>
       <title>Guide: How to Dim or Hide Background Windows on a Mac</title>
