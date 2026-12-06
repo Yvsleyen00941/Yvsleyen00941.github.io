@@ -348,7 +348,7 @@ ul { padding: 0; list-style: none; }
 
 .detail { position: relative; isolation: isolate; }
 .detail::before {
-  content: ''; position: absolute; z-index: -1; top: -80px; left: -10%; width: 60%; height: 420px;
+  content: ''; position: absolute; z-index: -1; top: -80px; left: -10%; width: 60%; height: 420px; pointer-events: none;
   background: radial-gradient(closest-side, rgb(var(--tint) / 0.22), transparent); filter: blur(30px);
 }
 .detail-head { display: flex; align-items: center; gap: 20px; }
