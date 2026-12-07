@@ -125,10 +125,12 @@ function syncWithHash() {
   else hideSheet();
 }
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-  const slug = link.getAttribute('href').slice(1);
+// Cards with their own page link to it (so search engines follow them) and still open the sheet on a plain click.
+document.querySelectorAll('a[href^="#"], a[data-project]').forEach(link => {
+  const slug = link.dataset.project || link.getAttribute('href').slice(1);
   if (!projects.includes(slug)) return;
   link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e.preventDefault();
     if (sheet.open) {
       history.replaceState(history.state, '', `#${slug}`); // "Next" swaps the project in place

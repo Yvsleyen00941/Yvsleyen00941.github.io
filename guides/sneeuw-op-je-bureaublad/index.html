@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sneeuw op je bureaublad: Mac en Windows, gratis — Yorben</title>
+  <meta name="description" content="Laat het sneeuwen op je Mac of Windows-pc terwijl je werkt: sneeuw stapelt zich op je vensters en een kleine rode sneeuwploeg schuift ze weg. Stap voor stap met Frostline, een gratis sneeuw-app.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/sneeuw-op-je-bureaublad/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:url" content="https://yorben.me/guides/sneeuw-op-je-bureaublad/">
+  <meta property="og:title" content="Sneeuw op je bureaublad: Mac en Windows, gratis">
+  <meta property="og:description" content="Laat het sneeuwen op je Mac of Windows-pc terwijl je werkt: sneeuw stapelt zich op je vensters en een kleine rode sneeuwploeg schuift ze weg. Stap voor stap met Frostline, een gratis sneeuw-app.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sneeuw op je bureaublad: Mac en Windows, gratis">
+  <meta name="twitter:description" content="Laat het sneeuwen op je Mac of Windows-pc terwijl je werkt: sneeuw stapelt zich op je vensters en een kleine rode sneeuwploeg schuift ze weg. Stap voor stap met Frostline, een gratis sneeuw-app.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Zo laat je het sneeuwen op je bureaublad (Mac en Windows, gratis)",
+      "description": "Laat het sneeuwen op je Mac of Windows-pc terwijl je werkt: sneeuw stapelt zich op je vensters en een kleine rode sneeuwploeg schuift ze weg. Stap voor stap met Frostline, een gratis sneeuw-app.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/sneeuw-op-je-bureaublad/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Frostline gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Het is gratis en open source onder de MIT-licentie. Geen advertenties, geen account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik nog gewoon klikken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De sneeuw ligt in een laag waar je doorheen klikt, dus elke klik gaat naar het venster eronder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wordt mijn computer er trager van?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline draait op de volle verversingssnelheid van je scherm en slaapt zodra er niets te tekenen valt. Op een oudere computer kies je Balanced (60 fps) of Battery (30 fps)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ziet Frostline wat er op mijn scherm staat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Het leest alleen waar je vensters staan en hoe groot ze zijn, zodat de sneeuw weet waar ze moet landen. Het gaat nooit online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is de app in het Nederlands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de menu’s zijn in het Engels. Het zijn maar een paar knoppen, die staan hierboven uitgelegd."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Zo laat je het sneeuwen op je bureaublad (Mac en Windows, gratis)",
+          "item": "https://yorben.me/guides/sneeuw-op-je-bureaublad/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Zo laat je het sneeuwen op je bureaublad (Mac en Windows, gratis)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Een beetje winter op je scherm terwijl je werkt? Je Mac of Windows-pc kan dat niet uit zichzelf, een gratis app wel: sneeuw valt over je bureaublad, blijft liggen bovenop je vensters, en een kleine rode sneeuwploeg komt ze wegschuiven.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Sneeuw ligt op de bovenrand van drie vensters op een Mac-bureaublad, terwijl er vlokken vallen" decoding="async"></figure>
+    <main class="article-body">
+<h2>Je computer kan het niet zelf</h2>
+<p>macOS en Windows hebben geen instelling voor vallende sneeuw, en een winterse achtergrond beweegt niet. Je hebt een kleine app nodig die sneeuw tekent in een doorzichtige laag boven alles. Je klikken gaan er gewoon doorheen.</p>
+<h2>Op een Mac</h2>
+<ol>
+<li><strong>Download Frostline</strong> voor je Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> (M1 en nieuwer) of <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. Weet je het niet? Appelmenu → Over deze Mac toont “Chip: Apple M…” of “Processor: Intel”.</li><li><strong>Open het .dmg-bestand</strong> en sleep Frostline naar je Apps-map.</li><li><strong>Open Frostline.</strong> De app is niet genotariseerd door Apple, dus macOS houdt hem de eerste keer tegen. Ga naar Systeeminstellingen → Privacy en beveiliging, scrol naar beneden en kies om de app toch te openen (“Open Anyway”).</li><li><strong>Klaar.</strong> Er verschijnt een sneeuwvlok in de menubalk en het begint te sneeuwen.</li>
+</ol>
+<p>Werkt op macOS 12 of nieuwer. Met Homebrew gaat het in één regel:</p>
+<p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+<h2>Op Windows</h2>
+<ol>
+<li><strong>Download Frostline:</strong> de <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">installer</a>, die alleen voor jou installeert en geen beheerdersrechten vraagt, of de <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">portable .exe</a>, die zonder installatie werkt.</li><li><strong>Start het bestand.</strong> Frostline is niet digitaal ondertekend, dus SmartScreen kan “Windows heeft uw pc beschermd” tonen. Klik op <em>Meer info</em> en dan op <em>Toch uitvoeren</em>.</li><li><strong>Klaar.</strong> Er verschijnt een sneeuwvlok in het systeemvak naast de klok (misschien verstopt onder het pijltje ^) en het begint te sneeuwen.</li>
+</ol>
+<p>Werkt op Windows 10 en 11, 64-bit. De Windows-versie is nieuw. Ziet er iets vreemd uit? <a href="https://github.com/Yvsleyen00941/Frostline/issues">Laat het me weten</a>.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Een bureaublad na een sneeuwstorm, met diepe sneeuw onderaan en vier kleine rode sneeuwploegen op de vensters" loading="lazy" decoding="async"><figcaption>Na “Bury my desktop”: de sneeuwploegen aan het werk.</figcaption></figure>
+<h2>Wat de sneeuw doet</h2>
+<ul>
+<li><strong>Ze blijft liggen op je vensters.</strong> Sneeuw stapelt zich op de bovenrand van elk open venster en hangt over de rand. Schud je een venster weg, dan vliegt de sneeuw eraf.</li><li><strong>Een kleine rode sneeuwploeg ruimt op.</strong> Elk uur (je kiest zelf: van 15 minuten tot 3 uur) rijdt er een sneeuwploeg over elk venster die de sneeuw over de rand duwt. Met <em>Send the plow</em> roep je hem meteen.</li><li><strong>Bury my desktop.</strong> Een sneeuwstorm van 20 seconden bedekt je scherm, daarna komen de sneeuwploegen.</li><li><strong>Speel ermee.</strong> Veeg met je muis door de sneeuw en ze stuift weg.</li><li><strong>Kerstmappen.</strong> Geef mappen een winters icoon in acht stijlen. Met één klik krijg je het origineel terug.</li><li><strong>Elk scherm.</strong> Elk beeldscherm krijgt zijn eigen sneeuw.</li>
+</ul>
+<h2>Minder sneeuw of stoppen</h2>
+<p>Klik op de sneeuwvlok. <em>Clear snow now</em> laat alles wegsmelten. <em>Snooze</em> pauzeert de sneeuw voor 15 minuten, een uur of tot morgen. <em>Quit Frostline</em> stopt de app. Op een oudere computer kies je onder Settings → Quality voor Balanced (60 fps) of Battery (30 fps).</p>
+<h2>Andere sneeuw-apps</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Prijs</th><th>Voor</th><th>Wat opvalt</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>Gratis, open source</td><td>Mac en Windows</td><td>Sneeuw op elk venster, een sneeuwploeg ruimt op</td></tr><tr><th>Let It Snow Desktop</th><td>Gratis</td><td>Mac (App Store)</td><td>Realistische sneeuwval, kan achter je vensters blijven</td></tr><tr><th>Let It Snow</th><td>Betalend</td><td>Mac (App Store)</td><td>Veel instellingen: hoeveelheid, grootte, snelheid, wind</td></tr><tr><th>iSnow</th><td>Betalend</td><td>Mac (App Store)</td><td>Sneeuw op je vensters, plus de kerstman en zijn rendieren</td></tr><tr><th>DesktopSnowOK</th><td>Gratis</td><td>Windows</td><td>Klein programma dat sneeuwvlokken over je bureaublad laat vallen</td></tr>
+</tbody></table></div>
+<p>Ik heb Frostline zelf gemaakt, dus ik ben niet neutraal.</p>
+      <h2>Vragen</h2>
+      <h3>Is Frostline gratis?</h3><p>Ja. Het is gratis en open source onder de MIT-licentie. Geen advertenties, geen account.</p><h3>Kan ik nog gewoon klikken?</h3><p>Ja. De sneeuw ligt in een laag waar je doorheen klikt, dus elke klik gaat naar het venster eronder.</p><h3>Wordt mijn computer er trager van?</h3><p>Frostline draait op de volle verversingssnelheid van je scherm en slaapt zodra er niets te tekenen valt. Op een oudere computer kies je Balanced (60 fps) of Battery (30 fps).</p><h3>Ziet Frostline wat er op mijn scherm staat?</h3><p>Nee. Het leest alleen waar je vensters staan en hoe groot ze zijn, zodat de sneeuw weet waar ze moet landen. Het gaat nooit online.</p><h3>Is de app in het Nederlands?</h3><p>Nee, de menu’s zijn in het Engels. Het zijn maar een paar knoppen, die staan hierboven uitgelegd.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline</strong>
+        <p>Gratis en open source. macOS 12 of nieuwer, Windows 10 of 11.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac · Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac · Intel</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/snow-on-mac-desktop/" hreflang="en" lang="en">How to make it snow on your Mac desktop (English) →</a><a href="/guides/snow-on-windows-desktop/" hreflang="en" lang="en">How to make it snow on your Windows desktop (English) →</a><a href="/guides/schnee-auf-dem-desktop/" hreflang="de" lang="de">Deutsch →</a><a href="/guides/neige-sur-le-bureau/" hreflang="fr" lang="fr">Français →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
