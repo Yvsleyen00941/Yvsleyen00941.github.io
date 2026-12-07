@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Rime — Distraction-Free Frosted Ice PDF Reader for macOS</title>
+  <title>Rime — Free Distraction-Free PDF Reader for Mac</title>
   <meta name="description" content="Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,13 +15,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/rime/">
-  <meta property="og:title" content="Rime — Distraction-Free Frosted Ice PDF Reader for macOS">
+  <meta property="og:title" content="Rime — Free Distraction-Free PDF Reader for Mac">
   <meta property="og:description" content="Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS.">
   <meta property="og:image" content="https://yorben.me/assets/og/rime.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rime — Distraction-Free Frosted Ice PDF Reader for macOS">
+  <meta name="twitter:title" content="Rime — Free Distraction-Free PDF Reader for Mac">
   <meta name="twitter:description" content="Rime freezes everything outside the page into frosted ice for distraction-free reading, markup, and deep focus on macOS.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/rime.jpg">
 
@@ -43,50 +43,102 @@
     .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
     .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
     .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 44px 0 8px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq .faq-guide { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Schema.org SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Rime",
-        "operatingSystem": "macOS 27.0 or later",
-        "applicationCategory": "UtilitiesApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD"
-        },
-        "downloadUrl": "https://github.com/Yvsleyen00941/Rime/releases/download/v1.0.0/Rime-macOS-v1.0.0.zip",
-        "softwareVersion": "1.0.0",
-        "description": "Distraction-free native macOS PDF reader and study companion with margin notes and frosted focus mode.",
-        "author": {
-          "@type": "Person",
-          "name": "Yorben Vander Sleyen",
-          "url": "https://yorben.me"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Rime",
+      "operatingSystem": "macOS 27.0 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yorben.me/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Rime",
-            "item": "https://yorben.me/rime/"
-          }
-        ]
+      "downloadUrl": "https://github.com/Yvsleyen00941/Rime/releases/download/v1.0.0/Rime-macOS-v1.0.0.zip",
+      "softwareVersion": "1.0.0",
+      "description": "Distraction-free native macOS PDF reader and study companion with margin notes and frosted focus mode.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rime",
+          "item": "https://yorben.me/rime/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I read a PDF without distractions on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the PDF in Rime. Ice grows in from the edges of the screen and covers everything but the page: the desktop, the icons, the Dock and the menu bar. Switch to another app and the ice melts away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I highlight and add notes in Rime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Highlight, underline, notes, rectangles, ovals, lines and arrows, in six colours. They’re saved as standard PDF annotations, so Preview and other apps can read them. Rime autosaves like Preview, with full undo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work like Preview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Underneath it’s PDFKit, the same engine as Preview, so pinch to zoom, smart zoom, scrolling and text selection work the way you’re used to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep the Dock and the menu bar visible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In Settings you can choose to hide them while you read or keep them visible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Rime free, and which Macs does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rime is free and open source under the MIT license, with no network access and no tracking. It needs macOS 27 or later. It isn’t notarized, so the first time go to System Settings → Privacy & Security and click Open Anyway."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -108,10 +160,11 @@
         <header class="detail-head">
           <img class="app-icon lg" src="../assets/icons/rime.webp" width="256" height="256" alt="Rime app icon">
           <div>
-            <h2 class="detail-title">Rime</h2>
+            <h1 class="detail-title">Rime</h1>
             <p class="detail-tag">Only the page. The rest freezes over.</p>
           </div>
         </header>
+        <p class="detail-intro">Rime is a free, distraction-free PDF reader for Mac, made for studying. Open a PDF and everything around the page freezes over into frosted ice: the desktop, its widgets, the Dock and the menu bar. Highlights and notes are saved as standard PDF markup. It’s open source and never goes online.</p>
         <div class="detail-meta">
           <span class="chip">macOS 27</span><span class="chip">PDFKit · Core Animation</span><span class="chip">Version 1.0</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Rime/releases/download/v1.0.0/Rime-macOS-v1.0.0.zip">Download for Mac (.zip)</a>
@@ -144,6 +197,21 @@
             <figure class="shot media-mac" style="--ar: 6.174"><img loading="lazy" decoding="async" src="../assets/work/rime/controls.webp" width="1630" height="264" alt="The control capsule with shapes and colours"><figcaption>The capsule: page, zoom, tools, shapes and colours.</figcaption></figure>
           </div>
         </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I read a PDF without distractions on my Mac?</h3>
+          <p>Open the PDF in Rime. Ice grows in from the edges of the screen and covers everything but the page: the desktop, the icons, the Dock and the menu bar. Switch to another app and the ice melts away.</p>
+          <h3>Can I highlight and add notes in Rime?</h3>
+          <p>Yes. Highlight, underline, notes, rectangles, ovals, lines and arrows, in six colours. They’re saved as standard PDF annotations, so Preview and other apps can read them. Rime autosaves like Preview, with full undo.</p>
+          <h3>Does it work like Preview?</h3>
+          <p>Underneath it’s PDFKit, the same engine as Preview, so pinch to zoom, smart zoom, scrolling and text selection work the way you’re used to.</p>
+          <h3>Can I keep the Dock and the menu bar visible?</h3>
+          <p>Yes. In Settings you can choose to hide them while you read or keep them visible.</p>
+          <h3>Is Rime free, and which Macs does it run on?</h3>
+          <p>Rime is free and open source under the MIT license, with no network access and no tracking. It needs macOS 27 or later. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway.</p>
+          <p class="faq-guide">Step by step: <a href="/guides/distraction-free-pdf-reader-mac/">How to read a PDF without distractions on a Mac</a>.</p>
+        </section>
 
         <div class="detail-foot">
           <p class="built">Built with AppKit, PDFKit, SwiftUI, Core Image and Core Animation. Screens show demo lecture notes.</p>

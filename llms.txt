@@ -5,10 +5,10 @@
 ## Core Applications
 
 - [Cockpit](https://yorben.me/cockpit/): All-in-one unified daily productivity HUD, day dial, and menu bar control surface for macOS and Windows. Consolidates calendar events, system telemetry, and Notion workspaces.
-- [Tape](https://yorben.me/tape/): Minimalist stock & crypto ticker that measures the macOS Dock and lives unobtrusively in its empty corner. Shows ticker, price, and daily change in the asset's brand color.
-- [Needle](https://yorben.me/needle/): Now Playing companion sitting in the empty corner beside the macOS Dock. Dynamically extracts dominant colors from album artwork across Spotify, Apple Music, and web audio.
-- [Rime](https://yorben.me/rime/): Distraction-free minimalist PDF reader engine featuring frosted-ice reading modes, multi-tab layout, and persistent research bookmarks.
-- [Veil](https://yorben.me/veil/): Focus app for macOS 26+. The whole screen freezes over, except the one or two apps you're working in. Needs no Accessibility or Screen Recording permission.
+- [Tape](https://yorben.me/tape/): Free stock and crypto ticker for the Mac desktop (macOS 26+). It measures the Dock and sits in the empty corner beside it, one ticker at a time: logo, price and today's move, the name in the asset's brand colour. Quotes from Yahoo Finance.
+- [Needle](https://yorben.me/needle/): Free Now Playing widget for Mac (macOS 26+). The album cover of whatever's playing sits in the empty corner beside the Dock, with the title in the cover's colour. Works with Music, Spotify, Podcasts and browsers; click to pause, swipe to skip. No network.
+- [Rime](https://yorben.me/rime/): Free distraction-free PDF reader for Mac (macOS 27+), made for studying. Everything around the page freezes over into frosted ice: the desktop, the Dock and the menu bar. Highlights, underlines, notes and shapes are saved as standard PDF annotations. No network.
+- [Veil](https://yorben.me/veil/): Free focus app for Mac (macOS 26+). Press ⌥ Space and the whole screen freezes over, except the one or two apps you're working in; a third app has to knock. Needs no Accessibility or Screen Recording permission.
 - [Frostline](https://yorben.me/frostline/): Free, open-source snow app for Mac and Windows: it snows on your desktop (macOS 12+, Windows 10/11). Snow piles up on top of every open window and a little red snowplow comes to push it off; with a 20-second blizzard and winter folder icons. No Screen Recording or Accessibility permission, no network.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 

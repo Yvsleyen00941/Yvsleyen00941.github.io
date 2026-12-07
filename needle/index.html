@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Needle — Album Art & Now Playing Beside The Dock for macOS</title>
+  <title>Needle — Free Now Playing Widget for Mac, Beside the Dock</title>
   <meta name="description" content="Needle displays the current album cover in the corner beside the macOS Dock with a soft reactive ambient shadow matching the track colors.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,13 +15,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/needle/">
-  <meta property="og:title" content="Needle — Album Art & Now Playing Beside The Dock for macOS">
+  <meta property="og:title" content="Needle — Free Now Playing Widget for Mac, Beside the Dock">
   <meta property="og:description" content="Needle displays the current album cover in the corner beside the macOS Dock with a soft reactive ambient shadow matching the track colors.">
   <meta property="og:image" content="https://yorben.me/assets/og/needle.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Needle — Album Art & Now Playing Beside The Dock for macOS">
+  <meta name="twitter:title" content="Needle — Free Now Playing Widget for Mac, Beside the Dock">
   <meta name="twitter:description" content="Needle displays the current album cover in the corner beside the macOS Dock with a soft reactive ambient shadow matching the track colors.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/needle.jpg">
 
@@ -43,50 +43,102 @@
     .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
     .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
     .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 44px 0 8px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq .faq-guide { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Schema.org SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Needle",
-        "operatingSystem": "macOS 26.0 or later",
-        "applicationCategory": "MultimediaApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD"
-        },
-        "downloadUrl": "https://github.com/Yvsleyen00941/Needle/releases/download/v1.0.0/Needle-macOS-v1.0.0.zip",
-        "softwareVersion": "1.0.0",
-        "description": "Now Playing companion for the macOS Dock displaying active album artwork and media playback controls for Spotify and Apple Music.",
-        "author": {
-          "@type": "Person",
-          "name": "Yorben Vander Sleyen",
-          "url": "https://yorben.me"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Needle",
+      "operatingSystem": "macOS 26.0 or later",
+      "applicationCategory": "MultimediaApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yorben.me/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Needle",
-            "item": "https://yorben.me/needle/"
-          }
-        ]
+      "downloadUrl": "https://github.com/Yvsleyen00941/Needle/releases/download/v1.0.0/Needle-macOS-v1.0.0.zip",
+      "softwareVersion": "1.0.0",
+      "description": "Now Playing companion for the macOS Dock displaying active album artwork and media playback controls for Spotify and Apple Music.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Needle",
+          "item": "https://yorben.me/needle/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I show what’s playing on my Mac desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download Needle and open it. The cover of whatever’s playing appears in the corner beside the Dock, with the title and the artist next to it. On a laptop with a long Dock it shows the cover alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Needle work with Spotify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It works with anything that shows up in Control Center’s Now Playing: Music, Spotify, Podcasts, a browser or any other app that plays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pause or skip from the widget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click the cover to pause, swipe with two fingers over the corner to skip, and click the title to see the cover large. Right-click for play, next, previous and Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Needle ask for Accessibility access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only to read where the Dock is, so the cover fits beside it exactly. It’s optional. Needle makes no network requests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Needle free, and which Macs does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Needle is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy & Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/needle."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -108,10 +160,11 @@
         <header class="detail-head">
           <img class="app-icon lg" src="../assets/icons/needle.webp" width="256" height="256" alt="Needle app icon">
           <div>
-            <h2 class="detail-title">Needle</h2>
+            <h1 class="detail-title">Needle</h1>
             <p class="detail-tag">What’s playing, beside the Dock.</p>
           </div>
         </header>
+        <p class="detail-intro">Needle is a free Now Playing widget for Mac. It puts the album cover of whatever’s playing in the empty corner beside the Dock, with the title in the cover’s own colour. It works with Music, Spotify, Podcasts and browsers, it’s open source, and nothing leaves your Mac.</p>
         <div class="detail-meta">
           <span class="chip">macOS 26</span><span class="chip">AppKit · Core Animation</span><span class="chip">Version 1.0</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Needle/releases/download/v1.0.0/Needle-macOS-v1.0.0.zip">Download for Mac (.zip)</a>
@@ -151,6 +204,21 @@
             <figure class="shot media-window" style="--ar: 0.884"><img loading="lazy" decoding="async" src="../assets/work/needle/settings.webp" width="1040" height="1176" alt="Appearance settings with a live preview of the corner"><figcaption>Appearance, with the corner as it looks now.</figcaption></figure>
           </div>
         </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I show what’s playing on my Mac desktop?</h3>
+          <p>Download Needle and open it. The cover of whatever’s playing appears in the corner beside the Dock, with the title and the artist next to it. On a laptop with a long Dock it shows the cover alone.</p>
+          <h3>Does Needle work with Spotify?</h3>
+          <p>Yes. It works with anything that shows up in Control Center’s Now Playing: Music, Spotify, Podcasts, a browser or any other app that plays.</p>
+          <h3>Can I pause or skip from the widget?</h3>
+          <p>Click the cover to pause, swipe with two fingers over the corner to skip, and click the title to see the cover large. Right-click for play, next, previous and Settings.</p>
+          <h3>Why does Needle ask for Accessibility access?</h3>
+          <p>Only to read where the Dock is, so the cover fits beside it exactly. It’s optional. Needle makes no network requests.</p>
+          <h3>Is Needle free, and which Macs does it run on?</h3>
+          <p>Needle is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/needle.</p>
+          <p class="faq-guide">Step by step: <a href="/guides/now-playing-mac-desktop/">How to show what’s playing on your Mac desktop</a>.</p>
+        </section>
 
         <div class="detail-foot">
           <p class="built">Built with AppKit, SwiftUI and Core Animation. Needle reads the same Now Playing information as Control Center, so it works with Music, Spotify, Podcasts and browsers. The records in these pictures are made up, and their covers are drawn in code.</p>

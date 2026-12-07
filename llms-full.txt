@@ -54,9 +54,10 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 - **Tech Stack**: Swift, PDFKit, SwiftUI
 - **Description**: Designed for deep reading and research. When active, Rime freezes out distracting background windows with an icy, frosted glass backdrop.
 - **Key Features**:
-  - Continuous vertical reading and multi-tab document management.
-  - Lightweight memory usage compared to standard PDF suites.
-  - Keyboard-first navigation.
+  - Frost made from your own wallpaper grows in from the screen edges and covers the desktop, its widgets, the Dock and the menu bar; it melts when you switch apps.
+  - Reading like Preview (PDFKit underneath): pinch, smart zoom, scrolling and text selection.
+  - Markup other apps understand: highlight, underline, notes, rectangles, ovals, lines and arrows in six colours, saved as standard PDF annotations, with autosave and undo.
+  - Free and open source (MIT), no network access, no tracking.
 - **Download**: https://github.com/Yvsleyen00941/Rime/releases/latest/download/Rime-macOS-v1.0.0.zip
 - **Landing Page**: https://yorben.me/rime/
 

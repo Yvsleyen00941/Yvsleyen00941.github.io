@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Tape — Minimalist macOS Stock Ticker Beside The Dock</title>
+  <title>Tape — Free Stock Ticker for Your Mac Desktop, Beside the Dock</title>
   <meta name="description" content="Tape measures the Dock and sits in the empty corner space it leaves behind, showing real-time stock and crypto tickers column by column in their brand colors.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,13 +15,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/tape/">
-  <meta property="og:title" content="Tape — Minimalist macOS Stock Ticker Beside The Dock">
+  <meta property="og:title" content="Tape — Free Stock Ticker for Your Mac Desktop, Beside the Dock">
   <meta property="og:description" content="Tape measures the Dock and sits in the empty corner space it leaves behind, showing real-time stock and crypto tickers column by column in their brand colors.">
   <meta property="og:image" content="https://yorben.me/assets/og/tape.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tape — Minimalist macOS Stock Ticker Beside The Dock">
+  <meta name="twitter:title" content="Tape — Free Stock Ticker for Your Mac Desktop, Beside the Dock">
   <meta name="twitter:description" content="Tape measures the Dock and sits in the empty corner space it leaves behind, showing real-time stock and crypto tickers column by column in their brand colors.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/tape.jpg">
 
@@ -43,50 +43,102 @@
     .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
     .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
     .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 44px 0 8px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq .faq-guide { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Schema.org SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Tape",
-        "operatingSystem": "macOS 26.0 or later",
-        "applicationCategory": "FinanceApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD"
-        },
-        "downloadUrl": "https://github.com/Yvsleyen00941/Tape/releases/download/v1.0.0/Tape-macOS-v1.0.0.zip",
-        "softwareVersion": "1.0.0",
-        "description": "Native macOS menu bar ticker for real-time stock and cryptocurrency tracking with compact sparkline charts.",
-        "author": {
-          "@type": "Person",
-          "name": "Yorben Vander Sleyen",
-          "url": "https://yorben.me"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Tape",
+      "operatingSystem": "macOS 26.0 or later",
+      "applicationCategory": "FinanceApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yorben.me/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Tape",
-            "item": "https://yorben.me/tape/"
-          }
-        ]
+      "downloadUrl": "https://github.com/Yvsleyen00941/Tape/releases/download/v1.0.0/Tape-macOS-v1.0.0.zip",
+      "softwareVersion": "1.0.0",
+      "description": "Native macOS menu bar ticker for real-time stock and cryptocurrency tracking with compact sparkline charts.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tape",
+          "item": "https://yorben.me/tape/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I put a stock ticker on my Mac desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download Tape and open it. It sits in the corner beside the Dock, level with the icons, and shows your watchlist one ticker at a time. Add or remove stocks in Settings → Watchlist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Tape show crypto too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Stocks, indexes, funds and crypto all work. For crypto Tape shows the move over the last 24 hours, the same way Yahoo Finance does."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the prices real-time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They come from Yahoo Finance, which can delay prices by up to 15 minutes on some exchanges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Tape ask for Accessibility access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only to read where the Dock is, so Tape fits it exactly. It’s optional: without it Tape estimates the Dock, and a distance slider fixes any gap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Tape free, and which Macs does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tape is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy & Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/tape."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -108,10 +160,11 @@
         <header class="detail-head">
           <img class="app-icon lg" src="../assets/icons/tape.webp" width="256" height="256" alt="Tape app icon">
           <div>
-            <h2 class="detail-title">Tape</h2>
+            <h1 class="detail-title">Tape</h1>
             <p class="detail-tag">One stock at a time, beside the Dock.</p>
           </div>
         </header>
+        <p class="detail-intro">Tape is a free stock ticker for your Mac desktop. It measures the Dock and sits in the empty corner beside it, showing one stock or crypto at a time: the logo, the price and today’s move. It’s open source, with quotes from Yahoo Finance.</p>
         <div class="detail-meta">
           <span class="chip">macOS 26</span><span class="chip">AppKit · Core Animation</span><span class="chip">Version 1.0</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Tape/releases/download/v1.0.0/Tape-macOS-v1.0.0.zip">Download for Mac (.zip)</a>
@@ -147,6 +200,21 @@
             <figure class="shot media-window" style="--ar: 1.382"><img loading="lazy" decoding="async" src="../assets/work/tape/placement.webp" width="962" height="696" alt="Placement settings: left or right of the Dock, fitted exactly"><figcaption>Placement: left or right, fitted to the Dock.</figcaption></figure>
           </div>
         </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I put a stock ticker on my Mac desktop?</h3>
+          <p>Download Tape and open it. It sits in the corner beside the Dock, level with the icons, and shows your watchlist one ticker at a time. Add or remove stocks in Settings → Watchlist.</p>
+          <h3>Does Tape show crypto too?</h3>
+          <p>Yes. Stocks, indexes, funds and crypto all work. For crypto Tape shows the move over the last 24 hours, the same way Yahoo Finance does.</p>
+          <h3>Are the prices real-time?</h3>
+          <p>They come from Yahoo Finance, which can delay prices by up to 15 minutes on some exchanges.</p>
+          <h3>Why does Tape ask for Accessibility access?</h3>
+          <p>Only to read where the Dock is, so Tape fits it exactly. It’s optional: without it Tape estimates the Dock, and a distance slider fixes any gap.</p>
+          <h3>Is Tape free, and which Macs does it run on?</h3>
+          <p>Tape is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/tape.</p>
+          <p class="faq-guide">Step by step: <a href="/guides/stock-ticker-mac-desktop/">How to put a stock ticker on your Mac desktop</a>.</p>
+        </section>
 
         <div class="detail-foot">
           <p class="built">Built with AppKit, SwiftUI, Core Animation and the Accessibility API, with quotes from Yahoo Finance. Five more looks (Liquid, LED, Paper, Aura and Classic) are one click away in Settings.</p>

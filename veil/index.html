@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Veil — Focus App for macOS That Freezes Everything but Two Apps</title>
+  <title>Veil — Free Focus App for Mac: Everything Freezes but Two Apps</title>
   <meta name="description" content="Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you’re working in. Free, open source and native, with no permissions needed.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,13 +15,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/veil/">
-  <meta property="og:title" content="Veil — Focus App for macOS That Freezes Everything but Two Apps">
+  <meta property="og:title" content="Veil — Free Focus App for Mac: Everything Freezes but Two Apps">
   <meta property="og:description" content="Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you’re working in. Free, open source and native, with no permissions needed.">
   <meta property="og:image" content="https://yorben.me/assets/og/veil.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Veil — Focus App for macOS That Freezes Everything but Two Apps">
+  <meta name="twitter:title" content="Veil — Free Focus App for Mac: Everything Freezes but Two Apps">
   <meta name="twitter:description" content="Press ⌥ Space and your whole Mac screen freezes over, except the one or two apps you’re working in. Free, open source and native, with no permissions needed.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/veil.jpg">
 
@@ -43,59 +43,119 @@
     .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
     .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
     .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 44px 0 8px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq .faq-guide { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Schema.org SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Veil",
-        "operatingSystem": "macOS 26.0 or later",
-        "applicationCategory": "ProductivityApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD"
-        },
-        "downloadUrl": "https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip",
-        "softwareVersion": "0.1.0",
-        "description": "Focus app for macOS: the whole screen freezes over, except the one or two apps you're working in. Frost made from your wallpaper, a small menu for the second app, no permissions needed.",
-        "author": {
-          "@type": "Person",
-          "name": "Yorben Vander Sleyen",
-          "url": "https://yorben.me"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Veil",
+      "operatingSystem": "macOS 26.0 or later",
+      "applicationCategory": "ProductivityApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "VideoObject",
-        "name": "Veil: everything freezes over, except two apps",
-        "description": "Eleven seconds of Veil: the screen freezes over, one more app stays clear, and a third app has to knock.",
-        "thumbnailUrl": "https://yorben.me/assets/work/veil/video-poster.jpg",
-        "contentUrl": "https://yorben.me/assets/work/veil/veil.mp4",
-        "uploadDate": "2026-12-02T18:00:00Z",
-        "duration": "PT11S"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yorben.me/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Veil",
-            "item": "https://yorben.me/veil/"
-          }
-        ]
+      "downloadUrl": "https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip",
+      "softwareVersion": "0.1.0",
+      "description": "Focus app for macOS: the whole screen freezes over, except the one or two apps you're working in. Frost made from your wallpaper, a small menu for the second app, no permissions needed.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
       }
-    ]
-  }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Veil: everything freezes over, except two apps",
+      "description": "Eleven seconds of Veil: the screen freezes over, one more app stays clear, and a third app has to knock.",
+      "thumbnailUrl": "https://yorben.me/assets/work/veil/video-poster.jpg",
+      "contentUrl": "https://yorben.me/assets/work/veil/veil.mp4",
+      "uploadDate": "2026-12-02T18:00:00Z",
+      "duration": "PT11S"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Veil",
+          "item": "https://yorben.me/veil/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I hide everything except one app on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Veil, go to the app you want to work in and press ⌥ Space. Ice grows in from the edges of the screen until everything else is frozen, the Dock and the menu bar included. Press ⌥ Space again to melt it. If another app already uses ⌥ Space, the shortcut is ⌃⌥ Space."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep two apps visible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A small menu drops in at the top of the screen with your open apps and the ones you usually pair with the first. Click one, or press 1–4, and it stays clear too. Two is the limit: when you switch to a third app it stays frozen and Veil asks which of your two it should replace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Veil need Accessibility or Screen Recording permission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Veil reads where windows are without reading their titles, which needs no permission, and its shortcut uses the system’s hot key API. It makes no network requests and has no tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still reach the Dock and the menu bar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Push the pointer against the top or bottom edge of the screen and that bar thaws for a moment. It freezes again shortly after you leave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Veil free, and which Macs does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Veil is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy & Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/veil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Veil different from Rime?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rime is a PDF reader that keeps one page clear. Veil works with any app: it keeps your two apps clear, whatever they are."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -117,10 +177,11 @@
         <header class="detail-head">
           <img class="app-icon lg" src="../assets/icons/veil.webp" width="256" height="256" alt="Veil app icon">
           <div>
-            <h2 class="detail-title">Veil</h2>
+            <h1 class="detail-title">Veil</h1>
             <p class="detail-tag">Only what you’re working on. Everything else freezes over.</p>
           </div>
         </header>
+        <p class="detail-intro">Veil is a free focus app for Mac. Press ⌥ Space and your whole screen freezes over into frosted ice, except the app you’re working in. You can keep one more app clear, never a third. It’s open source, needs no Accessibility or Screen Recording permission and never goes online.</p>
         <div class="detail-meta">
           <span class="chip">macOS 26</span><span class="chip">AppKit · Core Animation</span><span class="chip">Version 0.1</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip">Download for Mac (.zip)</a>
@@ -161,6 +222,23 @@
             <figure class="shot media-mac" style="--ar: 4.224"><img loading="lazy" decoding="async" src="../assets/work/veil/menu-knock.webp" width="904" height="214" alt="Messages is frozen and asks to be swapped in for one of the two clear apps"><figcaption>Messages knocks: swap it in, or keep both.</figcaption></figure>
           </div>
         </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I hide everything except one app on my Mac?</h3>
+          <p>Open Veil, go to the app you want to work in and press ⌥ Space. Ice grows in from the edges of the screen until everything else is frozen, the Dock and the menu bar included. Press ⌥ Space again to melt it. If another app already uses ⌥ Space, the shortcut is ⌃⌥ Space.</p>
+          <h3>Can I keep two apps visible?</h3>
+          <p>Yes. A small menu drops in at the top of the screen with your open apps and the ones you usually pair with the first. Click one, or press 1–4, and it stays clear too. Two is the limit: when you switch to a third app it stays frozen and Veil asks which of your two it should replace.</p>
+          <h3>Does Veil need Accessibility or Screen Recording permission?</h3>
+          <p>No. Veil reads where windows are without reading their titles, which needs no permission, and its shortcut uses the system’s hot key API. It makes no network requests and has no tracking.</p>
+          <h3>Can I still reach the Dock and the menu bar?</h3>
+          <p>Yes. Push the pointer against the top or bottom edge of the screen and that bar thaws for a moment. It freezes again shortly after you leave.</p>
+          <h3>Is Veil free, and which Macs does it run on?</h3>
+          <p>Veil is free and open source under the MIT license. It needs macOS 26 or later. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway. With Homebrew: brew install --cask Yvsleyen00941/tap/veil.</p>
+          <h3>How is Veil different from Rime?</h3>
+          <p><a href="/rime/">Rime</a> is a PDF reader that keeps one page clear. Veil works with any app: it keeps your two apps clear, whatever they are.</p>
+          <p class="faq-guide">Step by step: <a href="/guides/dim-background-windows-mac/">How to dim or hide background windows on a Mac</a>.</p>
+        </section>
 
         <div class="detail-foot">
           <p class="built">Built with AppKit, SwiftUI, Core Image and Core Animation. It needs no Accessibility or Screen Recording permission and no network. The ice and the menu are Veil’s own; the documents in these pictures are made up.</p>
