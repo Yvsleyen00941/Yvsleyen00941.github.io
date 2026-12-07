@@ -10,6 +10,20 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/snow-on-mac-desktop/",
+      "url": "https://yorben.me/guides/snow-on-mac-desktop/",
+      "title": "Guide: How to make it snow on your Mac desktop (free)",
+      "content_text": "Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.",
+      "date_published": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "https://yorben.me/guides/snow-on-windows-desktop/",
+      "url": "https://yorben.me/guides/snow-on-windows-desktop/",
+      "title": "Guide: How to make it snow on your Windows desktop (free)",
+      "content_text": "Let it snow on your Windows 10 or 11 desktop: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.",
+      "date_published": "2026-12-07T12:00:00Z"
+    },
+    {
       "id": "https://yorben.me/frostline/",
       "url": "https://yorben.me/frostline/",
       "title": "Frostline: Snow Piles Up on Your Windows. A Little Red Plow Comes to Clear It.",

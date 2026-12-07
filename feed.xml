@@ -5,8 +5,24 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: How to Make It Snow on Your Mac Desktop (Free)</title>
+      <link>https://yorben.me/guides/snow-on-mac-desktop/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-on-mac-desktop/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: How to Make It Snow on Your Windows Desktop (Free)</title>
+      <link>https://yorben.me/guides/snow-on-windows-desktop/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-on-windows-desktop/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[Let it snow on your Windows 10 or 11 desktop: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.]]></description>
+    </item>
 
     <item>
       <title>Frostline: Snow Piles Up on Your Windows. A Little Red Plow Comes to Clear It.</title>

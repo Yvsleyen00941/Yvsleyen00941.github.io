@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Frostline — Snow on Your Desktop for Mac and Windows, With a Little Snowplow</title>
-  <meta name="description" content="Snow falls on your desktop and piles up on top of every open window. A little red plow comes by to clear it. Free and open source for Mac and Windows.">
+  <title>Frostline — Free Snow App for Your Mac &amp; Windows Desktop</title>
+  <meta name="description" content="Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://yorben.me/frostline/">
@@ -15,14 +15,14 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/frostline/">
-  <meta property="og:title" content="Frostline — Snow on Your Desktop for Mac and Windows, With a Little Snowplow">
-  <meta property="og:description" content="Snow falls on your desktop and piles up on top of every open window. A little red plow comes by to clear it. Free and open source for Mac and Windows.">
+  <meta property="og:title" content="Frostline — Free Snow App for Your Mac &amp; Windows Desktop">
+  <meta property="og:description" content="Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.">
   <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Frostline — Snow on Your Desktop for Mac and Windows, With a Little Snowplow">
-  <meta name="twitter:description" content="Snow falls on your desktop and piles up on top of every open window. A little red plow comes by to clear it. Free and open source for Mac and Windows.">
+  <meta name="twitter:title" content="Frostline — Free Snow App for Your Mac &amp; Windows Desktop">
+  <meta name="twitter:description" content="Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop, piles up on your windows, and a little red snowplow clears it.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
 
   <!-- Fonts & Styles -->
@@ -49,64 +49,168 @@
     .dl-col .btn { justify-content: center; }
     .dl-col small { font-size: 12.5px; color: var(--muted); }
     @media (max-width: 560px) { .dl-grid { grid-template-columns: 1fr; } }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 8px 0 44px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <!-- Schema.org SoftwareApplication -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Frostline",
-        "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
-        "applicationCategory": "DesktopEnhancementApplication",
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD"
-        },
-        "downloadUrl": [
-          "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg",
-          "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg",
-          "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe"
-        ],
-        "softwareVersion": "0.1.0",
-        "description": "Snow falls on your desktop and piles up on top of every open window. A little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons. Free and open source for Mac and Windows.",
-        "screenshot": "https://yorben.me/assets/work/frostline/cover.webp",
-        "author": {
-          "@type": "Person",
-          "name": "Yorben Vander Sleyen",
-          "url": "https://yorben.me"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://yorben.me/frostline/#app",
+      "name": "Frostline",
+      "alternateName": [
+        "Frostline snow app",
+        "Frostline desktop snow"
+      ],
+      "url": "https://yorben.me/frostline/",
+      "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+      "applicationCategory": "DesktopEnhancementApplication",
+      "applicationSubCategory": "Desktop snow effect",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "VideoObject",
-        "name": "Frostline: snow on the desktop, a blizzard, then the plows",
-        "description": "Thirteen seconds of Frostline: snow on every window, a blizzard that buries the desktop, and the little red plows that clear it.",
-        "thumbnailUrl": "https://yorben.me/assets/work/frostline/video-poster.jpg",
-        "contentUrl": "https://yorben.me/assets/work/frostline/frostline.mp4",
-        "uploadDate": "2026-12-04T12:00:00Z",
-        "duration": "PT13S"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://yorben.me/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Frostline",
-            "item": "https://yorben.me/frostline/"
-          }
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "downloadUrl": [
+        "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg",
+        "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg",
+        "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe",
+        "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe"
+      ],
+      "softwareVersion": "0.1.0",
+      "datePublished": "2026-12-04",
+      "description": "Frostline is a free, open-source snow app for Mac and Windows. Snow falls on your desktop and piles up on top of every open window, and a little red snowplow comes by to push it off. With a 20-second blizzard, frost in the corners and winter folder icons.",
+      "featureList": [
+        "Snow that piles up on top of every open window",
+        "A little red snowplow that clears the windows every hour or on demand",
+        "Bury my desktop: a 20-second blizzard",
+        "Winter folder icons in eight styles",
+        "Snow on every connected display",
+        "Click-through: the snow never blocks the mouse",
+        "No Screen Recording or Accessibility permission, never goes online"
+      ],
+      "keywords": "snow app, snow on desktop, desktop snow, snowing desktop, snow for Mac, snow for Windows, Christmas desktop, winter desktop",
+      "screenshot": "https://yorben.me/assets/work/frostline/plows.webp",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "sameAs": [
+        "https://github.com/Yvsleyen00941/Frostline"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me",
+        "sameAs": [
+          "https://github.com/Yvsleyen00941",
+          "https://x.com/SleyenVander"
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Frostline: snow on the desktop, a blizzard, then the plows",
+      "description": "Thirteen seconds of Frostline: snow on every window, a blizzard that buries the desktop, and the little red plows that clear it.",
+      "thumbnailUrl": "https://yorben.me/assets/work/frostline/video-poster.jpg",
+      "contentUrl": "https://yorben.me/assets/work/frostline/frostline.mp4",
+      "uploadDate": "2026-12-04T12:00:00Z",
+      "duration": "PT13S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make it snow on my Mac desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download Frostline for your Mac (Apple silicon or Intel), drag it to Applications and open it. A snowflake appears in the menu bar and the snow starts. Frostline isn’t notarized by Apple, so the first time go to System Settings → Privacy & Security and click Open Anyway. It works on macOS 12 or later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get snow on my Windows desktop too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Download the installer or the portable .exe for Windows 10 or 11 (64-bit). The installer needs no admin rights; the portable version runs without installing. If SmartScreen warns you, click More info → Run anyway. Frostline sits in the notification area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Frostline free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Frostline is free and open source under the MIT license. There’s no account and nothing to buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the snow get in the way when I click?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The snow is drawn in a transparent layer that clicks go straight through. You can still swipe the pointer through a drift to brush it off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Frostline slow down my computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It runs at your display’s full refresh rate and goes to sleep when there’s nothing left to draw. On an older machine, pick Balanced (60 fps) or Battery (30 fps, half resolution) under Settings → Quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I stop the snow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click the snowflake in the menu bar (or the notification area on Windows). Clear snow now melts everything away, Snooze pauses the snow for 15 minutes, an hour or until tomorrow, and Quit Frostline stops it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with more than one screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every display gets its own snow, and Frostline follows screens as you plug them in and out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Frostline see on my screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only the position and size of your open windows, so the snow knows where to land. It doesn’t read what’s in them, needs no Screen Recording or Accessibility permission and never goes online."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Frostline",
+          "item": "https://yorben.me/frostline/"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -128,10 +232,11 @@
         <header class="detail-head">
           <img class="app-icon lg" src="../assets/icons/frostline.webp" width="256" height="256" alt="Frostline app icon">
           <div>
-            <h2 class="detail-title">Frostline</h2>
+            <h1 class="detail-title">Frostline</h1>
             <p class="detail-tag">Snow piles up on your windows. A little red plow comes to clear it.</p>
           </div>
         </header>
+        <p class="detail-intro">Frostline is a free snow app for your Mac and Windows desktop. It lets it snow on your screen while you work: flakes land on top of every open window and pile up into drifts, and every hour a little red snowplow comes to push them off. It’s open source, needs no special permissions and never goes online.</p>
         <div class="detail-meta">
           <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">WebGL2 · Electron</span><span class="chip">Version 0.1</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Download for Mac (.dmg)</a>
@@ -174,6 +279,26 @@
             <figure class="shot media-mac" style="--ar: 1.625"><img loading="lazy" decoding="async" src="../assets/work/frostline/panel.webp" width="2000" height="1231" alt="The Frostline panel with its Weather, Folders and Settings tabs"><figcaption>The panel, from the snowflake in the menu bar.</figcaption></figure>
           </div>
         </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I make it snow on my Mac desktop?</h3>
+          <p>Download Frostline for your Mac (Apple silicon or Intel), drag it to Applications and open it. A snowflake appears in the menu bar and the snow starts. Frostline isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway. It works on macOS 12 or later. Step by step in the guide <a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop</a>.</p>
+          <h3>Can I get snow on my Windows desktop too?</h3>
+          <p>Yes. Download the installer or the portable .exe for Windows 10 or 11 (64-bit). The installer needs no admin rights; the portable version runs without installing. If SmartScreen warns you, click More info → Run anyway. Frostline sits in the notification area. Step by step in the guide <a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop</a>.</p>
+          <h3>Is Frostline free?</h3>
+          <p>Yes. Frostline is free and open source under the MIT license. There’s no account and nothing to buy.</p>
+          <h3>Does the snow get in the way when I click?</h3>
+          <p>No. The snow is drawn in a transparent layer that clicks go straight through. You can still swipe the pointer through a drift to brush it off.</p>
+          <h3>Will Frostline slow down my computer?</h3>
+          <p>It runs at your display’s full refresh rate and goes to sleep when there’s nothing left to draw. On an older machine, pick Balanced (60 fps) or Battery (30 fps, half resolution) under Settings → Quality.</p>
+          <h3>How do I stop the snow?</h3>
+          <p>Click the snowflake in the menu bar (or the notification area on Windows). Clear snow now melts everything away, Snooze pauses the snow for 15 minutes, an hour or until tomorrow, and Quit Frostline stops it.</p>
+          <h3>Does it work with more than one screen?</h3>
+          <p>Yes. Every display gets its own snow, and Frostline follows screens as you plug them in and out.</p>
+          <h3>What does Frostline see on my screen?</h3>
+          <p>Only the position and size of your open windows, so the snow knows where to land. It doesn’t read what’s in them, needs no Screen Recording or Accessibility permission and never goes online.</p>
+        </section>
 
         <div class="detail-foot">
           <p class="built">Built with Electron and WebGL2, with a small native layer that reads where the windows are (CoreGraphics on the Mac, Win32 and DWM on Windows). It runs at the display’s full refresh rate, needs no Screen Recording or Accessibility permission and never goes online. The desktop in these pictures is made up; the snow, the plows and the folder icons are Frostline’s own.</p>

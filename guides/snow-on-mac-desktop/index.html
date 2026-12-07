@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to Make It Snow on Your Mac Desktop (Free) — Yorben</title>
+  <meta name="description" content="Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/snow-on-mac-desktop/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/snow-on-mac-desktop/">
+  <meta property="og:title" content="How to Make It Snow on Your Mac Desktop (Free)">
+  <meta property="og:description" content="Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Make It Snow on Your Mac Desktop (Free)">
+  <meta name="twitter:description" content="Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make it snow on your Mac desktop (free)",
+      "description": "Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/snow-on-mac-desktop/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Frostline free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It’s free and open source under the MIT license. No ads, no account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still click my windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The snow is drawn in a click-through layer, so every click goes to the window underneath."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it slow down my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It runs at your display’s full refresh rate and sleeps when there’s nothing to draw. On an older Mac, choose Balanced (60 fps) or Battery (30 fps) under Settings → Quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does macOS say it can’t be opened?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline isn’t notarized by Apple. Go to System Settings → Privacy & Security and click Open Anyway. You only do this once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it see what’s on my screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It only reads where your windows are and how big they are, so the snow knows where to land. It never goes online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a Windows version?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. See How to make it snow on your Windows desktop."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to make it snow on your Mac desktop (free)",
+          "item": "https://yorben.me/guides/snow-on-mac-desktop/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to make it snow on your Mac desktop (free)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">You want a bit of winter on your screen while you work. macOS can’t do it on its own, but a free app can: snow falls over your desktop, piles up on top of your windows, and a little red plow comes by to clear it.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Snow piled up on the top edge of three windows on a Mac desktop, with flakes falling" decoding="async"></figure>
+    <main class="article-body">
+<h2>macOS has no snow built in</h2>
+<p>There’s no setting for it, and a snowy wallpaper doesn’t move. For snow that actually falls while you work, you need a small app that draws it in a see-through layer over your screen. Your clicks go straight through it.</p>
+<h2>Make it snow with Frostline (free)</h2>
+<ol>
+<li><strong>Download Frostline</strong> for your Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> (M1 and later) or <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. Not sure? Apple menu → About This Mac shows “Chip: Apple M…” or “Processor: Intel”.</li>
+<li><strong>Open the .dmg</strong> and drag Frostline to Applications.</li>
+<li><strong>Open Frostline.</strong> It isn’t notarized by Apple, so macOS stops it the first time. Go to System Settings → Privacy &amp; Security, scroll down and click <em>Open Anyway</em>.</li>
+<li><strong>That’s it.</strong> A snowflake appears in the menu bar and the snow starts. There’s no Dock icon.</li>
+</ol>
+<p>It works on macOS 12 or later and needs no Screen Recording or Accessibility permission.</p>
+<h2>What the snow does</h2>
+<ul>
+<li><strong>It lands on your windows.</strong> Snow piles up on the top edge of every open window and grows into drifts that hang over the edge. It slides off rounded corners and flies off when you fling a window.</li>
+<li><strong>A little red snowplow clears it.</strong> Every hour (you pick: 15 minutes to 3 hours) a plow drives along each window and shoves the snow over the side. Click <em>Send the plow</em> to call it now.</li>
+<li><strong>Bury my desktop.</strong> A 20-second blizzard fills the screen, then the plows come.</li>
+<li><strong>Play with it.</strong> Swipe the cursor through a drift and the snow flies off.</li>
+<li><strong>Christmas folders.</strong> Give folders a winter icon in eight styles. One click puts the original back.</li>
+<li><strong>Every screen.</strong> Each display gets its own snow, also when you plug one in later.</li>
+</ul>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="A Mac desktop after a blizzard, with deep drifts along the bottom and four little red snowplows clearing the windows" loading="lazy" decoding="async"><figcaption>After “Bury my desktop”: the plows at work.</figcaption></figure>
+<h2>Turn it down or stop it</h2>
+<p>Click the snowflake in the menu bar. <em>Clear snow now</em> melts everything away. <em>Snooze</em> pauses the snow for 15 minutes, an hour or until tomorrow. <em>Quit Frostline</em> stops it. On an older Mac, set Settings → Quality to Balanced (60 fps) or Battery (30 fps).</p>
+<h2>Other snow apps for Mac</h2>
+<p>Frostline isn’t the only one. These are on the Mac App Store:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Price</th><th>What stands out</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>Free, open source</td><td>Snow piles up on every window, a snowplow clears it, Mac and Windows</td></tr>
+<tr><th>Let It Snow Desktop</th><td>Free</td><td>Realistic snowfall, can keep the snow behind your windows</td></tr>
+<tr><th>Let It Snow</th><td>Paid</td><td>Lots of settings: amount, size, speed, wind</td></tr>
+<tr><th>iSnow</th><td>Paid</td><td>Snow on your windows, plus Santa and his reindeer</td></tr>
+</tbody></table></div>
+<p>I made Frostline, so I’m not neutral. If you’d rather install from the App Store, Let It Snow Desktop is free there.</p>
+      <h2>Questions</h2>
+      <h3>Is Frostline free?</h3><p>Yes. It’s free and open source under the MIT license. No ads, no account.</p><h3>Can I still click my windows?</h3><p>Yes. The snow is drawn in a click-through layer, so every click goes to the window underneath.</p><h3>Will it slow down my Mac?</h3><p>It runs at your display’s full refresh rate and sleeps when there’s nothing to draw. On an older Mac, choose Balanced (60 fps) or Battery (30 fps) under Settings → Quality.</p><h3>Why does macOS say it can’t be opened?</h3><p>Frostline isn’t notarized by Apple. Go to System Settings → Privacy &amp; Security and click Open Anyway. You only do this once.</p><h3>Does it see what’s on my screen?</h3><p>No. It only reads where your windows are and how big they are, so the snow knows where to land. It never goes online.</p><h3>Is there a Windows version?</h3><p>Yes. See <a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop</a>.</p>
+      <h2>Get Frostline</h2>
+      <p>Download it below, or with Homebrew:</p>
+      <p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline for Mac</strong>
+        <p>Free and open source. macOS 12 or later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">See Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop →</a><a href="/guides/dim-background-windows-mac/">How to dim or hide background windows on a Mac →</a><a href="/guides/now-playing-mac-desktop/">How to see what’s playing on your Mac, always in view →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
