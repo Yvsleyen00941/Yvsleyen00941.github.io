@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Let It Snow on Your Screen: Free Falling Snow, Full Screen — Yorben</title>
+  <meta name="description" content="Make it snow on your screen, right in your browser. Full screen, three snow levels, snow that piles up and a little red plow. Free, nothing to install. Want it over your real desktop? Frostline for Mac and Windows.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1220">
+  <link rel="canonical" href="https://yorben.me/let-it-snow/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/let-it-snow/">
+  <meta property="og:title" content="Let it snow on your screen">
+  <meta property="og:description" content="Falling snow on your screen, right in your browser. Full screen, free, nothing to install.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Let it snow on your screen">
+  <meta name="twitter:description" content="Falling snow on your screen, right in your browser. Full screen, free, nothing to install.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .sky { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 20px 120px; background: radial-gradient(120% 80% at 50% 0%, #22304d 0%, #131b2e 55%, #0b101c 100%); color: #e9eef7; text-align: center; overflow: hidden; }
+    .sky .back { position: absolute; top: 22px; left: 24px; font-size: 14px; font-weight: 500; color: rgba(233,238,247,.62); text-decoration: none; }
+    .sky .back:hover { color: #fff; }
+    .sky h1 { font-size: clamp(56px, 11vw, 132px); font-weight: 300; letter-spacing: -0.045em; line-height: .86; margin: 0 0 30px; padding: 0 12px; }
+    .sky .sub { font-size: clamp(17px, 2.1vw, 20px); line-height: 1.55; color: rgba(233,238,247,.74); max-width: 560px; margin: 0 auto 34px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .pill { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07); color: #e9eef7; font: 500 15px var(--font, 'Geist', system-ui, sans-serif); text-decoration: none; cursor: pointer; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background .2s, border-color .2s; }
+    .pill:hover { background: rgba(255,255,255,.13); border-color: rgba(255,255,255,.28); }
+    .pill.primary { background: #f4f6fb; color: #0d1220; border-color: #f4f6fb; font-weight: 600; }
+    .pill.primary:hover { background: #fff; }
+    .levels { display: inline-flex; padding: 4px; gap: 2px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); }
+    .levels a { height: 36px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; color: rgba(233,238,247,.72); font-size: 14px; font-weight: 500; text-decoration: none; }
+    .levels a:hover { color: #fff; }
+    .levels a[aria-current="true"] { background: rgba(255,255,255,.16); color: #fff; }
+    .hint { margin-top: 22px; font-size: 13px; color: rgba(233,238,247,.45); font-family: var(--mono, monospace); }
+    .ground { position: absolute; left: 0; right: 0; bottom: 0; height: 28px; }
+    .down { position: absolute; bottom: 44px; left: 50%; transform: translateX(-50%); font-size: 14px; font-weight: 500; color: rgba(233,238,247,.7); text-decoration: none; white-space: nowrap; }
+    .down:hover { color: #fff; }
+    :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down { opacity: 0; pointer-events: none; transition: opacity .6s; }
+    :fullscreen body { cursor: none; }
+    .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 72px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 96px 0 120px; } }
+    .article-shell h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 14px; color: var(--ink); }
+    .article-shell h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; color: var(--ink); }
+    .article-shell p { font-size: 17px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 18px; }
+    .article-shell p a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .block { margin-bottom: 64px; }
+    .shot { margin: 8px 0 14px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-shot); }
+    .shot img { display: block; width: 100%; height: auto; }
+    .cap { font-size: 14px; color: var(--muted); margin: 0 0 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Let it snow on your screen",
+      "url": "https://yorben.me/let-it-snow/",
+      "description": "Falling snow on your screen, right in your browser. Full screen, three snow levels, free.",
+      "inLanguage": "en",
+      "author": {"@type": "Person", "name": "Yorben Vander Sleyen", "url": "https://github.com/Yvsleyen00941"},
+      "about": {"@id": "https://yorben.me/frostline/#app"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is nothing to install and no sign-up. The snow runs in your browser."}},
+        {"@type": "Question", "name": "Can I put it on a TV or a second screen?", "acceptedAnswer": {"@type": "Answer", "text": "Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen."}},
+        {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it snows in any modern browser. Full screen works on computers and most Android phones. On an iPhone the page still snows, just without the full-screen button."}},
+        {"@type": "Question", "name": "Can it snow on my desktop instead of in a browser tab?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Frostline, a free app for Mac and Windows. The snow falls over your whole desktop, piles up on top of your windows while you work, and a little red plow clears it."}},
+        {"@type": "Question", "name": "Can I add this snow to my own website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. snow.js adds the same snow to any website with one line of code. It is free and open source."}}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <main class="sky" id="sky">
+    <a class="back" href="/frostline/">← Frostline</a>
+    <h1 data-snow>Let it snow.</h1>
+    <p class="sub">Falling snow on your screen, right in your browser. It piles up, and a little red plow comes by to clear it. Free.</p>
+    <div class="controls">
+      <button class="pill primary" id="fs" type="button">Full screen</button>
+      <nav class="levels" aria-label="How much snow">
+        <a href="?snow=light" data-level="light">Light</a>
+        <a href="?snow=snowy" data-level="snowy">Snowy</a>
+        <a href="?snow=blizzard" data-level="blizzard">Blizzard</a>
+      </nav>
+      <button class="pill" id="plow" type="button">Send the plow</button>
+    </div>
+    <p class="hint">F for full screen · Esc to leave</p>
+    <a class="down" href="#desktop">Snow on your real desktop ↓</a>
+    <div class="ground" data-snow aria-hidden="true"></div>
+  </main>
+
+  <div class="article-shell" id="desktop">
+    <section class="block">
+      <h2>Snow over your real desktop</h2>
+      <p>A browser tab is nice for a TV or a quiet evening. If you want the snow while you work, <a href="/frostline/">Frostline</a> puts it over your whole Mac or Windows desktop. It piles up on top of every open window, sprays off when you shake one, and a little red plow drives along each window to push it off the edge. Your clicks go straight through.</p>
+      <figure class="shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="A Mac desktop with snow piled on top of three windows and snowflakes falling" loading="lazy" decoding="async"></figure>
+      <p class="cap">Frostline on a Mac. It looks the same on Windows 10 and 11.</p>
+      <div class="actions cta" data-snow>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac (Apple silicon)</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac (Intel)</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">See Frostline</a>
+      </div>
+      <p class="cap">Free and open source. Step by step: <a href="/guides/snow-on-mac-desktop/">Mac</a> · <a href="/guides/snow-on-windows-desktop/">Windows</a>.</p>
+    </section>
+
+    <section class="block">
+      <h2>Snow on your website</h2>
+      <p>Want this snow on your own site? <a href="/snow/">snow.js</a> adds it with one line of code: it piles up on your headings and buttons, and the plow clears it. Free, with guides for <a href="/guides/snow-effect-wordpress/">WordPress</a>, <a href="/guides/snow-effect-shopify/">Shopify</a> and <a href="/guides/snow-effect-squarespace-wix-webflow/">Squarespace, Wix and Webflow</a>.</p>
+    </section>
+
+    <section class="block">
+      <h2>Questions</h2>
+      <h3>Is it free?</h3>
+      <p>Yes. There is nothing to install and no sign-up. The snow runs in your browser.</p>
+      <h3>Can I put it on a TV or a second screen?</h3>
+      <p>Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen.</p>
+      <h3>Does it work on a phone?</h3>
+      <p>Yes, it snows in any modern browser. Full screen works on computers and most Android phones. On an iPhone the page still snows, just without the full-screen button.</p>
+      <h3>Can it snow on my desktop instead of in a browser tab?</h3>
+      <p>Yes, with <a href="/frostline/">Frostline</a>, a free app for Mac and Windows. The snow falls over your whole desktop, piles up on top of your windows while you work, and a little red plow clears it.</p>
+      <h3>Can I add this snow to my own website?</h3>
+      <p>Yes. <a href="/snow/">snow.js</a> adds the same snow to any website with one line of code. It is free and open source.</p>
+    </section>
+
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Frostline and Hup for Mac and Windows.</p></div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var levels = { light: 45, snowy: 120, blizzard: 280 };
+      var q = new URLSearchParams(location.search).get('snow');
+      var level = levels[q] ? q : 'snowy';
+      document.querySelectorAll('.levels a').forEach(function (a) {
+        if (a.getAttribute('data-level') === level) a.setAttribute('aria-current', 'true');
+      });
+      var s = document.createElement('script');
+      s.src = '/snow/snow.js';
+      s.setAttribute('data-amount', String(levels[level]));
+      s.setAttribute('data-selector', '[data-snow]');
+      s.setAttribute('data-plow', '35');
+      s.setAttribute('data-credit', 'off');
+      s.setAttribute('data-motion', 'always');
+      document.body.appendChild(s);
+
+      var canFs = !!(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+      var fsBtn = document.getElementById('fs');
+      if (!canFs) fsBtn.style.display = 'none';
+      function toggleFs() {
+        var d = document, el = d.documentElement;
+        if (d.fullscreenElement || d.webkitFullscreenElement) { (d.exitFullscreen || d.webkitExitFullscreen).call(d); return; }
+        window.scrollTo(0, 0);
+        (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+      }
+      fsBtn.addEventListener('click', toggleFs);
+      document.addEventListener('keydown', function (e) {
+        if ((e.key === 'f' || e.key === 'F') && !e.metaKey && !e.ctrlKey && !e.altKey && canFs) toggleFs();
+      });
+      document.getElementById('plow').addEventListener('click', function () { if (window.FrostlineSnow) FrostlineSnow.plow(); });
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
