@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free snow effect for your website (one line of code) — Yorben</title>
+  <meta name="description" content="Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and a little red plow clears it. Free, about 5 KB, no account.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/snow/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/snow/">
+  <meta property="og:title" content="Snow for your website: one line of code">
+  <meta property="og:description" content="Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and a little red plow clears it. Free, about 5 KB, no account.">
+  <meta property="og:image" content="https://yorben.me/assets/og/snow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Snow for your website: one line of code">
+  <meta name="twitter:description" content="Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and a little red plow clears it. Free, about 5 KB, no account.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; }
+    .back-nav:hover { color: var(--ink); }
+    .kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .title { font-size: clamp(34px, 5.4vw, 56px); font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; color: var(--ink); margin: 0 0 18px; }
+    .lead { font-size: 19px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 28px; max-width: 680px; }
+    .snip { display: flex; align-items: stretch; gap: 0; background: #1C1C1E; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.14); margin: 0 0 14px; }
+    .snip code { flex: 1; color: #F4F4F2; font: 14px/1.5 var(--mono); padding: 18px 20px; overflow-x: auto; white-space: nowrap; }
+    .snip button { border: 0; background: #2FCF96; color: #0b2a1f; font: 600 14px var(--font); padding: 0 22px; cursor: pointer; }
+    .snip button:hover { background: #45dca6; }
+    .small { font-size: 14px; color: var(--muted); margin: 0 0 40px; }
+    .small a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .demo { border-radius: 22px; overflow: hidden; background: linear-gradient(160deg, #18233a, #0d1220 70%); box-shadow: var(--shadow-shot); margin: 8px 0 18px; color: #e9eef7; }
+    .demo-bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: rgba(255,255,255,.06); font: 12px var(--mono); color: rgba(233,238,247,.6); }
+    .demo-bar i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.18); display: inline-block; }
+    .demo-bar span { margin-left: 10px; }
+    .demo-body { padding: 56px 28px 40px; display: grid; gap: 34px; }
+    @media (min-width: 720px) { .demo-body { padding: 64px 56px 48px; grid-template-columns: 1.2fr 1fr; align-items: center; } }
+    .demo h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 14px; font-weight: 600; color: #fff; }
+    .demo p { margin: 0 0 26px; color: rgba(233,238,247,.75); font-size: 16px; line-height: 1.6; }
+    .demo .shop { display: inline-block; background: #e0453a; color: #fff; font-weight: 600; padding: 13px 24px; border-radius: 12px; text-decoration: none; }
+    .demo .card { background: linear-gradient(150deg, #2a3a5c, #1a2440); border-radius: 18px; height: 210px; display: grid; place-items: center; font-size: 64px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 48px; }
+    .controls button { height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--glass-strong); font: 500 14px var(--font); color: var(--ink); cursor: pointer; }
+    .controls button:hover { background: #fff; }
+    .body { font-size: 17px; line-height: 1.7; color: var(--ink-soft); }
+    .body h2 { font-size: 26px; font-weight: 600; color: var(--ink); margin: 56px 0 16px; letter-spacing: -0.01em; }
+    .body h3 { font-size: 18px; font-weight: 600; color: var(--ink); margin: 28px 0 8px; }
+    .body p { margin: 0 0 18px; }
+    .body ul { margin: 0 0 22px 20px; list-style: disc; }
+    .body li { margin-bottom: 9px; }
+    .body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .body code { font: 14px var(--mono); background: rgba(0,0,0,.05); padding: 2px 6px; border-radius: 6px; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .body table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .body th, .body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); }
+    .body th { color: var(--ink); font-weight: 500; white-space: nowrap; }
+    .cta { background: var(--glass-strong); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 22px 24px; margin: 48px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://yorben.me/snow/#snowjs",
+      "name": "Snow for websites (snow.js)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any web browser",
+      "description": "Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and a little red plow clears it. Free, about 5 KB, no account.",
+      "url": "https://yorben.me/snow/",
+      "downloadUrl": "https://yorben.me/snow/snow.js",
+      "softwareVersion": "1.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me/frostline/"
+      },
+      "isRelatedTo": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for any site, personal or commercial. snow.js is MIT licensed. There is no account and no sign-up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it slow my site down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is one small file, about 5 KB compressed, with no other code to load. It draws on a single canvas, pauses when the tab is in the background, and loads with defer so your page shows first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can people still click my buttons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Clicks, taps and scrolling go straight through the snow to your page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On small screens it uses fewer flakes. Visitors who turned on Reduce motion in their system settings don't get snow at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I choose where the snow piles up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add data-snow to any element, or set your own CSS selector with data-selector. Set data-pile=\"off\" for snow that only falls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I remove it after the holidays?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Delete the line. Or add data-season=\"on\" and it only snows from December 1 to January 6, so you can leave it in all year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it track my visitors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It sets no cookies and sends nothing anywhere. Loading the file from yorben.me means your visitors' browsers fetch it from GitHub Pages, like any file. If you'd rather not, download snow.js and host it yourself."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frostline",
+          "item": "https://yorben.me/frostline/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Snow for websites",
+          "item": "https://yorben.me/snow/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/frostline/" class="back-nav"><span aria-hidden="true">←</span> Frostline</a>
+    <div class="kicker">Free · one line of code</div>
+    <h1 class="title">Snow for your website</h1>
+    <p class="lead">Paste one line, and snow falls over your site and piles up on your headings, buttons and images. Now and then a little red plow drives by and pushes it off the edge. Free, about 5 KB, no account.</p>
+    <div class="snip"><code id="snip">&lt;script src=&quot;https://yorben.me/snow/snow.js&quot; defer&gt;&lt;/script&gt;</code><button type="button" id="copy">Copy</button></div>
+    <p class="small">Paste it just before <code>&lt;/body&gt;</code>, or anywhere in <code>&lt;head&gt;</code>. That's all. <a href="/snow/snow.js" download>Download snow.js</a> to host it yourself (MIT license).</p>
+
+    <div class="demo" aria-label="Example website with snow">
+      <div class="demo-bar"><i></i><i></i><i></i><span>your-site.com</span></div>
+      <div class="demo-body">
+        <div>
+          <h2 data-snow>Winter sale, everything 20% off</h2>
+          <p>This is a made-up website. Watch the snow settle on the heading, the button and the picture. Move your mouse quickly across a pile to sweep it off.</p>
+          <a class="shop" href="#how" data-snow>Shop the sale</a>
+        </div>
+        <div class="card" data-snow aria-hidden="true">🧣</div>
+      </div>
+    </div>
+    <div class="controls">
+      <button type="button" id="plow">Send the plow</button>
+      <button type="button" id="toggle">Stop the snow</button>
+    </div>
+
+    <main class="body">
+      <h2 id="how">How to add it</h2>
+      <p>Copy the line above and paste it into your site's HTML. Most website builders have a box for extra code:</p>
+      <ul>
+        <li><strong>Plain HTML:</strong> paste it just before <code>&lt;/body&gt;</code>.</li>
+        <li><strong>WordPress:</strong> use a header-and-footer code plugin such as WPCode and paste it in the footer box, or add it to your theme's <code>footer.php</code>.</li>
+        <li><strong>Shopify:</strong> Online Store → Themes → ⋯ → Edit code → <code>theme.liquid</code>, just before <code>&lt;/body&gt;</code>.</li>
+        <li><strong>Squarespace, Ghost, Webflow:</strong> paste it into the site-wide code injection or custom code box, in the footer.</li>
+        <li><strong>Wix:</strong> Settings → Custom code, placed at the end of the body. Wix only offers this on paid plans with your own domain.</li>
+      </ul>
+      <p>Menu names in website builders change now and then. If you can't find the box, search your builder's help for "custom code" or "code injection".</p>
+
+      <h2>Options</h2>
+      <p>Add any of these to the script tag. For example: <code>&lt;script src="https://yorben.me/snow/snow.js" data-amount="120" data-season="on" defer&gt;&lt;/script&gt;</code></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Option</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><th><code>data-amount="70"</code></th><td>How many flakes, from 0 to 400. Fewer on small screens.</td></tr>
+          <tr><th><code>data-pile="off"</code></th><td>Snow only falls and doesn't pile up.</td></tr>
+          <tr><th><code>data-selector="h1, .card"</code></th><td>What the snow piles up on. By default: big headings, images, videos and buttons. Or add <code>data-snow</code> to any element.</td></tr>
+          <tr><th><code>data-plow="40"</code></th><td>Seconds between plow runs, or <code>off</code>.</td></tr>
+          <tr><th><code>data-season="on"</code></th><td>Only snows from December 1 to January 6, so you can leave the line in.</td></tr>
+          <tr><th><code>data-color="#ffffff"</code></th><td>The colour of the snow.</td></tr>
+          <tr><th><code>data-credit="off"</code></th><td>Hides the small "Snow by Frostline" link in the corner.</td></tr>
+        </tbody>
+      </table></div>
+      <p>From your own JavaScript: <code>FrostlineSnow.stop()</code>, <code>FrostlineSnow.start()</code> and <code>FrostlineSnow.plow()</code>.</p>
+
+      <h2>Questions</h2>
+      <h3>Is it free?</h3><p>Yes, for any site, personal or commercial. snow.js is MIT licensed. There is no account and no sign-up.</p><h3>Will it slow my site down?</h3><p>It is one small file, about 5 KB compressed, with no other code to load. It draws on a single canvas, pauses when the tab is in the background, and loads with defer so your page shows first.</p><h3>Can people still click my buttons?</h3><p>Yes. Clicks, taps and scrolling go straight through the snow to your page.</p><h3>Does it work on phones?</h3><p>Yes. On small screens it uses fewer flakes. Visitors who turned on Reduce motion in their system settings don&#x27;t get snow at all.</p><h3>Can I choose where the snow piles up?</h3><p>Yes. Add <code>data-snow</code> to any element, or set your own CSS selector with <code>data-selector</code>. Set <code>data-pile="off"</code> for snow that only falls.</p><h3>How do I remove it after the holidays?</h3><p>Delete the line. Or add <code>data-season="on"</code> and it only snows from December 1 to January 6, so you can leave it in all year.</p><h3>Does it track my visitors?</h3><p>No. It sets no cookies and sends nothing anywhere. Loading the file from yorben.me means your visitors&#x27; browsers fetch it from GitHub Pages, like any file. If you&#x27;d rather not, download snow.js and host it yourself.</p>
+
+      <h2>Snow on your desktop, too</h2>
+      <p>This is the website version of <a href="/frostline/">Frostline</a>, a free app that does the same to the windows on your Mac or Windows PC: snow piles up on every window, and a little red plow clears it every hour.</p>
+    </main>
+
+    <div class="cta">
+      <div>
+        <strong>Frostline for Mac and Windows</strong>
+        <p>Free and open source. Snow on your windows, plows included.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">See Frostline</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline">GitHub</a>
+      </div>
+    </div>
+  </div>
+  <script src="/snow/snow.js" data-selector="[data-snow], .title, .cta, .snip" data-plow="25" data-credit="off" defer></script>
+  <script>
+    document.getElementById('copy').addEventListener('click', function () {
+      var b = this; navigator.clipboard.writeText(document.getElementById('snip').textContent).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); });
+    });
+    document.getElementById('plow').addEventListener('click', function () { if (window.FrostlineSnow) FrostlineSnow.plow(); });
+    document.getElementById('toggle').addEventListener('click', function () {
+      if (!window.FrostlineSnow) return;
+      if (FrostlineSnow.running) { FrostlineSnow.stop(); this.textContent = 'Start the snow'; } else { FrostlineSnow.start(); this.textContent = 'Stop the snow'; }
+    });
+  </script>
+</body>
+</html>

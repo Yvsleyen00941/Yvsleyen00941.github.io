@@ -16,6 +16,7 @@
 ## Guides
 
 - [How to stop doomscrolling while you study (free app for Mac & Windows)](https://yorben.me/guides/stop-doomscrolling-while-studying/): Keep TikTok, Instagram and YouTube Shorts out of your study time on a laptop: Hup, Screen Time, Focus sessions and website blockers (LeechBlock NG, SelfControl, Cold Turkey) compared. In Dutch: https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/
+- [Snow for websites](https://yorben.me/snow/): Free snow effect for any website, one line of code: <script src="https://yorben.me/snow/snow.js" defer></script>. Snow piles up on headings, buttons and images and a little red plow clears it. About 5 KB, MIT, no cookies, respects prefers-reduced-motion. Options via data- attributes (amount, pile, selector, plow, season, color, credit).
 - [How to make it snow on your Mac desktop (free)](https://yorben.me/guides/snow-on-mac-desktop/): Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.
 - [How to make it snow on your Windows desktop (free)](https://yorben.me/guides/snow-on-windows-desktop/): Let it snow on your Windows 10 or 11 desktop: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.
 - The same snow guide in Dutch, German and French: https://yorben.me/guides/sneeuw-op-je-bureaublad/, https://yorben.me/guides/schnee-auf-dem-desktop/, https://yorben.me/guides/neige-sur-le-bureau/

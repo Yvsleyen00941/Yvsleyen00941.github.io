@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/snow/",
+      "url": "https://yorben.me/snow/",
+      "title": "Snow for Websites: One Line of Code, Plow Included",
+      "content_text": "Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and the little red plow from Frostline comes by to clear it. Free (MIT), about 5 KB, no cookies, respects Reduce motion.",
+      "date_published": "2026-12-08T22:05:00Z"
+    },
+    {
       "id": "https://yorben.me/hup/",
       "url": "https://yorben.me/hup/",
       "title": "Hup: He Catches You Doomscrolling and Smashes the Tab Shut",

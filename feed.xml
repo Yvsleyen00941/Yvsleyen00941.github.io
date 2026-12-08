@@ -9,6 +9,14 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Snow for Websites: One Line of Code, Plow Included</title>
+      <link>https://yorben.me/snow/</link>
+      <guid isPermaLink="true">https://yorben.me/snow/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:05:00 GMT</pubDate>
+      <description><![CDATA[Add falling snow to any website with one line of JavaScript. The snow piles up on your headings, buttons and images, and the little red plow from Frostline comes by to clear it. Free (MIT), about 5 KB, no cookies, respects Reduce motion.]]></description>
+    </item>
+
+    <item>
       <title>Hup: He Catches You Doomscrolling and Smashes the Tab Shut</title>
       <link>https://yorben.me/hup/</link>
       <guid isPermaLink="true">https://yorben.me/hup/</guid>
