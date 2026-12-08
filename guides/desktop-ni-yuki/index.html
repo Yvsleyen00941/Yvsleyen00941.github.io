@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>デスクトップに雪を降らせる方法（Mac・Windows、無料） — Yorben</title>
+  <meta name="description" content="作業中のMacやWindowsのデスクトップに雪を降らせよう。雪はウィンドウの上に積もり、小さな赤い除雪車がそれを押し出します。無料の雪アプリFrostlineの使い方を、手順ごとに説明します。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/desktop-ni-yuki/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://yorben.me/guides/desktop-ni-yuki/">
+  <meta property="og:title" content="デスクトップに雪を降らせる方法（Mac・Windows、無料）">
+  <meta property="og:description" content="作業中のMacやWindowsのデスクトップに雪を降らせよう。雪はウィンドウの上に積もり、小さな赤い除雪車がそれを押し出します。無料の雪アプリFrostlineの使い方を、手順ごとに説明します。">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="デスクトップに雪を降らせる方法（Mac・Windows、無料）">
+  <meta name="twitter:description" content="作業中のMacやWindowsのデスクトップに雪を降らせよう。雪はウィンドウの上に積もり、小さな赤い除雪車がそれを押し出します。無料の雪アプリFrostlineの使い方を、手順ごとに説明します。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "デスクトップに雪を降らせる方法（Mac・Windows対応、無料）",
+      "description": "作業中のMacやWindowsのデスクトップに雪を降らせよう。雪はウィンドウの上に積もり、小さな赤い除雪車がそれを押し出します。無料の雪アプリFrostlineの使い方を、手順ごとに説明します。",
+      "inLanguage": "ja",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/desktop-ni-yuki/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Frostlineは無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。MITライセンスの無料オープンソースです。広告もアカウントもありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "いつもどおりクリックできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。雪はクリックが通り抜けるレイヤーにあるので、クリックはすべて下のウィンドウに届きます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "パソコンが重くなりませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostlineは画面のリフレッシュレートいっぱいで動き、描くものがないときは休みます。古いパソコンではBalanced（60fps）かBattery（30fps）を選んでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "画面の内容を見られませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。雪がどこに積もるかを知るために、ウィンドウの位置と大きさだけを読み取ります。インターネットには一切接続しません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "アプリは日本語ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、メニューは英語です。ボタンはいくつかだけで、上で説明しています。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "デスクトップに雪を降らせる方法（Mac・Windows対応、無料）",
+          "item": "https://yorben.me/guides/desktop-ni-yuki/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> すべてのガイド</a>
+    <header class="article-header">
+      <div class="article-kicker">ガイド</div>
+      <h1 class="article-title">デスクトップに雪を降らせる方法（Mac・Windows対応、無料）</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">作業中の画面に、少しだけ冬を。MacもWindowsも標準ではできませんが、無料のアプリならできます。雪がデスクトップに降り、開いているウィンドウの上に積もり、小さな赤い除雪車がやってきて片付けます。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026年12月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Macのデスクトップで、3つのウィンドウの上端に雪が積もり、雪が降っている様子" decoding="async"></figure>
+    <main class="article-body">
+<h2>パソコンだけではできません</h2>
+<p>macOSにもWindowsにも雪を降らせる設定はなく、冬の壁紙は動きません。すべての上にある透明なレイヤーに雪を描く小さなアプリが必要です。クリックはそのレイヤーを通り抜けるので、いつもどおり操作できます。</p>
+<h2>Macの場合</h2>
+<ol>
+<li><strong>Frostlineをダウンロード</strong>：<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Appleシリコン</a>（M1以降）または<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>。どちらか分からない場合は、アップルメニュー →「このMacについて」に「チップ：Apple M…」または「プロセッサ：Intel」と表示されます。</li><li><strong>.dmgファイルを開き</strong>、Frostlineを「アプリケーション」フォルダにドラッグします。</li><li><strong>Frostlineを開きます。</strong>Appleの公証を受けていないため、最初はmacOSにブロックされます。「システム設定」→「プライバシーとセキュリティ」を開き、下にスクロールして「このまま開く」をクリックします。</li><li><strong>完了。</strong>メニューバーに雪の結晶が表示され、雪が降り始めます。</li>
+</ol>
+<p>macOS 12以降で動作します。Homebrewなら1行でインストールできます：</p>
+<p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+<h2>Windowsの場合</h2>
+<ol>
+<li><strong>Frostlineをダウンロード</strong>：自分のアカウントだけにインストールされ、管理者権限が不要な<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">インストーラー</a>、またはインストール不要の<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">ポータブル版（.exe）</a>。</li><li><strong>ファイルを実行します。</strong>Frostlineはデジタル署名されていないため、SmartScreenが「WindowsによってPCが保護されました」と表示することがあります。<em>詳細情報</em>をクリックし、<em>実行</em>をクリックしてください。</li><li><strong>完了。</strong>時計の横の通知領域（^ の中に隠れていることもあります）に雪の結晶が表示され、雪が降り始めます。</li>
+</ol>
+<p>Windows 10・11（64ビット）で動作します。Windows版はまだ新しいので、おかしな点があれば<a href="https://github.com/Yvsleyen00941/Frostline/issues">お知らせください</a>。</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="吹雪のあとのデスクトップ。下に雪が深く積もり、ウィンドウの上で4台の小さな赤い除雪車が働いている" loading="lazy" decoding="async"><figcaption>「Bury my desktop」のあと：除雪車が作業中。</figcaption></figure>
+<h2>雪がすること</h2>
+<ul>
+<li><strong>ウィンドウの上に積もります。</strong>開いているすべてのウィンドウの上端に雪が積もり、端からはみ出します。ウィンドウを揺らすと雪が飛び散ります。</li><li><strong>小さな赤い除雪車が片付けます。</strong>1時間ごと（15分〜3時間で設定可能）に除雪車が各ウィンドウの上を走り、雪を端から押し出します。<em>Send the plow</em>ですぐに呼べます。</li><li><strong>Bury my desktop。</strong>20秒間の吹雪が画面を埋め尽くし、そのあと除雪車がやってきます。</li><li><strong>雪で遊べます。</strong>マウスで雪をなでると、ふわっと舞い上がります。</li><li><strong>クリスマスフォルダ。</strong>フォルダに冬のアイコンを付けられます（8種類）。ワンクリックで元に戻せます。</li><li><strong>すべての画面に。</strong>ディスプレイごとに雪が降ります。</li>
+</ul>
+<h2>雪を減らす・止める</h2>
+<p>雪の結晶をクリックします。<em>Clear snow now</em>ですべての雪が溶けます。<em>Snooze</em>で15分、1時間、または明日まで雪を止められます。<em>Quit Frostline</em>でアプリを終了します。古いパソコンでは、Settings → QualityでBalanced（60fps）またはBattery（30fps）を選んでください。</p>
+<h2>ほかの雪アプリ</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>価格</th><th>対応</th><th>特徴</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>無料・オープンソース</td><td>Mac・Windows</td><td>すべてのウィンドウに雪が積もり、除雪車が片付ける</td></tr><tr><th>Let It Snow Desktop</th><td>無料</td><td>Mac（App Store）</td><td>リアルな降雪。ウィンドウの後ろに表示することも可能</td></tr><tr><th>Let It Snow</th><td>有料</td><td>Mac（App Store）</td><td>量・大きさ・速さ・風など設定が豊富</td></tr><tr><th>iSnow</th><td>有料</td><td>Mac（App Store）</td><td>ウィンドウに雪。サンタとトナカイも登場</td></tr><tr><th>DesktopSnowOK</th><td>無料</td><td>Windows</td><td>デスクトップに雪の結晶を降らせる小さなプログラム</td></tr>
+</tbody></table></div>
+<p>Frostlineは私が作ったアプリなので、中立な立場ではありません。</p>
+<h2>ウェブサイトにも雪を</h2>
+<p>自分のサイトにも同じ雪を降らせたいなら、<a href="/snow/">snow.js</a>を使えば1行のコードで追加できます。見出しやボタンの上に雪が積もり、小さな除雪車が片付けます。無料です。</p>
+      <h2>よくある質問</h2>
+      <h3>Frostlineは無料ですか？</h3><p>はい。MITライセンスの無料オープンソースです。広告もアカウントもありません。</p><h3>いつもどおりクリックできますか？</h3><p>はい。雪はクリックが通り抜けるレイヤーにあるので、クリックはすべて下のウィンドウに届きます。</p><h3>パソコンが重くなりませんか？</h3><p>Frostlineは画面のリフレッシュレートいっぱいで動き、描くものがないときは休みます。古いパソコンではBalanced（60fps）かBattery（30fps）を選んでください。</p><h3>画面の内容を見られませんか？</h3><p>いいえ。雪がどこに積もるかを知るために、ウィンドウの位置と大きさだけを読み取ります。インターネットには一切接続しません。</p><h3>アプリは日本語ですか？</h3><p>いいえ、メニューは英語です。ボタンはいくつかだけで、上で説明しています。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline</strong>
+        <p>無料・オープンソース。macOS 12以降、Windows 10・11。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac · Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac · Intel</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">ほかのガイド</h2>
+    <div class="more"><a href="/guides/snow-on-mac-desktop/" hreflang="en" lang="en">How to make it snow on your Mac desktop (English) →</a><a href="/guides/snow-on-windows-desktop/" hreflang="en" lang="en">How to make it snow on your Windows desktop (English) →</a><a href="/guides/sneeuw-op-je-bureaublad/" hreflang="nl" lang="nl">Nederlands →</a><a href="/guides/schnee-auf-dem-desktop/" hreflang="de" lang="de">Deutsch →</a><a href="/guides/neige-sur-le-bureau/" hreflang="fr" lang="fr">Français →</a><a href="/guides/nieve-en-el-escritorio/" hreflang="es" lang="es">Español →</a><a href="/guides/neve-na-area-de-trabalho/" hreflang="pt-BR" lang="pt-BR">Português →</a><a href="/guides/zhuomian-xiaxue/" hreflang="zh-Hans" lang="zh-Hans">中文 →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>アントワープ大学の学生。Mac、iPad、iPhoneのアプリと、Mac・Windows用のFrostlineを作っています。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
