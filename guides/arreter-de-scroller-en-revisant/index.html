@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arrêter de scroller en révisant — Yorben</title>
+  <meta name="description" content="Comment empêcher TikTok, Instagram et YouTube Shorts de manger ton temps de révision sur ordinateur : Hup (une app gratuite qui ferme l’onglet), Temps d’écran, sessions de concentration et bloqueurs de sites comparés.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/arreter-de-scroller-en-revisant/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/stop-doomscrolling-while-studying/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/doomscrolling-beim-lernen-stoppen/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/arreter-de-scroller-en-revisant/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/dejar-de-hacer-scroll-mientras-estudias/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/stop-doomscrolling-while-studying/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/arreter-de-scroller-en-revisant/">
+  <meta property="og:title" content="Arrêter de scroller en révisant">
+  <meta property="og:description" content="Comment empêcher TikTok, Instagram et YouTube Shorts de manger ton temps de révision sur ordinateur : Hup (une app gratuite qui ferme l’onglet), Temps d’écran, sessions de concentration et bloqueurs de sites comparés.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arrêter de scroller en révisant">
+  <meta name="twitter:description" content="Comment empêcher TikTok, Instagram et YouTube Shorts de manger ton temps de révision sur ordinateur : Hup (une app gratuite qui ferme l’onglet), Temps d’écran, sessions de concentration et bloqueurs de sites comparés.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Arrêter de scroller en révisant (app gratuite pour Mac et Windows)",
+      "description": "Comment empêcher TikTok, Instagram et YouTube Shorts de manger ton temps de révision sur ordinateur : Hup (une app gratuite qui ferme l’onglet), Temps d’écran, sessions de concentration et bloqueurs de sites comparés.",
+      "inLanguage": "fr",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/arreter-de-scroller-en-revisant/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hup est-il gratuit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Il est gratuit et open source sous licence MIT. Pas de pub, pas de compte, pas d’abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hup bloque-t-il TikTok ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Tu peux toujours l’ouvrir. Après dix secondes il t’avertit, et si tu restes, il fait un compte à rebours et ferme l’onglet. Rouvre-le et il revient."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Va-t-il fermer mes onglets de cours par erreur ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Sur YouTube, seuls les Shorts comptent, pas les vidéos normales. Sur Windows, où Hup ne voit que les titres de page, les titres sont comparés de façon stricte : une page « Threads in Java » est laissée tranquille."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avec quels navigateurs fonctionne-t-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sur Mac : Safari, Chrome, Edge, Brave, Arc, Vivaldi et Opera. Sur Windows : Chrome, Edge, Brave, Firefox, Vivaldi et Opera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hup voit-il ce que je fais en ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il lit seulement l’adresse ou le titre de l’onglet au premier plan, une fois par seconde, pour le comparer à sa liste de fils. Il n’en garde rien et ne se connecte jamais à internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L’app est-elle en français ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, les menus sont en anglais. Il n’y a que quelques options, et elles sont expliquées plus haut."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Arrêter de scroller en révisant (app gratuite pour Mac et Windows)",
+          "item": "https://yorben.me/guides/arreter-de-scroller-en-revisant/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tous les guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Arrêter de scroller en révisant (app gratuite pour Mac et Windows)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">TikTok dans un onglet, tes fiches dans l’autre, et soudain quarante minutes sont passées. Voici comment arrêter ça sur un Mac ou un PC Windows, du petit coup de coude au blocage total.</p>
+      <div class="article-meta"><span>Par Yorben Vander Sleyen</span><span>•</span><span>décembre 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, a little red guy in a mortarboard, raising his mallet over a feed tab that is cracking" loading="eager" decoding="async"><figcaption>Hup, après dix secondes sur un fil. Reste plus longtemps et l’onglet vole en éclats.</figcaption></figure>
+    <main class="article-body">
+<h2>Pourquoi c’est si dur d’arrêter</h2>
+<p>Un fil ne s’arrête jamais. Il n’y a pas de dernière vidéo ni de moment naturel pour arrêter, alors « encore une » devient vingt minutes. La volonté seule n’y peut pas grand-chose, surtout quand la matière est difficile. Ce qui aide, c’est quelque chose qui t’interrompt au moment où tu décroches : un minuteur, un blocage, ou quelqu’un qui te tape sur l’épaule.</p>
+<h2>Option 1 : un petit bonhomme qui ferme l’onglet (Hup, gratuit)</h2>
+<p>J’ai créé <a href="/hup/">Hup</a> pour mes propres examens. Il ne bloque rien. Il attend que tu sois sur un fil depuis dix secondes, puis un petit bonhomme rouge avec une toque de diplômé grimpe sur ton navigateur et te renvoie à tes révisions. Quitte l’onglet et il t’encourage. Reste, et il fait un compte à rebours, frappe l’onglet avec son maillet jusqu’à ce qu’il vole en éclats, puis le ferme pour de vrai.</p>
+<ol>
+<li><strong>Télécharge Hup</strong> : pour un Mac avec <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">puce Apple</a> ou <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>, ou pour Windows en <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">programme d’installation</a> ou en <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">.exe portable</a>.</li>
+<li><strong>Sur Mac</strong>, glisse Hup dans Applications et ouvre-le. L’app n’est pas notariée par Apple : la première fois, va dans Réglages Système → Confidentialité et sécurité et clique sur <em>Ouvrir quand même</em>. Quand il repère un fil pour la première fois, ton navigateur demande si Hup peut lire ses onglets : clique sur OK.</li>
+<li><strong>Sur Windows</strong>, lance le programme d’installation (pas besoin de droits administrateur). Si SmartScreen t’avertit, clique sur Informations complémentaires → Exécuter quand même.</li>
+<li><strong>Révise.</strong> Hup se loge dans la barre des menus ou dans la zone de notification. Choisis <em>Show him to me</em> pour le voir une fois.</li>
+</ol>
+<p>Il surveille TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat et Threads, et tu peux désactiver chacun d’eux. Les vidéos YouTube normales et les cours en ligne, il les laisse tranquilles. Besoin d’une vraie pause ? <em>Take a 10-minute break</em> dans le menu, et il ne revient pas avant la fin.</p>
+<h2>Option 2 : déjà dans ton ordinateur</h2>
+<ul>
+<li><strong>Mac : Temps d’écran.</strong> Réglages Système → Temps d’écran → Activité des apps et sites web montre où passe ton temps, et les Limites d’apps peuvent fixer une limite quotidienne pour un site. Une fois la limite atteinte, le site est bloqué jusqu’au lendemain (tu peux ignorer la limite une fois).</li>
+<li><strong>Windows : sessions de concentration.</strong> Dans l’app Horloge, une session de concentration active « Ne pas déranger » et lance un minuteur. Elle ne t’empêche pas d’ouvrir un site, mais elle t’aide à travailler par blocs.</li>
+</ul>
+<h2>Option 3 : un bloqueur de sites</h2>
+<p>Un bloqueur empêche un site de se charger, aux heures que tu choisis. C’est strict, et c’est justement le but, mais aussi le piège : beaucoup finissent par le désactiver.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Prix</th><th>Fonctionnement</th></tr></thead>
+<tbody>
+<tr><th>Hup</th><td>Gratuit, open source</td><td>Tu peux ouvrir le fil, il t’avertit après 10 secondes, puis il casse et ferme l’onglet. Mac et Windows.</td></tr>
+<tr><th>Temps d’écran</th><td>Intégré à macOS</td><td>Une limite de temps quotidienne par site</td></tr>
+<tr><th>LeechBlock NG</th><td>Gratuit, open source</td><td>Une extension de navigateur qui bloque des sites à heures fixes ou après une limite de temps</td></tr>
+<tr><th>SelfControl</th><td>Gratuit, open source</td><td>Mac uniquement. Bloque une liste de sites jusqu’à la fin d’un minuteur, même après un redémarrage.</td></tr>
+<tr><th>Cold Turkey Blocker</th><td>Gratuit, Pro payant</td><td>Mac et Windows. Bloque sites et apps selon un horaire.</td></tr>
+</tbody></table></div>
+<p>J’ai créé Hup, donc je ne suis pas neutre. Si tu veux un blocage dur dont tu ne peux pas te sortir, SelfControl ou Cold Turkey sont plus forts. Si tu as surtout besoin d’un coup de coude au moment où tu décroches, Hup est ce coup de coude, avec un maillet.</p>
+<h2>Quelques habitudes qui aident</h2>
+<ul>
+<li><strong>Le téléphone dans une autre pièce.</strong> Pas retourné sur le bureau : hors de portée.</li>
+<li><strong>Travaille par blocs.</strong> 25 à 50 minutes de travail, puis une vraie pause loin de l’écran.</li>
+<li><strong>Déconnecte-toi des fils sur ton ordinateur.</strong> Une étape de plus suffit souvent à couper le réflexe.</li>
+<li><strong>Garde l’onglet de cours devant.</strong> Ferme ce dont tu n’as pas besoin pour ce chapitre.</li>
+</ul>
+      <h2>Questions</h2>
+      <h3>Hup est-il gratuit ?</h3><p>Oui. Il est gratuit et open source sous licence MIT. Pas de pub, pas de compte, pas d’abonnement.</p><h3>Hup bloque-t-il TikTok ?</h3><p>Non. Tu peux toujours l’ouvrir. Après dix secondes il t’avertit, et si tu restes, il fait un compte à rebours et ferme l’onglet. Rouvre-le et il revient.</p><h3>Va-t-il fermer mes onglets de cours par erreur ?</h3><p>Non. Sur YouTube, seuls les Shorts comptent, pas les vidéos normales. Sur Windows, où Hup ne voit que les titres de page, les titres sont comparés de façon stricte : une page « Threads in Java » est laissée tranquille.</p><h3>Avec quels navigateurs fonctionne-t-il ?</h3><p>Sur Mac : Safari, Chrome, Edge, Brave, Arc, Vivaldi et Opera. Sur Windows : Chrome, Edge, Brave, Firefox, Vivaldi et Opera.</p><h3>Hup voit-il ce que je fais en ligne ?</h3><p>Il lit seulement l’adresse ou le titre de l’onglet au premier plan, une fois par seconde, pour le comparer à sa liste de fils. Il n’en garde rien et ne se connecte jamais à internet.</p><h3>L’app est-elle en français ?</h3><p>Non, les menus sont en anglais. Il n’y a que quelques options, et elles sont expliquées plus haut.</p>
+      <h2>Télécharger Hup</h2>
+      <p>Hup est gratuit pour Mac (macOS 12 ou plus récent) et Windows 10 ou 11. <a href="/hup/">Découvre Hup</a> pour la vidéo, ou télécharge-le directement sur <a href="https://github.com/Yvsleyen00941/Hup/releases/latest">GitHub</a>. Avec Homebrew : <code>brew install --cask Yvsleyen00941/tap/hup</code></p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup pour Mac et Windows</strong>
+        <p>Gratuit et open source. Il ferme le fil, tu continues à réviser.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Voir Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Autres guides</h2>
+    <div class="more"><a href="/guides/stop-doomscrolling-while-studying/">In English: how to stop doomscrolling while you study →</a><a href="/guides/neige-sur-le-bureau/">De la neige sur ton bureau →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Étudiant à l’Université d’Anvers. Crée des apps pour Mac, iPad et iPhone, ainsi que Hup et Frostline pour Mac et Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

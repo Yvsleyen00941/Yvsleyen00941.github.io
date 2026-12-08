@@ -52,14 +52,35 @@
   </url>
   <url>
     <loc>https://yorben.me/guides/stop-doomscrolling-while-studying/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/doomscrolling-beim-lernen-stoppen/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/arreter-de-scroller-en-revisant/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/dejar-de-hacer-scroll-mientras-estudias/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
