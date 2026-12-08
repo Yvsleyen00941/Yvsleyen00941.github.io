@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to add falling snow to a Shopify store — Yorben</title>
+  <meta name="description" content="Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/snow-effect-shopify/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/snow-effect-shopify/">
+  <meta property="og:title" content="How to add falling snow to a Shopify store">
+  <meta property="og:description" content="Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.">
+  <meta property="og:image" content="https://yorben.me/assets/og/snow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to add falling snow to a Shopify store">
+  <meta name="twitter:description" content="Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; line-height: 1.55; margin: 0 0 24px; white-space: pre; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to add falling snow to your Shopify store (free, no app)",
+      "description": "Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://yorben.me/assets/og/snow.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/snow-effect-shopify/",
+      "about": {
+        "@id": "https://yorben.me/snow/#snowjs"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a Shopify app for this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It’s one line in your theme, so there is no app to install, no permissions to grant and no monthly fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it hurt my store’s speed score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very little. The file is about 5 KB and loads with defer, after your page. It doesn’t block your product images or checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on the checkout page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Shopify doesn’t let themes add code to checkout, so the snow stops there. That’s probably for the best."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for any site, personal or commercial. snow.js is MIT licensed, and there is no account or sign-up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it slow my site down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is one file of about 5 KB compressed. It loads with defer, so your page shows first, draws on a single canvas, and pauses when the tab is in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can visitors still click my buttons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Clicks, taps and scrolling go straight through the snow to your page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with fewer flakes on small screens. Visitors who turned on Reduce motion in their system settings don’t get snow at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it track my visitors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It sets no cookies and sends nothing anywhere. If you’d rather not load it from yorben.me, download snow.js from GitHub and host it yourself."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to add falling snow to your Shopify store (free, no app)",
+          "item": "https://yorben.me/guides/snow-effect-shopify/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to add falling snow to your Shopify store (free, no app)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">A Christmas snow effect for your store, without installing an app. One line in your theme, about two minutes.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/snow-site.webp" width="1600" height="1000" alt="A bakery website with snow falling over it and small piles of snow on the heading, the photo and the Order button" loading="eager" decoding="async"><figcaption>snow.js on a shop: snow falls, piles up on the heading, the product photo and the button, and a tiny plow clears it.</figcaption></figure>
+    <main class="article-body">
+<p>A little snow makes a store feel like December. With <a href="/snow/">snow.js</a> you add it with one line of code, no app and no monthly fee: snow falls over your store, piles up on your headings, product photos and buttons, and a tiny plow comes by to push it off.</p>
+<p>This is the line:</p>
+<pre>&lt;script src="https://yorben.me/snow/snow.js" defer&gt;&lt;/script&gt;</pre>
+<h2>Add it to your theme</h2>
+<ol>
+<li>In Shopify admin, go to <strong>Online Store → Themes</strong>.</li>
+<li>Next to your current theme, click <strong>⋯</strong> and choose <strong>Duplicate</strong> first, so you have a backup. Then click <strong>⋯ → Edit code</strong> on your current theme.</li>
+<li>Under <em>Layout</em>, open <code>theme.liquid</code>.</li>
+<li>Find <code>&lt;/body&gt;</code> near the bottom (press Ctrl+F or ⌘F), paste the line just above it, and click <strong>Save</strong>.</li>
+<li>Open your store. It snows on every page.</li>
+</ol>
+<p>Customers can still click <em>Add to cart</em> and everything else: clicks and taps go straight through the snow.</p>
+<h2>Leave it in for next year</h2>
+<p>Add <code>data-season="on"</code> and it only snows from December 1 to January 6. You never have to remember to remove it.</p>
+<h2>Make it yours</h2>
+<p>Add options to the same line. A few useful ones:</p>
+<ul>
+<li><code>data-season="on"</code>: only snows from December 1 to January 6, so you can leave the line in all year.</li>
+<li><code>data-amount="120"</code>: more or fewer flakes (0 to 400).</li>
+<li><code>data-pile="off"</code>: snow only falls and doesn’t pile up.</li>
+<li><code>data-plow="off"</code>: no little plow.</li>
+<li><code>data-credit="off"</code>: hides the small “Snow by Frostline” link in the corner.</li>
+</ul>
+<p>For example:</p>
+<pre>&lt;script src="https://yorben.me/snow/snow.js" data-season="on" defer&gt;&lt;/script&gt;</pre>
+<p>All options are on the <a href="/snow/">snow.js page</a>.</p>
+      <h2>Questions</h2>
+      <h3>Do I need a Shopify app for this?</h3><p>No. It’s one line in your theme, so there is no app to install, no permissions to grant and no monthly fee.</p><h3>Will it hurt my store’s speed score?</h3><p>Very little. The file is about 5 KB and loads with <code>defer</code>, after your page. It doesn’t block your product images or checkout.</p><h3>Does it work on the checkout page?</h3><p>No. Shopify doesn’t let themes add code to checkout, so the snow stops there. That’s probably for the best.</p><h3>Is it free?</h3><p>Yes, for any site, personal or commercial. snow.js is MIT licensed, and there is no account or sign-up.</p><h3>Will it slow my site down?</h3><p>It is one file of about 5 KB compressed. It loads with <code>defer</code>, so your page shows first, draws on a single canvas, and pauses when the tab is in the background.</p><h3>Can visitors still click my buttons?</h3><p>Yes. Clicks, taps and scrolling go straight through the snow to your page.</p><h3>Does it work on phones?</h3><p>Yes, with fewer flakes on small screens. Visitors who turned on Reduce motion in their system settings don’t get snow at all.</p><h3>Does it track my visitors?</h3><p>No. It sets no cookies and sends nothing anywhere. If you’d rather not load it from yorben.me, download snow.js from GitHub and host it yourself.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>snow.js</strong>
+        <p>Free, MIT licensed, about 5 KB. Copy the line, paste it in, done.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/snow/">Get the line</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/frostline-snow">GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/snow-effect-wordpress/">How to add a snow effect to a WordPress site →</a><a href="/guides/snow-effect-squarespace-wix-webflow/">Falling snow on Squarespace, Wix, Webflow or Ghost →</a><a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes Frostline, the snow app for Mac and Windows, and snow.js, the same snow for websites.</p></div>
+    </footer>
+  </div>
+  <script src="/snow/snow.js" data-amount="45" defer></script>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

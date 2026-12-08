@@ -10,6 +10,27 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/snow-effect-squarespace-wix-webflow/",
+      "url": "https://yorben.me/guides/snow-effect-squarespace-wix-webflow/",
+      "title": "Guide: How to add falling snow to Squarespace, Wix, Webflow or Ghost (free)",
+      "content_text": "Add a falling snow effect to your Squarespace, Wix, Webflow or Ghost site with one line of code in code injection. Snow piles up on your headings and buttons. Free.",
+      "date_published": "2026-12-08T23:22:00+01:00"
+    },
+    {
+      "id": "https://yorben.me/guides/snow-effect-shopify/",
+      "url": "https://yorben.me/guides/snow-effect-shopify/",
+      "title": "Guide: How to add falling snow to your Shopify store (free, no app)",
+      "content_text": "Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.",
+      "date_published": "2026-12-08T23:21:00+01:00"
+    },
+    {
+      "id": "https://yorben.me/guides/snow-effect-wordpress/",
+      "url": "https://yorben.me/guides/snow-effect-wordpress/",
+      "title": "Guide: How to add a snow effect to a WordPress site (free, one line of code)",
+      "content_text": "Add falling snow to your WordPress site for the holidays with one line of code: snow that piles up on your headings and buttons, with a tiny plow. Free, no snow plugin needed.",
+      "date_published": "2026-12-08T23:20:00+01:00"
+    },
+    {
       "id": "https://yorben.me/snow/",
       "url": "https://yorben.me/snow/",
       "title": "Snow for Websites: One Line of Code, Plow Included",

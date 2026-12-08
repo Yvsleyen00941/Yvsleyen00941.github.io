@@ -5,8 +5,32 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:22:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: How to add falling snow to Squarespace, Wix, Webflow or Ghost (free)</title>
+      <link>https://yorben.me/guides/snow-effect-squarespace-wix-webflow/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-effect-squarespace-wix-webflow/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:22:00 GMT</pubDate>
+      <description><![CDATA[Add a falling snow effect to your Squarespace, Wix, Webflow or Ghost site with one line of code in code injection. Snow piles up on your headings and buttons. Free.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: How to add falling snow to your Shopify store (free, no app)</title>
+      <link>https://yorben.me/guides/snow-effect-shopify/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-effect-shopify/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:21:00 GMT</pubDate>
+      <description><![CDATA[Add a falling snow effect to your Shopify store for Christmas with one line in theme.liquid. Snow piles up on headings, product photos and buttons. Free, no app, no monthly fee.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: How to add a snow effect to a WordPress site (free, one line of code)</title>
+      <link>https://yorben.me/guides/snow-effect-wordpress/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-effect-wordpress/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:20:00 GMT</pubDate>
+      <description><![CDATA[Add falling snow to your WordPress site for the holidays with one line of code: snow that piles up on your headings and buttons, with a tiny plow. Free, no snow plugin needed.]]></description>
+    </item>
 
     <item>
       <title>Snow for Websites: One Line of Code, Plow Included</title>

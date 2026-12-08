@@ -14,6 +14,24 @@
     <image:image><image:loc>https://yorben.me/assets/og/snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/guides/snow-effect-wordpress/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/snow-effect-shopify/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/snow-effect-squarespace-wix-webflow/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/hup/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
