@@ -1,6 +1,6 @@
 # Yorben Vander Sleyen — Native Apple Ecosystem & Desktop Software
 
-> High-performance, distraction-free native desktop utilities for macOS and cross-platform desktop environments. The Mac apps are built in Swift, SwiftUI, AppKit and native C/C++ backends with zero webviews and minimal memory footprints; Frostline, for Mac and Windows, renders with WebGL2 in Electron. Zero tracking throughout.
+> High-performance, distraction-free native desktop utilities for macOS and cross-platform desktop environments. The Mac apps are built in Swift, SwiftUI, AppKit and native C/C++ backends with zero webviews and minimal memory footprints; Frostline and Hup, for Mac and Windows, are built with Electron. Zero tracking throughout.
 
 ## Core Applications
 
@@ -9,11 +9,13 @@
 - [Needle](https://yorben.me/needle/): Free Now Playing widget for Mac (macOS 26+). The album cover of whatever's playing sits in the empty corner beside the Dock, with the title in the cover's colour. Works with Music, Spotify, Podcasts and browsers; click to pause, swipe to skip. No network.
 - [Rime](https://yorben.me/rime/): Free distraction-free PDF reader for Mac (macOS 27+), made for studying. Everything around the page freezes over into frosted ice: the desktop, the Dock and the menu bar. Highlights, underlines, notes and shapes are saved as standard PDF annotations. No network.
 - [Veil](https://yorben.me/veil/): Free focus app for Mac (macOS 26+). Press ⌥ Space and the whole screen freezes over, except the one or two apps you're working in; a third app has to knock. Needs no Accessibility or Screen Recording permission.
+- [Hup](https://yorben.me/hup/): Free, open-source study app for Mac and Windows (macOS 12+, Windows 10/11) that stops doomscrolling. When TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat or Threads is the tab in front for 10 seconds, a little red guy in a mortarboard climbs onto the browser and says "Hup! Back to studying."; if you stay he counts down, smashes the tab with a mallet and closes it. Not a blocker; 10-minute breaks from the menu; strict title matching so study pages are never closed; no network.
 - [Frostline](https://yorben.me/frostline/): Free, open-source snow app for Mac and Windows: it snows on your desktop (macOS 12+, Windows 10/11). Snow piles up on top of every open window and a little red snowplow comes to push it off; with a 20-second blizzard and winter folder icons. No Screen Recording or Accessibility permission, no network.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 
 ## Guides
 
+- [How to stop doomscrolling while you study (free app for Mac & Windows)](https://yorben.me/guides/stop-doomscrolling-while-studying/): Keep TikTok, Instagram and YouTube Shorts out of your study time on a laptop: Hup, Screen Time, Focus sessions and website blockers (LeechBlock NG, SelfControl, Cold Turkey) compared. In Dutch: https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/
 - [How to make it snow on your Mac desktop (free)](https://yorben.me/guides/snow-on-mac-desktop/): Let it snow on your Mac desktop while you work: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.
 - [How to make it snow on your Windows desktop (free)](https://yorben.me/guides/snow-on-windows-desktop/): Let it snow on your Windows 10 or 11 desktop: snow piles up on your windows and a little red plow clears it. Step by step with Frostline, a free snow app, plus other options.
 - The same snow guide in Dutch, German and French: https://yorben.me/guides/sneeuw-op-je-bureaublad/, https://yorben.me/guides/schnee-auf-dem-desktop/, https://yorben.me/guides/neige-sur-le-bureau/
@@ -35,6 +37,7 @@ brew install --cask needle
 brew install --cask rime
 brew install --cask veil
 brew install --cask frostline
+brew install --cask hup
 ```
 
 ### Direct Download Mirrors

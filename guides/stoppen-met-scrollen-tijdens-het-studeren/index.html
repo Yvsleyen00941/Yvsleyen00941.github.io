@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stoppen met scrollen tijdens het studeren — Yorben</title>
+  <meta name="description" content="Hou TikTok, Instagram en YouTube Shorts weg van je studietijd op je laptop: Hup (een gratis app die het tabblad sluit), Schermtijd, Focussessies en websiteblokkers vergeleken.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/stop-doomscrolling-while-studying/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/">
+  <meta property="og:title" content="Stoppen met scrollen tijdens het studeren">
+  <meta property="og:description" content="Hou TikTok, Instagram en YouTube Shorts weg van je studietijd op je laptop: Hup (een gratis app die het tabblad sluit), Schermtijd, Focussessies en websiteblokkers vergeleken.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stoppen met scrollen tijdens het studeren">
+  <meta name="twitter:description" content="Hou TikTok, Instagram en YouTube Shorts weg van je studietijd op je laptop: Hup (een gratis app die het tabblad sluit), Schermtijd, Focussessies en websiteblokkers vergeleken.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Stoppen met scrollen tijdens het studeren (gratis app voor Mac en Windows)",
+      "description": "Hou TikTok, Instagram en YouTube Shorts weg van je studietijd op je laptop: Hup (een gratis app die het tabblad sluit), Schermtijd, Focussessies en websiteblokkers vergeleken.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Hup gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Het is gratis en open source onder de MIT-licentie. Geen reclame, geen account, geen abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Blokkeert Hup TikTok?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Je kunt het nog altijd openen. Na tien seconden waarschuwt hij je, en blijf je, dan telt hij af en sluit hij het tabblad. Open je het opnieuw, dan komt hij terug."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sluit hij per ongeluk mijn leerstof?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Op YouTube tellen alleen Shorts, geen gewone video’s. Op Windows, waar Hup alleen paginatitels ziet, worden titels streng vergeleken: een pagina “Threads in Java” laat hij met rust."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Met welke browsers werkt het?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Op een Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi en Opera. Op Windows: Chrome, Edge, Brave, Firefox, Vivaldi en Opera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ziet Hup wat ik online doe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Het leest alleen het adres of de titel van het tabblad vooraan, één keer per seconde, om het te vergelijken met de lijst feeds. Het bewaart daar niets van en gaat nooit online."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stoppen met scrollen tijdens het studeren (gratis app voor Mac en Windows)",
+          "item": "https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Stoppen met scrollen tijdens het studeren (gratis app voor Mac en Windows)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">TikTok in het ene tabblad, je samenvatting in het andere, en plots ben je veertig minuten verder. Zo stop je dat op een Mac of Windows-laptop, van een zacht duwtje tot een harde blokkering.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>december 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, a little red guy in a mortarboard, raising his mallet over a feed tab that is cracking" loading="eager" decoding="async"><figcaption>Hup, na tien seconden op een feed. Blijf je langer, dan springt het tabblad in stukken.</figcaption></figure>
+    <main class="article-body">
+<h2>Waarom stoppen zo moeilijk is</h2>
+<p>Een feed houdt nooit op. Er is geen laatste video en geen natuurlijk moment om te stoppen, dus “nog eentje” wordt twintig minuten. Wilskracht alleen helpt daar weinig tegen, zeker niet als de leerstof moeilijk is. Wat wel helpt: iets dat je onderbreekt op het moment dat je afdwaalt. Een timer, een blokkering, of iemand die op je schouder tikt.</p>
+<h2>Optie 1: een mannetje dat het tabblad sluit (Hup, gratis)</h2>
+<p>Ik maakte <a href="/hup/">Hup</a> voor mijn eigen examens. Het blokkeert niets. Het wacht tot je tien seconden op een feed zit, en dan klimt een klein rood mannetje met een afstudeerhoedje op je browser: “Hup! Verder studeren.” Ga je weg van het tabblad, dan moedigt hij je aan. Blijf je, dan telt hij af, slaat hij met zijn hamer op het tabblad tot het in stukken springt, en sluit hij het echt.</p>
+<ol>
+<li><strong>Download Hup</strong>: voor een Mac met <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> of <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>, of voor Windows als <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">installer</a> of <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">draagbare .exe</a>.</li>
+<li><strong>Op een Mac</strong> sleep je Hup naar Apps en open je het. Het is niet genotariseerd door Apple, dus de eerste keer ga je naar Systeeminstellingen → Privacy en beveiliging en klik je op <em>Open toch</em>. Als hij de eerste keer een feed ziet, vraagt je browser of Hup de tabbladen mag lezen: klik OK.</li>
+<li><strong>Op Windows</strong> start je de installer (geen beheerdersrechten nodig). Waarschuwt SmartScreen? Klik op Meer info → Toch uitvoeren.</li>
+<li><strong>Studeer.</strong> Hup zit in de menubalk of het systeemvak. Kies <em>Laat hem eens zien</em> om hem één keer te zien.</li>
+</ol>
+<p>Hij let op TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat en Threads, en je kunt ze elk uitzetten. Gewone YouTube-video’s en lessen laat hij met rust. Echt pauze nodig? Kies <em>Neem 10 minuten pauze</em> in het menu en hij blijft weg tot ze voorbij is. Hup spreekt Nederlands als je computer in het Nederlands staat.</p>
+<h2>Optie 2: ingebouwd in je computer</h2>
+<ul>
+<li><strong>Mac: Schermtijd.</strong> Systeeminstellingen → Schermtijd → App- en websiteactiviteit toont waar je tijd naartoe gaat, en met Applimieten zet je een daglimiet op een website. Is de limiet op, dan is de site voor de rest van de dag geblokkeerd (je kunt de limiet één keer negeren).</li>
+<li><strong>Windows: Focussessies.</strong> In de app Klok zet een focussessie Niet storen aan en start ze een timer. Een website openen kan nog altijd, maar het helpt om in blokken te werken.</li>
+</ul>
+<h2>Optie 3: een websiteblokker</h2>
+<p>Blokkers laten een site helemaal niet laden, op de uren die je kiest. Ze zijn streng, en dat is net de bedoeling, maar ook het nadeel: veel mensen zetten ze uiteindelijk uit.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Prijs</th><th>Hoe het werkt</th></tr></thead>
+<tbody>
+<tr><th>Hup</th><td>Gratis, open source</td><td>Laat je de feed openen, waarschuwt na 10 seconden en slaat het tabblad dan kapot. Mac en Windows.</td></tr>
+<tr><th>Schermtijd</th><td>Ingebouwd in macOS</td><td>Een daglimiet per website</td></tr>
+<tr><th>LeechBlock NG</th><td>Gratis, open source</td><td>Een browserextensie die sites blokkeert op vaste uren of na een tijdslimiet</td></tr>
+<tr><th>SelfControl</th><td>Gratis, open source</td><td>Alleen Mac. Blokkeert een lijst sites tot een timer afloopt, ook als je herstart.</td></tr>
+<tr><th>Cold Turkey Blocker</th><td>Gratis, Pro is betalend</td><td>Mac en Windows. Blokkeert sites en apps volgens een schema.</td></tr>
+</tbody></table></div>
+<p>Ik maakte Hup, dus ik ben niet neutraal. Wil je een harde blokkering waar je niet onderuit kunt, dan is SelfControl of Cold Turkey sterker. Heb je vooral een duwtje nodig op het moment dat je afdwaalt, dan is Hup dat duwtje, met een hamer.</p>
+<h2>Gewoontes die helpen</h2>
+<ul>
+<li><strong>Gsm in een andere kamer.</strong> Niet omgekeerd op je bureau: buiten bereik.</li>
+<li><strong>Werk in blokken.</strong> 25 tot 50 minuten werken, dan een echte pauze weg van het scherm.</li>
+<li><strong>Log uit op je laptop.</strong> Eén extra stap is vaak genoeg om de reflex te breken.</li>
+<li><strong>Houd je leerstof vooraan.</strong> Sluit wat je voor dit hoofdstuk niet nodig hebt.</li>
+</ul>
+      <h2>Vragen</h2>
+      <h3>Is Hup gratis?</h3><p>Ja. Het is gratis en open source onder de MIT-licentie. Geen reclame, geen account, geen abonnement.</p><h3>Blokkeert Hup TikTok?</h3><p>Nee. Je kunt het nog altijd openen. Na tien seconden waarschuwt hij je, en blijf je, dan telt hij af en sluit hij het tabblad. Open je het opnieuw, dan komt hij terug.</p><h3>Sluit hij per ongeluk mijn leerstof?</h3><p>Nee. Op YouTube tellen alleen Shorts, geen gewone video’s. Op Windows, waar Hup alleen paginatitels ziet, worden titels streng vergeleken: een pagina “Threads in Java” laat hij met rust.</p><h3>Met welke browsers werkt het?</h3><p>Op een Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi en Opera. Op Windows: Chrome, Edge, Brave, Firefox, Vivaldi en Opera.</p><h3>Ziet Hup wat ik online doe?</h3><p>Het leest alleen het adres of de titel van het tabblad vooraan, één keer per seconde, om het te vergelijken met de lijst feeds. Het bewaart daar niets van en gaat nooit online.</p>
+      <h2>Hup downloaden</h2>
+      <p>Hup is gratis voor Mac (macOS 12 of nieuwer) en Windows 10 of 11. <a href="/hup/">Bekijk Hup</a> voor de video, of download het rechtstreeks van <a href="https://github.com/Yvsleyen00941/Hup/releases/latest">GitHub</a>. Met Homebrew: <code>brew install --cask Yvsleyen00941/tap/hup</code></p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup voor Mac en Windows</strong>
+        <p>Gratis en open source. Hij sluit de feed, jij studeert verder.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Bekijk Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/stop-doomscrolling-while-studying/">In English: how to stop doomscrolling while you study →</a><a href="/guides/sneeuw-op-je-bureaublad/">Sneeuw op je bureaublad →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

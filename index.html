@@ -86,6 +86,24 @@
       },
       {
         "@type": "SoftwareApplication",
+        "@id": "https://yorben.me/#hup",
+        "name": "Hup",
+        "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+        "applicationCategory": "EducationalApplication",
+        "description": "A little study buddy who peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying and smashes the tab shut if you stay.",
+        "url": "https://yorben.me/hup/",
+        "downloadUrl": "https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg",
+        "softwareVersion": "0.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "EUR"
+        },
+        "image": "https://yorben.me/assets/work/hup/cover.webp",
+        "author": { "@id": "https://yorben.me/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
         "@id": "https://yorben.me/#frostline",
         "name": "Frostline",
         "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
@@ -248,7 +266,7 @@
             "name": "How can I install Cockpit, Rime, Veil, Frostline, Tape and Needle via Homebrew?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "All six apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/frostline, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
+              "text": "All seven apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/hup, brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/frostline, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
             }
           },
           {
@@ -306,7 +324,7 @@
     <section class="hero shell">
       <div class="hero-copy">
         <h1 class="display" data-reveal>I build apps for<br>the way I live.</h1>
-        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
+        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a little guy who smashes my doomscroll tabs shut, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
         <div class="hero-actions" data-reveal>
           <a class="btn btn-ink" href="#work">See the work</a>
           <a class="btn btn-glass" href="#contact">Say hi</a>
@@ -331,11 +349,28 @@
     <section id="work" class="section shell">
       <div class="section-head" data-reveal>
         <p class="eyebrow">Work</p>
-        <h2 class="title">Ten apps, all in daily use.</h2>
+        <h2 class="title">Eleven apps, all in daily use.</h2>
         <p class="sub">Tap one to see what it does and how it looks up close.</p>
       </div>
 
       <div class="bento">
+        <a href="hup/" class="card glass c-hup span-12 card-wide" data-project="hup" data-reveal>
+          <div class="card-text">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/icons/hup.webp" width="256" height="256" alt="">
+              <div>
+                <h3>Hup</h3>
+                <p class="platform">macOS · Windows · study · new</p>
+              </div>
+            </div>
+            <p class="card-line">A little guy who catches me doomscrolling during exams and smashes the tab shut.</p>
+          </div>
+          <div class="card-media media-mac">
+            <img src="assets/work/hup/cover.webp" width="1600" height="1000" alt="Hup, a little red guy in a mortarboard, smashing a feed tab with his mallet" loading="lazy" decoding="async">
+          </div>
+          <span class="card-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+
         <a href="frostline/" class="card glass c-frostline span-12 card-wide" data-project="frostline" data-reveal>
           <div class="card-text">
             <div class="card-title-row">

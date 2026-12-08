@@ -2,9 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://yorben.me/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/hup/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/scold.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/shatter.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/after.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/work/hup/video-poster.jpg</video:thumbnail_loc>
+      <video:title>Hup: he catches you on a feed and smashes the tab</video:title>
+      <video:description>Thirteen seconds of Hup, a free study app for Mac and Windows: he peeks over the browser, tells you to get back to studying, counts down and hammers the feed tab until it shatters.</video:description>
+      <video:content_loc>https://yorben.me/assets/work/hup/hup.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-08T22:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/stop-doomscrolling-while-studying/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yorben.me/frostline/</loc>

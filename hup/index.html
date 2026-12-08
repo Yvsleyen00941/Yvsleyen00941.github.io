@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hup — Free App That Closes TikTok When You Should Be Studying (Mac &amp; Windows)</title>
+  <meta name="description" content="Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/hup/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/hup/">
+  <meta property="og:title" content="Hup — he catches you doomscrolling and smashes the tab shut">
+  <meta property="og:description" content="Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hup — he catches you doomscrolling and smashes the tab shut">
+  <meta name="twitter:description" content="Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+  <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+
+  <style>
+    .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
+    @media (min-width: 768px) { .app-shell { width: min(840px, 100% - 64px); padding: 48px 0 120px; } }
+    .app-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); font-size: 14px; font-weight: 500; }
+    .app-nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .app-nav a:hover { color: var(--ink); }
+    .detail { display: block !important; padding: 0 !important; max-width: 100% !important; }
+    .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
+    .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; text-align: left; margin-bottom: 18px; }
+    .dl-col { padding: 16px; border-radius: 12px; border: 1px solid var(--hairline); background: rgba(255, 255, 255, 0.55); display: flex; flex-direction: column; gap: 8px; }
+    .dl-col h4 { font-size: 15px; font-weight: 600; color: var(--ink); margin: 0 0 2px; }
+    .dl-col .btn { justify-content: center; }
+    .dl-col small { font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 560px) { .dl-grid { grid-template-columns: 1fr; } }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 8px 0 44px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .faq .faq-langs { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+  </style>
+  <!-- Schema.org SoftwareApplication -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://yorben.me/hup/#app",
+      "name": "Hup",
+      "alternateName": [
+        "Hup study app",
+        "Hup doomscroll app"
+      ],
+      "url": "https://yorben.me/hup/",
+      "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Study focus",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      },
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "downloadUrl": [
+        "https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg",
+        "https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg",
+        "https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe",
+        "https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe"
+      ],
+      "softwareVersion": "0.1.0",
+      "datePublished": "2026-12-08",
+      "description": "Hup is a free study app for Mac and Windows. A little guy peeks over your browser when you open TikTok, Instagram or YouTube Shorts, tells you to get back to studying, and smashes the tab shut if you stay.",
+      "featureList": [
+        "Notices TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat and Threads",
+        "A warning first, then a countdown",
+        "Smashes the feed tab and closes it for real",
+        "10-minute break from the menu",
+        "Strict matching: study pages are never closed",
+        "No account, never goes online"
+      ],
+      "keywords": "stop doomscrolling, study app, close TikTok, block TikTok while studying, focus app, procrastination, exam study, Mac, Windows",
+      "screenshot": "https://yorben.me/assets/work/hup/hammer.webp",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "sameAs": [
+        "https://github.com/Yvsleyen00941/Hup"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me",
+        "sameAs": [
+          "https://github.com/Yvsleyen00941",
+          "https://x.com/SleyenVander"
+        ]
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Hup: he catches you on a feed and smashes the tab",
+      "description": "Thirteen seconds of Hup: he peeks over the browser, tells you to get back to studying, counts down and hammers the feed tab until it shatters.",
+      "thumbnailUrl": "https://yorben.me/assets/work/hup/video-poster.jpg",
+      "contentUrl": "https://yorben.me/assets/work/hup/hup.mp4",
+      "uploadDate": "2026-12-08T22:00:00Z",
+      "duration": "PT13S"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I stop doomscrolling while I study?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Hup and leave it running while you study. When a TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat or Threads tab is in front of you for 10 seconds, he climbs onto your browser and tells you to get back to work. Stay on the feed and he counts down from 10, then closes the tab. You can change both times in the menu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free app that closes TikTok on my laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Hup. It’s free and open source under the MIT license, for Mac (macOS 12 or later) and Windows 10 or 11. There’s no account, no subscription and nothing to buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Hup block websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Nothing is blocked and no settings of your browser or network are changed. Hup closes the feed tab you’re looking at, the way you would yourself. You can open it again; he’ll come back. For a break, pick Take a 10-minute break in the menu and he stays away until it’s over."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which browsers does Hup work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi and Opera. On Windows: Chrome, Edge, Brave, Firefox, Vivaldi and Opera. On the Mac, the browser asks once whether Hup may read its tabs (an Automation permission)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it close YouTube videos or study pages by mistake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. On YouTube only Shorts count; normal videos, lectures and tutorials are left alone. On Windows, where Hup sees only the page title, titles are matched strictly: a page called “Threads in Java” or “How Instagram scaled” is study material, and he leaves it alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Hup see on my screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only the address or the title of the tab in front of you, once a second, to compare it with the list of feeds. Nothing is saved except your settings and the number of tabs he closed, and Hup never goes online. It needs no Accessibility or Screen Recording permission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install Hup on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the .dmg for Apple silicon or Intel, drag Hup to Applications and open it. Hup isn’t notarized by Apple, so the first time go to System Settings → Privacy & Security and click Open Anyway. It lives in the menu bar, with no Dock icon. With Homebrew: brew install --cask Yvsleyen00941/tap/hup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install Hup on Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the installer (no admin rights needed) or the portable .exe, for Windows 10 or 11, 64-bit. If SmartScreen warns you, click More info → Run anyway. Hup sits in the notification area. The Windows version is new: if he lands in the wrong spot, please open an issue on GitHub."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hup",
+          "item": "https://yorben.me/hup/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="app-nav">
+      <a href="https://yorben.me">← yorben.me</a>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://yorben.me/cockpit/">Cockpit</a>
+        <a href="https://yorben.me/tape/">Tape</a>
+        <a href="https://yorben.me/rime/">Rime</a>
+        <a href="https://yorben.me/veil/">Veil</a>
+        <a href="https://yorben.me/frostline/">Frostline</a>
+        <a href="https://yorben.me/hup/">Hup</a>
+        <a href="https://yorben.me/needle/">Needle</a>
+        <a href="https://yorben.me/waybill/">Waybill</a>
+      </div>
+    </nav>
+
+    <article class="detail c-hup" id="detail-hup" data-detail="hup">
+        <header class="detail-head">
+          <img class="app-icon lg" src="../assets/icons/hup.webp" width="256" height="256" alt="Hup app icon">
+          <div>
+            <h1 class="detail-title">Hup</h1>
+            <p class="detail-tag">He catches you doomscrolling and smashes the tab shut.</p>
+          </div>
+        </header>
+        <p class="detail-intro">Hup is a free study app for your Mac and Windows laptop. Open TikTok when you should be studying and a little guy in a mortarboard peeks up over your browser: “Hup! Back to studying.” Leave the tab and he cheers you on. Stay, and he counts down, climbs onto the tab and hits it with his mallet until it cracks and shatters, while the real tab closes underneath. It’s open source and never goes online.</p>
+        <div class="detail-meta">
+          <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">Electron</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Download for Mac (.dmg)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Download for Windows (.exe)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Hup" target="_blank" rel="noopener">★ Star on GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/hup/">Share link</button>
+        </div>
+        <p class="alt-links">Mac with an Intel chip? <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Get the Intel version</a>. Rather not install anything on Windows? <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">Get the portable .exe</a>.</p>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/hup">brew install --cask Yvsleyen00941/tap/hup 📋</button>
+        </p>
+
+        <figure class="shot shot-hero">
+          <video id="hup-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1600" height="1000" poster="../assets/work/hup/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Hup in thirteen seconds: he peeks over the browser, scolds, counts down and smashes the feed tab">
+            <source src="../assets/work/hup/hup.mp4" type="video/mp4">
+          </video>
+          <figcaption>Hup in thirteen seconds, no sound. In the app the countdown is ten seconds, and he makes little noises.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>He watches the feeds, not you.</strong> TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat and Threads, each switchable in the menu. Normal YouTube videos, Google Docs, PDFs and everything else are left alone.</li>
+          <li><strong>A warning first.</strong> After ten seconds on a feed he climbs up over the top of your browser and tells you to get back to work. Switch tabs and he cheers you on and climbs back down.</li>
+          <li><strong>Then the mallet.</strong> Stay on the feed and he counts down, jumps onto the tab and hits it three times. Cracks run through it, it shatters, and the tab is closed for real.</li>
+          <li><strong>Breaks are allowed.</strong> Take a 10-minute break from the menu and he stays away until it’s over. He also keeps count of the tabs he’s closed for you.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="../assets/work/hup/scold.webp" width="2000" height="1250" alt="Hup standing on top of a browser window with a feed open, saying: Hup! Back to studying."><figcaption>Ten seconds on a feed: he shows up.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="../assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup on the feed tab with his mallet raised, cracks running through the tab"><figcaption>You stayed. The mallet comes out.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="../assets/work/hup/shatter.webp" width="2000" height="1250" alt="The feed tab shattering into pieces under Hup's mallet, the study notes showing again"><figcaption>The tab shatters and closes for real.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="../assets/work/hup/after.webp" width="2000" height="1250" alt="Hup saying There. Back to work! above a browser showing biology notes"><figcaption>Back to the biology summary.</figcaption></figure>
+          </div>
+        </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Questions</h2>
+          <h3>How do I stop doomscrolling while I study?</h3>
+          <p>Install Hup and leave it running while you study. When a TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat or Threads tab is in front of you for 10 seconds, he climbs onto your browser and tells you to get back to work. Stay on the feed and he counts down from 10, then closes the tab. You can change both times in the menu.</p>
+          <h3>Is there a free app that closes TikTok on my laptop?</h3>
+          <p>Yes, Hup. It’s free and open source under the MIT license, for Mac (macOS 12 or later) and Windows 10 or 11. There’s no account, no subscription and nothing to buy.</p>
+          <h3>Does Hup block websites?</h3>
+          <p>No. Nothing is blocked and no settings of your browser or network are changed. Hup closes the feed tab you’re looking at, the way you would yourself. You can open it again; he’ll come back. For a break, pick Take a 10-minute break in the menu and he stays away until it’s over.</p>
+          <h3>Which browsers does Hup work with?</h3>
+          <p>On the Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi and Opera. On Windows: Chrome, Edge, Brave, Firefox, Vivaldi and Opera. On the Mac, the browser asks once whether Hup may read its tabs (an Automation permission).</p>
+          <h3>Will it close YouTube videos or study pages by mistake?</h3>
+          <p>No. On YouTube only Shorts count; normal videos, lectures and tutorials are left alone. On Windows, where Hup sees only the page title, titles are matched strictly: a page called “Threads in Java” or “How Instagram scaled” is study material, and he leaves it alone.</p>
+          <h3>What does Hup see on my screen?</h3>
+          <p>Only the address or the title of the tab in front of you, once a second, to compare it with the list of feeds. Nothing is saved except your settings and the number of tabs he closed, and Hup never goes online. It needs no Accessibility or Screen Recording permission.</p>
+          <h3>How do I install Hup on a Mac?</h3>
+          <p>Download the .dmg for Apple silicon or Intel, drag Hup to Applications and open it. Hup isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway. It lives in the menu bar, with no Dock icon. With Homebrew: brew install --cask Yvsleyen00941/tap/hup.</p>
+          <h3>How do I install Hup on Windows?</h3>
+          <p>Download the installer (no admin rights needed) or the portable .exe, for Windows 10 or 11, 64-bit. If SmartScreen warns you, click More info → Run anyway. Hup sits in the notification area. The Windows version is new: if he lands in the wrong spot, please open an issue on GitHub.</p>
+        </section>
+
+        <div class="detail-foot">
+          <p class="built">Built with Electron. The little guy, the cracks and the shards are drawn with plain canvas paths, so he stays sharp on any screen. On the Mac, Hup asks the browser for the address of the front tab through Apple Events; on Windows it reads the window title and closes the tab with Ctrl+W. The desktop and the feed in these pictures are made up; the little guy is Hup’s own.</p>
+          <a class="next" href="../frostline/">Next: Frostline <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+    <div class="download-card">
+      <h3>Get Hup</h3>
+      <p>Free and open source, for Mac and Windows. He lives in the menu bar or the notification area.</p>
+      <div class="dl-grid">
+        <div class="dl-col">
+          <h4>Mac</h4>
+          <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon (.dmg)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel (.dmg)</a>
+          <small>macOS 12 or later. Hup isn’t notarized: the first time, go to System Settings → Privacy &amp; Security and click Open Anyway. Your browser asks once whether Hup may read its tabs.</small>
+        </div>
+        <div class="dl-col">
+          <h4>Windows</h4>
+          <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Installer (.exe)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">Portable (.exe)</a>
+          <small>Windows 10 or 11, 64-bit. If SmartScreen warns you, click More info → Run anyway. The Windows version is new: <a href="https://github.com/Yvsleyen00941/Hup/issues" target="_blank" rel="noopener" style="color:var(--ink)">tell me</a> if he lands in the wrong spot.</small>
+          <small>With <a href="https://scoop.sh" target="_blank" rel="noopener" style="color:var(--ink)">Scoop</a>: <code>scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket</code>, then <code>scoop install yorben/hup</code>.</small>
+        </div>
+      </div>
+      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Hup" target="_blank" rel="noopener">View Source on GitHub ★</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('hup-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

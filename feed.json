@@ -3,12 +3,26 @@
   "title": "Yorben Vandersleyen — Engineering & Apps",
   "home_page_url": "https://yorben.me/",
   "feed_url": "https://yorben.me/feed.json",
-  "description": "Engineering logs and releases for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
+  "description": "Engineering logs and releases for native apps: Hup, Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
   "author": {
     "name": "Yorben Vander Sleyen",
     "url": "https://yorben.me"
   },
   "items": [
+    {
+      "id": "https://yorben.me/hup/",
+      "url": "https://yorben.me/hup/",
+      "title": "Hup: He Catches You Doomscrolling and Smashes the Tab Shut",
+      "content_text": "A free study app for Mac and Windows. Open TikTok, Instagram or YouTube Shorts while you should be studying and a little guy peeks over your browser: \"Hup! Back to studying.\" Stay, and he counts down, hammers the tab until it shatters and closes it for real. Open source (MIT), never goes online.",
+      "date_published": "2026-12-08T22:00:00Z"
+    },
+    {
+      "id": "https://yorben.me/guides/stop-doomscrolling-while-studying/",
+      "url": "https://yorben.me/guides/stop-doomscrolling-while-studying/",
+      "title": "Guide: How to stop doomscrolling while you study (free app for Mac & Windows)",
+      "content_text": "Keep TikTok, Instagram and YouTube Shorts out of your study time on a laptop: Hup, Screen Time, Focus sessions and website blockers compared.",
+      "date_published": "2026-12-08T22:00:00Z"
+    },
     {
       "id": "https://yorben.me/guides/snow-on-mac-desktop/",
       "url": "https://yorben.me/guides/snow-on-mac-desktop/",
