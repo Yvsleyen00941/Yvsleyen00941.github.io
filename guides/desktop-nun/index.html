@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>바탕화면에 눈 내리게 하는 법 (Mac·Windows, 무료) — Yorben</title>
+  <meta name="description" content="작업하는 동안 Mac이나 Windows 바탕화면에 눈이 내리게 해 보세요. 눈은 창 위에 쌓이고, 작은 빨간 제설차가 와서 밀어냅니다. 무료 눈 앱 Frostline으로 단계별로 안내합니다.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/desktop-nun/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://yorben.me/guides/desktop-nun/">
+  <meta property="og:title" content="바탕화면에 눈 내리게 하는 법 (Mac·Windows, 무료)">
+  <meta property="og:description" content="작업하는 동안 Mac이나 Windows 바탕화면에 눈이 내리게 해 보세요. 눈은 창 위에 쌓이고, 작은 빨간 제설차가 와서 밀어냅니다. 무료 눈 앱 Frostline으로 단계별로 안내합니다.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="바탕화면에 눈 내리게 하는 법 (Mac·Windows, 무료)">
+  <meta name="twitter:description" content="작업하는 동안 Mac이나 Windows 바탕화면에 눈이 내리게 해 보세요. 눈은 창 위에 쌓이고, 작은 빨간 제설차가 와서 밀어냅니다. 무료 눈 앱 Frostline으로 단계별로 안내합니다.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "바탕화면에 눈이 내리게 하는 방법 (Mac·Windows, 무료)",
+      "description": "작업하는 동안 Mac이나 Windows 바탕화면에 눈이 내리게 해 보세요. 눈은 창 위에 쌓이고, 작은 빨간 제설차가 와서 밀어냅니다. 무료 눈 앱 Frostline으로 단계별로 안내합니다.",
+      "inLanguage": "ko",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/desktop-nun/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Frostline은 무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. MIT 라이선스의 무료 오픈 소스입니다. 광고도 계정도 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "평소처럼 클릭할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 눈은 클릭이 통과하는 레이어에 있어서, 모든 클릭이 아래 창으로 갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "컴퓨터가 느려지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline은 화면 주사율에 맞춰 돌아가고, 그릴 것이 없으면 쉽니다. 오래된 컴퓨터라면 Balanced(60fps)나 Battery(30fps)를 고르세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Frostline이 화면 내용을 보나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 눈이 어디에 떨어질지 알기 위해 창의 위치와 크기만 읽습니다. 인터넷에는 절대 연결하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "앱이 한국어인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요, 메뉴는 영어입니다. 버튼 몇 개뿐이고 위에 모두 설명해 두었습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "바탕화면에 눈이 내리게 하는 방법 (Mac·Windows, 무료)",
+          "item": "https://yorben.me/guides/desktop-nun/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> 모든 가이드</a>
+    <header class="article-header">
+      <div class="article-kicker">가이드</div>
+      <h1 class="article-title">바탕화면에 눈이 내리게 하는 방법 (Mac·Windows, 무료)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">작업하는 화면에 겨울을 조금 더하고 싶나요? Mac과 Windows는 기본으로는 못 하지만, 무료 앱이라면 됩니다. 눈이 바탕화면에 내리고, 열린 창 위에 쌓이고, 작은 빨간 제설차가 와서 치워 줍니다.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026년 12월</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Mac 바탕화면에서 창 세 개의 위쪽 가장자리에 눈이 쌓이고 눈송이가 내리는 모습" decoding="async"></figure>
+    <main class="article-body">
+<h2>컴퓨터만으로는 안 됩니다</h2>
+<p>macOS와 Windows에는 눈이 내리게 하는 설정이 없고, 겨울 배경화면은 움직이지 않습니다. 모든 것 위에 있는 투명한 레이어에 눈을 그리는 작은 앱이 필요합니다. 클릭은 그 레이어를 그대로 통과하니 평소처럼 쓰면 됩니다.</p>
+<h2>Mac에서</h2>
+<ol>
+<li><strong>Frostline 다운로드</strong>: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple 실리콘</a>(M1 이상) 또는 <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. 어느 쪽인지 모르겠다면 Apple 메뉴 → “이 Mac에 관하여”에서 “칩: Apple M…” 또는 “프로세서: Intel”을 확인하세요.</li><li><strong>.dmg 파일을 열고</strong> Frostline을 “응용 프로그램” 폴더로 드래그합니다.</li><li><strong>Frostline을 엽니다.</strong> Apple의 공증을 받지 않은 앱이라 처음에는 macOS가 차단합니다. “시스템 설정” → “개인정보 보호 및 보안”으로 가서 아래로 스크롤한 뒤 “그래도 열기”를 클릭하세요.</li><li><strong>끝.</strong> 메뉴 막대에 눈송이가 나타나고 눈이 내리기 시작합니다.</li>
+</ol>
+<p>macOS 12 이상에서 작동합니다. Homebrew로는 한 줄이면 됩니다:</p>
+<p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+<h2>Windows에서</h2>
+<ol>
+<li><strong>Frostline 다운로드</strong>: 내 계정에만 설치되고 관리자 권한이 필요 없는 <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">설치 프로그램</a>, 또는 설치 없이 실행되는 <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">포터블 .exe</a>.</li><li><strong>파일을 실행합니다.</strong> Frostline은 디지털 서명이 없어서 SmartScreen이 “Windows의 PC 보호” 창을 띄울 수 있습니다. <em>추가 정보</em>를 클릭한 다음 <em>실행</em>을 클릭하세요.</li><li><strong>끝.</strong> 시계 옆 알림 영역(^ 화살표 안에 숨어 있을 수도 있음)에 눈송이가 나타나고 눈이 내리기 시작합니다.</li>
+</ol>
+<p>64비트 Windows 10과 11에서 작동합니다. Windows 버전은 새로 나왔습니다. 이상한 점이 있으면 <a href="https://github.com/Yvsleyen00941/Frostline/issues">알려 주세요</a>.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="눈보라가 지나간 바탕화면. 아래쪽에 눈이 두껍게 쌓여 있고, 작은 빨간 제설차 네 대가 창 위에서 일하고 있다" loading="lazy" decoding="async"><figcaption>“Bury my desktop” 후: 제설차가 작업 중.</figcaption></figure>
+<h2>눈이 하는 일</h2>
+<ul>
+<li><strong>창 위에 쌓입니다.</strong> 열린 모든 창의 위쪽 가장자리에 눈이 쌓이고 가장자리 너머로 늘어집니다. 창을 흔들면 눈이 흩날립니다.</li><li><strong>작은 빨간 제설차가 치웁니다.</strong> 한 시간마다(15분~3시간 중 선택) 제설차가 각 창 위를 달리며 눈을 가장자리 밖으로 밀어냅니다. <em>Send the plow</em>로 바로 부를 수 있습니다.</li><li><strong>Bury my desktop.</strong> 20초 동안 눈보라가 화면을 덮고, 그다음 제설차가 옵니다.</li><li><strong>눈과 놀기.</strong> 마우스로 눈을 쓸면 눈이 흩날립니다.</li><li><strong>크리스마스 폴더.</strong> 폴더에 겨울 아이콘을 입힐 수 있습니다(8가지 스타일). 클릭 한 번으로 원래대로 돌아갑니다.</li><li><strong>모든 화면에.</strong> 모니터마다 따로 눈이 내립니다.</li>
+</ul>
+<h2>눈을 줄이거나 멈추기</h2>
+<p>눈송이를 클릭하세요. <em>Clear snow now</em>는 모든 눈을 녹입니다. <em>Snooze</em>는 15분, 1시간 또는 내일까지 눈을 멈춥니다. <em>Quit Frostline</em>은 앱을 종료합니다. 오래된 컴퓨터라면 Settings → Quality에서 Balanced(60fps)나 Battery(30fps)를 고르세요.</p>
+<h2>다른 눈 앱</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>가격</th><th>지원</th><th>특징</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>무료, 오픈 소스</td><td>Mac·Windows</td><td>모든 창 위에 눈이 쌓이고 제설차가 치움</td></tr><tr><th>Let It Snow Desktop</th><td>무료</td><td>Mac(App Store)</td><td>사실적인 눈, 창 뒤에 머무르게 할 수 있음</td></tr><tr><th>Let It Snow</th><td>유료</td><td>Mac(App Store)</td><td>양·크기·속도·바람 등 설정이 많음</td></tr><tr><th>iSnow</th><td>유료</td><td>Mac(App Store)</td><td>창 위에 눈, 산타와 순록도 등장</td></tr><tr><th>DesktopSnowOK</th><td>무료</td><td>Windows</td><td>바탕화면에 눈송이를 내리게 하는 작은 프로그램</td></tr>
+</tbody></table></div>
+<p>Frostline은 제가 만든 앱이라 중립적이지 않습니다.</p>
+<h2>웹사이트에도 눈을</h2>
+<p>내 웹사이트에도 같은 눈을 내리고 싶다면 <a href="/snow/">snow.js</a>로 코드 한 줄이면 됩니다. 제목과 버튼 위에 눈이 쌓이고 작은 제설차가 치워 줍니다. 무료입니다.</p>
+      <h2>자주 묻는 질문</h2>
+      <h3>Frostline은 무료인가요?</h3><p>네. MIT 라이선스의 무료 오픈 소스입니다. 광고도 계정도 없습니다.</p><h3>평소처럼 클릭할 수 있나요?</h3><p>네. 눈은 클릭이 통과하는 레이어에 있어서, 모든 클릭이 아래 창으로 갑니다.</p><h3>컴퓨터가 느려지나요?</h3><p>Frostline은 화면 주사율에 맞춰 돌아가고, 그릴 것이 없으면 쉽니다. 오래된 컴퓨터라면 Balanced(60fps)나 Battery(30fps)를 고르세요.</p><h3>Frostline이 화면 내용을 보나요?</h3><p>아니요. 눈이 어디에 떨어질지 알기 위해 창의 위치와 크기만 읽습니다. 인터넷에는 절대 연결하지 않습니다.</p><h3>앱이 한국어인가요?</h3><p>아니요, 메뉴는 영어입니다. 버튼 몇 개뿐이고 위에 모두 설명해 두었습니다.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline</strong>
+        <p>무료 오픈 소스. macOS 12 이상, Windows 10·11.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac · Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac · Intel</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">더 많은 가이드</h2>
+    <div class="more"><a href="/guides/snow-on-mac-desktop/" hreflang="en" lang="en">How to make it snow on your Mac desktop (English) →</a><a href="/guides/snow-on-windows-desktop/" hreflang="en" lang="en">How to make it snow on your Windows desktop (English) →</a><a href="/guides/sneeuw-op-je-bureaublad/" hreflang="nl" lang="nl">Nederlands →</a><a href="/guides/schnee-auf-dem-desktop/" hreflang="de" lang="de">Deutsch →</a><a href="/guides/neige-sur-le-bureau/" hreflang="fr" lang="fr">Français →</a><a href="/guides/nieve-en-el-escritorio/" hreflang="es" lang="es">Español →</a><a href="/guides/neve-na-area-de-trabalho/" hreflang="pt-BR" lang="pt-BR">Português →</a><a href="/guides/desktop-ni-yuki/" hreflang="ja" lang="ja">日本語 →</a><a href="/guides/zhuomian-xiaxue/" hreflang="zh-Hans" lang="zh-Hans">中文 →</a><a href="/guides/sneg-na-rabochem-stole/" hreflang="ru" lang="ru">Русский →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>안트베르펜 대학교 학생. Mac, iPad, iPhone 앱과 Mac·Windows용 Frostline을 만듭니다.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

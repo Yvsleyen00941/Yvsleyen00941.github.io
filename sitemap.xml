@@ -184,6 +184,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://yorben.me/guides/desktop-nun/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/sneg-na-rabochem-stole/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/dim-background-windows-mac/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>

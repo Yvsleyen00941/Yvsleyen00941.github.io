@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Снег на рабочем столе: Mac и Windows, бесплатно — Yorben</title>
+  <meta name="description" content="Пусть на рабочем столе Mac или Windows идёт снег, пока вы работаете: снег ложится на окна, а маленький красный снегоуборщик сталкивает его. Пошагово с Frostline, бесплатной программой.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/sneg-na-rabochem-stole/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://yorben.me/guides/sneg-na-rabochem-stole/">
+  <meta property="og:title" content="Снег на рабочем столе: Mac и Windows, бесплатно">
+  <meta property="og:description" content="Пусть на рабочем столе Mac или Windows идёт снег, пока вы работаете: снег ложится на окна, а маленький красный снегоуборщик сталкивает его. Пошагово с Frostline, бесплатной программой.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Снег на рабочем столе: Mac и Windows, бесплатно">
+  <meta name="twitter:description" content="Пусть на рабочем столе Mac или Windows идёт снег, пока вы работаете: снег ложится на окна, а маленький красный снегоуборщик сталкивает его. Пошагово с Frostline, бесплатной программой.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Как сделать снег на рабочем столе (Mac и Windows, бесплатно)",
+      "description": "Пусть на рабочем столе Mac или Windows идёт снег, пока вы работаете: снег ложится на окна, а маленький красный снегоуборщик сталкивает его. Пошагово с Frostline, бесплатной программой.",
+      "inLanguage": "ru",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/sneg-na-rabochem-stole/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Frostline бесплатный?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Бесплатный, с открытым кодом под лицензией MIT. Без рекламы и без аккаунта."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли по-прежнему нажимать на окна?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Снег находится в слое, сквозь который проходят щелчки, поэтому каждый щелчок попадает в окно под ним."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Не будет ли компьютер тормозить?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline работает с полной частотой обновления экрана и засыпает, когда рисовать нечего. На старом компьютере выберите Balanced (60 fps) или Battery (30 fps)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Видит ли Frostline, что у меня на экране?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Программа читает только, где находятся окна и какого они размера, чтобы снег знал, куда падать. В интернет она не выходит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Программа на русском?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, меню на английском. Там всего несколько кнопок, они описаны выше."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Как сделать снег на рабочем столе (Mac и Windows, бесплатно)",
+          "item": "https://yorben.me/guides/sneg-na-rabochem-stole/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Все руководства</a>
+    <header class="article-header">
+      <div class="article-kicker">Руководство</div>
+      <h1 class="article-title">Как сделать снег на рабочем столе (Mac и Windows, бесплатно)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Немного зимы на экране, пока вы работаете? Сами по себе Mac и Windows этого не умеют, а бесплатная программа умеет: снег падает на рабочий стол, ложится сверху на открытые окна, и маленький красный снегоуборщик приезжает его убрать.</p>
+      <div class="article-meta"><span>Йорбен Вандер Слейен (Yorben Vander Sleyen)</span><span>•</span><span>Декабрь 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Снег лежит на верхнем крае трёх окон на рабочем столе Mac, падают снежинки" decoding="async"></figure>
+    <main class="article-body">
+<h2>Сам компьютер так не умеет</h2>
+<p>В macOS и Windows нет настройки, чтобы шёл снег, а зимние обои не двигаются. Нужна небольшая программа, которая рисует снег в прозрачном слое поверх всего. Щелчки проходят сквозь него, так что всё работает как обычно.</p>
+<h2>На Mac</h2>
+<ol>
+<li><strong>Скачайте Frostline</strong> для Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> (M1 и новее) или <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. Не знаете, какой у вас? Меню Apple → «Об этом Mac» показывает «Чип: Apple M…» или «Процессор: Intel».</li><li><strong>Откройте файл .dmg</strong> и перетащите Frostline в папку «Программы».</li><li><strong>Откройте Frostline.</strong> Программа не нотариально заверена Apple, поэтому в первый раз macOS её блокирует. Откройте «Системные настройки» → «Конфиденциальность и безопасность», прокрутите вниз и нажмите «Всё равно открыть».</li><li><strong>Готово.</strong> В строке меню появится снежинка, и пойдёт снег.</li>
+</ol>
+<p>Работает на macOS 12 и новее. Через Homebrew — одной строкой:</p>
+<p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+<h2>На Windows</h2>
+<ol>
+<li><strong>Скачайте Frostline:</strong> <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">установщик</a>, который ставит программу только для вас и не просит прав администратора, или <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">портативный .exe</a>, который работает без установки.</li><li><strong>Запустите файл.</strong> У Frostline нет цифровой подписи, поэтому SmartScreen может показать «Система Windows защитила ваш компьютер». Нажмите <em>Подробнее</em>, затем <em>Выполнить в любом случае</em>.</li><li><strong>Готово.</strong> В области уведомлений рядом с часами (возможно, под стрелкой ^) появится снежинка, и пойдёт снег.</li>
+</ol>
+<p>Работает на 64-битных Windows 10 и 11. Версия для Windows новая. Что-то выглядит странно? <a href="https://github.com/Yvsleyen00941/Frostline/issues">Напишите мне</a>.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Рабочий стол после метели: внизу глубокий снег, на окнах работают четыре маленьких красных снегоуборщика" loading="lazy" decoding="async"><figcaption>После «Bury my desktop»: снегоуборщики за работой.</figcaption></figure>
+<h2>Что делает снег</h2>
+<ul>
+<li><strong>Ложится на окна.</strong> Снег копится на верхнем крае каждого открытого окна и свисает с края. Встряхните окно — и снег разлетится.</li><li><strong>Маленький красный снегоуборщик убирает.</strong> Каждый час (можно выбрать от 15 минут до 3 часов) снегоуборщик проезжает по каждому окну и сталкивает снег за край. Через <em>Send the plow</em> его можно вызвать сразу.</li><li><strong>Bury my desktop.</strong> Метель на 20 секунд засыпает весь экран, а потом приезжают снегоуборщики.</li><li><strong>Играйте со снегом.</strong> Проведите мышью по снегу — он взлетит.</li><li><strong>Новогодние папки.</strong> Зимние значки для папок в восьми стилях. Одним щелчком всё возвращается как было.</li><li><strong>Каждый экран.</strong> На каждом мониторе свой снег.</li>
+</ul>
+<h2>Меньше снега или выключить</h2>
+<p>Нажмите на снежинку. <em>Clear snow now</em> растапливает весь снег. <em>Snooze</em> ставит снег на паузу на 15 минут, час или до завтра. <em>Quit Frostline</em> закрывает программу. На старом компьютере выберите Balanced (60 fps) или Battery (30 fps) в Settings → Quality.</p>
+<h2>Другие программы со снегом</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Цена</th><th>Для</th><th>Особенность</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>Бесплатно, открытый код</td><td>Mac и Windows</td><td>Снег на каждом окне, снегоуборщик убирает</td></tr><tr><th>Let It Snow Desktop</th><td>Бесплатно</td><td>Mac (App Store)</td><td>Реалистичный снег, может идти позади окон</td></tr><tr><th>Let It Snow</th><td>Платно</td><td>Mac (App Store)</td><td>Много настроек: количество, размер, скорость, ветер</td></tr><tr><th>iSnow</th><td>Платно</td><td>Mac (App Store)</td><td>Снег на окнах, плюс Санта и его олени</td></tr><tr><th>DesktopSnowOK</th><td>Бесплатно</td><td>Windows</td><td>Небольшая программа, которая сыплет снежинки на рабочий стол</td></tr>
+</tbody></table></div>
+<p>Frostline сделал я сам, так что я не беспристрастен.</p>
+<h2>Снег на вашем сайте?</h2>
+<p>Хотите такой же снег на своём сайте? <a href="/snow/">snow.js</a> добавляет его одной строкой кода: снег ложится на заголовки и кнопки, а маленький снегоуборщик его убирает. Бесплатно.</p>
+      <h2>Вопросы</h2>
+      <h3>Frostline бесплатный?</h3><p>Да. Бесплатный, с открытым кодом под лицензией MIT. Без рекламы и без аккаунта.</p><h3>Можно ли по-прежнему нажимать на окна?</h3><p>Да. Снег находится в слое, сквозь который проходят щелчки, поэтому каждый щелчок попадает в окно под ним.</p><h3>Не будет ли компьютер тормозить?</h3><p>Frostline работает с полной частотой обновления экрана и засыпает, когда рисовать нечего. На старом компьютере выберите Balanced (60 fps) или Battery (30 fps).</p><h3>Видит ли Frostline, что у меня на экране?</h3><p>Нет. Программа читает только, где находятся окна и какого они размера, чтобы снег знал, куда падать. В интернет она не выходит.</p><h3>Программа на русском?</h3><p>Нет, меню на английском. Там всего несколько кнопок, они описаны выше.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline</strong>
+        <p>Бесплатно, с открытым кодом. macOS 12 и новее, Windows 10 или 11.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac · Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac · Intel</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Другие руководства</h2>
+    <div class="more"><a href="/guides/snow-on-mac-desktop/" hreflang="en" lang="en">How to make it snow on your Mac desktop (English) →</a><a href="/guides/snow-on-windows-desktop/" hreflang="en" lang="en">How to make it snow on your Windows desktop (English) →</a><a href="/guides/sneeuw-op-je-bureaublad/" hreflang="nl" lang="nl">Nederlands →</a><a href="/guides/schnee-auf-dem-desktop/" hreflang="de" lang="de">Deutsch →</a><a href="/guides/neige-sur-le-bureau/" hreflang="fr" lang="fr">Français →</a><a href="/guides/nieve-en-el-escritorio/" hreflang="es" lang="es">Español →</a><a href="/guides/neve-na-area-de-trabalho/" hreflang="pt-BR" lang="pt-BR">Português →</a><a href="/guides/desktop-ni-yuki/" hreflang="ja" lang="ja">日本語 →</a><a href="/guides/zhuomian-xiaxue/" hreflang="zh-Hans" lang="zh-Hans">中文 →</a><a href="/guides/desktop-nun/" hreflang="ko" lang="ko">한국어 →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Студент Антверпенского университета. Делает приложения для Mac, iPad и iPhone, а также Frostline для Mac и Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
