@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to block TikTok on your laptop (Mac &amp; Windows, free) — Yorben</title>
+  <meta name="description" content="Four free ways to block TikTok on a Mac or Windows laptop while you study: the hosts file, Screen Time, LeechBlock NG, and Hup, a little guy who closes the tab for you.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/block-tiktok-on-laptop/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/block-tiktok-on-laptop/">
+  <meta property="og:title" content="How to block TikTok on your laptop (Mac &amp; Windows, free)">
+  <meta property="og:description" content="Four free ways to block TikTok on a Mac or Windows laptop while you study: the hosts file, Screen Time, LeechBlock NG, and Hup, a little guy who closes the tab for you.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to block TikTok on your laptop (Mac &amp; Windows, free)">
+  <meta name="twitter:description" content="Four free ways to block TikTok on a Mac or Windows laptop while you study: the hosts file, Screen Time, LeechBlock NG, and Hup, a little guy who closes the tab for you.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block TikTok on your laptop (Mac & Windows, free)",
+      "description": "Four free ways to block TikTok on a Mac or Windows laptop while you study: the hosts file, Screen Time, LeechBlock NG, and Hup, a little guy who closes the tab for you.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/block-tiktok-on-laptop/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I block TikTok on my laptop for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The hosts file and Screen Time are built in, and LeechBlock NG and Hup are free and open source. None of them need an account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this also block the TikTok app on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything here only works on the computer you set it up on. On an iPhone, use Screen Time (Settings → Screen Time → App Limits); on Android, the app timers in Digital Wellbeing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I block TikTok but keep YouTube for lectures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each option lets you pick sites one by one. Hup leaves normal YouTube videos alone on both Mac and Windows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will editing the hosts file break other websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only the names you add stop loading. TikTok videos embedded in other sites won’t play either, which is usually the point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Hup work in every browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi and Opera. On Windows: Chrome, Edge, Brave, Firefox, Vivaldi and Opera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Hup free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Free and open source under the MIT license, with no ads, no account and no subscription. It reads only the address or title of the tab in front of you and never goes online."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to block TikTok on your laptop (Mac & Windows, free)",
+          "item": "https://yorben.me/guides/block-tiktok-on-laptop/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to block TikTok on your laptop (Mac &amp; Windows, free)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">TikTok is always one tab away from your notes. Here’s how to keep it off your Mac or Windows laptop, from a hard block in every browser to a little guy who closes the tab for you.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, a little red guy in a mortarboard, raising his mallet over a feed tab that is cracking" loading="eager" decoding="async"><figcaption>Hup, ten seconds into a feed. Stay longer and the tab shatters.</figcaption></figure>
+    <main class="article-body">
+<p>There are two kinds of fixes. A <strong>block</strong> stops TikTok from loading at all. A <strong>nudge</strong> lets you open it but interrupts you before “one more video” turns into forty minutes. Blocks are stronger; nudges are easier to live with. Here are both, for Mac and Windows, all free.</p>
+<h2>1. Block it everywhere: the hosts file (Mac and Windows)</h2>
+<p>Your computer has a small text file, the hosts file, that can send a website’s name to nowhere. Add TikTok to it and the site won’t load in any browser, Chrome, Edge, Safari or Firefox alike.</p>
+<p><strong>On Windows</strong></p>
+<ol>
+<li>Click Start, type <em>Notepad</em>, right-click it and choose <em>Run as administrator</em>.</li>
+<li>In Notepad, choose File → Open, go to <code>C:\Windows\System32\drivers\etc</code>, set the file type to <em>All files</em> and open <code>hosts</code>.</li>
+<li>Add these lines at the bottom, then save:</li>
+</ol>
+<pre>0.0.0.0 tiktok.com
+0.0.0.0 www.tiktok.com
+0.0.0.0 m.tiktok.com</pre>
+<p>Close your browser completely and open it again.</p>
+<p><strong>On a Mac</strong></p>
+<ol>
+<li>Open Terminal (Applications → Utilities).</li>
+<li>Type <code>sudo nano /etc/hosts</code>, press Return and enter your Mac password.</li>
+<li>Add the same three lines at the bottom. Press Control-O and Return to save, then Control-X to close.</li>
+<li>Run <code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code> and restart your browser.</li>
+</ol>
+<p>To undo it, delete the lines again. The catch: it takes you thirty seconds to undo, so it works as a speed bump, not a lock. And it only covers this computer, not the TikTok app on your phone.</p>
+<h2>2. Mac: Screen Time</h2>
+<p>System Settings → Screen Time → App Limits → Add Limit. Under Websites, pick tiktok.com (it shows up once you’ve visited it), set the limit to one minute and save. After that minute, the site is blocked for the rest of the day. Screen Time tracks websites most reliably in Safari, so it’s the best fit if that’s your browser. Windows has no built-in way to block a site for your own account: Microsoft Family Safety’s web filter is meant for children’s accounts and only works in Edge.</p>
+<h2>3. A browser extension: LeechBlock NG</h2>
+<p>LeechBlock NG is free and open source, for Chrome, Edge and Firefox. Add <code>tiktok.com</code> to a block set and pick when it applies: during set hours (say 9:00 to 17:00), after a daily time limit, or both. A lockdown option makes it harder to switch off in a weak moment. It only covers the browser you install it in.</p>
+<h2>4. Not a block, a nudge: Hup (free)</h2>
+<p>I made <a href="/hup/">Hup</a> because blocks never lasted for me: I’d switch them off by day two. Hup doesn’t block anything. When you’ve been on TikTok for ten seconds, a little red guy in a mortarboard climbs onto your browser and tells you to get back to studying. Leave and he cheers you on. Stay, and he counts down, hits the tab with his mallet until it shatters, and closes it for real.</p>
+<ol>
+<li><strong>Download Hup</strong>: for a Mac with <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> or <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>, or for Windows as an <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">installer</a> or <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">portable .exe</a>.</li>
+<li><strong>On a Mac</strong>, drag Hup to Applications and open it. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <em>Open Anyway</em>. When he first spots TikTok, your browser asks whether Hup may read its tabs: click OK.</li>
+<li><strong>On Windows</strong>, run the installer (no admin rights needed). If SmartScreen warns you, click More info → Run anyway.</li>
+</ol>
+<p>Besides TikTok he watches Instagram, X, Reddit, Facebook, Snapchat and Threads (and YouTube Shorts on a Mac), and you can switch each one off. Your lecture videos and notes are left alone.</p>
+<h2>Which one should you pick?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Works on</th><th>Price</th><th>How strict</th></tr></thead>
+<tbody>
+<tr><th>Hosts file</th><td>Mac, Windows, every browser</td><td>Free, built in</td><td>Hard block, easy to undo</td></tr>
+<tr><th>Screen Time</th><td>Mac (best in Safari)</td><td>Free, built in</td><td>Daily limit per site</td></tr>
+<tr><th>LeechBlock NG</th><td>Chrome, Edge, Firefox</td><td>Free, open source</td><td>Block by schedule or time limit</td></tr>
+<tr><th>Cold Turkey Blocker</th><td>Mac, Windows</td><td>Free, Pro is paid</td><td>Blocks sites and apps on a schedule</td></tr>
+<tr><th>Hup</th><td>Mac, Windows</td><td>Free, open source</td><td>A warning after 10 seconds, then he closes the tab</td></tr>
+</tbody></table></div>
+<p>Hup is mine, so I’m not neutral. If you need a wall you can’t climb over, use the hosts file or Cold Turkey. If you mostly need someone to catch you the moment you drift, that’s what Hup is for.</p>
+      <h2>Questions</h2>
+      <h3>Can I block TikTok on my laptop for free?</h3><p>Yes. The hosts file and Screen Time are built in, and LeechBlock NG and Hup are free and open source. None of them need an account.</p><h3>Does this also block the TikTok app on my phone?</h3><p>No. Everything here only works on the computer you set it up on. On an iPhone, use Screen Time (Settings → Screen Time → App Limits); on Android, the app timers in Digital Wellbeing.</p><h3>Can I block TikTok but keep YouTube for lectures?</h3><p>Yes. Each option lets you pick sites one by one. Hup leaves normal YouTube videos alone on both Mac and Windows.</p><h3>Will editing the hosts file break other websites?</h3><p>No. Only the names you add stop loading. TikTok videos embedded in other sites won’t play either, which is usually the point.</p><h3>Does Hup work in every browser?</h3><p>On a Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi and Opera. On Windows: Chrome, Edge, Brave, Firefox, Vivaldi and Opera.</p><h3>Is Hup free?</h3><p>Yes. Free and open source under the MIT license, with no ads, no account and no subscription. It reads only the address or title of the tab in front of you and never goes online.</p>
+      <h2>Get Hup</h2>
+      <p>Download Hup for <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac (Apple silicon)</a>, <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Mac (Intel)</a> or <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>, or install it with <code>brew install --cask Yvsleyen00941/tap/hup</code> or <code>scoop install yorben/hup</code>. More on the <a href="/hup/">Hup page</a> and the <a href="https://github.com/Yvsleyen00941/Hup">source on GitHub</a>.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup for Mac and Windows</strong>
+        <p>Free and open source. He closes TikTok, you keep studying.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">See Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/stop-doomscrolling-while-studying/">How to stop doomscrolling while you study →</a><a href="/guides/stoppen-met-scrollen-tijdens-het-studeren/">In Dutch: stoppen met scrollen tijdens het studeren →</a><a href="/guides/distraction-free-pdf-reader-mac/">How to read PDFs on a Mac without distractions →</a><a href="/guides/dim-background-windows-mac/">How to dim or hide background windows on a Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

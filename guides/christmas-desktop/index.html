@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to make your desktop look like Christmas (Windows 11 &amp; Mac, free) — Yorben</title>
+  <meta name="description" content="Make your Windows 11 or Mac desktop feel like Christmas in ten minutes, for free: snow that piles up on your windows, a winter theme, Christmas colours and a frozen look.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/christmas-desktop/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/christmas-desktop/">
+  <meta property="og:title" content="How to make your desktop look like Christmas (Windows 11 &amp; Mac, free)">
+  <meta property="og:description" content="Make your Windows 11 or Mac desktop feel like Christmas in ten minutes, for free: snow that piles up on your windows, a winter theme, Christmas colours and a frozen look.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to make your desktop look like Christmas (Windows 11 &amp; Mac, free)">
+  <meta name="twitter:description" content="Make your Windows 11 or Mac desktop feel like Christmas in ten minutes, for free: snow that piles up on your windows, a winter theme, Christmas colours and a frozen look.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make your desktop look like Christmas (Windows 11 & Mac, free)",
+      "description": "Make your Windows 11 or Mac desktop feel like Christmas in ten minutes, for free: snow that piles up on your windows, a winter theme, Christmas colours and a frozen look.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/christmas-desktop/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free Christmas theme for Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open Settings → Personalization → Themes → Browse themes. The Microsoft Store has winter and holiday themes, and many of them are free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get snow falling on my desktop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Frostline, a free app for Windows 10, Windows 11 and macOS 12 or later. The snow starts right away, piles up on your windows, and a little red plow clears it every hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will snow on my desktop slow down my computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline goes to sleep when there’s nothing left to draw. On an older machine, pick Balanced (60 fps) or Battery (30 fps, half resolution) under Settings → Quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still click my windows through the snow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The snow is drawn in a transparent layer that clicks go straight through. You can swipe the pointer through a drift to brush it off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I turn it all off after the holidays?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quit Frostline from its snowflake icon (in the notification area on Windows, the menu bar on a Mac), and switch your theme or wallpaper back in Settings."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to make your desktop look like Christmas (Windows 11 & Mac, free)",
+          "item": "https://yorben.me/guides/christmas-desktop/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to make your desktop look like Christmas (Windows 11 &amp; Mac, free)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Snow piling up on your windows, a winter wallpaper and a red taskbar: here’s how to make your Windows 11 or Mac desktop feel like Christmas in ten minutes, without paying for anything.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="A desktop with snow piled on top of three windows and snowflakes falling" loading="eager" decoding="async"><figcaption>Frostline: snow on every window, and a little red plow every hour.</figcaption></figure>
+    <main class="article-body">
+<p>Four small changes do most of the work: snow on the screen, a winter wallpaper, a Christmas colour and, if you like, a frozen look while you work. Everything here is free and takes about ten minutes.</p>
+<h2>1. Let it snow on your desktop</h2>
+<p><a href="/frostline/">Frostline</a> is a free app I made that lets it snow on your Windows or Mac desktop. The snow doesn’t just fall: it piles up on top of every open window, sprays off when you shake one, and every hour a little red plow drives along each window to push it off the edge. There’s a 20-second blizzard that buries the whole desktop, too. Clicks go straight through the snow, so you can keep working.</p>
+<ol>
+<li><strong>Windows 10 or 11:</strong> download the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">installer</a> or the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">portable .exe</a>. The installer needs no admin rights. If SmartScreen warns you, click More info → Run anyway. Frostline sits in the notification area.</li>
+<li><strong>Mac:</strong> download for <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> or <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>, drag it to Applications and open it. The first time, go to System Settings → Privacy &amp; Security and click <em>Open Anyway</em>. On a Mac it also has eight winter folder icons, from gingerbread to fairy lights.</li>
+</ol>
+<p>Step by step with pictures: <a href="/guides/snow-on-windows-desktop/">snow on Windows</a> and <a href="/guides/snow-on-mac-desktop/">snow on a Mac</a>. Want to try it first without installing anything? <a href="/let-it-snow/">Let it snow</a> runs the same snow in your browser.</p>
+<h2>2. A winter theme or wallpaper</h2>
+<ul>
+<li><strong>Windows 11:</strong> Settings → Personalization → Themes → <em>Browse themes</em> opens the themes in the Microsoft Store. Search for <em>winter</em> or <em>Christmas</em>: many are free, and a theme brings a set of wallpapers that change on their own.</li>
+<li><strong>Your own photos:</strong> put a few winter pictures in one folder, then on Windows choose Settings → Personalization → Background → <em>Slideshow</em>, or on a Mac System Settings → Wallpaper → <em>Add Folder</em>, and let them rotate.</li>
+<li><strong>A moving wallpaper on Windows:</strong> Lively Wallpaper is free and open source, and plays a video or animation as your wallpaper. A crackling fireplace works well.</li>
+</ul>
+<h2>3. Christmas colours</h2>
+<ul>
+<li><strong>Windows 11:</strong> Settings → Personalization → Colors. Pick a deep red or green as the accent colour. Set <em>Choose your mode</em> to Dark, then turn on <em>Show accent color on Start and taskbar</em> for a red or green taskbar.</li>
+<li><strong>Mac:</strong> System Settings → Appearance, and pick the red or green accent colour. Buttons, checkboxes and highlights follow it.</li>
+</ul>
+<h2>4. A frozen look while you work (Mac)</h2>
+<p>Two more apps of mine fit the season. <a href="/veil/">Veil</a> freezes everything on your screen except the one or two apps you’re working in, and <a href="/rime/">Rime</a> is a PDF reader that freezes everything except the page. Both are free. They’re there to help you focus, but in December they look the part.</p>
+<h2>Bonus: snow on your website</h2>
+<p>Have a website, a shop or a blog? <a href="/snow/">Snow for websites</a> adds the same snow with one line of code: it piles up on your headings and buttons, and a tiny plow clears it.</p>
+      <h2>Questions</h2>
+      <h3>Is there a free Christmas theme for Windows 11?</h3><p>Yes. Open Settings → Personalization → Themes → Browse themes. The Microsoft Store has winter and holiday themes, and many of them are free.</p><h3>How do I get snow falling on my desktop?</h3><p>Install Frostline, a free app for Windows 10, Windows 11 and macOS 12 or later. The snow starts right away, piles up on your windows, and a little red plow clears it every hour.</p><h3>Will snow on my desktop slow down my computer?</h3><p>Frostline goes to sleep when there’s nothing left to draw. On an older machine, pick Balanced (60 fps) or Battery (30 fps, half resolution) under Settings → Quality.</p><h3>Can I still click my windows through the snow?</h3><p>Yes. The snow is drawn in a transparent layer that clicks go straight through. You can swipe the pointer through a drift to brush it off.</p><h3>How do I turn it all off after the holidays?</h3><p>Quit Frostline from its snowflake icon (in the notification area on Windows, the menu bar on a Mac), and switch your theme or wallpaper back in Settings.</p>
+      <h2>Get Frostline</h2>
+      <p>Download Frostline for <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>, <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac (Apple silicon)</a> or <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac (Intel)</a>. It’s free and open source (MIT). More on the <a href="/frostline/">Frostline page</a> and the <a href="https://github.com/Yvsleyen00941/Frostline">source on GitHub</a>.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline for Windows and Mac</strong>
+        <p>Free and open source. Snow on your windows, and a little red plow to clear it.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">See Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop →</a><a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop →</a><a href="/let-it-snow/">Let it snow on your screen, full screen in the browser →</a><a href="/snow/">How to add a snow effect to your website →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

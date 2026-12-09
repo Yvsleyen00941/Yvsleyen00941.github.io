@@ -10,6 +10,27 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/christmas-desktop/",
+      "url": "https://yorben.me/guides/christmas-desktop/",
+      "title": "Guide: How to make your desktop look like Christmas (Windows 11 & Mac, free)",
+      "content_text": "Make your Windows 11 or Mac desktop feel like Christmas in ten minutes, for free: snow that piles up on your windows, a winter theme, Christmas colours and a frozen look.",
+      "date_published": "2026-12-09T10:41:00+01:00"
+    },
+    {
+      "id": "https://yorben.me/guides/block-tiktok-on-laptop/",
+      "url": "https://yorben.me/guides/block-tiktok-on-laptop/",
+      "title": "Guide: How to block TikTok on your laptop (Mac & Windows, free)",
+      "content_text": "Four free ways to block TikTok on a Mac or Windows laptop while you study: the hosts file, Screen Time, LeechBlock NG, and Hup, a little guy who closes the tab for you.",
+      "date_published": "2026-12-09T10:40:00+01:00"
+    },
+    {
+      "id": "https://yorben.me/let-it-snow/",
+      "url": "https://yorben.me/let-it-snow/",
+      "title": "Let it snow: falling snow on your screen, in the browser",
+      "content_text": "Falling snow on your screen, right in the browser, free. Full screen (press F), three amounts, snow piles up and a little red plow clears it.",
+      "date_published": "2026-12-09T08:50:00+01:00"
+    },
+    {
       "id": "https://yorben.me/guides/snow-effect-squarespace-wix-webflow/",
       "url": "https://yorben.me/guides/snow-effect-squarespace-wix-webflow/",
       "title": "Guide: How to add falling snow to Squarespace, Wix, Webflow or Ghost (free)",
