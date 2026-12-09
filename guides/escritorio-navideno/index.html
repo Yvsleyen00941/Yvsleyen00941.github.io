@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis) — Yorben</title>
+  <meta name="description" content="Pon tu escritorio de Windows 11 o Mac en modo Navidad en diez minutos, gratis: nieve que se acumula en tus ventanas, un tema de invierno, colores navideños y un look congelado.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/escritorio-navideno/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/escritorio-navideno/">
+  <meta property="og:title" content="Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis)">
+  <meta property="og:description" content="Pon tu escritorio de Windows 11 o Mac en modo Navidad en diez minutos, gratis: nieve que se acumula en tus ventanas, un tema de invierno, colores navideños y un look congelado.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis)">
+  <meta name="twitter:description" content="Pon tu escritorio de Windows 11 o Mac en modo Navidad en diez minutos, gratis: nieve que se acumula en tus ventanas, un tema de invierno, colores navideños y un look congelado.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis)",
+      "description": "Pon tu escritorio de Windows 11 o Mac en modo Navidad en diez minutos, gratis: nieve que se acumula en tus ventanas, un tema de invierno, colores navideños y un look congelado.",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/escritorio-navideno/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Hay un tema navideño gratis para Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Abre Configuración → Personalización → Temas → Examinar temas. Microsoft Store tiene temas de invierno y de Navidad, y muchos son gratis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo hago que nieve en mi escritorio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Instala Frostline, una app gratuita para Windows 10, Windows 11 y macOS 12 o posterior. La nieve empieza enseguida, se acumula en tus ventanas, y un pequeño quitanieves rojo la despeja cada hora."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La nieve en el escritorio hará más lento mi ordenador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline se duerme en cuanto no queda nada que dibujar. En un equipo más antiguo, elige Balanced (60 fps) o Battery (30 fps, media resolución) en Settings → Quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo seguir haciendo clic en mis ventanas a través de la nieve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La nieve se dibuja en una capa transparente que los clics atraviesan. Pasa el puntero por un montón de nieve y lo barres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo lo quito todo después de las fiestas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cierra Frostline desde su icono de copo de nieve (en el área de notificación en Windows, en la barra de menús en Mac) y vuelve a poner tu tema o fondo en la configuración."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis)",
+          "item": "https://yorben.me/guides/escritorio-navideno/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/christmas-desktop/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/weihnachts-desktop/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/kerst-bureaublad/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/bureau-de-noel/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/escritorio-navideno/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/christmas-desktop/">
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Todas las guías</a>
+    <header class="article-header">
+      <div class="article-kicker">Guía</div>
+      <h1 class="article-title">Cómo poner tu escritorio en modo Navidad (Windows 11 y Mac, gratis)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Nieve en tus ventanas, un fondo de invierno y una barra de tareas roja: así pones tu escritorio de Windows 11 o Mac en modo Navidad en diez minutos, sin pagar nada.</p>
+      <div class="article-meta"><span>Por Yorben Vander Sleyen</span><span>•</span><span>diciembre de 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Un escritorio con nieve sobre tres ventanas y copos cayendo" loading="eager" decoding="async"><figcaption>Frostline: nieve en cada ventana, y un pequeño quitanieves rojo cada hora.</figcaption></figure>
+    <main class="article-body">
+<p>Cuatro cambios pequeños hacen casi todo el trabajo: nieve en la pantalla, un fondo de invierno, un color navideño y, si quieres, un look congelado mientras trabajas. Todo es gratis y lleva unos diez minutos.</p>
+<h2>1. Haz que nieve en tu escritorio</h2>
+<p><a href="/frostline/">Frostline</a> es una app gratuita que hice para que nieve en tu escritorio de Windows o Mac. La nieve no solo cae: se acumula encima de cada ventana abierta, sale volando cuando sacudes una, y cada hora un pequeño quitanieves rojo pasa por cada ventana y la empuja por el borde. También hay una tormenta de 20 segundos que entierra todo el escritorio. Los clics atraviesan la nieve, así que puedes seguir trabajando.</p>
+<ol>
+<li><strong>Windows 10 u 11:</strong> descarga el <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">instalador</a> o el <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">.exe portable</a>. El instalador no pide permisos de administrador. Si SmartScreen te avisa, haz clic en <em>Más información</em> → <em>Ejecutar de todas formas</em>. Frostline queda en el área de notificación, junto al reloj.</li>
+<li><strong>Mac:</strong> descarga la versión para <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> o <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>, arrástrala a Aplicaciones y ábrela. La primera vez: Ajustes del Sistema → Privacidad y seguridad → <em>Abrir igualmente</em>. En Mac también trae ocho iconos de carpeta de invierno, del pan de jengibre a las luces de Navidad.</li>
+</ol>
+<p>Paso a paso con imágenes: <a href="/guides/nieve-en-el-escritorio/">nieve en tu escritorio</a>. ¿Quieres probarlo antes sin instalar nada? <a href="/let-it-snow/">Let it snow</a> hace caer la misma nieve en tu navegador.</p>
+<h2>2. Un tema o fondo de invierno</h2>
+<ul>
+<li><strong>Windows 11:</strong> Configuración → Personalización → Temas → <em>Examinar temas</em> abre los temas de Microsoft Store. Busca <em>invierno</em> o <em>Navidad</em>: muchos son gratis, y un tema trae varios fondos que cambian solos.</li>
+<li><strong>Tus propias fotos:</strong> pon unas cuantas fotos de invierno en una carpeta. En Windows: Configuración → Personalización → Fondo → <em>Presentación</em>. En Mac: Ajustes del Sistema → Fondo de pantalla → <em>Añadir carpeta</em>.</li>
+<li><strong>Un fondo animado en Windows:</strong> Lively Wallpaper es gratis y de código abierto, y reproduce un vídeo o una animación como fondo de pantalla. Una chimenea encendida queda genial.</li>
+</ul>
+<h2>3. Colores navideños</h2>
+<ul>
+<li><strong>Windows 11:</strong> Configuración → Personalización → Colores. Elige un rojo o un verde intenso como color de énfasis. Pon el modo en <em>Oscuro</em> y activa <em>Mostrar el color de énfasis en Inicio y en la barra de tareas</em> para tener una barra de tareas roja o verde.</li>
+<li><strong>Mac:</strong> Ajustes del Sistema → Apariencia, y elige el rojo o el verde como color de acento. Los botones, las casillas y las selecciones lo siguen.</li>
+</ul>
+<h2>4. Un look congelado mientras trabajas (Mac)</h2>
+<p>Otras dos apps mías encajan con la temporada. <a href="/veil/">Veil</a> congela toda tu pantalla menos las una o dos apps en las que trabajas, y <a href="/rime/">Rime</a> es un lector de PDF que congela todo menos la página. Las dos son gratis. Están pensadas para ayudarte a concentrarte, pero en diciembre quedan perfectas.</p>
+<h2>Extra: nieve en tu web</h2>
+<p>¿Tienes una web, una tienda o un blog? <a href="/snow/">Snow for websites</a> añade la misma nieve con una sola línea de código: se acumula en tus títulos y botones, y un quitanieves diminuto la despeja.</p>
+      <h2>Preguntas</h2>
+      <h3>¿Hay un tema navideño gratis para Windows 11?</h3><p>Sí. Abre Configuración → Personalización → Temas → Examinar temas. Microsoft Store tiene temas de invierno y de Navidad, y muchos son gratis.</p><h3>¿Cómo hago que nieve en mi escritorio?</h3><p>Instala Frostline, una app gratuita para Windows 10, Windows 11 y macOS 12 o posterior. La nieve empieza enseguida, se acumula en tus ventanas, y un pequeño quitanieves rojo la despeja cada hora.</p><h3>¿La nieve en el escritorio hará más lento mi ordenador?</h3><p>Frostline se duerme en cuanto no queda nada que dibujar. En un equipo más antiguo, elige Balanced (60 fps) o Battery (30 fps, media resolución) en Settings → Quality.</p><h3>¿Puedo seguir haciendo clic en mis ventanas a través de la nieve?</h3><p>Sí. La nieve se dibuja en una capa transparente que los clics atraviesan. Pasa el puntero por un montón de nieve y lo barres.</p><h3>¿Cómo lo quito todo después de las fiestas?</h3><p>Cierra Frostline desde su icono de copo de nieve (en el área de notificación en Windows, en la barra de menús en Mac) y vuelve a poner tu tema o fondo en la configuración.</p>
+      <h2>Descargar Frostline</h2>
+      <p>Descarga Frostline para <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>, <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac (Apple silicon)</a> o <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac (Intel)</a>. Gratis y de código abierto (MIT). Más en la <a href="/frostline/">página de Frostline</a> y en el <a href="https://github.com/Yvsleyen00941/Frostline">código fuente en GitHub</a>.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline para Windows y Mac</strong>
+        <p>Gratis y de código abierto. Nieve en tus ventanas, y un pequeño quitanieves rojo para despejarla.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Ver Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Más guías</h2>
+    <div class="more"><a href="/guides/nieve-en-el-escritorio/">Nieve en tu escritorio: Frostline paso a paso →</a><a href="/let-it-snow/">Let it snow: nieve en tu navegador, a pantalla completa →</a><a href="/guides/dejar-de-hacer-scroll-mientras-estudias/">Dejar de hacer scroll mientras estudias →</a><a href="/guides/christmas-desktop/">In English: make your desktop look like Christmas →</a><a href="/guides/bureau-de-noel/">En francés: un bureau aux couleurs de Noël →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Icono de Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Estudiante en la Universidad de Amberes. Hace apps para Mac, iPad y iPhone, y Hup y Frostline para Mac y Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
