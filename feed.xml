@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:42:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: How to Focus on Writing Your Thesis (Free Mac App + Habits That Work)</title>
+      <link>https://yorben.me/guides/focus-on-writing-thesis/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/focus-on-writing-thesis/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:42:00 GMT</pubDate>
+      <description><![CDATA[One goal per session, only your text and its source on screen with Veil, feeds out of reach, and a plan for the night before the deadline.]]></description>
+    </item>
 
     <item>
       <title>Guide: How to make your desktop look like Christmas (Windows 11 &amp; Mac, free)</title>

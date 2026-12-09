@@ -86,6 +86,13 @@
     </video:video>
   </url>
   <url>
+    <loc>https://yorben.me/guides/focus-on-writing-thesis/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/veil/pair.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/stop-doomscrolling-while-studying/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
