@@ -45,6 +45,7 @@
     .down:hover { color: #fff; }
     :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down { opacity: 0; pointer-events: none; transition: opacity .6s; }
     :fullscreen body { cursor: none; }
+    @media (hover: none) { .hint { display: none; } }
     .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 72px 0 96px; }
     @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 96px 0 120px; } }
     .article-shell h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 14px; color: var(--ink); }
@@ -176,6 +177,7 @@
       document.getElementById('plow').addEventListener('click', function () { if (window.FrostlineSnow) FrostlineSnow.plow(); });
     })();
   </script>
+  <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-target="#desktop .cta" data-url="/frostline/"></script>
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
