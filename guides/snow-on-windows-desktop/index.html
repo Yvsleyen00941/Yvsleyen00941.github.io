@@ -84,7 +84,7 @@
         "url": "https://yorben.me"
       },
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-09",
       "image": "https://yorben.me/assets/og/frostline.jpg",
       "mainEntityOfPage": "https://yorben.me/guides/snow-on-windows-desktop/",
       "about": {
@@ -107,7 +107,7 @@
           "name": "Do I need admin rights?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The installer installs for your user only, and the portable .exe doesn’t install at all."
+            "text": "No. The Microsoft Store version and the installer install for your user only, and the portable .exe doesn’t install at all."
           }
         },
         {
@@ -123,7 +123,7 @@
           "name": "Why does Windows warn me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Frostline isn’t code-signed, so SmartScreen doesn’t know it yet. Click More info, then Run anyway."
+            "text": "The .exe downloads aren’t code-signed, so SmartScreen doesn’t know them yet. Click More info, then Run anyway. The Microsoft Store version doesn’t show this warning."
           }
         },
         {
@@ -186,10 +186,11 @@
 <p>There’s no setting for falling snow in Windows 10 or 11, and a winter wallpaper stays still. You need a small app that draws snow in a see-through layer on top of everything. Your clicks go straight through it.</p>
 <h2>Make it snow with Frostline (free)</h2>
 <ol>
-<li><strong>Download Frostline:</strong> the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">installer</a>, which installs just for you and needs no admin rights, or the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">portable .exe</a>, which runs without installing. With <a href="https://scoop.sh">Scoop</a> it’s two commands: <code>scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket</code> and <code>scoop install yorben/frostline</code>.</li>
-<li><strong>Run it.</strong> Frostline isn’t code-signed, so SmartScreen may say “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>.</li>
+<li><strong>Get Frostline:</strong> the easiest way is the <a href="https://apps.microsoft.com/detail/9nzhkqnk4cg5?referrer=appbadge&amp;mode=direct">Microsoft Store</a>. Click <em>Get</em> and it installs, with no warning and automatic updates. Or download the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">installer</a>, which installs just for you and needs no admin rights, or the <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">portable .exe</a>, which runs without installing. With <a href="https://scoop.sh">Scoop</a> it’s two commands: <code>scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket</code> and <code>scoop install yorben/frostline</code>.</li>
+<li><strong>Run it.</strong> From the Store it just opens. The .exe downloads aren’t code-signed, so SmartScreen may say “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>.</li>
 <li><strong>That’s it.</strong> A snowflake appears in the notification area by the clock (it may be hidden under the ^ arrow) and the snow starts.</li>
 </ol>
+<p><a href="https://apps.microsoft.com/detail/9nzhkqnk4cg5?referrer=appbadge&amp;mode=direct" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a></p>
 <p>It works on Windows 10 and 11, 64-bit. The Windows version is new and has had less testing than the Mac one. If anything looks off, <a href="https://github.com/Yvsleyen00941/Frostline/issues">tell me</a>.</p>
 <h2>What the snow does</h2>
 <ul>
@@ -213,9 +214,9 @@
 </tbody></table></div>
 <p>I made Frostline, so I’m not neutral. If you only want flakes and nothing else, DesktopSnowOK does that.</p>
       <h2>Questions</h2>
-      <h3>Is Frostline free?</h3><p>Yes. It’s free and open source under the MIT license. No ads, no account.</p><h3>Do I need admin rights?</h3><p>No. The installer installs for your user only, and the portable .exe doesn’t install at all.</p><h3>Can I still click my windows?</h3><p>Yes. The snow is drawn in a click-through layer, so every click goes to the window underneath.</p><h3>Why does Windows warn me?</h3><p>Frostline isn’t code-signed, so SmartScreen doesn’t know it yet. Click More info, then Run anyway.</p><h3>Does it see what’s on my screen?</h3><p>No. It only reads where your windows are and how big they are, so the snow knows where to land. It never goes online.</p><h3>Is there a Mac version?</h3><p>Yes. See <a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop</a>.</p>
+      <h3>Is Frostline free?</h3><p>Yes. It’s free and open source under the MIT license. No ads, no account.</p><h3>Do I need admin rights?</h3><p>No. The Microsoft Store version and the installer install for your user only, and the portable .exe doesn’t install at all.</p><h3>Can I still click my windows?</h3><p>Yes. The snow is drawn in a click-through layer, so every click goes to the window underneath.</p><h3>Why does Windows warn me?</h3><p>The .exe downloads aren’t code-signed, so SmartScreen doesn’t know them yet. Click More info, then Run anyway. The Microsoft Store version doesn’t show this warning.</p><h3>Does it see what’s on my screen?</h3><p>No. It only reads where your windows are and how big they are, so the snow knows where to land. It never goes online.</p><h3>Is there a Mac version?</h3><p>Yes. See <a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop</a>.</p>
       <h2>Get Frostline</h2>
-      <p>Download the installer or the portable .exe below. Both are free, with no ads and no account.</p>
+      <p>Get it from the Microsoft Store, or download the installer or the portable .exe below. All three are free, with no ads and no account.</p>
       <h2>Snow on your website, too</h2>
       <p>Have a website or a blog? <a href="/snow/">Snow for websites</a> puts the same snow on it with one line of code, plow included. Free.</p>
     </main>
@@ -225,7 +226,8 @@
         <p>Free and open source. Windows 10 or 11, 64-bit.</p>
       </div>
       <div class="cta-box-actions">
-        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Installer</a>
+        <a class="btn btn-ink btn-sm" href="https://apps.microsoft.com/detail/9nzhkqnk4cg5?referrer=appbadge&amp;mode=direct">Microsoft Store</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Installer</a>
         <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">Portable .exe</a>
         <a class="btn btn-glass btn-sm" href="/frostline/">See Frostline</a>
       </div>
