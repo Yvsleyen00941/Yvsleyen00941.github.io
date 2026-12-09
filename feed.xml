@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:42:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:43:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: Free Snow Screensaver for Mac and Windows (or Right in Your Browser)</title>
+      <link>https://yorben.me/guides/snow-screensaver-mac-windows/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-screensaver-mac-windows/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:43:00 GMT</pubDate>
+      <description><![CDATA[Neither macOS nor Windows has a snow screensaver. Two free ways to get falling snow: full screen in any browser, or over your real desktop with Frostline.]]></description>
+    </item>
 
     <item>
       <title>Guide: How to Focus on Writing Your Thesis (Free Mac App + Habits That Work)</title>
