@@ -188,6 +188,19 @@
       // A snow card: ?m=Merry%20Christmas&to=Anna&from=Sam puts the words in the sky, one line each, and the snow piles up on every line.
       function clean(v, n) { return (v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
       var sky = document.getElementById('sky'), title = document.getElementById('title'), sub = sky.querySelector('.sub');
+      var LT = { someone: 'Someone', sent: ' sent you a little snow. Watch it pile up on the words, then send the plow.', shareText: ' sent you a little snow ❄️', copied: 'Link copied: ', back: 'Send one back', note: 'A snow card from yorben.me/let-it-snow. The words are the sender’s.' };
+      var LANGS = {
+        nl: { someone: 'Iemand', sent: ' stuurt je een beetje sneeuw. Kijk hoe hij op de woorden blijft liggen, en stuur dan de sneeuwruimer.', shareText: ' stuurt je een beetje sneeuw ❄️', copied: 'Link gekopieerd: ', back: 'Stuur er een terug', note: 'Een sneeuwkaart van yorben.me/let-it-snow. De woorden zijn van de afzender.',
+          fs: 'Volledig scherm', light: 'Licht', snowy: 'Sneeuw', blizzard: 'Sneeuwstorm', plow: 'Stuur de sneeuwruimer', m: 'Bericht', to: 'Aan', from: 'Van', name: 'Je naam', share: 'Deel de link', hint: 'F voor volledig scherm · Esc om te stoppen', down: 'Sneeuw op je echte bureaublad ↓', downHref: '/guides/sneeuw-op-je-bureaublad/' },
+        de: { someone: 'Jemand', sent: ' schickt dir ein bisschen Schnee. Schau zu, wie er auf den Wörtern liegen bleibt, und schick dann den Schneepflug.', shareText: ' schickt dir ein bisschen Schnee ❄️', copied: 'Link kopiert: ', back: 'Eine zurückschicken', note: 'Eine Schneekarte von yorben.me/let-it-snow. Die Worte stammen vom Absender.',
+          fs: 'Vollbild', light: 'Leicht', snowy: 'Schnee', blizzard: 'Schneesturm', plow: 'Schneepflug schicken', m: 'Nachricht', to: 'An', from: 'Von', name: 'Dein Name', share: 'Link teilen', hint: 'F für Vollbild · Esc zum Beenden', down: 'Schnee auf deinem echten Desktop ↓', downHref: '/guides/schnee-auf-dem-desktop/' },
+        fr: { someone: 'Quelqu’un', sent: ' t’envoie un peu de neige. Regarde-la s’accumuler sur les mots, puis envoie le chasse-neige.', shareText: ' t’envoie un peu de neige ❄️', copied: 'Lien copié : ', back: 'En renvoyer une', note: 'Une carte de neige de yorben.me/let-it-snow. Les mots sont ceux de l’expéditeur.',
+          fs: 'Plein écran', light: 'Légère', snowy: 'Neige', blizzard: 'Blizzard', plow: 'Envoyer le chasse-neige', m: 'Message', to: 'Pour', from: 'De', name: 'Ton prénom', share: 'Partager le lien', hint: 'F pour le plein écran · Échap pour quitter', down: 'De la neige sur ton vrai bureau ↓', downHref: '/guides/neige-sur-le-bureau/' },
+        es: { someone: 'Alguien', sent: ' te envía un poco de nieve. Mira cómo se acumula sobre las palabras y luego manda la quitanieves.', shareText: ' te envía un poco de nieve ❄️', copied: 'Enlace copiado: ', back: 'Enviar una de vuelta', note: 'Una tarjeta de nieve de yorben.me/let-it-snow. Las palabras son de quien la envía.',
+          fs: 'Pantalla completa', light: 'Ligera', snowy: 'Nieve', blizzard: 'Ventisca', plow: 'Mandar la quitanieves', m: 'Mensaje', to: 'Para', from: 'De', name: 'Tu nombre', share: 'Compartir el enlace', hint: 'F para pantalla completa · Esc para salir', down: 'Nieve en tu escritorio de verdad ↓', downHref: '/guides/nieve-en-el-escritorio/' }
+      };
+      var cardLang = (params.has('m') || params.has('to')) ? LANGS[String((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase()] : null;
+      if (cardLang) LT = cardLang;
       var defaultSub = sub.textContent, linesBox = null;
       function fit() {
         if (!linesBox) return;
@@ -216,7 +229,7 @@
           el.className = 'line'; el.setAttribute('data-snow', ''); el.textContent = w;
           linesBox.appendChild(el);
         });
-        if (!live) sub.textContent = (from ? from : 'Someone') + ' sent you a little snow. Watch it pile up on the words, then send the plow.';
+        if (!live) sub.textContent = (from ? from : LT.someone) + LT.sent;
         fit();
       }
       var cm = clean(params.get('m'), 40), cto = clean(params.get('to'), 24), cfrom = clean(params.get('from'), 24);
@@ -226,7 +239,7 @@
         showCard(cm, cto, cfrom, false);
         document.title = (cto ? cto + ', ' : '') + (cm || 'Let it snow') + ' ❄️';
         var note = document.createElement('p'); note.className = 'note';
-        note.textContent = 'A snow card from yorben.me/let-it-snow. The words are the sender’s.';
+        note.textContent = LT.note;
         sky.querySelector('.hint').after(note);
         var mr = document.createElement('meta'); mr.name = 'robots'; mr.content = 'noindex'; document.head.appendChild(mr);
       }
@@ -234,7 +247,16 @@
       addEventListener('resize', fit);
 
       var cardBtn = document.getElementById('card'), form = document.getElementById('cardForm'), linkOut = document.getElementById('cardLink');
-      if (isCard) cardBtn.textContent = 'Send one back';
+      if (isCard) cardBtn.textContent = LT.back;
+      if (cardLang) {
+        var setT = function (sel, t) { var e = document.querySelector(sel); if (e) e.textContent = t; };
+        setT('#fs', cardLang.fs); setT('#plow', cardLang.plow); setT('#share', cardLang.share); setT('.hint', cardLang.hint);
+        ['light', 'snowy', 'blizzard'].forEach(function (k) { setT('.levels [data-level="' + k + '"]', cardLang[k]); });
+        ['m', 'to', 'from'].forEach(function (k) { var i = form.elements[k]; if (i && i.parentNode.firstChild.nodeType === 3) i.parentNode.firstChild.nodeValue = cardLang[k] + ' '; });
+        form.elements.from.placeholder = cardLang.name;
+        var dn = document.querySelector('.down'); if (dn) { dn.textContent = cardLang.down; dn.href = cardLang.downHref; }
+        document.documentElement.lang = String(navigator.language || '').slice(0, 2).toLowerCase();
+      }
       function cardURL() {
         var u = new URL(location.origin + location.pathname), f = form.elements;
         var m = clean(f.m.value, 40) || 'Merry Christmas', to = clean(f.to.value, 24), from = clean(f.from.value, 24);
@@ -258,10 +280,10 @@
         e.preventDefault();
         var c = cardURL();
         if (navigator.share && matchMedia('(hover: none)').matches) {
-          try { await navigator.share({ title: 'Let it snow', text: (c.from || 'Someone') + ' sent you a little snow ❄️', url: c.url }); linkOut.textContent = c.url; return; }
+          try { await navigator.share({ title: 'Let it snow', text: (c.from || LT.someone) + LT.shareText, url: c.url }); linkOut.textContent = c.url; return; }
           catch (err) { if (err && err.name === 'AbortError') return; }
         }
-        try { await navigator.clipboard.writeText(c.url); linkOut.textContent = 'Link copied: ' + c.url; }
+        try { await navigator.clipboard.writeText(c.url); linkOut.textContent = LT.copied + c.url; }
         catch (err) { linkOut.textContent = c.url; }
       });
       var level = levels[q] ? q : 'snowy';
