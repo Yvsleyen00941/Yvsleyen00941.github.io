@@ -228,6 +228,12 @@
     <image:image><image:loc>https://yorben.me/assets/work/frostline/let-it-snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/guides/snow-overlay-obs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/animated-snow-wallpaper/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>

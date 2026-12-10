@@ -9,6 +9,14 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Guide: A Free Falling Snow Overlay for OBS and Streamlabs</title>
+      <link>https://yorben.me/guides/snow-overlay-obs/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-overlay-obs/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:07:00 GMT</pubDate>
+      <description><![CDATA[Paste one link into a Browser Source in OBS Studio or Streamlabs and it snows on your stream: transparent, the snow piles up along the bottom and a little red plow clears it. Free, no download, no watermark.]]></description>
+    </item>
+
+    <item>
       <title>Guide: YouTube Shorts blokkeren op je laptop en YouTube houden</title>
       <link>https://yorben.me/guides/youtube-shorts-blokkeren/</link>
       <guid isPermaLink="true">https://yorben.me/guides/youtube-shorts-blokkeren/</guid>
