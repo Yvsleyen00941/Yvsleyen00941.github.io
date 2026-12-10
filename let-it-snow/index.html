@@ -40,13 +40,23 @@
     .levels a { height: 36px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; color: rgba(233,238,247,.72); font-size: 14px; font-weight: 500; text-decoration: none; }
     .levels a:hover { color: #fff; }
     .levels a[aria-current="true"] { background: rgba(255,255,255,.16); color: #fff; }
+    .sky h1.line, .sky h2.line { font-size: clamp(56px, 11vw, 132px); font-weight: 300; letter-spacing: -0.045em; line-height: .9; margin: 0; padding: 0 12px; white-space: nowrap; color: #e9eef7; }
+    .sky .lines { display: flex; flex-direction: column; align-items: center; gap: .14em; margin: 0 0 30px; max-width: 100%; }
+    .card-form { display: grid; gap: 10px; width: min(420px, 100%); margin: 22px auto 0; padding: 18px; border-radius: 20px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); text-align: left; }
+    .card-form[hidden] { display: none; }
+    .card-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 500; color: rgba(233,238,247,.6); }
+    .card-form input { height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(8,12,22,.45); color: #fff; font: 400 16px var(--font, 'Geist', system-ui, sans-serif); outline: none; }
+    .card-form input:focus { border-color: rgba(255,255,255,.4); }
+    .card-form .pill { justify-content: center; margin-top: 4px; }
+    .card-form .link { margin: 2px 0 0; font: 13px/1.45 var(--mono, monospace); color: rgba(233,238,247,.6); word-break: break-all; min-height: 1em; }
+    .sky .note { margin: 18px 0 0; font-size: 12px; color: rgba(233,238,247,.38); }
     .hint { margin-top: 22px; font-size: 13px; color: rgba(233,238,247,.45); font-family: var(--mono, monospace); }
     .ground { position: absolute; left: 0; right: 0; bottom: 0; height: 28px; }
     .down { position: absolute; bottom: 44px; left: 50%; transform: translateX(-50%); font-size: 14px; font-weight: 500; color: rgba(233,238,247,.7); text-decoration: none; white-space: nowrap; }
     .down:hover { color: #fff; }
-    :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down { opacity: 0; pointer-events: none; transition: opacity .6s; }
+    :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down, :fullscreen .card-form, :fullscreen .note { opacity: 0; pointer-events: none; transition: opacity .6s; }
     :fullscreen body { cursor: none; }
-    .wall .back, .wall h1, .wall .controls, .wall .sub, .wall .hint, .wall .down, .wall #desktop { display: none !important; }
+    .wall .back, .wall h1, .wall .lines, .wall .card-form, .wall .note, .wall .controls, .wall .sub, .wall .hint, .wall .down, .wall #desktop { display: none !important; }
     .wall, .wall body { overflow: hidden; }
     @media (hover: none) { .hint { display: none; } }
     .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 72px 0 96px; }
@@ -80,6 +90,7 @@
         {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is nothing to install and no sign-up. The snow runs in your browser."}},
         {"@type": "Question", "name": "Can I put it on a TV or a second screen?", "acceptedAnswer": {"@type": "Answer", "text": "Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen."}},
         {"@type":  "Question", "name":  "Can I use it as a snow screensaver?", "acceptedAnswer":  {"@type":  "Answer", "text":  "Yes, as long as the tab stays open. Press F for full screen and set your screen to stay on longer (on a Mac: System Settings → Lock Screen; on Windows: Settings → System → Power). It won’t start by itself when the computer is idle, like a real screensaver would."}},
+        {"@type": "Question", "name": "Can I send it to someone as a card?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Send it as a card, type a message, who it’s for and your name, and share the link. They see your words in the sky with snow piling up on every line, and a little red plow that clears it. Free, no sign-up, nothing to install."}},
         {"@type": "Question", "name": "Can I use it as a live wallpaper?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add yorben.me/let-it-snow/?wallpaper as a web wallpaper in Lively Wallpaper (Windows) or Plash (Mac), both free. That version shows only the snow, with no title or buttons."}},
         {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it snows in any modern browser. Full screen works on computers and most Android phones. On an iPhone the page still snows, just without the full-screen button."}},
         {"@type": "Question", "name": "Can it snow on my desktop instead of in a browser tab?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Frostline, a free app for Mac and Windows. The snow falls over your whole desktop, piles up on top of your windows while you work, and a little red plow clears it."}},
@@ -93,7 +104,7 @@
 <body>
   <main class="sky" id="sky">
     <a class="back" href="/frostline/">← Frostline</a>
-    <h1 data-snow>Let it snow.</h1>
+    <h1 data-snow id="title">Let it snow.</h1>
     <p class="sub">Falling snow on your screen, right in your browser. It piles up, and a little red plow comes by to clear it. Free.</p>
     <div class="controls">
       <button class="pill primary" id="fs" type="button">Full screen</button>
@@ -103,7 +114,15 @@
         <a href="?snow=blizzard" data-level="blizzard">Blizzard</a>
       </nav>
       <button class="pill" id="plow" type="button">Send the plow</button>
+      <button class="pill" id="card" type="button" aria-expanded="false" aria-controls="cardForm">Send it as a card</button>
     </div>
+    <form class="card-form" id="cardForm" hidden>
+      <label>Message <input name="m" maxlength="40" autocomplete="off" placeholder="Merry Christmas"></label>
+      <label>To <input name="to" maxlength="24" autocomplete="off" placeholder="Anna"></label>
+      <label>From <input name="from" maxlength="24" autocomplete="off" placeholder="Your name"></label>
+      <button class="pill primary" type="submit" id="share">Share the link</button>
+      <p class="link" id="cardLink" aria-live="polite"></p>
+    </form>
     <p class="hint">F for full screen · Esc to leave</p>
     <a class="down" href="#desktop">Snow on your real desktop ↓</a>
     <div class="ground" data-snow aria-hidden="true"></div>
@@ -118,7 +137,7 @@
       <div class="actions cta" data-snow>
         <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac (Apple silicon)</a>
         <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac (Intel)</a>
-        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-ink btn-sm" href="/frostline/store/">Windows (Microsoft Store)</a>
         <a class="btn btn-glass btn-sm" href="/frostline/">See Frostline</a>
       </div>
       <p class="cap">Free and open source. Step by step: <a href="/guides/snow-on-mac-desktop/">Mac</a> · <a href="/guides/snow-on-windows-desktop/">Windows</a>.</p>
@@ -137,6 +156,8 @@
       <p>Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen.</p>
       <h3>Can I use it as a snow screensaver?</h3>
       <p>Yes, as long as the tab stays open. Press F for full screen and set your screen to stay on longer (on a Mac: System Settings → Lock Screen; on Windows: Settings → System → Power). It won’t start by itself when the computer is idle, like a real screensaver would. More in <a href="/guides/snow-screensaver-mac-windows/">Free snow screensaver for Mac and Windows</a>.</p>
+      <h3>Can I send it to someone as a card?</h3>
+      <p>Yes. Click Send it as a card, type a message, who it’s for and your name, and share the link. They see your words in the sky with snow piling up on every line, and a little red plow that clears it. Free, no sign-up, nothing to install.</p>
       <h3>Can I use it as a live wallpaper?</h3>
       <p>Yes. Add <code>yorben.me/let-it-snow/?wallpaper</code> as a web wallpaper in Lively Wallpaper (Windows) or Plash (Mac), both free. That version shows only the snow, with no title or buttons. Step by step: <a href="/guides/animated-snow-wallpaper/">Free animated snow wallpaper for Windows and Mac</a>.</p>
       <h3>Does it work on a phone?</h3>
@@ -156,12 +177,93 @@
   <script>
     (function () {
       var levels = { light: 45, snowy: 120, blizzard: 280 };
-      var q = new URLSearchParams(location.search).get('snow');
+      var params = new URLSearchParams(location.search);
+      var q = params.get('snow');
+
+      // A snow card: ?m=Merry%20Christmas&to=Anna&from=Sam puts the words in the sky, one line each, and the snow piles up on every line.
+      function clean(v, n) { return (v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
+      var sky = document.getElementById('sky'), title = document.getElementById('title'), sub = sky.querySelector('.sub');
+      var defaultSub = sub.textContent, linesBox = null;
+      function fit() {
+        if (!linesBox) return;
+        var maxW = Math.min(sky.clientWidth - 40, 1100);
+        linesBox.querySelectorAll('.line').forEach(function (el) {
+          el.style.fontSize = '';
+          var w = el.scrollWidth;
+          if (w > maxW) el.style.fontSize = Math.max(28, parseFloat(getComputedStyle(el).fontSize) * maxW / w) + 'px';
+        });
+      }
+      function showCard(m, to, from, live) {
+        if (!m && !to) {
+          if (linesBox) { linesBox.remove(); linesBox = null; }
+          title.hidden = false; title.setAttribute('data-snow', ''); sub.textContent = defaultSub; return;
+        }
+        if (!linesBox) {
+          linesBox = document.createElement('div'); linesBox.className = 'lines';
+          title.after(linesBox); title.hidden = true; title.removeAttribute('data-snow');
+        }
+        var words = [];
+        if (to) words.push(to.replace(/[,.!]+$/, '') + ',');
+        if (m) words.push(to && !/[.!?…]$/.test(m) ? m + '!' : m);
+        linesBox.textContent = '';
+        words.forEach(function (w, i) {
+          var el = document.createElement(i === 0 ? 'h1' : 'h2');
+          el.className = 'line'; el.setAttribute('data-snow', ''); el.textContent = w;
+          linesBox.appendChild(el);
+        });
+        if (!live) sub.textContent = (from ? from : 'Someone') + ' sent you a little snow. Watch it pile up on the words, then send the plow.';
+        fit();
+      }
+      var cm = clean(params.get('m'), 40), cto = clean(params.get('to'), 24), cfrom = clean(params.get('from'), 24);
+      if (cto && !cm) cm = 'Merry Christmas';
+      var isCard = !!(cm || cto);
+      if (isCard) {
+        showCard(cm, cto, cfrom, false);
+        document.title = (cto ? cto + ', ' : '') + (cm || 'Let it snow') + ' ❄️';
+        var note = document.createElement('p'); note.className = 'note';
+        note.textContent = 'A snow card from yorben.me/let-it-snow. The words are the sender’s.';
+        sky.querySelector('.hint').after(note);
+        var mr = document.createElement('meta'); mr.name = 'robots'; mr.content = 'noindex'; document.head.appendChild(mr);
+      }
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      addEventListener('resize', fit);
+
+      var cardBtn = document.getElementById('card'), form = document.getElementById('cardForm'), linkOut = document.getElementById('cardLink');
+      if (isCard) cardBtn.textContent = 'Send one back';
+      function cardURL() {
+        var u = new URL(location.origin + location.pathname), f = form.elements;
+        var m = clean(f.m.value, 40) || 'Merry Christmas', to = clean(f.to.value, 24), from = clean(f.from.value, 24);
+        u.searchParams.set('m', m);
+        if (to) u.searchParams.set('to', to);
+        if (from) u.searchParams.set('from', from);
+        if (q && levels[q] && q !== 'snowy') u.searchParams.set('snow', q);
+        return { url: u.href, m: m, to: to, from: from };
+      }
+      cardBtn.addEventListener('click', function () {
+        var open = form.hidden;
+        form.hidden = !open; cardBtn.setAttribute('aria-expanded', String(open));
+        if (open) {
+          if (isCard) { form.elements.to.value = cfrom; form.elements.from.value = cto; }
+          var c = cardURL(); showCard(c.m, c.to, c.from, true);
+          form.elements.m.focus();
+        }
+      });
+      form.addEventListener('input', function () { var c = cardURL(); showCard(c.m, c.to, c.from, true); linkOut.textContent = ''; });
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var c = cardURL();
+        if (navigator.share && matchMedia('(hover: none)').matches) {
+          try { await navigator.share({ title: 'Let it snow', text: (c.from || 'Someone') + ' sent you a little snow ❄️', url: c.url }); linkOut.textContent = c.url; return; }
+          catch (err) { if (err && err.name === 'AbortError') return; }
+        }
+        try { await navigator.clipboard.writeText(c.url); linkOut.textContent = 'Link copied: ' + c.url; }
+        catch (err) { linkOut.textContent = c.url; }
+      });
       var level = levels[q] ? q : 'snowy';
       document.querySelectorAll('.levels a').forEach(function (a) {
         if (a.getAttribute('data-level') === level) a.setAttribute('aria-current', 'true');
       });
-      if (document.documentElement.classList.contains('wall')) document.querySelectorAll('h1[data-snow]').forEach(function (h) { h.removeAttribute('data-snow'); });
+      if (document.documentElement.classList.contains('wall')) document.querySelectorAll('h1[data-snow], .line[data-snow]').forEach(function (h) { h.removeAttribute('data-snow'); });
       var s = document.createElement('script');
       s.src = '/snow/snow.js';
       s.setAttribute('data-amount', String(levels[level]));
