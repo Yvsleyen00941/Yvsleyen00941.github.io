@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cómo bloquear YouTube Shorts en tu portátil y mantener YouTube (gratis) — Yorben</title>
+  <meta name="description" content="Con el archivo hosts no puedes bloquear los Shorts sin perder todo YouTube. Cinco formas gratis de ocultar o bloquear solo los Shorts en un Mac o un portátil con Windows, y conservar tus vídeos de clase.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/bloquear-youtube-shorts/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/block-youtube-shorts/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/youtube-shorts-blokkeren/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/youtube-shorts-blockieren/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/bloquer-youtube-shorts/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/bloquear-youtube-shorts/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/block-youtube-shorts/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/bloquear-youtube-shorts/">
+  <meta property="og:title" content="Cómo bloquear YouTube Shorts en tu portátil, gratis">
+  <meta property="og:description" content="Con el archivo hosts no puedes bloquear los Shorts sin perder todo YouTube. Cinco formas gratis de ocultar o bloquear solo los Shorts en un Mac o un portátil con Windows, y conservar tus vídeos de clase.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo bloquear YouTube Shorts en tu portátil, gratis">
+  <meta name="twitter:description" content="Con el archivo hosts no puedes bloquear los Shorts sin perder todo YouTube. Cinco formas gratis de ocultar o bloquear solo los Shorts en un Mac o un portátil con Windows, y conservar tus vídeos de clase.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cómo bloquear YouTube Shorts en tu portátil (y mantener YouTube para clase)",
+      "description": "Con el archivo hosts no puedes bloquear los Shorts sin perder todo YouTube. Cinco formas gratis de ocultar o bloquear solo los Shorts en un Mac o un portátil con Windows, y conservar tus vídeos de clase.",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/bloquear-youtube-shorts/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo desactivar los YouTube Shorts del todo en el ordenador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No con un solo interruptor. En el ordenador puedes ocultar la fila de Shorts un tiempo, y una extensión o una lista de bloqueo hace el resto. El límite del feed de Shorts en los ajustes de YouTube está en la app del móvil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no bloqueo YouTube en el archivo hosts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los Shorts y los vídeos normales vienen de la misma dirección, youtube.com. El archivo hosts solo bloquea webs enteras, así que también perderías tus clases y tutoriales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona también en el móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo esto es para un portátil u ordenador. En el móvil, la app de YouTube tiene un límite para el feed de Shorts: Tú → Ajustes → Gestión del tiempo. Te avisa cuando se acaba el tiempo, pero puedes ignorarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hup bloquea YouTube Shorts en Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todavía no. En Windows, Hup lee el título de la página, y el título de un Short es igual que el de cualquier vídeo. Para eso usa LeechBlock NG con youtube.com/shorts. Hup en Windows sí vigila TikTok, Instagram, X, Reddit, Facebook, Snapchat y Threads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los vídeos normales de YouTube siguen funcionando?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Todo esto solo afecta a los Shorts: la fila, la pestaña Shorts y las direcciones que empiezan por youtube.com/shorts. Los vídeos normales en youtube.com/watch siguen funcionando."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Todas las guías",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cómo bloquear YouTube Shorts en tu portátil (y mantener YouTube para clase)",
+          "item": "https://yorben.me/guides/bloquear-youtube-shorts/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Todas las guías</a>
+    <header class="article-header">
+      <div class="article-kicker">Guía</div>
+      <h1 class="article-title">Cómo bloquear YouTube Shorts en tu portátil (y mantener YouTube para clase)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Si bloqueas youtube.com, también pierdes tus clases. Así te quitas solo los Shorts, en un Mac o un portátil con Windows, gratis.</p>
+      <div class="article-meta"><span>Por Yorben Vander Sleyen</span><span>•</span><span>Diciembre de 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>Hay dos formas de lidiar con los Shorts. Puedes <strong>ocultarlos</strong> para no verlos, o <strong>bloquearlos</strong> para que no se abran. Ocultarlos basta para la mayoría. Bloquearlos ayuda cuando acabas buscándolos igualmente. Aquí tienes las dos, de la más rápida a la más estricta.</p>
+<h2>1. Ocultar la fila de Shorts (integrado, 10 segundos)</h2>
+<p>En la página de inicio de YouTube, busca la fila de Shorts. Haz clic en la <strong>X</strong> arriba a la derecha de esa fila (o en el menú <strong>⋮</strong> y <strong>No me interesa</strong>). YouTube la oculta durante unos 30 días.</p>
+<p>La pega: vuelve al mes, y la pestaña Shorts de la barra lateral se queda.</p>
+<h2>2. Ver un Short como un vídeo normal</h2>
+<p>Si alguien te manda un Short, no hace falta abrir el reproductor de Shorts. En la barra de direcciones, cambia</p>
+<p><code>youtube.com/shorts/abc123</code> por <code>youtube.com/watch?v=abc123</code></p>
+<p>y pulsa Intro. El mismo vídeo se reproduce en el reproductor normal, sin deslizar al siguiente. Es al deslizar cuando se van los veinte minutos.</p>
+<h2>3. Bloquear solo los Shorts con LeechBlock NG (gratis)</h2>
+<p><a href="https://www.proginosko.com/leechblock/" rel="noopener">LeechBlock NG</a> es una extensión gratis y de código abierto para Chrome, Edge y Firefox. Puede bloquear una parte de una web en vez de la web entera:</p>
+<ol>
+<li><strong>Instala LeechBlock NG</strong> desde la tienda de extensiones de tu navegador y abre sus opciones.</li>
+<li><strong>En Block Set 1, escribe</strong> <code>youtube.com/shorts</code> en la lista de sitios.</li>
+<li><strong>Elige cuándo se aplica:</strong> todo el día, en tus horas de estudio o tras unos minutos al día. Haz clic en <strong>Save Options</strong>.</li>
+</ol>
+<p>Ahora cada Short queda bloqueado, lo abras desde donde lo abras, mientras <code>youtube.com/watch</code> sigue funcionando. Solo vale para el navegador donde lo instales.</p>
+<h2>4. Ocultar todos los Shorts con una extensión</h2>
+<p>Busca <em>hide YouTube Shorts</em> en la tienda de extensiones de tu navegador. Estas extensiones quitan la fila, la pestaña Shorts y los Shorts de los resultados de búsqueda. Elige una con muchos usuarios y reseñas recientes, y mira qué permisos pide: solo necesita acceso a youtube.com.</p>
+<p>YouTube cambia sus páginas a menudo, así que a veces estas extensiones dejan pasar Shorts unos días hasta que se actualizan.</p>
+<h2>5. Un empujón en vez de un muro: Hup (Mac)</h2>
+<p>Hice <a href="/hup/">Hup</a> porque los bloqueos nunca me duraban: los quitaba al segundo día. Hup no bloquea nada. Cuando llevas diez segundos viendo Shorts, un muñequito rojo con birrete trepa a tu navegador y te dice que vuelvas a estudiar. Si te vas, te anima. Si te quedas, hace una cuenta atrás, golpea la pestaña con su mazo hasta que se rompe y la cierra de verdad.</p>
+<p>Los vídeos normales de YouTube no los toca, así que tus clases siguen sonando. Además de los Shorts, vigila TikTok, Instagram, X, Reddit, Facebook, Snapchat y Threads, cada uno se puede desactivar.</p>
+<p>Los Shorts funcionan en Mac por ahora: descarga Hup para <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> o <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>. En Windows, Hup todavía no distingue un Short de un vídeo normal: usa LeechBlock NG para los Shorts y <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Hup para Windows</a> para los otros feeds.</p>
+<figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, un muñequito rojo con birrete, levanta su mazo sobre una pestaña que se está agrietando" loading="lazy" decoding="async"><figcaption>Hup a punto de cerrar una pestaña. Los vídeos normales y tus apuntes no los toca.</figcaption></figure>
+<h2>¿Cuál elijo?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Qué hace</th><th>Funciona en</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><th>Ocultar la fila</th><td>Oculta la fila de Shorts del inicio durante unos 30 días</td><td>Cualquier navegador</td><td>Gratis, integrado</td></tr>
+<tr><th>shorts → watch</th><td>Reproduce un Short como vídeo normal, sin scroll infinito</td><td>Cualquier navegador</td><td>Gratis</td></tr>
+<tr><th>LeechBlock NG</th><td>Bloquea youtube.com/shorts, todo el día o con horario</td><td>Chrome, Edge, Firefox</td><td>Gratis, código abierto</td></tr>
+<tr><th>Una extensión que oculta Shorts</th><td>Quita los Shorts del inicio, la barra lateral y la búsqueda</td><td>Según la extensión</td><td>Casi siempre gratis</td></tr>
+<tr><th>Hup</th><td>Un aviso a los 10 segundos, luego cierra la pestaña</td><td>Mac (Shorts), Mac y Windows (otros feeds)</td><td>Gratis, código abierto</td></tr>
+</tbody></table></div>
+<p>Hup es mío, así que no soy neutral. Si necesitas un muro, usa LeechBlock NG. Si sobre todo necesitas a alguien que te pille en cuanto te distraes, para eso está Hup.</p>
+      <h2>Preguntas</h2>
+      <h3>¿Puedo desactivar los YouTube Shorts del todo en el ordenador?</h3><p>No con un solo interruptor. En el ordenador puedes ocultar la fila de Shorts un tiempo, y una extensión o una lista de bloqueo hace el resto. El límite del feed de Shorts en los ajustes de YouTube está en la app del móvil.</p><h3>¿Por qué no bloqueo YouTube en el archivo hosts?</h3><p>Los Shorts y los vídeos normales vienen de la misma dirección, youtube.com. El archivo hosts solo bloquea webs enteras, así que también perderías tus clases y tutoriales.</p><h3>¿Funciona también en el móvil?</h3><p>No, todo esto es para un portátil u ordenador. En el móvil, la app de YouTube tiene un límite para el feed de Shorts: Tú → Ajustes → Gestión del tiempo. Te avisa cuando se acaba el tiempo, pero puedes ignorarlo.</p><h3>¿Hup bloquea YouTube Shorts en Windows?</h3><p>Todavía no. En Windows, Hup lee el título de la página, y el título de un Short es igual que el de cualquier vídeo. Para eso usa LeechBlock NG con youtube.com/shorts. Hup en Windows sí vigila TikTok, Instagram, X, Reddit, Facebook, Snapchat y Threads.</p><h3>¿Los vídeos normales de YouTube siguen funcionando?</h3><p>Sí. Todo esto solo afecta a los Shorts: la fila, la pestaña Shorts y las direcciones que empiezan por youtube.com/shorts. Los vídeos normales en youtube.com/watch siguen funcionando.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup para Mac y Windows</strong>
+        <p>Gratis y de código abierto. Él cierra el feed, tus clases siguen.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Ver Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Más guías</h2>
+    <div class="more"><a href="/guides/dejar-de-hacer-scroll-mientras-estudias/">Dejar de hacer scroll mientras estudias →</a><a href="/guides/block-tiktok-on-laptop/" hreflang="en" lang="en">How to block TikTok on your laptop (English) →</a><a href="/guides/block-youtube-shorts/" hreflang="en" lang="en">How to block YouTube Shorts (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Estudiante en la Universidad de Amberes. Hace apps para Mac, iPad y iPhone, y Hup y Frostline para Mac y Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

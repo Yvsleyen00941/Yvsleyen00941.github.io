@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YouTube Shorts blokkeren op je laptop en YouTube houden (gratis) — Yorben</title>
+  <meta name="description" content="Met het hosts-bestand blokkeer je Shorts niet zonder heel YouTube kwijt te zijn. Vijf gratis manieren om alleen Shorts te verbergen of te blokkeren op een Mac of Windows-laptop, en je lesvideo’s te houden.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/youtube-shorts-blokkeren/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/block-youtube-shorts/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/youtube-shorts-blokkeren/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/youtube-shorts-blockieren/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/bloquer-youtube-shorts/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/bloquear-youtube-shorts/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/block-youtube-shorts/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/youtube-shorts-blokkeren/">
+  <meta property="og:title" content="YouTube Shorts blokkeren op je laptop, gratis">
+  <meta property="og:description" content="Met het hosts-bestand blokkeer je Shorts niet zonder heel YouTube kwijt te zijn. Vijf gratis manieren om alleen Shorts te verbergen of te blokkeren op een Mac of Windows-laptop, en je lesvideo’s te houden.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="YouTube Shorts blokkeren op je laptop, gratis">
+  <meta name="twitter:description" content="Met het hosts-bestand blokkeer je Shorts niet zonder heel YouTube kwijt te zijn. Vijf gratis manieren om alleen Shorts te verbergen of te blokkeren op een Mac of Windows-laptop, en je lesvideo’s te houden.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "YouTube Shorts blokkeren op je laptop (en YouTube houden voor je lessen)",
+      "description": "Met het hosts-bestand blokkeer je Shorts niet zonder heel YouTube kwijt te zijn. Vijf gratis manieren om alleen Shorts te verbergen of te blokkeren op een Mac of Windows-laptop, en je lesvideo’s te houden.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/youtube-shorts-blokkeren/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kan ik YouTube Shorts helemaal uitzetten op een computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Niet met één schakelaar. Op een computer kun je de Shorts-rij een tijdje verbergen, en een extensie of blokkeerlijst doet de rest. De Shorts-limiet in de instellingen van YouTube zit in de app op je telefoon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Waarom blokkeer ik YouTube niet gewoon in het hosts-bestand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shorts en gewone video’s komen van hetzelfde adres, youtube.com. Het hosts-bestand blokkeert alleen hele sites, dus dan ben je ook je hoorcolleges en tutorials kwijt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt dit ook op mijn telefoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, alles hier is voor een laptop of computer. Op je telefoon heeft de YouTube-app een limiet voor de Shorts-feed: Jij → Instellingen → Tijdbeheer. Die herinnert je eraan als je tijd op is, maar je kunt hem wegklikken."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Blokkeert Hup YouTube Shorts op Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nog niet. Op Windows leest Hup de titel van de pagina, en de titel van een Short ziet eruit als die van elke andere video. Gebruik daarvoor LeechBlock NG met youtube.com/shorts. Hup op Windows let wel op TikTok, Instagram, X, Reddit, Facebook, Snapchat en Threads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Spelen gewone YouTube-video’s nog af?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Alles hier raakt alleen Shorts: de rij, het Shorts-tabblad en adressen die met youtube.com/shorts beginnen. Gewone video’s op youtube.com/watch blijven werken."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alle gidsen",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "YouTube Shorts blokkeren op je laptop (en YouTube houden voor je lessen)",
+          "item": "https://yorben.me/guides/youtube-shorts-blokkeren/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">YouTube Shorts blokkeren op je laptop (en YouTube houden voor je lessen)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Als je youtube.com blokkeert, ben je ook je hoorcolleges kwijt. Zo raak je alleen van de Shorts af, op een Mac of Windows-laptop, gratis.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>Er zijn twee manieren om met Shorts om te gaan. Je kunt ze <strong>verbergen</strong> zodat je ze niet ziet, of <strong>blokkeren</strong> zodat ze niet openen. Verbergen is voor de meeste mensen genoeg. Blokkeren helpt als je er toch naar op zoek gaat. Hier zijn ze allebei, van snelst naar strengst.</p>
+<h2>1. De Shorts-rij verbergen (ingebouwd, 10 seconden)</h2>
+<p>Zoek op de startpagina van YouTube de rij met Shorts. Klik rechtsboven in die rij op het <strong>kruisje</strong> (of op het menu <strong>⋮</strong> en <strong>Niet geïnteresseerd</strong>). YouTube verbergt de rij dan ongeveer 30 dagen.</p>
+<p>Het nadeel: na een maand is hij terug, en het tabblad Shorts in de zijbalk blijft staan.</p>
+<h2>2. Een Short bekijken als gewone video</h2>
+<p>Stuurt iemand je een Short, dan hoef je de Shorts-speler niet te openen. Verander in de adresbalk</p>
+<p><code>youtube.com/shorts/abc123</code> in <code>youtube.com/watch?v=abc123</code></p>
+<p>en druk op Enter. Dezelfde video speelt af in de gewone speler, zonder te swipen naar de volgende. Bij dat swipen gaan de twintig minuten verloren.</p>
+<h2>3. Alleen Shorts blokkeren met LeechBlock NG (gratis)</h2>
+<p><a href="https://www.proginosko.com/leechblock/" rel="noopener">LeechBlock NG</a> is een gratis, open-source extensie voor Chrome, Edge en Firefox. Ze kan één deel van een site blokkeren in plaats van de hele site:</p>
+<ol>
+<li><strong>Installeer LeechBlock NG</strong> uit de extensiewinkel van je browser en open de opties.</li>
+<li><strong>Typ in Block Set 1</strong> <code>youtube.com/shorts</code> in de lijst met sites.</li>
+<li><strong>Kies wanneer het geldt:</strong> de hele dag, tijdens je studie-uren, of na een paar minuten per dag. Klik op <strong>Save Options</strong>.</li>
+</ol>
+<p>Nu is elke Short geblokkeerd, waar je hem ook aanklikt, terwijl <code>youtube.com/watch</code> gewoon werkt. Het geldt alleen in de browser waarin je het installeert.</p>
+<h2>4. Alle Shorts verbergen met een extensie</h2>
+<p>Zoek in de extensiewinkel van je browser op <em>hide YouTube Shorts</em>. Die extensies halen de rij, het Shorts-tabblad en Shorts in zoekresultaten weg. Kies er een met veel gebruikers en recente reviews, en kijk welke rechten ze vraagt: ze heeft alleen toegang tot youtube.com nodig.</p>
+<p>YouTube verandert zijn pagina’s vaak, dus zo’n extensie mist soms een paar dagen Shorts tot ze bijgewerkt is.</p>
+<h2>5. Een duwtje in plaats van een muur: Hup (Mac)</h2>
+<p>Ik maakte <a href="/hup/">Hup</a> omdat blokkeren bij mij nooit lang standhield: op dag twee zette ik het weer uit. Hup blokkeert niets. Kijk je tien seconden naar Shorts, dan klimt een klein rood mannetje met een studentenhoed op je browser en zegt dat je verder moet studeren. Ga weg en hij juicht. Blijf je, dan telt hij af, slaat met zijn hamer op het tabblad tot het in stukken valt en sluit het echt.</p>
+<p>Gewone YouTube-video’s laat hij met rust, dus je hoorcolleges spelen gewoon verder. Naast Shorts let hij op TikTok, Instagram, X, Reddit, Facebook, Snapchat en Threads, elk apart aan of uit te zetten. Hij spreekt ook Nederlands.</p>
+<p>Shorts werken voorlopig op een Mac: download Hup voor <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> of <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>. Op Windows kan Hup een Short nog niet onderscheiden van een gewone video. Gebruik daar LeechBlock NG voor Shorts en <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Hup voor Windows</a> voor de andere feeds.</p>
+<figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, een klein rood mannetje met een studentenhoed, heft zijn hamer boven een tabblad met een feed dat begint te barsten" loading="lazy" decoding="async"><figcaption>Hup staat op het punt een feed te sluiten. Gewone video’s en je notities laat hij met rust.</figcaption></figure>
+<h2>Welke kies je?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Wat het doet</th><th>Werkt op</th><th>Prijs</th></tr></thead>
+<tbody>
+<tr><th>De rij verbergen</th><td>Verbergt de Shorts-rij op de startpagina, ongeveer 30 dagen</td><td>Elke browser</td><td>Gratis, ingebouwd</td></tr>
+<tr><th>shorts → watch</th><td>Speelt één Short als gewone video, zonder eindeloos swipen</td><td>Elke browser</td><td>Gratis</td></tr>
+<tr><th>LeechBlock NG</th><td>Blokkeert youtube.com/shorts, de hele dag of volgens schema</td><td>Chrome, Edge, Firefox</td><td>Gratis, open source</td></tr>
+<tr><th>Een extensie die Shorts verbergt</th><td>Haalt Shorts weg van de startpagina, de zijbalk en zoekresultaten</td><td>Hangt af van de extensie</td><td>Meestal gratis</td></tr>
+<tr><th>Hup</th><td>Een waarschuwing na 10 seconden, daarna sluit hij het tabblad</td><td>Mac (Shorts), Mac en Windows (andere feeds)</td><td>Gratis, open source</td></tr>
+</tbody></table></div>
+<p>Hup is van mij, dus ik ben niet neutraal. Heb je een muur nodig, neem dan LeechBlock NG. Heb je vooral iemand nodig die je betrapt zodra je afdwaalt, daar is Hup voor.</p>
+      <h2>Vragen</h2>
+      <h3>Kan ik YouTube Shorts helemaal uitzetten op een computer?</h3><p>Niet met één schakelaar. Op een computer kun je de Shorts-rij een tijdje verbergen, en een extensie of blokkeerlijst doet de rest. De Shorts-limiet in de instellingen van YouTube zit in de app op je telefoon.</p><h3>Waarom blokkeer ik YouTube niet gewoon in het hosts-bestand?</h3><p>Shorts en gewone video’s komen van hetzelfde adres, youtube.com. Het hosts-bestand blokkeert alleen hele sites, dus dan ben je ook je hoorcolleges en tutorials kwijt.</p><h3>Werkt dit ook op mijn telefoon?</h3><p>Nee, alles hier is voor een laptop of computer. Op je telefoon heeft de YouTube-app een limiet voor de Shorts-feed: Jij → Instellingen → Tijdbeheer. Die herinnert je eraan als je tijd op is, maar je kunt hem wegklikken.</p><h3>Blokkeert Hup YouTube Shorts op Windows?</h3><p>Nog niet. Op Windows leest Hup de titel van de pagina, en de titel van een Short ziet eruit als die van elke andere video. Gebruik daarvoor LeechBlock NG met youtube.com/shorts. Hup op Windows let wel op TikTok, Instagram, X, Reddit, Facebook, Snapchat en Threads.</p><h3>Spelen gewone YouTube-video’s nog af?</h3><p>Ja. Alles hier raakt alleen Shorts: de rij, het Shorts-tabblad en adressen die met youtube.com/shorts beginnen. Gewone video’s op youtube.com/watch blijven werken.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup voor Mac en Windows</strong>
+        <p>Gratis en open source. Hij sluit de feed, je lessen spelen gewoon verder.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Bekijk Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/stoppen-met-scrollen-tijdens-het-studeren/">Stoppen met scrollen tijdens het studeren →</a><a href="/guides/block-tiktok-on-laptop/" hreflang="en" lang="en">How to block TikTok on your laptop (English) →</a><a href="/guides/block-youtube-shorts/" hreflang="en" lang="en">How to block YouTube Shorts (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
