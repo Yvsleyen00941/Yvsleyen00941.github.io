@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:30:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: How to Get a Free Animated Snow Wallpaper (Windows 11, 10 and Mac)</title>
+      <link>https://yorben.me/guides/animated-snow-wallpaper/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/animated-snow-wallpaper/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:30:00 GMT</pubDate>
+      <description><![CDATA[Windows and macOS have no falling-snow wallpaper. A free live snow wallpaper with Lively (Windows) or Plash (Mac), or snow on top of your windows with Frostline.]]></description>
+    </item>
 
     <item>
       <title>Guide: Free Snow Screensaver for Mac and Windows (or Right in Your Browser)</title>

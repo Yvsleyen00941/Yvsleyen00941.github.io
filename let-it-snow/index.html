@@ -9,6 +9,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0d1220">
   <link rel="canonical" href="https://yorben.me/let-it-snow/">
+  <script>if (new URLSearchParams(location.search).has('wallpaper')) document.documentElement.classList.add('wall');</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
   <meta property="og:type" content="website">
@@ -45,6 +46,8 @@
     .down:hover { color: #fff; }
     :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down { opacity: 0; pointer-events: none; transition: opacity .6s; }
     :fullscreen body { cursor: none; }
+    .wall .back, .wall h1, .wall .controls, .wall .sub, .wall .hint, .wall .down, .wall #desktop { display: none !important; }
+    .wall, .wall body { overflow: hidden; }
     @media (hover: none) { .hint { display: none; } }
     .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 72px 0 96px; }
     @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 96px 0 120px; } }
@@ -77,6 +80,7 @@
         {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is nothing to install and no sign-up. The snow runs in your browser."}},
         {"@type": "Question", "name": "Can I put it on a TV or a second screen?", "acceptedAnswer": {"@type": "Answer", "text": "Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen."}},
         {"@type":  "Question", "name":  "Can I use it as a snow screensaver?", "acceptedAnswer":  {"@type":  "Answer", "text":  "Yes, as long as the tab stays open. Press F for full screen and set your screen to stay on longer (on a Mac: System Settings → Lock Screen; on Windows: Settings → System → Power). It won’t start by itself when the computer is idle, like a real screensaver would."}},
+        {"@type": "Question", "name": "Can I use it as a live wallpaper?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add yorben.me/let-it-snow/?wallpaper as a web wallpaper in Lively Wallpaper (Windows) or Plash (Mac), both free. That version shows only the snow, with no title or buttons."}},
         {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it snows in any modern browser. Full screen works on computers and most Android phones. On an iPhone the page still snows, just without the full-screen button."}},
         {"@type": "Question", "name": "Can it snow on my desktop instead of in a browser tab?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Frostline, a free app for Mac and Windows. The snow falls over your whole desktop, piles up on top of your windows while you work, and a little red plow clears it."}},
         {"@type": "Question", "name": "Can I add this snow to my own website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. snow.js adds the same snow to any website with one line of code. It is free and open source."}}
@@ -133,6 +137,8 @@
       <p>Open this page in a browser on that screen and press Full screen (or F). The buttons and the title fade away and only the snow is left. Press Esc to leave full screen.</p>
       <h3>Can I use it as a snow screensaver?</h3>
       <p>Yes, as long as the tab stays open. Press F for full screen and set your screen to stay on longer (on a Mac: System Settings → Lock Screen; on Windows: Settings → System → Power). It won’t start by itself when the computer is idle, like a real screensaver would. More in <a href="/guides/snow-screensaver-mac-windows/">Free snow screensaver for Mac and Windows</a>.</p>
+      <h3>Can I use it as a live wallpaper?</h3>
+      <p>Yes. Add <code>yorben.me/let-it-snow/?wallpaper</code> as a web wallpaper in Lively Wallpaper (Windows) or Plash (Mac), both free. That version shows only the snow, with no title or buttons. Step by step: <a href="/guides/animated-snow-wallpaper/">Free animated snow wallpaper for Windows and Mac</a>.</p>
       <h3>Does it work on a phone?</h3>
       <p>Yes, it snows in any modern browser. Full screen works on computers and most Android phones. On an iPhone the page still snows, just without the full-screen button.</p>
       <h3>Can it snow on my desktop instead of in a browser tab?</h3>
@@ -155,6 +161,7 @@
       document.querySelectorAll('.levels a').forEach(function (a) {
         if (a.getAttribute('data-level') === level) a.setAttribute('aria-current', 'true');
       });
+      if (document.documentElement.classList.contains('wall')) document.querySelectorAll('h1[data-snow]').forEach(function (h) { h.removeAttribute('data-snow'); });
       var s = document.createElement('script');
       s.src = '/snow/snow.js';
       s.setAttribute('data-amount', String(levels[level]));
