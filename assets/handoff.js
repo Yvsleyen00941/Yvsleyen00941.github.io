@@ -14,7 +14,7 @@
   const windows = !phone && ((navigator.userAgentData && navigator.userAgentData.platform === 'Windows') || /Windows/.test(ua));
 
   if (windows) {
-    const win = meta.querySelector('a[href*="apps.microsoft.com"], a[href*="Windows-x64-Setup"]');
+    const win = meta.querySelector('a[href*="/frostline/store/"], a[href*="apps.microsoft.com"], a[href*="Windows-x64-Setup"]');
     const mac = meta.querySelector('a[href$=".dmg"], a[href*="macOS"]');
     if (win && mac && mac.compareDocumentPosition(win) & Node.DOCUMENT_POSITION_FOLLOWING) mac.before(win);
     return;
