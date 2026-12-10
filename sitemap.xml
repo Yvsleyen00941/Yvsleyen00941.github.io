@@ -234,6 +234,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yorben.me/guides/sneeuw-overlay-obs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/schnee-overlay-obs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/overlay-neige-obs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/overlay-nieve-obs/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/animated-snow-wallpaper/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>

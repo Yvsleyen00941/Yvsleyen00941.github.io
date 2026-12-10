@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kostenloses Schnee-Overlay für OBS und Streamlabs (ohne Download) — Yorben</title>
+  <meta name="description" content="Ein transparentes Schnee-Overlay für deinen Stream: ein Link als Browserquelle in OBS Studio oder Streamlabs. Der Schnee fällt über deine Szene, bleibt unten liegen, und ein kleiner roter Schneepflug räumt ihn weg. Kostenlos, ohne Download, ohne Wasserzeichen.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/schnee-overlay-obs/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/snow-overlay-obs/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/sneeuw-overlay-obs/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/schnee-overlay-obs/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/overlay-neige-obs/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/overlay-nieve-obs/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/snow-overlay-obs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/schnee-overlay-obs/">
+  <meta property="og:title" content="Kostenloses Schnee-Overlay für OBS und Streamlabs">
+  <meta property="og:description" content="Ein transparentes Schnee-Overlay für deinen Stream: ein Link als Browserquelle in OBS Studio oder Streamlabs. Der Schnee fällt über deine Szene, bleibt unten liegen, und ein kleiner roter Schneepflug räumt ihn weg. Kostenlos, ohne Download, ohne Wasserzeichen.">
+  <meta property="og:image" content="https://yorben.me/assets/work/frostline/obs-overlay.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kostenloses Schnee-Overlay für OBS und Streamlabs">
+  <meta name="twitter:description" content="Ein transparentes Schnee-Overlay für deinen Stream: ein Link als Browserquelle in OBS Studio oder Streamlabs. Der Schnee fällt über deine Szene, bleibt unten liegen, und ein kleiner roter Schneepflug räumt ihn weg. Kostenlos, ohne Download, ohne Wasserzeichen.">
+  <meta name="twitter:image" content="https://yorben.me/assets/work/frostline/obs-overlay.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Ein kostenloses Schnee-Overlay für OBS und Streamlabs",
+      "description": "Ein transparentes Schnee-Overlay für deinen Stream: ein Link als Browserquelle in OBS Studio oder Streamlabs. Der Schnee fällt über deine Szene, bleibt unten liegen, und ein kleiner roter Schneepflug räumt ihn weg. Kostenlos, ohne Download, ohne Wasserzeichen.",
+      "inLanguage": "de",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/work/frostline/obs-overlay.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/schnee-overlay-obs/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist das kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Kein Konto, kein Download, kein Wasserzeichen und kein Logo auf deinem Stream."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert das auf Twitch, YouTube, Kick und TikTok Live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Schnee ist Teil deiner Szene in OBS oder Streamlabs, also erscheint er überall, wo du von dort aus streamst oder aufnimmst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist der Hintergrund wirklich transparent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Overlay-Version hat keinen Himmel und keinen Text, nur die Flocken, den Schnee am unteren Rand und den kleinen Schneepflug. Alles andere in deiner Szene bleibt sichtbar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macht das meinen Stream langsamer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es ist eine kleine Canvas-Animation und kostet auf den meisten PCs sehr wenig. Wenn du Frames verlierst, nimm leichten Schnee: yorben.me/let-it-snow/?overlay&snow=light."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Geht das auch für einen vertikalen Stream (9:16)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Stell die Browserquelle auf 1080 breit und 1920 hoch, oder auf die Größe deiner vertikalen Leinwand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie schalte ich den Schnee aus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Klick auf das Augensymbol neben der Browserquelle, um sie auszublenden. Ein zweiter Klick holt den Schnee zurück."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alle Anleitungen",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ein kostenloses Schnee-Overlay für OBS und Streamlabs",
+          "item": "https://yorben.me/guides/schnee-overlay-obs/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle Anleitungen</a>
+    <header class="article-header">
+      <div class="article-kicker">Anleitung</div>
+      <h1 class="article-title">Ein kostenloses Schnee-Overlay für OBS und Streamlabs</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Ein Link als Browserquelle, und auf deinem Stream schneit es. Der Schnee bleibt am unteren Rand liegen, und ab und zu fährt ein kleiner roter Schneepflug vorbei. Kostenlos, ohne Download, ohne Konto, ohne Wasserzeichen.</p>
+      <div class="article-meta"><span>Von Yorben Vander Sleyen</span><span>•</span><span>Dezember 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/obs-overlay.jpg" width="1600" height="900" alt="Ein Starting-soon-Bildschirm eines Streams mit fallendem Schnee, einer dünnen Schneewehe unten und einem kleinen roten Schneepflug" loading="eager" decoding="async"><figcaption>Das Overlay über einem „Starting soon“-Bildschirm. Nur der Schnee, die Schneewehe und der kleine Pflug kommen vom Link.</figcaption></figure>
+    <main class="article-body">
+<h2>Der Link</h2>
+<p>Das ist die Overlay-Version meiner Seite <a href="/let-it-snow/">Let it snow</a>. Der Hintergrund ist transparent, also liegt nur der Schnee über deinem Spiel, deiner Kamera oder deinem Bildschirm:</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/let-it-snow/?overlay">https://yorben.me/let-it-snow/?overlay</button></p>
+<p>Weniger oder mehr Schnee? Nimm <code>?overlay&amp;snow=light</code> oder <code>?overlay&amp;snow=blizzard</code>.</p>
+<h2>So fügst du es in OBS Studio hinzu</h2>
+<ol>
+<li><strong>Klick im Feld Quellen auf +</strong> und wähle <strong>Browser</strong>. Nenn die Quelle Schnee und klick auf OK.</li>
+<li><strong>Füg den Link</strong> in das Feld URL ein.</li>
+<li><strong>Stell Breite und Höhe</strong> auf die Größe deiner Leinwand, meistens 1920 und 1080. Klick auf OK.</li>
+<li><strong>Zieh Schnee ganz nach oben in der Quellenliste</strong>, damit er über allem anderen in der Szene fällt.</li>
+</ol>
+<p>Schnee in jeder Szene? Füg dieselbe Browserquelle in den anderen Szenen als vorhandene Quelle hinzu.</p>
+<h2>In Streamlabs Desktop</h2>
+<ol>
+<li><strong>Klick neben Sources auf +</strong> und wähle <strong>Browser Source</strong>.</li>
+<li><strong>Füg den Link</strong> als URL ein und stell Breite und Höhe auf deine Leinwandgröße.</li>
+<li><strong>Schieb die Quelle ganz nach oben</strong> in der Liste.</li>
+</ol>
+<h2>Was deine Zuschauer sehen</h2>
+<ul>
+<li>Schneeflocken über deiner ganzen Szene, in drei Stärken: leicht, normal oder Schneesturm.</li>
+<li>Schnee, der sich am unteren Bildschirmrand sammelt.</li>
+<li>Ab und zu fährt ein kleiner roter Schneepflug durch und schiebt die Schneewehe weg.</li>
+<li>Kein Text, kein Logo, kein Wasserzeichen.</li>
+</ul>
+<h2>Auch Schnee auf deinem echten Desktop</h2>
+<p>Du streamst deinen Desktop, programmierst oder plauderst nur? <a href="/frostline/">Frostline</a> ist eine kostenlose App von mir für Windows 10, 11 und Mac, die es über deinem echten Desktop schneien lässt. Der Schnee bleibt auf jedem offenen Fenster liegen, fällt ab, wenn du eins schüttelst, und jede Stunde räumt ihn ein kleiner roter Schneepflug weg. Mit einer Bildschirmaufnahme in OBS sehen deine Zuschauer das auch. Deine Klicks gehen einfach durch.</p>
+<p>Unter Windows holst du sie aus dem <a href="/frostline/store/">Microsoft Store</a> (kostenlos, ohne Warnung, mit automatischen Updates). Auf einem Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> oder <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Im Microsoft Store herunterladen"></a></p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Ein Desktop nach einem Schneesturm, mit tiefen Verwehungen unten und vier kleinen roten Schneepflügen, die die Fenster räumen" loading="lazy" decoding="async"><figcaption>Frostline nach einem Schneesturm: die Schneepflüge graben die Fenster wieder frei.</figcaption></figure>
+
+      <h2>Fragen</h2>
+      <h3>Ist das kostenlos?</h3><p>Ja. Kein Konto, kein Download, kein Wasserzeichen und kein Logo auf deinem Stream.</p><h3>Funktioniert das auf Twitch, YouTube, Kick und TikTok Live?</h3><p>Ja. Der Schnee ist Teil deiner Szene in OBS oder Streamlabs, also erscheint er überall, wo du von dort aus streamst oder aufnimmst.</p><h3>Ist der Hintergrund wirklich transparent?</h3><p>Ja. Die Overlay-Version hat keinen Himmel und keinen Text, nur die Flocken, den Schnee am unteren Rand und den kleinen Schneepflug. Alles andere in deiner Szene bleibt sichtbar.</p><h3>Macht das meinen Stream langsamer?</h3><p>Es ist eine kleine Canvas-Animation und kostet auf den meisten PCs sehr wenig. Wenn du Frames verlierst, nimm leichten Schnee: yorben.me/let-it-snow/?overlay&amp;snow=light.</p><h3>Geht das auch für einen vertikalen Stream (9:16)?</h3><p>Ja. Stell die Browserquelle auf 1080 breit und 1920 hoch, oder auf die Größe deiner vertikalen Leinwand.</p><h3>Wie schalte ich den Schnee aus?</h3><p>Klick auf das Augensymbol neben der Browserquelle, um sie auszublenden. Ein zweiter Klick holt den Schnee zurück.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Lass es auf deinem Stream schneien</strong>
+        <p>Kopiere den Overlay-Link, oder hol dir Frostline für Schnee auf deinem echten Desktop.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">Frostline herunterladen</a>
+        <a class="btn btn-glass btn-sm" href="/let-it-snow/">Im Browser ausprobieren</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Weitere Anleitungen</h2>
+    <div class="more"><a href="/guides/animierter-schnee-hintergrund/">Kostenloser animierter Schnee-Hintergrund für Windows und Mac →</a><a href="/guides/schnee-auf-dem-desktop/">Schnee auf dem Desktop (Windows und Mac) →</a><a href="/guides/snow-overlay-obs/" hreflang="en" lang="en">Free snow overlay for OBS and Streamlabs (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student an der Universität Antwerpen. Baut Apps für Mac, iPad und iPhone, und Frostline und Hup für Mac und Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Kopiert';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -9,6 +9,38 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Overlay de nieve gratis para OBS y Streamlabs</title>
+      <link>https://yorben.me/guides/overlay-nieve-obs/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/overlay-nieve-obs/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:19:00 GMT</pubDate>
+      <description><![CDATA[Un overlay de nieve transparente para tu directo: pega un enlace como fuente de navegador en OBS Studio o Streamlabs. La nieve cae sobre tu escena, se acumula abajo y una pequeña quitanieves roja la retira. Gratis, sin descargas, sin marca de agua.]]></description>
+    </item>
+
+    <item>
+      <title>Overlay de neige gratuit pour OBS et Streamlabs</title>
+      <link>https://yorben.me/guides/overlay-neige-obs/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/overlay-neige-obs/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:18:00 GMT</pubDate>
+      <description><![CDATA[Un overlay de neige transparent pour ton stream : colle un lien dans une source navigateur d’OBS Studio ou de Streamlabs. La neige tombe sur ta scène, s’accumule en bas, et un petit chasse-neige rouge la dégage. Gratuit, sans téléchargement, sans filigrane.]]></description>
+    </item>
+
+    <item>
+      <title>Kostenloses Schnee-Overlay für OBS und Streamlabs</title>
+      <link>https://yorben.me/guides/schnee-overlay-obs/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/schnee-overlay-obs/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:17:00 GMT</pubDate>
+      <description><![CDATA[Ein transparentes Schnee-Overlay für deinen Stream: ein Link als Browserquelle in OBS Studio oder Streamlabs. Der Schnee fällt über deine Szene, bleibt unten liegen, und ein kleiner roter Schneepflug räumt ihn weg. Kostenlos, ohne Download, ohne Wasserzeichen.]]></description>
+    </item>
+
+    <item>
+      <title>Gratis sneeuw-overlay voor OBS en Streamlabs</title>
+      <link>https://yorben.me/guides/sneeuw-overlay-obs/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/sneeuw-overlay-obs/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:16:00 GMT</pubDate>
+      <description><![CDATA[Een transparante sneeuw-overlay voor je stream: plak één link als browserbron in OBS Studio of Streamlabs. De sneeuw valt over je scène, blijft onderaan liggen, en een kleine rode sneeuwruimer schuift hem weg. Gratis, zonder download, zonder watermerk.]]></description>
+    </item>
+
+    <item>
       <title>Guide: A Free Falling Snow Overlay for OBS and Streamlabs</title>
       <link>https://yorben.me/guides/snow-overlay-obs/</link>
       <guid isPermaLink="true">https://yorben.me/guides/snow-overlay-obs/</guid>
