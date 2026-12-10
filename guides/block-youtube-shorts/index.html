@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to Block YouTube Shorts on Your Laptop and Keep YouTube (Free) — Yorben</title>
+  <meta name="description" content="You can’t block YouTube Shorts with the hosts file without losing YouTube. Five free ways to hide or block only Shorts on a Mac or Windows laptop, and keep your lecture videos.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/block-youtube-shorts/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/block-youtube-shorts/">
+  <meta property="og:title" content="How to block YouTube Shorts on your laptop, free">
+  <meta property="og:description" content="You can’t block YouTube Shorts with the hosts file without losing YouTube. Five free ways to hide or block only Shorts on a Mac or Windows laptop, and keep your lecture videos.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to block YouTube Shorts on your laptop, free">
+  <meta name="twitter:description" content="You can’t block YouTube Shorts with the hosts file without losing YouTube. Five free ways to hide or block only Shorts on a Mac or Windows laptop, and keep your lecture videos.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to block YouTube Shorts on your laptop (and keep YouTube for lectures)",
+      "description": "You can’t block YouTube Shorts with the hosts file without losing YouTube. Five free ways to hide or block only Shorts on a Mac or Windows laptop, and keep your lecture videos.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/block-youtube-shorts/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I turn off YouTube Shorts completely on a computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with a single switch. On a computer you can hide the Shorts shelf for a while, and an extension or a block list can hide or block the rest. The Shorts feed limit in YouTube’s settings is in the phone app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not block YouTube in the hosts file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shorts and normal videos come from the same address, youtube.com. The hosts file can only block a whole site, so your lectures and tutorials would go too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this also work on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, everything here is for a laptop or desktop. On a phone, the YouTube app has a Shorts feed limit: You → Settings → Time management. It reminds you when your time is up, and you can still dismiss it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Hup block YouTube Shorts on Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. On Windows, Hup reads the page title, and a Short’s title looks like any other video’s. Use LeechBlock NG with youtube.com/shorts for that. Hup on Windows does watch TikTok, Instagram, X, Reddit, Facebook, Snapchat and Threads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will normal YouTube videos still play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every option here only touches Shorts: the shelf, the Shorts tab and addresses that start with youtube.com/shorts. Normal videos at youtube.com/watch keep working."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to block YouTube Shorts on your laptop (and keep YouTube for lectures)",
+          "item": "https://yorben.me/guides/block-youtube-shorts/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to block YouTube Shorts on your laptop (and keep YouTube for lectures)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Blocking youtube.com also blocks your lectures. Here’s how to get rid of only the Shorts, on a Mac or Windows laptop, for free.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>There are two ways to deal with Shorts. You can <strong>hide</strong> them so you don’t see them, or <strong>block</strong> them so they don’t open. Hiding is enough for most people. Blocking helps when you go looking for them anyway. Here are both, from the quickest to the strictest.</p>
+<h2>1. Hide the Shorts shelf (built in, 10 seconds)</h2>
+<p>On the YouTube home page, find the row of Shorts. Click the <strong>X</strong> (or the <strong>⋮</strong> menu and <strong>Not interested</strong>) at the top right of that row. YouTube hides the shelf for about 30 days.</p>
+<p>The catch: it comes back after a month, and the Shorts tab in the sidebar stays.</p>
+<h2>2. Watch a Short as a normal video</h2>
+<p>If someone sends you a Short, you don’t have to open the Shorts player at all. In the address bar, change</p>
+<p><code>youtube.com/shorts/abc123</code> into <code>youtube.com/watch?v=abc123</code></p>
+<p>and press Enter. The same video plays in the normal player, with no swipe to the next one. That swipe is where the twenty minutes go.</p>
+<h2>3. Block only Shorts with LeechBlock NG (free)</h2>
+<p><a href="https://www.proginosko.com/leechblock/" rel="noopener">LeechBlock NG</a> is a free, open-source extension for Chrome, Edge and Firefox. It can block one part of a site instead of the whole site:</p>
+<ol>
+<li><strong>Install LeechBlock NG</strong> from your browser’s extension store and open its options.</li>
+<li><strong>In Block Set 1, type</strong> <code>youtube.com/shorts</code> in the list of sites.</li>
+<li><strong>Pick when it applies:</strong> all day, during study hours, or after a few minutes a day. Click <strong>Save Options</strong>.</li>
+</ol>
+<p>Now every Short is blocked, wherever you click it from, while <code>youtube.com/watch</code> keeps working. It only covers the browser you installed it in.</p>
+<h2>4. Hide all Shorts with an extension</h2>
+<p>Search your browser’s extension store for <em>hide YouTube Shorts</em>. These extensions remove the shelf, the Shorts tab and Shorts in search results. Pick one with many users and recent reviews, and check what it asks permission for: it only needs access to youtube.com.</p>
+<p>YouTube changes its pages often, so these extensions sometimes miss Shorts for a few days until they’re updated.</p>
+<h2>5. A nudge instead of a wall: Hup (Mac)</h2>
+<p>I made <a href="/hup/">Hup</a> because blocks never lasted for me: I switched them off by day two. Hup doesn’t block anything. When you’ve been watching Shorts for ten seconds, a little red guy in a mortarboard climbs onto your browser and tells you to get back to studying. Leave and he cheers you on. Stay, and he counts down, hits the tab with his mallet until it shatters, and closes it for real.</p>
+<p>He leaves normal YouTube videos alone, so your lectures keep playing. Besides Shorts he watches TikTok, Instagram, X, Reddit, Facebook, Snapchat and Threads, each one switchable.</p>
+<p>Shorts work on a Mac for now: download Hup for <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> or <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>. On Windows, Hup can’t tell a Short from a normal video yet, so use LeechBlock NG for Shorts and <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Hup for Windows</a> for the other feeds.</p>
+<figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, a little red guy in a mortarboard, raising his mallet over a feed tab that is cracking" loading="lazy" decoding="async"><figcaption>Hup about to close a feed tab. Normal videos and your notes are left alone.</figcaption></figure>
+<h2>Which one should you pick?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>What it does</th><th>Works on</th><th>Price</th></tr></thead>
+<tbody>
+<tr><th>Hide the shelf</th><td>Hides the Shorts row on the home page for about 30 days</td><td>Any browser</td><td>Free, built in</td></tr>
+<tr><th>shorts → watch</th><td>Plays one Short as a normal video, no endless swipe</td><td>Any browser</td><td>Free</td></tr>
+<tr><th>LeechBlock NG</th><td>Blocks youtube.com/shorts, all day or on a schedule</td><td>Chrome, Edge, Firefox</td><td>Free, open source</td></tr>
+<tr><th>A hide-Shorts extension</th><td>Removes Shorts from the home page, sidebar and search</td><td>Depends on the extension</td><td>Usually free</td></tr>
+<tr><th>Hup</th><td>A warning after 10 seconds, then he closes the tab</td><td>Mac (Shorts), Mac and Windows (other feeds)</td><td>Free, open source</td></tr>
+</tbody></table></div>
+<p>Hup is mine, so I’m not neutral. If you need a wall, use LeechBlock NG. If you mostly need someone to catch you the moment you drift, that’s what Hup is for.</p>
+      <h2>Questions</h2>
+      <h3>Can I turn off YouTube Shorts completely on a computer?</h3><p>Not with a single switch. On a computer you can hide the Shorts shelf for a while, and an extension or a block list can hide or block the rest. The Shorts feed limit in YouTube’s settings is in the phone app.</p><h3>Why not block YouTube in the hosts file?</h3><p>Shorts and normal videos come from the same address, youtube.com. The hosts file can only block a whole site, so your lectures and tutorials would go too.</p><h3>Does this also work on my phone?</h3><p>No, everything here is for a laptop or desktop. On a phone, the YouTube app has a Shorts feed limit: You → Settings → Time management. It reminds you when your time is up, and you can still dismiss it.</p><h3>Does Hup block YouTube Shorts on Windows?</h3><p>Not yet. On Windows, Hup reads the page title, and a Short’s title looks like any other video’s. Use LeechBlock NG with youtube.com/shorts for that. Hup on Windows does watch TikTok, Instagram, X, Reddit, Facebook, Snapchat and Threads.</p><h3>Will normal YouTube videos still play?</h3><p>Yes. Every option here only touches Shorts: the shelf, the Shorts tab and addresses that start with youtube.com/shorts. Normal videos at youtube.com/watch keep working.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup for Mac and Windows</strong>
+        <p>Free and open source. He closes the feed, your lectures keep playing.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">See Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/block-tiktok-on-laptop/">How to block TikTok on your laptop (Mac &amp; Windows) →</a><a href="/guides/stop-doomscrolling-while-studying/">How to stop doomscrolling while you study →</a><a href="/guides/focus-on-writing-thesis/">How to stay focused while writing your thesis →</a><a href="/guides/distraction-free-pdf-reader-mac/">How to read PDFs on a Mac without distractions →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
