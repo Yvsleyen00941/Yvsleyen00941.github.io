@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Xsnow for Windows and Mac: Snow That Lands on Your Windows (Free) — Yorben</title>
+  <meta name="description" content="Xsnow only runs on Linux, and its maker isn&#x27;t porting it to Windows. Free ways to get the same thing on Windows 10, 11 and Mac: snow that falls on your desktop and piles up on top of your open windows.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/xsnow-windows-mac/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/xsnow-windows-mac/">
+  <meta property="og:title" content="Xsnow for Windows and Mac: snow that lands on your windows">
+  <meta property="og:description" content="Xsnow only runs on Linux, and its maker isn&#x27;t porting it to Windows. Free ways to get the same thing on Windows 10, 11 and Mac: snow that falls on your desktop and piles up on top of your open windows.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xsnow for Windows and Mac: snow that lands on your windows">
+  <meta name="twitter:description" content="Xsnow only runs on Linux, and its maker isn&#x27;t porting it to Windows. Free ways to get the same thing on Windows 10, 11 and Mac: snow that falls on your desktop and piles up on top of your open windows.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Xsnow for Windows and Mac? Snow that lands on your windows",
+      "description": "Xsnow only runs on Linux, and its maker isn't porting it to Windows. Free ways to get the same thing on Windows 10, 11 and Mac: snow that falls on your desktop and piles up on top of your open windows.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/xsnow-windows-mac/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there an official Xsnow for Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Xsnow’s maintainer writes that he is “certainly not planning to port xsnow to windows”. His page points Windows users to WinSnow, a separate port by Rick Jansen, who wrote the original xsnow. Frostline is another free option: snow that piles up on every open window, for Windows 10 and 11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run Xsnow on a Mac with XQuartz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in a useful way. Xsnow only knows about X11 windows, and your normal Mac apps aren’t X11 windows, so the snow can’t land on them. On a Mac, use an app made for macOS, like Frostline (macOS 12 or later)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Frostline a port of Xsnow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Frostline is a new app with its own code (Electron and WebGL), made for Windows and Mac. It shares the idea Xsnow made famous, snow that lands on top of your windows, and adds a little red snowplow that clears it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Frostline run on Linux?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, only on Windows 10, 11 and macOS. On Linux, Xsnow is the one to use: sudo apt install xsnow on Debian and Ubuntu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Xsnow, wsnow, Frostline and the Let it snow page are all free. Frostline is open source (MIT) and needs no account."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Xsnow for Windows and Mac? Snow that lands on your windows",
+          "item": "https://yorben.me/guides/xsnow-windows-mac/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Xsnow for Windows and Mac? Snow that lands on your windows</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Xsnow is the Linux classic where flakes land on top of your windows. Here is how to get that on Windows and on a Mac, free.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Snow piled up on the top edge of three windows on a Mac desktop, with flakes falling" loading="eager" decoding="async"><figcaption>Frostline: the snow lands on top of every open window, like in Xsnow.</figcaption></figure>
+    <main class="article-body">
+<h2>What Xsnow does</h2>
+<p><a href="https://www.ratrabbit.nl/ratrabbit/xsnow/" rel="noopener">Xsnow</a> is a free program for Linux that lets it snow on your desktop. It goes back to the original xsnow by Rick Jansen and is now maintained by Willem Vermin (GPL 3). What makes it special: the flakes don’t just fall past your windows, they land “on precisely the top of the windows and the bottom of the screen”, as its page puts it. It also has Santa with Rudolph, flocking birds, an aurora, falling stars and the moon.</p>
+<p>But Xsnow “runs on most varieties of Linux”, and that’s it. Its maintainer is “certainly not planning to port xsnow to windows”, and it can’t see normal Mac windows. So on Windows or a Mac you need something else.</p>
+<h2>On Windows 10 and 11</h2>
+<p><strong>Frostline</strong> is a free app I made that does the Xsnow thing on Windows:</p>
+<ul>
+<li>Flakes fall over your whole screen and pile up on the top edge of every open window, in drifts that hang over the edge.</li>
+<li>Shake a window and its snow flies off. Drag the cursor through a drift to swipe it away.</li>
+<li>Every so often a little red snowplow drives along each window and pushes the snow over the side.</li>
+<li>One button starts a 20-second blizzard that buries your desktop, then the plows dig you out.</li>
+<li>Your clicks go straight through the snow, so you keep working.</li>
+</ul>
+<p>Get it from the <a href="/frostline/store/">Microsoft Store</a> (free, no warning, automatic updates), or as an installer or portable .exe on the <a href="/frostline/">Frostline page</a>.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a></p>
+<p>Two other options on Windows:</p>
+<ul>
+<li><strong>WinSnow</strong>, a Windows port by Rick Jansen, the author of the original xsnow. Xsnow’s own page links to it.</li>
+<li><strong>Desktop Weather</strong>, a mod for <a href="https://windhawk.net/" rel="noopener">Windhawk</a>: snow, rain or leaves that settle on your windows. You need to install Windhawk first.</li>
+</ul>
+<h2>On a Mac</h2>
+<p>Frostline runs on macOS 12 or later, on Apple silicon and Intel. It works the same as on Windows: snow lands on every open window, and the plow clears it. It lives in the menu bar and needs no Screen Recording or Accessibility permission.</p>
+<p>Download: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> or <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. It isn’t notarized yet, so the first time you open it, allow it under System Settings → Privacy &amp; Security.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="A desktop after a blizzard, with deep drifts along the bottom and four little red snowplows clearing the windows" loading="lazy" decoding="async"><figcaption>Frostline after a blizzard: the plows dig the windows back out.</figcaption></figure>
+<h2>Just in your browser</h2>
+<p>Don’t want to install anything? Xsnow’s maintainer also made <a href="https://sourceforge.net/p/wsnow/" rel="noopener">wsnow</a>, a version that runs in a browser. Or open my <a href="/let-it-snow/">Let it snow</a> page: snow piles up on the page itself, and you can make it full screen.</p>
+<h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Works on</th><th>Snow lands on your windows</th><th>Price</th></tr></thead>
+<tbody>
+<tr><th>Xsnow</th><td>Linux</td><td>Yes</td><td>Free, open source (GPL 3)</td></tr>
+<tr><th>Frostline</th><td>Windows 10, 11 and Mac</td><td>Yes, and a snowplow clears it</td><td>Free, open source (MIT)</td></tr>
+<tr><th>Desktop Weather (Windhawk mod)</th><td>Windows, with Windhawk</td><td>Yes</td><td>Free</td></tr>
+<tr><th>wsnow</th><td>Any browser</td><td>No, it snows in the browser tab</td><td>Free, open source (MIT)</td></tr>
+</tbody></table></div>
+<p>I made Frostline, so I’m not neutral. On Linux, use Xsnow. On Windows or a Mac, Frostline is the closest thing to it.</p>
+      <h2>Questions</h2>
+      <h3>Is there an official Xsnow for Windows?</h3><p>No. Xsnow’s maintainer writes that he is “certainly not planning to port xsnow to windows”. His page points Windows users to WinSnow, a separate port by Rick Jansen, who wrote the original xsnow. Frostline is another free option: snow that piles up on every open window, for Windows 10 and 11.</p><h3>Can I run Xsnow on a Mac with XQuartz?</h3><p>Not in a useful way. Xsnow only knows about X11 windows, and your normal Mac apps aren’t X11 windows, so the snow can’t land on them. On a Mac, use an app made for macOS, like Frostline (macOS 12 or later).</p><h3>Is Frostline a port of Xsnow?</h3><p>No. Frostline is a new app with its own code (Electron and WebGL), made for Windows and Mac. It shares the idea Xsnow made famous, snow that lands on top of your windows, and adds a little red snowplow that clears it.</p><h3>Does Frostline run on Linux?</h3><p>No, only on Windows 10, 11 and macOS. On Linux, Xsnow is the one to use: sudo apt install xsnow on Debian and Ubuntu.</p><h3>Is it free?</h3><p>Yes. Xsnow, wsnow, Frostline and the Let it snow page are all free. Frostline is open source (MIT) and needs no account.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Xsnow’s idea, on Windows and Mac</strong>
+        <p>Snow that piles up on every open window, and a little red plow that clears it. Free.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">Get Frostline</a>
+        <a class="btn btn-glass btn-sm" href="/let-it-snow/">Try it in your browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/christmas-folder-icons/">Free Christmas folder icons for Windows 11 and Mac →</a><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop (free) →</a><a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop (free) →</a><a href="/guides/animated-snow-wallpaper/">Free animated snow wallpaper for Windows and Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

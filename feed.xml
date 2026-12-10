@@ -5,8 +5,24 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:00:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: Free Christmas Folder Icons for Windows 11 and Mac</title>
+      <link>https://yorben.me/guides/christmas-folder-icons/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/christmas-folder-icons/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:00:00 GMT</pubDate>
+      <description><![CDATA[Snowcaps, fairy lights, gift wrap and gingerbread on your folders: change a folder icon by hand on Windows and Mac, or in one click with Frostline.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: Xsnow for Windows and Mac? Snow That Lands on Your Windows</title>
+      <link>https://yorben.me/guides/xsnow-windows-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/xsnow-windows-mac/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:45:00 GMT</pubDate>
+      <description><![CDATA[Xsnow only runs on Linux, and its maker isn't porting it to Windows. Free ways to get snow that piles up on your windows on Windows 10, 11 and Mac.]]></description>
+    </item>
 
     <item>
       <title>Guide: How to Get a Free Animated Snow Wallpaper (Windows 11, 10 and Mac)</title>

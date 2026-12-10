@@ -197,6 +197,20 @@
     <image:image><image:loc>https://yorben.me/assets/work/frostline/let-it-snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/guides/xsnow-windows-mac/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/frostline/let-it-snow.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/christmas-folder-icons/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/frostline/let-it-snow.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/snow-screensaver-mac-windows/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
