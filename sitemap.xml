@@ -197,6 +197,30 @@
     <image:image><image:loc>https://yorben.me/assets/work/frostline/let-it-snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/guides/bewegende-sneeuw-achtergrond/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/animierter-schnee-hintergrund/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/fond-ecran-anime-neige/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/fondo-animado-nieve/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/xsnow-windows-mac/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gratis bewegende sneeuwachtergrond voor Windows 11, 10 en Mac — Yorben</title>
+  <meta name="description" content="Windows en macOS hebben geen bewegende sneeuwachtergrond. Drie gratis manieren: een live achtergrond met Lively Wallpaper (Windows) of Plash (Mac), of sneeuw die over je vensters valt met Frostline.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/bewegende-sneeuw-achtergrond/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/animated-snow-wallpaper/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/bewegende-sneeuw-achtergrond/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/animierter-schnee-hintergrund/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/fond-ecran-anime-neige/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/fondo-animado-nieve/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/animated-snow-wallpaper/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/bewegende-sneeuw-achtergrond/">
+  <meta property="og:title" content="Gratis bewegende sneeuwachtergrond voor Windows en Mac">
+  <meta property="og:description" content="Windows en macOS hebben geen bewegende sneeuwachtergrond. Drie gratis manieren: een live achtergrond met Lively Wallpaper (Windows) of Plash (Mac), of sneeuw die over je vensters valt met Frostline.">
+  <meta property="og:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gratis bewegende sneeuwachtergrond voor Windows en Mac">
+  <meta name="twitter:description" content="Windows en macOS hebben geen bewegende sneeuwachtergrond. Drie gratis manieren: een live achtergrond met Lively Wallpaper (Windows) of Plash (Mac), of sneeuw die over je vensters valt met Frostline.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Een gratis bewegende sneeuwachtergrond (Windows 11, 10 en Mac)",
+      "description": "Windows en macOS hebben geen bewegende sneeuwachtergrond. Drie gratis manieren: een live achtergrond met Lively Wallpaper (Windows) of Plash (Mac), of sneeuw die over je vensters valt met Frostline.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/let-it-snow.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/bewegende-sneeuw-achtergrond/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is het gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Lively Wallpaper, Plash, de sneeuwpagina en Frostline zijn allemaal gratis, zonder account. Alleen Wallpaper Engine kost geld."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik de achtergrond eerst in mijn browser proberen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Open yorben.me/let-it-snow/?wallpaper in eender welke browser. Dat is precies wat je bureaublad zal tonen: alleen de sneeuw en een sneeuwlaag onderaan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kost een bewegende achtergrond veel batterij?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elke animatie gebruikt wat stroom. Kies op een laptop lichte sneeuw met yorben.me/let-it-snow/?wallpaper&snow=light. Frostline heeft een instelling Batterij (30 fps) onder Instellingen → Kwaliteit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan de sneeuw ook over mijn vensters vallen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, met Frostline, een gratis app voor Windows 10, 11 en Mac. De sneeuw valt over alles, blijft bovenop elk open venster liggen, en een kleine rode sneeuwruimer schuift hem eraf. Je klikken gaan gewoon door de sneeuw heen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik beide tegelijk gebruiken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Laat de sneeuwachtergrond achter je vensters lopen en Frostline ervoor, dan sneeuwt het overal."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alle gidsen",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Een gratis bewegende sneeuwachtergrond (Windows 11, 10 en Mac)",
+          "item": "https://yorben.me/guides/bewegende-sneeuw-achtergrond/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Een gratis bewegende sneeuwachtergrond (Windows 11, 10 en Mac)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Vallende sneeuw achter je pictogrammen in vijf minuten, gratis. Of ervoor, zodat hij op je vensters blijft liggen terwijl je werkt.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/let-it-snow.jpg" width="1600" height="1000" alt="Sneeuw die op een donkerblauw scherm valt en zich onderaan opstapelt" loading="eager" decoding="async"><figcaption>De sneeuw die je als achtergrond krijgt (hier met de titel van de pagina, die de achtergrondversie weglaat).</figcaption></figure>
+    <main class="article-body">
+<h2>Zit er een bewegende sneeuwachtergrond in Windows of macOS?</h2>
+<p>Nee. Windows 10 en 11 kunnen als achtergrond alleen stilstaande foto’s en diavoorstellingen tonen, en macOS heeft ook geen vallende sneeuw. Je hebt dus één kleine, gratis app nodig. Er zijn twee soorten sneeuw: een live achtergrond die <em>achter</em> je vensters sneeuwt, of sneeuw die <em>voor</em> je vensters valt.</p>
+<h2>Optie 1: een live sneeuwachtergrond op Windows (Lively Wallpaper)</h2>
+<p><a href="https://github.com/rocksdanister/lively" rel="noopener">Lively Wallpaper</a> is een gratis, open-source app van rocksdanister (niet van mij) die een video of een webpagina als achtergrond kan tonen. Mijn pagina <a href="/let-it-snow/">Let it snow</a> heeft een achtergrondversie met alleen de sneeuw, die je in Lively kunt gebruiken:</p>
+<ol>
+<li><strong>Installeer Lively Wallpaper</strong> uit de Microsoft Store of via de GitHub-pagina. Er bestaan namaakapps met een gelijkaardige naam; het origineel is van rocksdanister.</li>
+<li><strong>Open Lively, klik op + (Achtergrond toevoegen)</strong> en plak deze link:</li>
+</ol>
+<p><button class="brew" type="button" data-copy="https://yorben.me/let-it-snow/?wallpaper">https://yorben.me/let-it-snow/?wallpaper</button></p>
+<ol start="3">
+<li><strong>Klik op de nieuwe achtergrond om hem te gebruiken.</strong> Nu valt er sneeuw achter je bureaubladpictogrammen, en die stapelt zich op langs de onderkant van het scherm. Af en toe komt er een kleine rode sneeuwruimer langs die de sneeuw wegschuift.</li>
+</ol>
+<p>Minder of meer sneeuw? Zet <code>?wallpaper&amp;snow=light</code> of <code>?wallpaper&amp;snow=blizzard</code> aan het einde van de link.</p>
+<h2>Optie 2: een live sneeuwachtergrond op een Mac (Plash)</h2>
+<p><a href="https://sindresorhus.com/plash" rel="noopener">Plash</a> van Sindre Sorhus is een gratis app in de Mac App Store die eender welke website als achtergrond toont. Je hebt een recente versie van macOS nodig.</p>
+<ol>
+<li><strong>Installeer Plash</strong> uit de Mac App Store.</li>
+<li><strong>Klik op Plash in de menubalk, voeg een website toe</strong> en plak dezelfde link: <code>https://yorben.me/let-it-snow/?wallpaper</code></li>
+<li><strong>Klaar.</strong> De sneeuw valt achter je pictogrammen, en de sneeuwruimer maakt de onderkant vrij.</li>
+</ol>
+<h2>Optie 3: sneeuw voor je vensters (Frostline)</h2>
+<p>Een achtergrond zie je alleen waar je bureaublad leeg is. Open een paar vensters en hij is weg. Wil je de sneeuw boven alles terwijl je werkt, dan heb ik daar <a href="/frostline/">Frostline</a> voor gemaakt. Gratis voor Windows 10, 11 en Mac:</p>
+<ul>
+<li>Sneeuwvlokken vallen over je hele scherm en blijven bovenop elk open venster liggen.</li>
+<li>Schud aan een venster en de sneeuw vliegt eraf.</li>
+<li>Elk uur rijdt er een kleine rode sneeuwruimer over elk venster die de sneeuw over de rand duwt.</li>
+<li>Eén knop start een sneeuwstorm die je bureaublad bedolft, daarna graven de sneeuwruimers je weer uit.</li>
+<li>Je klikken gaan gewoon door de sneeuw heen.</li>
+</ul>
+<p>Op Windows haal je hem uit de <a href="/frostline/store/">Microsoft Store</a> (gratis, geen waarschuwing, automatische updates). Op een Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> of <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download in de Microsoft Store"></a></p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Een bureaublad na een sneeuwstorm, met diepe sneeuw onderaan en vier kleine rode sneeuwruimers die de vensters vrijmaken" loading="lazy" decoding="async"><figcaption>Frostline na een sneeuwstorm: de sneeuwruimers graven de vensters weer uit.</figcaption></figure>
+<h2>Welke kies ik?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Waar het sneeuwt</th><th>Werkt op</th><th>Prijs</th></tr></thead>
+<tbody>
+<tr><th>Lively + Let it snow</th><td>Achter je vensters</td><td>Windows 10 en 11</td><td>Gratis</td></tr>
+<tr><th>Plash + Let it snow</th><td>Achter je vensters</td><td>Mac</td><td>Gratis</td></tr>
+<tr><th>Frostline</th><td>Voor je vensters, en het blijft erop liggen</td><td>Windows 10, 11 en Mac</td><td>Gratis, open source</td></tr>
+<tr><th>Wallpaper Engine</th><td>Achter je vensters, veel sneeuwscènes van anderen</td><td>Windows</td><td>Betalend (een paar euro op Steam)</td></tr>
+</tbody></table></div>
+<p>Ik heb Frostline en de Let it snow-pagina zelf gemaakt, dus ik ben niet neutraal. Wil je alleen een mooi bureaublad als je vensters dicht zijn, dan volstaat een live achtergrond. Wil je de sneeuw zien terwijl je werkt, neem dan Frostline.</p>
+      <h2>Vragen</h2>
+      <h3>Is het gratis?</h3><p>Ja. Lively Wallpaper, Plash, de sneeuwpagina en Frostline zijn allemaal gratis, zonder account. Alleen Wallpaper Engine kost geld.</p><h3>Kan ik de achtergrond eerst in mijn browser proberen?</h3><p>Ja. Open yorben.me/let-it-snow/?wallpaper in eender welke browser. Dat is precies wat je bureaublad zal tonen: alleen de sneeuw en een sneeuwlaag onderaan.</p><h3>Kost een bewegende achtergrond veel batterij?</h3><p>Elke animatie gebruikt wat stroom. Kies op een laptop lichte sneeuw met yorben.me/let-it-snow/?wallpaper&amp;snow=light. Frostline heeft een instelling Batterij (30 fps) onder Instellingen → Kwaliteit.</p><h3>Kan de sneeuw ook over mijn vensters vallen?</h3><p>Ja, met Frostline, een gratis app voor Windows 10, 11 en Mac. De sneeuw valt over alles, blijft bovenop elk open venster liggen, en een kleine rode sneeuwruimer schuift hem eraf. Je klikken gaan gewoon door de sneeuw heen.</p><h3>Kan ik beide tegelijk gebruiken?</h3><p>Ja. Laat de sneeuwachtergrond achter je vensters lopen en Frostline ervoor, dan sneeuwt het overal.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Sneeuw achter je vensters, of ervoor</strong>
+        <p>Probeer de achtergrondversie in je browser, of neem Frostline voor sneeuw bovenop je vensters.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">Frostline downloaden</a>
+        <a class="btn btn-glass btn-sm" href="/let-it-snow/?wallpaper">Achtergrondversie openen</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/sneeuw-op-je-bureaublad/">Sneeuw op je bureaublad (Windows en Mac) →</a><a href="/guides/kerst-bureaublad/">Je bureaublad in kerstsfeer: sneeuw, thema en kleuren →</a><a href="/guides/animated-snow-wallpaper/" hreflang="en" lang="en">Free animated snow wallpaper (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Frostline en Hup voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Gekopieerd';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

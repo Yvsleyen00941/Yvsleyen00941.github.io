@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Animierter Schnee-Hintergrund für Windows 11, 10 und Mac (kostenlos) — Yorben</title>
+  <meta name="description" content="Windows und macOS haben keinen Hintergrund mit fallendem Schnee. Drei kostenlose Wege: ein Live-Hintergrund mit Lively Wallpaper (Windows) oder Plash (Mac), oder Schnee, der mit Frostline über deine Fenster fällt.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/animierter-schnee-hintergrund/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/animated-snow-wallpaper/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/bewegende-sneeuw-achtergrond/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/animierter-schnee-hintergrund/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/fond-ecran-anime-neige/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/fondo-animado-nieve/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/animated-snow-wallpaper/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/animierter-schnee-hintergrund/">
+  <meta property="og:title" content="Kostenloser animierter Schnee-Hintergrund für Windows und Mac">
+  <meta property="og:description" content="Windows und macOS haben keinen Hintergrund mit fallendem Schnee. Drei kostenlose Wege: ein Live-Hintergrund mit Lively Wallpaper (Windows) oder Plash (Mac), oder Schnee, der mit Frostline über deine Fenster fällt.">
+  <meta property="og:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kostenloser animierter Schnee-Hintergrund für Windows und Mac">
+  <meta name="twitter:description" content="Windows und macOS haben keinen Hintergrund mit fallendem Schnee. Drei kostenlose Wege: ein Live-Hintergrund mit Lively Wallpaper (Windows) oder Plash (Mac), oder Schnee, der mit Frostline über deine Fenster fällt.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Kostenloser animierter Schnee-Hintergrund (Windows 11, 10 und Mac)",
+      "description": "Windows und macOS haben keinen Hintergrund mit fallendem Schnee. Drei kostenlose Wege: ein Live-Hintergrund mit Lively Wallpaper (Windows) oder Plash (Mac), oder Schnee, der mit Frostline über deine Fenster fällt.",
+      "inLanguage": "de",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/let-it-snow.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/animierter-schnee-hintergrund/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist das kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Lively Wallpaper, Plash, die Schnee-Seite und Frostline sind alle kostenlos, ohne Konto. Nur Wallpaper Engine kostet Geld."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich den Hintergrund zuerst im Browser ausprobieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Öffne yorben.me/let-it-snow/?wallpaper in einem beliebigen Browser. Genau das zeigt dann dein Desktop: nur den Schnee und eine Schneewehe am unteren Rand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Braucht ein Live-Hintergrund viel Akku?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jede Animation braucht etwas Strom. Wähle auf einem Laptop leichten Schnee mit yorben.me/let-it-snow/?wallpaper&snow=light. Frostline hat eine Einstellung Akku (30 fps) unter Einstellungen → Qualität."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann der Schnee auch über meine Fenster fallen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, mit Frostline, einer kostenlosen App für Windows 10, 11 und Mac. Der Schnee fällt über alles, bleibt auf jedem offenen Fenster liegen, und ein kleiner roter Schneepflug schiebt ihn herunter. Deine Klicks gehen einfach durch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich beides gleichzeitig nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Lass den Schnee-Hintergrund hinter deinen Fenstern laufen und Frostline davor, dann schneit es überall."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alle Anleitungen",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kostenloser animierter Schnee-Hintergrund (Windows 11, 10 und Mac)",
+          "item": "https://yorben.me/guides/animierter-schnee-hintergrund/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle Anleitungen</a>
+    <header class="article-header">
+      <div class="article-kicker">Anleitung</div>
+      <h1 class="article-title">Kostenloser animierter Schnee-Hintergrund (Windows 11, 10 und Mac)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Fallender Schnee hinter deinen Symbolen in fünf Minuten, kostenlos. Oder davor, sodass er beim Arbeiten auf deinen Fenstern liegen bleibt.</p>
+      <div class="article-meta"><span>Von Yorben Vander Sleyen</span><span>•</span><span>Dezember 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/let-it-snow.jpg" width="1600" height="1000" alt="Schnee fällt auf einen dunkelblauen Bildschirm und häuft sich unten an" loading="eager" decoding="async"><figcaption>Der Schnee, den du als Hintergrund bekommst (hier mit dem Seitentitel, den die Hintergrund-Version weglässt).</figcaption></figure>
+    <main class="article-body">
+<h2>Gibt es einen animierten Schnee-Hintergrund in Windows oder macOS?</h2>
+<p>Nein. Windows 10 und 11 zeigen als Hintergrund nur Standbilder und Diashows, und macOS hat auch keinen fallenden Schnee. Du brauchst also eine kleine, kostenlose App. Es gibt zwei Arten von Schnee: einen Live-Hintergrund, der <em>hinter</em> deinen Fenstern schneit, oder Schnee, der <em>vor</em> ihnen fällt.</p>
+<h2>Weg 1: ein Live-Schnee-Hintergrund unter Windows (Lively Wallpaper)</h2>
+<p><a href="https://github.com/rocksdanister/lively" rel="noopener">Lively Wallpaper</a> ist eine kostenlose Open-Source-App von rocksdanister (nicht von mir), die ein Video oder eine Webseite als Hintergrund anzeigt. Meine Seite <a href="/let-it-snow/">Let it snow</a> hat eine Hintergrund-Version nur mit dem Schnee, die du in Lively nutzen kannst:</p>
+<ol>
+<li><strong>Installiere Lively Wallpaper</strong> aus dem Microsoft Store oder von der GitHub-Seite. Es gibt Nachahmer-Apps mit ähnlichem Namen; das Original ist von rocksdanister.</li>
+<li><strong>Öffne Lively, klicke auf + (Hintergrund hinzufügen)</strong> und füge diesen Link ein:</li>
+</ol>
+<p><button class="brew" type="button" data-copy="https://yorben.me/let-it-snow/?wallpaper">https://yorben.me/let-it-snow/?wallpaper</button></p>
+<ol start="3">
+<li><strong>Klicke auf den neuen Hintergrund, um ihn zu verwenden.</strong> Jetzt fällt Schnee hinter deinen Desktop-Symbolen und häuft sich am unteren Bildschirmrand an. Ab und zu kommt ein kleiner roter Schneepflug vorbei und schiebt die Wehe weg.</li>
+</ol>
+<p>Weniger oder mehr Schnee? Häng <code>?wallpaper&amp;snow=light</code> oder <code>?wallpaper&amp;snow=blizzard</code> an das Ende des Links.</p>
+<h2>Weg 2: ein Live-Schnee-Hintergrund auf dem Mac (Plash)</h2>
+<p><a href="https://sindresorhus.com/plash" rel="noopener">Plash</a> von Sindre Sorhus ist eine kostenlose App im Mac App Store, die jede Website als Schreibtischhintergrund anzeigt. Sie braucht eine aktuelle macOS-Version.</p>
+<ol>
+<li><strong>Installiere Plash</strong> aus dem Mac App Store.</li>
+<li><strong>Klicke in der Menüleiste auf Plash, füge eine Website hinzu</strong> und füge denselben Link ein: <code>https://yorben.me/let-it-snow/?wallpaper</code></li>
+<li><strong>Fertig.</strong> Der Schnee fällt hinter deinen Symbolen, und der Schneepflug räumt die Wehe am unteren Rand.</li>
+</ol>
+<h2>Weg 3: Schnee vor deinen Fenstern (Frostline)</h2>
+<p>Einen Hintergrund siehst du nur dort, wo dein Desktop leer ist. Öffne ein paar Fenster, und er ist weg. Wenn du den Schnee beim Arbeiten über allem willst, habe ich dafür <a href="/frostline/">Frostline</a> gemacht. Kostenlos für Windows 10, 11 und Mac:</p>
+<ul>
+<li>Flocken fallen über den ganzen Bildschirm und bleiben auf jedem offenen Fenster liegen.</li>
+<li>Schüttle ein Fenster, und sein Schnee fliegt weg.</li>
+<li>Jede Stunde fährt ein kleiner roter Schneepflug über jedes Fenster und schiebt den Schnee über die Kante.</li>
+<li>Ein Knopf startet einen Schneesturm, der deinen Desktop begräbt, dann graben dich die Schneepflüge wieder aus.</li>
+<li>Deine Klicks gehen einfach durch den Schnee.</li>
+</ul>
+<p>Unter Windows bekommst du es im <a href="/frostline/store/">Microsoft Store</a> (kostenlos, ohne Warnung, mit automatischen Updates). Auf dem Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple Silicon</a> oder <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Im Microsoft Store herunterladen"></a></p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Ein Desktop nach einem Schneesturm, mit tiefen Verwehungen unten und vier kleinen roten Schneepflügen, die die Fenster räumen" loading="lazy" decoding="async"><figcaption>Frostline nach einem Schneesturm: die Schneepflüge graben die Fenster wieder frei.</figcaption></figure>
+<h2>Was soll ich nehmen?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Wo es schneit</th><th>Läuft auf</th><th>Preis</th></tr></thead>
+<tbody>
+<tr><th>Lively + Let it snow</th><td>Hinter deinen Fenstern</td><td>Windows 10 und 11</td><td>Kostenlos</td></tr>
+<tr><th>Plash + Let it snow</th><td>Hinter deinen Fenstern</td><td>Mac</td><td>Kostenlos</td></tr>
+<tr><th>Frostline</th><td>Vor deinen Fenstern, und er bleibt darauf liegen</td><td>Windows 10, 11 und Mac</td><td>Kostenlos, Open Source</td></tr>
+<tr><th>Wallpaper Engine</th><td>Hinter deinen Fenstern, viele Schneeszenen von anderen</td><td>Windows</td><td>Kostenpflichtig (ein paar Euro auf Steam)</td></tr>
+</tbody></table></div>
+<p>Ich habe Frostline und die Let-it-snow-Seite selbst gemacht, ich bin also nicht neutral. Willst du nur einen schönen Desktop, wenn deine Fenster zu sind, reicht ein Live-Hintergrund. Willst du den Schnee beim Arbeiten sehen, nimm Frostline.</p>
+      <h2>Fragen</h2>
+      <h3>Ist das kostenlos?</h3><p>Ja. Lively Wallpaper, Plash, die Schnee-Seite und Frostline sind alle kostenlos, ohne Konto. Nur Wallpaper Engine kostet Geld.</p><h3>Kann ich den Hintergrund zuerst im Browser ausprobieren?</h3><p>Ja. Öffne yorben.me/let-it-snow/?wallpaper in einem beliebigen Browser. Genau das zeigt dann dein Desktop: nur den Schnee und eine Schneewehe am unteren Rand.</p><h3>Braucht ein Live-Hintergrund viel Akku?</h3><p>Jede Animation braucht etwas Strom. Wähle auf einem Laptop leichten Schnee mit yorben.me/let-it-snow/?wallpaper&amp;snow=light. Frostline hat eine Einstellung Akku (30 fps) unter Einstellungen → Qualität.</p><h3>Kann der Schnee auch über meine Fenster fallen?</h3><p>Ja, mit Frostline, einer kostenlosen App für Windows 10, 11 und Mac. Der Schnee fällt über alles, bleibt auf jedem offenen Fenster liegen, und ein kleiner roter Schneepflug schiebt ihn herunter. Deine Klicks gehen einfach durch.</p><h3>Kann ich beides gleichzeitig nutzen?</h3><p>Ja. Lass den Schnee-Hintergrund hinter deinen Fenstern laufen und Frostline davor, dann schneit es überall.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Schnee hinter deinen Fenstern, oder davor</strong>
+        <p>Probiere die Hintergrund-Version im Browser aus, oder hol dir Frostline für Schnee auf deinen Fenstern.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">Frostline holen</a>
+        <a class="btn btn-glass btn-sm" href="/let-it-snow/?wallpaper">Hintergrund-Version öffnen</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Weitere Anleitungen</h2>
+    <div class="more"><a href="/guides/schnee-auf-dem-desktop/">Schnee auf dem Desktop (Windows und Mac) →</a><a href="/guides/weihnachts-desktop/">Desktop weihnachtlich gestalten: Schnee, Design und Farben →</a><a href="/guides/animated-snow-wallpaper/" hreflang="en" lang="en">Free animated snow wallpaper (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student an der Universität Antwerpen. Baut Apps für Mac, iPad und iPhone, und Frostline und Hup für Mac und Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Kopiert';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
