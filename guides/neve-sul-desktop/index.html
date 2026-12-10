@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neve sul desktop: Mac e Windows, gratis — Yorben</title>
+  <meta name="description" content="Fai nevicare sul tuo Mac o PC Windows mentre lavori: la neve si accumula sopra le finestre e un piccolo spazzaneve rosso la spinge giù. Passo per passo con Frostline, un&#x27;app gratuita.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/neve-sul-desktop/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:url" content="https://yorben.me/guides/neve-sul-desktop/">
+  <meta property="og:title" content="Neve sul desktop: Mac e Windows, gratis">
+  <meta property="og:description" content="Fai nevicare sul tuo Mac o PC Windows mentre lavori: la neve si accumula sopra le finestre e un piccolo spazzaneve rosso la spinge giù. Passo per passo con Frostline, un&#x27;app gratuita.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Neve sul desktop: Mac e Windows, gratis">
+  <meta name="twitter:description" content="Fai nevicare sul tuo Mac o PC Windows mentre lavori: la neve si accumula sopra le finestre e un piccolo spazzaneve rosso la spinge giù. Passo per passo con Frostline, un&#x27;app gratuita.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Come far nevicare sul desktop (Mac e Windows, gratis)",
+      "description": "Fai nevicare sul tuo Mac o PC Windows mentre lavori: la neve si accumula sopra le finestre e un piccolo spazzaneve rosso la spinge giù. Passo per passo con Frostline, un'app gratuita.",
+      "inLanguage": "it",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/neve-sul-desktop/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "it",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Frostline è gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. È gratuita e open source, con licenza MIT. Niente pubblicità e nessun account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso continuare a cliccare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. La neve sta su uno strato che i clic attraversano, quindi ogni clic arriva alla finestra sotto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rallenterà il mio computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frostline gira alla frequenza di aggiornamento piena dello schermo e si mette in pausa quando non c'è niente da disegnare. Su un computer vecchio, scegli Balanced (60 fps) o Battery (30 fps)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Frostline vede cosa c'è sul mio schermo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Legge solo dove sono le finestre e quanto sono grandi, così la neve sa dove cadere. Non si collega mai a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L'app è in italiano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, i menu sono in inglese. Sono solo pochi pulsanti, spiegati sopra."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Come far nevicare sul desktop (Mac e Windows, gratis)",
+          "item": "https://yorben.me/guides/neve-sul-desktop/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tutte le guide</a>
+    <header class="article-header">
+      <div class="article-kicker">Guida</div>
+      <h1 class="article-title">Come far nevicare sul desktop (Mac e Windows, gratis)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Un po' d'inverno sullo schermo mentre lavori? Il Mac e Windows non lo fanno da soli, ma un'app gratuita sì: la neve cade sul desktop, si accumula sopra le finestre aperte e un piccolo spazzaneve rosso arriva a toglierla.</p>
+      <div class="article-meta"><span>Di Yorben Vander Sleyen</span><span>•</span><span>Dicembre 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Neve accumulata sul bordo superiore di tre finestre sul desktop di un Mac, mentre cadono i fiocchi" decoding="async"></figure>
+    <main class="article-body">
+<h2>Il computer non lo fa da solo</h2>
+<p>macOS e Windows non hanno nessuna impostazione per far nevicare, e uno sfondo invernale non si muove. Serve una piccola app che disegni la neve su uno strato trasparente sopra tutto il resto. I clic lo attraversano senza problemi.</p>
+<h2>Su Mac</h2>
+<ol>
+<li><strong>Scarica Frostline</strong> per il tuo Mac: <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> (M1 o successivo) o <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. Non lo sai? Menu Apple → Informazioni su questo Mac mostra “Chip: Apple M…” o “Processore: Intel”.</li><li><strong>Apri il file .dmg</strong> e trascina Frostline nella cartella Applicazioni.</li><li><strong>Apri Frostline.</strong> L'app non è notarizzata da Apple, quindi la prima volta macOS la blocca. Vai in Impostazioni di Sistema → Privacy e sicurezza, scorri in basso e clicca “Apri comunque”.</li><li><strong>Fatto.</strong> Nella barra dei menu compare un fiocco di neve e inizia a nevicare.</li>
+</ol>
+<p>Funziona su macOS 12 o successivo. Con Homebrew basta una riga:</p>
+<p><button class="brew" type="button" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline</button></p>
+<h2>Su Windows</h2>
+<ol>
+<li><strong>Scarica Frostline:</strong> il <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">programma di installazione</a>, che installa solo per te e non chiede i permessi di amministratore, oppure l'<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Portable-v0.1.0.exe">.exe portatile</a>, che funziona senza installare niente.</li><li><strong>Avvia il file.</strong> Frostline non ha una firma digitale, quindi SmartScreen può mostrare “Windows ha protetto il PC”. Clicca su <em>Ulteriori informazioni</em> e poi su <em>Esegui comunque</em>.</li><li><strong>Fatto.</strong> Nell'area di notifica, accanto all'orologio (forse nascosto sotto la freccia ^), compare un fiocco di neve e inizia a nevicare.</li>
+</ol>
+<p>Funziona su Windows 10 e 11 a 64 bit. La versione per Windows è nuova. Vedi qualcosa di strano? <a href="https://github.com/Yvsleyen00941/Frostline/issues">Fammelo sapere</a>.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Un desktop dopo una bufera, con neve alta in basso e quattro piccoli spazzaneve rossi sopra le finestre" loading="lazy" decoding="async"><figcaption>Dopo “Bury my desktop”: gli spazzaneve al lavoro.</figcaption></figure>
+<h2>Cosa fa la neve</h2>
+<ul>
+<li><strong>Resta sulle finestre.</strong> La neve si accumula sul bordo superiore di ogni finestra aperta e pende dal bordo. Se scuoti una finestra, la neve vola via.</li><li><strong>Un piccolo spazzaneve rosso fa pulizia.</strong> Ogni ora (scegli tu: da 15 minuti a 3 ore) uno spazzaneve percorre ogni finestra e spinge la neve oltre il bordo. Con <em>Send the plow</em> lo chiami subito.</li><li><strong>Bury my desktop.</strong> Una bufera di 20 secondi copre lo schermo, poi arrivano gli spazzaneve.</li><li><strong>Giocaci.</strong> Passa il mouse sulla neve e si solleva.</li><li><strong>Cartelle natalizie.</strong> Dai alle tue cartelle un'icona invernale in otto stili. Con un clic torni all'originale.</li><li><strong>Ogni schermo.</strong> Ogni monitor ha la sua neve.</li>
+</ul>
+<h2>Meno neve, o fermarla</h2>
+<p>Clicca sul fiocco di neve. <em>Clear snow now</em> scioglie tutto. <em>Snooze</em> mette in pausa la neve per 15 minuti, un'ora o fino a domani. <em>Quit Frostline</em> chiude l'app. Su un computer vecchio, scegli Balanced (60 fps) o Battery (30 fps) in Settings → Quality.</p>
+<h2>Altre app per la neve</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Prezzo</th><th>Per</th><th>Cosa la distingue</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>Gratis, open source</td><td>Mac e Windows</td><td>Neve su ogni finestra, uno spazzaneve la toglie</td></tr><tr><th>Let It Snow Desktop</th><td>Gratis</td><td>Mac (App Store)</td><td>Nevicata realistica, può restare dietro le finestre</td></tr><tr><th>Let It Snow</th><td>A pagamento</td><td>Mac (App Store)</td><td>Molte impostazioni: quantità, dimensione, velocità, vento</td></tr><tr><th>iSnow</th><td>A pagamento</td><td>Mac (App Store)</td><td>Neve sulle finestre, più Babbo Natale e le renne</td></tr><tr><th>DesktopSnowOK</th><td>Gratis</td><td>Windows</td><td>Piccolo programma che fa cadere fiocchi sul desktop</td></tr>
+</tbody></table></div>
+<p>Frostline l'ho fatta io, quindi non sono imparziale.</p>
+<h2>Neve anche sul tuo sito?</h2>
+<p>Vuoi la stessa neve sul tuo sito? <a href="/snow/">snow.js</a> la aggiunge con una riga di codice: si accumula su titoli e pulsanti, e un piccolo spazzaneve la toglie. Gratis.</p>
+      <h2>Domande</h2>
+      <h3>Frostline è gratis?</h3><p>Sì. È gratuita e open source, con licenza MIT. Niente pubblicità e nessun account.</p><h3>Posso continuare a cliccare?</h3><p>Sì. La neve sta su uno strato che i clic attraversano, quindi ogni clic arriva alla finestra sotto.</p><h3>Rallenterà il mio computer?</h3><p>Frostline gira alla frequenza di aggiornamento piena dello schermo e si mette in pausa quando non c'è niente da disegnare. Su un computer vecchio, scegli Balanced (60 fps) o Battery (30 fps).</p><h3>Frostline vede cosa c'è sul mio schermo?</h3><p>No. Legge solo dove sono le finestre e quanto sono grandi, così la neve sa dove cadere. Non si collega mai a internet.</p><h3>L'app è in italiano?</h3><p>No, i menu sono in inglese. Sono solo pochi pulsanti, spiegati sopra.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Frostline</strong>
+        <p>Gratis e open source. macOS 12 o successivo, Windows 10 o 11.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Mac · Apple silicon</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Mac · Intel</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Altre guide</h2>
+    <div class="more"><a href="/guides/snow-on-mac-desktop/" hreflang="en" lang="en">How to make it snow on your Mac desktop (English) →</a><a href="/guides/snow-on-windows-desktop/" hreflang="en" lang="en">How to make it snow on your Windows desktop (English) →</a><a href="/guides/sneeuw-op-je-bureaublad/" hreflang="nl" lang="nl">Nederlands →</a><a href="/guides/schnee-auf-dem-desktop/" hreflang="de" lang="de">Deutsch →</a><a href="/guides/neige-sur-le-bureau/" hreflang="fr" lang="fr">Français →</a><a href="/guides/nieve-en-el-escritorio/" hreflang="es" lang="es">Español →</a><a href="/guides/neve-na-area-de-trabalho/" hreflang="pt-BR" lang="pt-BR">Português →</a><a href="/guides/desktop-ni-yuki/" hreflang="ja" lang="ja">日本語 →</a><a href="/guides/zhuomian-xiaxue/" hreflang="zh-Hans" lang="zh-Hans">中文 →</a><a href="/guides/desktop-nun/" hreflang="ko" lang="ko">한국어 →</a><a href="/guides/sneg-na-rabochem-stole/" hreflang="ru" lang="ru">Русский →</a><a href="/guides/snieg-na-pulpicie/" hreflang="pl" lang="pl">Polski →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Studente all'Università di Anversa. Crea app per Mac, iPad e iPhone, e Frostline per Mac e Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -266,6 +266,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://yorben.me/guides/neve-sul-desktop/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/snieg-na-pulpicie/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/dim-background-windows-mac/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
