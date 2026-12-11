@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Google ‘Let It Snow’ Not Working? Get the Snow Back in Your Browser (Free) — Yorben</title>
+  <meta name="description" content="Typing let it snow into Google used to make it snow and frost up your screen. It doesn’t anymore. Here’s what it was, and free ways to get falling snow back in your browser or on your desktop.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/google-let-it-snow/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/google-let-it-snow/">
+  <meta property="og:title" content="Google’s Let it snow trick is gone. Get the snow back, free">
+  <meta property="og:description" content="Typing let it snow into Google used to make it snow and frost up your screen. It doesn’t anymore. Here’s what it was, and free ways to get falling snow back in your browser or on your desktop.">
+  <meta property="og:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google’s Let it snow trick is gone. Get the snow back, free">
+  <meta name="twitter:description" content="Typing let it snow into Google used to make it snow and frost up your screen. It doesn’t anymore. Here’s what it was, and free ways to get falling snow back in your browser or on your desktop.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Google’s “Let it snow” trick is gone. Here’s how to get the snow back",
+      "description": "Typing let it snow into Google used to make it snow and frost up your screen. It doesn’t anymore. Here’s what it was, and free ways to get falling snow back in your browser or on your desktop.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "image": "https://yorben.me/assets/og/let-it-snow.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/google-let-it-snow/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Google’s let it snow still work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. When I checked in December 2026, searching let it snow on Google showed the song and the 2019 film, with no snow and no frost. Google retires its holiday Easter eggs after a while, and this one isn’t shown anymore."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What did Google’s let it snow do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It came out in December 2011. Snow fell over the search results and frost slowly covered the page. You could wipe the frost away with your mouse, and the Search button turned into a Defrost button."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is yorben.me/let-it-snow free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It’s a web page: no download, no account. Open it and it snows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it runs in a phone browser too. Full screen works best on a laptop or desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make it snow on my whole desktop, not just in a tab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with Frostline, a free app for Mac and Windows. Snow falls over everything and lands on top of your open windows."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Google’s “Let it snow” trick is gone. Here’s how to get the snow back",
+          "item": "https://yorben.me/guides/google-let-it-snow/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Google’s “Let it snow” trick is gone. Here’s how to get the snow back</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Typing let it snow into Google used to make it snow over your screen. It doesn’t anymore. Here’s how to get the snow back, for free.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>In December 2011, Google added a little Christmas present: type <em>let it snow</em> into the search box and snowflakes started falling over the results. Frost slowly crept over the page, you could wipe it away with your mouse, and the blue Search button turned into a <strong>Defrost</strong> button.</p>
+<p>That’s gone now. When I searched <em>let it snow</em> on Google in December 2026, I got the song and the 2019 Netflix film. No snow, no frost. Here are three ways to get the snow back.</p>
+<h2>1. Snow in your browser: yorben.me/let-it-snow</h2>
+<p>I made a page that does what the old trick did, and a bit more. Open <a href="/let-it-snow/">yorben.me/let-it-snow</a> and snow starts falling right away. It piles up on the words, and a little red plow comes by to clear it.</p>
+<ul>
+<li><strong>Light, Snowy or Blizzard:</strong> pick how much snow.</li>
+<li><strong>Full screen:</strong> press <strong>F</strong> to fill your whole screen, <strong>Esc</strong> to leave.</li>
+<li><strong>Send the plow</strong> whenever the drifts get too high.</li>
+</ul>
+<p>No download, no account, nothing to install.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/let-it-snow.jpg" width="1600" height="1000" alt="Let it snow: snow falling in a browser tab and piling up on the letters" loading="lazy" decoding="async"><figcaption>yorben.me/let-it-snow: the snow piles up on the words.</figcaption></figure>
+<p><strong><a href="/let-it-snow/">Open yorben.me/let-it-snow →</a></strong></p>
+<h2>2. Send the snow to someone</h2>
+<p>On the same page, click <strong>Send it as a card</strong>. Type a message and a name, and share the link. Whoever opens it sees snow falling and piling up on your words, in their own language if they read Dutch, German, French or Spanish. More in <a href="/guides/free-christmas-ecard/">the free Christmas e-card guide</a>.</p>
+<h2>3. Snow on your real desktop: Frostline</h2>
+<p>If you want the snow outside the browser, <a href="/frostline/">Frostline</a> is a free app for Mac and Windows. Snow falls over your whole screen and lands on top of your open windows, where it builds up into drifts. Every hour a little red plow drives along your windows to clear them. Clicks go straight through the snow, so you can keep working.</p>
+<p>Get it from the <a href="/frostline/store/">Microsoft Store</a> on Windows, or as a <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">download for Mac</a>.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Frostline: snow piled up on top of open windows, with a little red plow clearing it" loading="lazy" decoding="async"><figcaption>Frostline: snow on top of your real windows.</figcaption></figure>
+<h2>And the original?</h2>
+<p>Fan sites that rebuild Google’s old Easter eggs keep a copy of the frost effect. Search for <em>Google let it snow Easter egg</em> to find one. Google itself doesn’t show it anymore.</p>
+      <h2>Questions</h2>
+      <h3>Does Google’s let it snow still work?</h3><p>No. When I checked in December 2026, searching let it snow on Google showed the song and the 2019 film, with no snow and no frost. Google retires its holiday Easter eggs after a while, and this one isn’t shown anymore.</p><h3>What did Google’s let it snow do?</h3><p>It came out in December 2011. Snow fell over the search results and frost slowly covered the page. You could wipe the frost away with your mouse, and the Search button turned into a Defrost button.</p><h3>Is yorben.me/let-it-snow free?</h3><p>Yes. It’s a web page: no download, no account. Open it and it snows.</p><h3>Does it work on a phone?</h3><p>Yes, it runs in a phone browser too. Full screen works best on a laptop or desktop.</p><h3>Can I make it snow on my whole desktop, not just in a tab?</h3><p>Yes, with Frostline, a free app for Mac and Windows. Snow falls over everything and lands on top of your open windows.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Let it snow</strong>
+        <p>Snow in your browser right now, or Frostline for snow on your own desktop. Both free.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/let-it-snow/">Let it snow</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Get Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/free-christmas-ecard/">A free Christmas e-card where the snow piles up on your words →</a><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop →</a><a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop →</a><a href="/guides/animated-snow-wallpaper/">Free animated snow wallpaper for Windows and Mac →</a><a href="/guides/snow-overlay-obs/">A free falling snow overlay for OBS and Streamlabs →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
