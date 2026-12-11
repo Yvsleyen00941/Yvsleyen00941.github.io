@@ -45,8 +45,8 @@
       <Application_XML_File_URL>https://yorben.me/frostline-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg</Primary_Download_URL>
-      <Secondary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe</Secondary_Download_URL>
+      <Primary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-macOS-arm64-v0.1.1.dmg</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-Windows-x64-Setup-v0.1.1.exe</Secondary_Download_URL>
     </Download_URLs>
   </Web_Info>
 </XML_DIZ_INFO>

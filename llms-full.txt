@@ -85,7 +85,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - "Bury my desktop": a 20-second blizzard with rolling drifts and frost in the corners, followed by the plows.
   - Eight winter folder icons (NSWorkspace on macOS, desktop.ini on Windows), restorable in one click.
   - Full refresh rate, no Screen Recording or Accessibility permission, no network access.
-- **Download**: https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg (Apple silicon), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg (Intel), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe (Windows)
+- **Download**: https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-macOS-arm64-v0.1.1.dmg (Apple silicon), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-macOS-x64-v0.1.1.dmg (Intel), https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-Windows-x64-Setup-v0.1.1.exe (Windows)
 - **Landing Page**: https://yorben.me/frostline/
 - **Guides**: https://yorben.me/guides/snow-on-mac-desktop/ (Mac), https://yorben.me/guides/snow-on-windows-desktop/ (Windows)
 - **In short**: Frostline is a free snow app for Mac and Windows. Search terms people use for it: snow on Mac desktop, snow on Windows desktop, desktop snow app, snowfall app for Mac, let it snow on my screen.

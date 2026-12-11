@@ -76,10 +76,10 @@ brew install --cask hup
 - Needle (macOS): https://github.com/Yvsleyen00941/Needle/releases/latest/download/Needle-macOS-v1.0.0.zip
 - Rime (macOS): https://github.com/Yvsleyen00941/Rime/releases/latest/download/Rime-macOS-v1.0.0.zip
 - Veil (macOS): https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
-- Frostline (macOS, Apple silicon): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg
-- Frostline (macOS, Intel): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg
+- Frostline (macOS, Apple silicon): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-macOS-arm64-v0.1.1.dmg
+- Frostline (macOS, Intel): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-macOS-x64-v0.1.1.dmg
 - Frostline (Windows, Microsoft Store): https://apps.microsoft.com/detail/9NZHKQNK4CG5
-- Frostline (Windows x64): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-Windows-x64-Setup-v0.1.0.exe
+- Frostline (Windows x64): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.1/Frostline-Windows-x64-Setup-v0.1.1.exe
 
 ## Developer & Links
 - Website: https://yorben.me
