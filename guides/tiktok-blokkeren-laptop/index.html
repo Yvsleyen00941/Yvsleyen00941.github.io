@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TikTok blokkeren op je laptop (Mac en Windows, gratis) — Yorben</title>
+  <meta name="description" content="Zo blokkeer je TikTok op een Mac of Windows-laptop: het hosts-bestand stap voor stap, Schermtijd, LeechBlock NG en Hup, een gratis app die het tabblad sluit. Alles gratis.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/tiktok-blokkeren-laptop/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/block-tiktok-on-laptop/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/tiktok-blokkeren-laptop/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/tiktok-am-laptop-blockieren/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/bloquer-tiktok-ordinateur/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/bloquear-tiktok-portatil/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/block-tiktok-on-laptop/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/tiktok-blokkeren-laptop/">
+  <meta property="og:title" content="TikTok blokkeren op je laptop, gratis">
+  <meta property="og:description" content="Zo blokkeer je TikTok op een Mac of Windows-laptop: het hosts-bestand stap voor stap, Schermtijd, LeechBlock NG en Hup, een gratis app die het tabblad sluit. Alles gratis.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TikTok blokkeren op je laptop, gratis">
+  <meta name="twitter:description" content="Zo blokkeer je TikTok op een Mac of Windows-laptop: het hosts-bestand stap voor stap, Schermtijd, LeechBlock NG en Hup, een gratis app die het tabblad sluit. Alles gratis.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "TikTok blokkeren op je laptop (Mac en Windows, gratis)",
+      "description": "Zo blokkeer je TikTok op een Mac of Windows-laptop: het hosts-bestand stap voor stap, Schermtijd, LeechBlock NG en Hup, een gratis app die het tabblad sluit. Alles gratis.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/tiktok-blokkeren-laptop/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kan ik TikTok gratis blokkeren op mijn laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Het hosts-bestand en Schermtijd zitten al in je computer, en LeechBlock NG en Hup zijn gratis en open source. Geen van allen heeft een account nodig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Blokkeert dit ook de TikTok-app op mijn telefoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Alles hier werkt alleen op de computer waarop je het instelt. Op een iPhone gebruik je Schermtijd (Instellingen → Schermtijd → Applimieten), op Android de app-timers van Digitaal welzijn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik TikTok blokkeren en YouTube houden voor mijn lessen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Bij elke manier kies je zelf welke sites. Hup laat gewone YouTube-video’s met rust, op Mac en op Windows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Maakt het hosts-bestand andere websites stuk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Alleen de namen die je toevoegt laden niet meer. TikTok-filmpjes die in andere sites zitten spelen ook niet af, en dat is meestal net de bedoeling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In welke browsers werkt Hup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Op een Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi en Opera. Op Windows: Chrome, Edge, Brave, Firefox, Vivaldi en Opera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Hup gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Gratis en open source onder de MIT-licentie, zonder advertenties, account of abonnement. Hij leest alleen het adres of de titel van het tabblad vooraan en gaat nooit online. Hij spreekt ook Nederlands."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alle gidsen",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TikTok blokkeren op je laptop (Mac en Windows, gratis)",
+          "item": "https://yorben.me/guides/tiktok-blokkeren-laptop/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">TikTok blokkeren op je laptop (Mac en Windows, gratis)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Even één filmpje, en dan is het een uur later. Zo hou je TikTok van je laptop: met een harde blokkade of met een duwtje, op Mac en Windows, allemaal gratis.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>Er zijn twee soorten oplossingen. Een <strong>blokkade</strong> zorgt dat TikTok helemaal niet laadt. Een <strong>duwtje</strong> laat je het openen, maar onderbreekt je voor “nog één filmpje” veertig minuten wordt. Een blokkade is sterker, een duwtje is makkelijker vol te houden. Hier zijn ze allebei, voor Mac en Windows.</p>
+<h2>1. Overal blokkeren: het hosts-bestand (Mac en Windows)</h2>
+<p>Je computer heeft een klein tekstbestand, het hosts-bestand, dat de naam van een website naar nergens kan sturen. Zet TikTok erin en de site laadt in geen enkele browser meer, of het nu Chrome, Edge, Safari of Firefox is.</p>
+<p><strong>Op Windows</strong></p>
+<ol>
+<li>Klik op Start, typ <em>Kladblok</em>, klik er met de rechtermuisknop op en kies <em>Als administrator uitvoeren</em>.</li>
+<li>Kies in Kladblok Bestand → Openen, ga naar <code>C:\Windows\System32\drivers\etc</code>, zet het bestandstype op <em>Alle bestanden</em> en open <code>hosts</code>.</li>
+<li>Zet deze regels onderaan en bewaar:</li>
+</ol>
+<pre>0.0.0.0 tiktok.com
+0.0.0.0 www.tiktok.com
+0.0.0.0 m.tiktok.com</pre>
+<p>Sluit je browser helemaal en open hem opnieuw.</p>
+<p><strong>Op een Mac</strong></p>
+<ol>
+<li>Open Terminal (Programma’s → Hulpprogramma’s).</li>
+<li>Typ <code>sudo nano /etc/hosts</code>, druk op Return en geef je Mac-wachtwoord.</li>
+<li>Zet dezelfde drie regels onderaan. Druk op Control-O en Return om te bewaren, en op Control-X om te sluiten.</li>
+<li>Voer <code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code> uit en start je browser opnieuw.</li>
+</ol>
+<p>Ongedaan maken? Haal de regels weer weg. Het nadeel: dat kost je dertig seconden, dus het is een drempel, geen slot. En het geldt alleen voor deze computer, niet voor de TikTok-app op je telefoon.</p>
+<h2>2. Mac: Schermtijd</h2>
+<p>Systeeminstellingen → Schermtijd → Applimieten → Voeg limiet toe. Kies onder Websites tiktok.com (die verschijnt zodra je de site eens bezocht hebt), zet de limiet op één minuut en bewaar. Na die minuut is de site de rest van de dag geblokkeerd. Schermtijd volgt websites het best in Safari, dus het past vooral als dat je browser is. Windows heeft geen ingebouwde manier om een site te blokkeren voor je eigen account: de webfilter van Microsoft Family Safety is bedoeld voor accounts van kinderen en werkt alleen in Edge.</p>
+<h2>3. Een browserextensie: LeechBlock NG</h2>
+<p><a href="https://www.proginosko.com/leechblock/" rel="noopener">LeechBlock NG</a> is gratis en open source, voor Chrome, Edge en Firefox. Zet <code>tiktok.com</code> in een Block Set en kies wanneer hij geldt: tijdens vaste uren (zeg 9:00 tot 17:00), na een dagelijkse tijdslimiet, of allebei. Met de optie Lockdown is hij moeilijker uit te zetten op een zwak moment. Hij geldt alleen in de browser waarin je hem installeert.</p>
+<h2>4. Geen blokkade maar een duwtje: Hup (gratis)</h2>
+<p><a href="/hup/">Hup</a> is een ander idee, en ik maakte het: het blokkeert niets. Zit je tien seconden op TikTok, dan klimt een klein rood mannetje met een studentenhoed op je browser en zegt dat je verder moet studeren. Ga weg en hij juicht. Blijf je, dan telt hij af, slaat met zijn hamer op het tabblad tot het in stukken valt en sluit het echt.</p>
+<ol>
+<li><strong>Download Hup</strong>: voor een Mac met <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> of <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>, of voor Windows als <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">installer</a> of <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Portable-v0.1.0.exe">draagbare .exe</a>.</li>
+<li><strong>Op een Mac</strong> sleep je Hup naar Apps en open je het. Het is niet genotariseerd door Apple, dus de eerste keer ga je naar Systeeminstellingen → Privacy en beveiliging en klik je op <em>Open toch</em>. Als hij TikTok de eerste keer ziet, vraagt je browser of Hup de tabbladen mag lezen: klik OK.</li>
+<li><strong>Op Windows</strong> start je de installer (geen beheerdersrechten nodig). Waarschuwt SmartScreen? Klik op Meer info → Toch uitvoeren.</li>
+</ol>
+<p>Naast TikTok let hij op Instagram, X, Reddit, Facebook, Snapchat en Threads (en op een Mac ook op YouTube Shorts), en je kunt ze elk apart uitzetten. Je lesvideo’s en notities laat hij met rust.</p>
+<figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, een klein rood mannetje met een studentenhoed, heft zijn hamer boven een tabblad met een feed dat begint te barsten" loading="lazy" decoding="async"><figcaption>Hup staat op het punt een feed te sluiten. Gewone video’s en je notities laat hij met rust.</figcaption></figure>
+<h2>Welke kies je?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Werkt op</th><th>Prijs</th><th>Hoe streng</th></tr></thead>
+<tbody>
+<tr><th>Hosts-bestand</th><td>Mac, Windows, elke browser</td><td>Gratis, ingebouwd</td><td>Harde blokkade, snel ongedaan te maken</td></tr>
+<tr><th>Schermtijd</th><td>Mac (het best in Safari)</td><td>Gratis, ingebouwd</td><td>Daglimiet per site</td></tr>
+<tr><th>LeechBlock NG</th><td>Chrome, Edge, Firefox</td><td>Gratis, open source</td><td>Blokkeert volgens schema of tijdslimiet</td></tr>
+<tr><th>Cold Turkey Blocker</th><td>Mac, Windows</td><td>Gratis, Pro is betalend</td><td>Blokkeert sites en apps volgens schema</td></tr>
+<tr><th>Hup</th><td>Mac, Windows</td><td>Gratis, open source</td><td>Een waarschuwing na 10 seconden, daarna sluit hij het tabblad</td></tr>
+</tbody></table></div>
+<p>Hup is van mij, dus ik ben niet neutraal. Heb je een muur nodig waar je niet over kunt, neem dan het hosts-bestand of Cold Turkey. Heb je vooral iemand nodig die je betrapt zodra je afdwaalt, daar is Hup voor.</p>
+      <h2>Vragen</h2>
+      <h3>Kan ik TikTok gratis blokkeren op mijn laptop?</h3><p>Ja. Het hosts-bestand en Schermtijd zitten al in je computer, en LeechBlock NG en Hup zijn gratis en open source. Geen van allen heeft een account nodig.</p><h3>Blokkeert dit ook de TikTok-app op mijn telefoon?</h3><p>Nee. Alles hier werkt alleen op de computer waarop je het instelt. Op een iPhone gebruik je Schermtijd (Instellingen → Schermtijd → Applimieten), op Android de app-timers van Digitaal welzijn.</p><h3>Kan ik TikTok blokkeren en YouTube houden voor mijn lessen?</h3><p>Ja. Bij elke manier kies je zelf welke sites. Hup laat gewone YouTube-video’s met rust, op Mac en op Windows.</p><h3>Maakt het hosts-bestand andere websites stuk?</h3><p>Nee. Alleen de namen die je toevoegt laden niet meer. TikTok-filmpjes die in andere sites zitten spelen ook niet af, en dat is meestal net de bedoeling.</p><h3>In welke browsers werkt Hup?</h3><p>Op een Mac: Safari, Chrome, Edge, Brave, Arc, Vivaldi en Opera. Op Windows: Chrome, Edge, Brave, Firefox, Vivaldi en Opera.</p><h3>Is Hup gratis?</h3><p>Ja. Gratis en open source onder de MIT-licentie, zonder advertenties, account of abonnement. Hij leest alleen het adres of de titel van het tabblad vooraan en gaat nooit online. Hij spreekt ook Nederlands.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup voor Mac en Windows</strong>
+        <p>Gratis en open source. Hij sluit TikTok, je lessen spelen gewoon verder.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Bekijk Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/stoppen-met-scrollen-tijdens-het-studeren/">Stoppen met scrollen tijdens het studeren →</a><a href="/guides/youtube-shorts-blokkeren/">YouTube Shorts blokkeren op je laptop →</a><a href="/guides/instagram-reels-blokkeren/">Instagram Reels blokkeren op je laptop →</a><a href="/guides/block-tiktok-on-laptop/" hreflang="en" lang="en">How to block TikTok on your laptop (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
