@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Best Free Desktop Snow Apps for Windows and Mac (2026) — Yorben</title>
+  <meta name="description" content="Seven free apps that let it snow on your desktop, side by side: which ones pile snow on your windows, which run on Windows 7, Mac or Linux, and which come from the Microsoft Store.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/best-desktop-snow-apps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/best-desktop-snow-apps/">
+  <meta property="og:title" content="The best free desktop snow apps for Windows and Mac">
+  <meta property="og:description" content="Seven free apps that let it snow on your desktop, side by side: which ones pile snow on your windows, which run on Windows 7, Mac or Linux, and which come from the Microsoft Store.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The best free desktop snow apps for Windows and Mac">
+  <meta name="twitter:description" content="Seven free apps that let it snow on your desktop, side by side: which ones pile snow on your windows, which run on Windows 7, Mac or Linux, and which come from the Microsoft Store.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The best free desktop snow apps for Windows and Mac (2026)",
+      "description": "Seven free apps that let it snow on your desktop, side by side: which ones pile snow on your windows, which run on Windows 7, Mac or Linux, and which come from the Microsoft Store.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://yorben.me/assets/og/frostline.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/best-desktop-snow-apps/",
+      "about": {
+        "@id": "https://yorben.me/frostline/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free desktop snow apps",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Frostline",
+          "url": "https://yorben.me/frostline/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Snowpane",
+          "url": "https://apps.microsoft.com/detail/9N646XCC0HNK"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Snowy Desktop",
+          "url": "https://github.com/starrlord/SnowyDesktop"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Snowhush",
+          "url": "https://snowhush.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "DesktopSnowOK",
+          "url": "https://www.softwareok.com/?seite=Freeware/DesktopSnowOK"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Snowy",
+          "url": "https://github.com/soloiaros/snowy-mac"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Snowfall",
+          "url": "https://github.com/barredewe/snowfall"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which desktop snow app piles snow on top of my windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Windows: Frostline, Snowpane and Snowhush. On a Mac: Frostline, Snowhush and Snowy. Snowy Desktop piles its snow along the taskbar instead, and DesktopSnowOK only lets flakes fall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free desktop snow app in the Microsoft Store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Frostline and Snowpane are both free in the Microsoft Store, which means no SmartScreen warning and automatic updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I still click my windows while it snows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Frostline, Snowpane and Snowy Desktop, yes: their pages say your clicks go straight through the snow to whatever is underneath."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which one works on Windows 7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DesktopSnowOK. It runs on Windows 11 and 10 and all the way back to Windows 7, is portable and is only 171 KB. The others need Windows 10 or 11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there one for Linux?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Snowhush has a Linux version for KDE Plasma 6, Hyprland, Sway and niri. Xsnow is the Linux classic: sudo apt install xsnow on Debian and Ubuntu."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">The best free desktop snow apps for Windows and Mac (2026)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Seven free apps that let it snow on your desktop, compared: where the snow piles up, what they run on, and where to get them.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Snow piled up on the top edge of three windows on a Mac desktop, with flakes falling" loading="eager" decoding="async"><figcaption>Frostline: the snow lands on top of every open window.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+<p>If you want snow that lands on top of your open windows, on Windows or a Mac, get <strong>Frostline</strong> (that one is mine) or <strong>Snowpane</strong> on Windows. If you want drifts along the taskbar with Christmas lights, get <strong>Snowy Desktop</strong>. On an old PC with Windows 7, get <strong>DesktopSnowOK</strong>. On Linux, get <strong>Snowhush</strong>. All seven below are free.</p>
+<p>I made Frostline, so I’m not neutral. Everything about the other apps below comes from their own pages, as of 11 December 2026.</p>
+<h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Works on</th><th>Where the snow piles up</th><th>Where to get it</th></tr></thead>
+<tbody>
+<tr><th>Frostline</th><td>Windows 10, 11 and Mac</td><td>On top of every open window, and a little snowplow clears it</td><td>Microsoft Store or GitHub, free, open source (MIT)</td></tr>
+<tr><th>Snowpane</th><td>Windows</td><td>On your windows and the taskbar</td><td>Microsoft Store, free, no ads</td></tr>
+<tr><th>Snowy Desktop</th><td>Windows 10 and 11</td><td>Along the taskbar, with lights, trees and snowmen</td><td>GitHub, free</td></tr>
+<tr><th>Snowhush</th><td>Mac, Windows 10 and 11, Linux</td><td>On window tops, the Dock and the bottom of the screen</td><td>Its own site, free, source available</td></tr>
+<tr><th>DesktopSnowOK</th><td>Windows 11 back to 7</td><td>Nowhere: the flakes only fall</td><td>Its maker’s site, freeware, portable</td></tr>
+<tr><th>Snowy</th><td>Mac (macOS 14 or later)</td><td>On window tops, widgets and the Dock</td><td>GitHub, free download</td></tr>
+<tr><th>Snowfall</th><td>Mac</td><td>Flakes melt where they land on a window</td><td>GitHub or Homebrew (free download), or the Mac App Store</td></tr>
+</tbody></table></div>
+<h2>1. Frostline (Windows and Mac)</h2>
+<p><a href="/frostline/">Frostline</a> lets it snow over your whole screen. The flakes land on the top edge of every open window and pile up into soft drifts that hang over the edge. Every so often a little red snowplow drives along each window and pushes the snow over the side.</p>
+<ul>
+<li>One button starts a 20-second blizzard that buries your desktop, then the plows dig you out.</li>
+<li>Swipe the snow away with your cursor, or shake a window to throw it off.</li>
+<li>Eight winter folder icons, undone in one click.</li>
+<li>It only reads where your windows are, never what’s in them, and never goes online.</li>
+</ul>
+<p>Get it from the <a href="/frostline/store/">Microsoft Store</a> (no warning, automatic updates), or as an installer or portable .exe on the <a href="/frostline/">Frostline page</a>. On a Mac it runs on macOS 12 or later, Apple silicon and Intel.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a></p>
+<p><strong>Good for:</strong> snow on your real windows, on Windows and on a Mac, with something to watch.</p>
+<h2>2. Snowpane (Windows)</h2>
+<p><a href="https://apps.microsoft.com/detail/9N646XCC0HNK" rel="noopener">Snowpane</a> is a calm, realistic one, free in the Microsoft Store with no ads. Close flakes are big and soft, far ones small and a little blue. A thin layer settles on your windows and the taskbar and slides off when you drag a window away. Two sliders set how hard it snows and how hard the wind blows.</p>
+<p><strong>Good for:</strong> quiet, realistic snow in the background while you work.</p>
+<h2>3. Snowy Desktop (Windows)</h2>
+<p><a href="https://github.com/starrlord/SnowyDesktop" rel="noopener">Snowy Desktop</a> is a tiny native app, a single exe of about 1 MB. Its snow drifts along the top of the taskbar, where it builds up, slumps and slowly melts. Strings of holiday lights hang across the top of the screen, with ten kinds of bulbs, and little trees and snowmen stand in the drifts.</p>
+<p>Its installer isn’t code-signed yet, so Windows SmartScreen may warn you the first time.</p>
+<p><strong>Good for:</strong> a full Christmas scene along your taskbar.</p>
+<h2>4. Snowhush (Mac, Windows and Linux)</h2>
+<p><a href="https://snowhush.app/" rel="noopener">Snowhush</a> runs on macOS 14 or later, Windows 10 and 11, and Linux with KDE Plasma 6, Hyprland, Sway or niri. Snow settles on the tops of your windows and on the Dock and slides off when you drag them. It can also snow inside your wallpaper, and switch to autumn leaves, rain or cherry blossom.</p>
+<p><strong>Good for:</strong> Linux, or if you want more than snow.</p>
+<h2>5. DesktopSnowOK (Windows 11 back to 7)</h2>
+<p><a href="https://www.softwareok.com/?seite=Freeware/DesktopSnowOK" rel="noopener">DesktopSnowOK</a> is an old favorite: freeware, portable, 171 KB, from 5 to 2000 flakes. It can drop leaves or flowers instead of snow, and it can stop when you move the mouse or type. The flakes don’t pile up anywhere.</p>
+<p><strong>Good for:</strong> old PCs, a USB stick, or a light touch of snow.</p>
+<h2>6. Snowy (Mac)</h2>
+<p><a href="https://github.com/soloiaros/snowy-mac" rel="noopener">Snowy</a> is a native Mac app for macOS 14 or later. Snow collects on window tops, widgets, Spotlight and a Dock at the bottom. You brush it away with a mitten or clear it with a shovel, and there are pixel-art decorations. The ready-made download is for Apple silicon.</p>
+<p><strong>Good for:</strong> playing with the snow on a newer Mac.</p>
+<h2>7. Snowfall (Mac)</h2>
+<p><a href="https://github.com/barredewe/snowfall" rel="noopener">Snowfall</a> is a menu bar app that draws thousands of flakes on the GPU. They melt on your window borders and react to your cursor. It has three presets: Light Snow, Comfortable and Blizzard. It asks for Screen Recording permission.</p>
+<p><strong>Good for:</strong> lots of fine snow on a Mac.</p>
+<figure class="guide-shot"><img src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="A desktop after a blizzard, with deep drifts along the bottom and four little red snowplows clearing the windows" loading="lazy" decoding="async"><figcaption>Frostline after a blizzard: the plows dig the windows back out.</figcaption></figure>
+<h2>Nothing to install?</h2>
+<p>Open my <a href="/let-it-snow/">Let it snow</a> page: snow falls in your browser and piles up on the page, and you can make it full screen. Good for a TV or a work laptop where you can’t install apps.</p>
+<p>For more detail: <a href="/guides/snow-on-windows-desktop/">snow on a Windows desktop</a>, <a href="/guides/snow-on-mac-desktop/">snow on a Mac desktop</a>, and <a href="/guides/xsnow-windows-mac/">Xsnow on Windows and Mac</a>.</p>
+      <h2>Questions</h2>
+      <h3>Which desktop snow app piles snow on top of my windows?</h3><p>On Windows: Frostline, Snowpane and Snowhush. On a Mac: Frostline, Snowhush and Snowy. Snowy Desktop piles its snow along the taskbar instead, and DesktopSnowOK only lets flakes fall.</p><h3>Is there a free desktop snow app in the Microsoft Store?</h3><p>Yes. Frostline and Snowpane are both free in the Microsoft Store, which means no SmartScreen warning and automatic updates.</p><h3>Can I still click my windows while it snows?</h3><p>With Frostline, Snowpane and Snowy Desktop, yes: their pages say your clicks go straight through the snow to whatever is underneath.</p><h3>Which one works on Windows 7?</h3><p>DesktopSnowOK. It runs on Windows 11 and 10 and all the way back to Windows 7, is portable and is only 171 KB. The others need Windows 10 or 11.</p><h3>Is there one for Linux?</h3><p>Snowhush has a Linux version for KDE Plasma 6, Hyprland, Sway and niri. Xsnow is the Linux classic: sudo apt install xsnow on Debian and Ubuntu.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Snow on top of your windows</strong>
+        <p>Snow that piles up on every open window, and a little red plow that clears it. Free.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/frostline/">Get Frostline</a>
+        <a class="btn btn-glass btn-sm" href="/let-it-snow/">Try it in your browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop (free) →</a><a href="/guides/snow-on-mac-desktop/">How to make it snow on your Mac desktop (free) →</a><a href="/guides/xsnow-windows-mac/">Xsnow for Windows and Mac: snow that lands on your windows →</a><a href="/guides/animated-snow-wallpaper/">Free animated snow wallpaper for Windows and Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

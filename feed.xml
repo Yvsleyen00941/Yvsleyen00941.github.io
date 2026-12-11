@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:50:00 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: The Best Free Desktop Snow Apps for Windows and Mac (2026)</title>
+      <link>https://yorben.me/guides/best-desktop-snow-apps/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-desktop-snow-apps/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:50:00 GMT</pubDate>
+      <description><![CDATA[Seven free apps that let it snow on your desktop, side by side: which ones pile snow on your windows, which run on Windows 7, Mac or Linux, and which come from the Microsoft Store.]]></description>
+    </item>
 
     <item>
       <title>Cómo bloquear TikTok en tu portátil (Mac y Windows, gratis) (Español)</title>
