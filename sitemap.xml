@@ -263,6 +263,13 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yorben.me/guides/merry-christmas-screensaver/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/frostline/christmas-screen.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/free-christmas-ecard/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
