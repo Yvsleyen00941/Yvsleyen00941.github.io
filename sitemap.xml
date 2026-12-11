@@ -185,6 +185,13 @@
     <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/guides/bloktips/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/hup/hammer.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>

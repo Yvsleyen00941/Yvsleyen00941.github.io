@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bloktips tegen afleiding: minder scrollen tijdens de blok (2026) — Yorben</title>
+  <meta name="description" content="Negen bloktips tegen afleiding: je gsm uit het zicht, meldingen uit, een daglimiet op TikTok, werken in blokken en een gratis app die het tabblad sluit als je toch afdwaalt op je laptop.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/bloktips/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/bloktips/">
+  <meta property="og:title" content="Bloktips tegen afleiding: zo scroll je minder tijdens de blok">
+  <meta property="og:description" content="Negen bloktips tegen afleiding: je gsm uit het zicht, meldingen uit, een daglimiet op TikTok, werken in blokken en een gratis app die het tabblad sluit als je toch afdwaalt op je laptop.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bloktips tegen afleiding: zo scroll je minder tijdens de blok">
+  <meta name="twitter:description" content="Negen bloktips tegen afleiding: je gsm uit het zicht, meldingen uit, een daglimiet op TikTok, werken in blokken en een gratis app die het tabblad sluit als je toch afdwaalt op je laptop.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Bloktips tegen afleiding: zo scroll je minder tijdens de blok",
+      "description": "Negen bloktips tegen afleiding: je gsm uit het zicht, meldingen uit, een daglimiet op TikTok, werken in blokken en een gratis app die het tabblad sluit als je toch afdwaalt op je laptop.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/bloktips/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wat is ‘de blok’?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Vlaanderen is de blok de studieperiode vlak voor de examens. Voor de januari-examens valt die voor de meeste studenten in de kerstvakantie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe blokkeer ik TikTok op mijn laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Met Schermtijd op een Mac, een websiteblokker zoals LeechBlock NG of Cold Turkey, of met Hup: dat laat TikTok openen, maar waarschuwt na tien seconden en sluit daarna het tabblad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt Hup ook op mijn gsm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, Hup is er voor Mac en Windows. Op je gsm gebruik je Schermtijd (iPhone) of Digitaal welzijn (Android)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Hup gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, gratis en open source (MIT). Geen reclame, geen account, geen abonnement."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Bloktips tegen afleiding: zo scroll je minder tijdens de blok</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">De blok is begonnen, je cursus ligt open, en toch zit je weer op TikTok. Negen tips om je gsm en je laptop rustig te houden tot na je laatste examen.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>december 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, a little red guy in a mortarboard, raising his mallet over a feed tab that is cracking" loading="eager" decoding="async"><figcaption>Hup, na tien seconden op TikTok. Blijf je langer, dan springt het tabblad in stukken.</figcaption></figure>
+    <main class="article-body">
+<h2>1. Leg je gsm in een andere kamer</h2>
+<p>Niet omgekeerd op je bureau, maar echt uit het zicht. In een bekend onderzoek uit 2017 (<a href="https://doi.org/10.1086/691462" rel="noopener">Ward en collega’s</a>) deden studenten van wie de gsm in een andere kamer lag het beter op geheugen- en concentratietests dan studenten van wie de gsm op tafel lag. Alleen al weten dat hij daar ligt, kost aandacht.</p>
+<h2>2. Zet meldingen uit, niet alleen het geluid</h2>
+<ul>
+<li><strong>iPhone:</strong> Instellingen → Focus. Maak een focus “Studeren” en kies wie je nog mag storen.</li>
+<li><strong>Android:</strong> Instellingen → Digitaal welzijn en ouderlijk toezicht → Focusmodus.</li>
+<li><strong>Windows:</strong> een focussessie in de app Klok zet Niet storen aan en start een timer.</li>
+<li><strong>Mac:</strong> Focus in het Bedieningspaneel.</li>
+</ul>
+<h2>3. Zet een daglimiet op TikTok en Instagram</h2>
+<p>Op een iPhone: Instellingen → Schermtijd → Applimieten. Op Android zet je in Digitaal welzijn een app-timer. Is je tijd op, dan blokkeert je gsm de app. Je kunt de limiet negeren, maar dat is één bewuste keuze meer dan zomaar verder scrollen.</p>
+<h2>4. Werk in blokken van 25 tot 50 minuten</h2>
+<p>De bekendste manier is de pomodoro: 25 minuten werken, 5 minuten pauze, en na vier rondes een langere pauze. Werkt 25 minuten te kort voor jouw vak, neem dan 50. Belangrijk is dat je vooraf weet wanneer de pauze komt, zodat je niet tussendoor “even” kijkt.</p>
+<h2>5. Plan per dag, met taken die je kunt afvinken</h2>
+<p>Niet “statistiek”, maar “oefeningen hoofdstuk 4 en de samenvatting van hoofdstuk 5”. Een vage taak nodigt uit om eerst nog even je gsm te checken. Een kleine, duidelijke taak begin je sneller.</p>
+<h2>6. Neem pauze zonder scherm</h2>
+<p>Een pauze op TikTok is geen echte pauze: “vijf minuten” worden er snel twintig, en je hoofd zit daarna vol in plaats van leeg. Wandel even, eet iets, haal water.</p>
+<h2>7. Log uit op je laptop</h2>
+<p>Log uit van TikTok, Instagram en YouTube in je browser, en sluit de tabbladen die je voor dit hoofdstuk niet nodig hebt. Eén extra stap is vaak genoeg om de reflex te breken.</p>
+<h2>8. Laat iets je onderbreken als je toch afdwaalt</h2>
+<p>Op je laptop staat TikTok maar één tabblad van je samenvatting. Daarvoor maakte ik <a href="/hup/">Hup</a>, een gratis app voor Mac en Windows. Het blokkeert niets. Het wacht tot je tien seconden op een feed zit, en dan klimt een klein rood mannetje met een afstudeerhoedje op je browser: “Hup! Verder studeren.”</p>
+<ul>
+<li>Ga je weg van het tabblad, dan moedigt hij je aan.</li>
+<li>Blijf je, dan telt hij af, slaat hij met zijn hamer op het tabblad tot het in stukken springt, en sluit hij het echt.</li>
+<li>Hij let op TikTok, Instagram, YouTube Shorts (Shorts voorlopig alleen op een Mac), X, Reddit, Facebook, Snapchat en Threads. Gewone YouTube-video’s en lessen laat hij met rust.</li>
+<li>Hup spreekt Nederlands als je computer in het Nederlands staat.</li>
+</ul>
+<p>Ik maakte Hup, dus ik ben niet neutraal. Wil je een harde blokkering waar je niet onderuit kunt, kijk dan naar Cold Turkey of SelfControl: ze staan naast elkaar in <a href="/guides/stoppen-met-scrollen-tijdens-het-studeren/">stoppen met scrollen tijdens het studeren</a>.</p>
+<h2>9. Slaap is ook bloktijd</h2>
+<p>Een nacht doorwerken kost je meer dan het oplevert: tijdens je slaap verwerken je hersenen wat je overdag leerde. Leg je gsm ’s nachts ook buiten je kamer, dan begint de volgende blokdag niet met scrollen in bed.</p>
+      <h2>Vragen</h2>
+      <h3>Wat is ‘de blok’?</h3><p>In Vlaanderen is de blok de studieperiode vlak voor de examens. Voor de januari-examens valt die voor de meeste studenten in de kerstvakantie.</p><h3>Hoe blokkeer ik TikTok op mijn laptop?</h3><p>Met Schermtijd op een Mac, een websiteblokker zoals LeechBlock NG of Cold Turkey, of met Hup: dat laat TikTok openen, maar waarschuwt na tien seconden en sluit daarna het tabblad. Alles op een rij: <a href="/guides/tiktok-blokkeren-laptop/">TikTok blokkeren op je laptop</a>.</p><h3>Werkt Hup ook op mijn gsm?</h3><p>Nee, Hup is er voor Mac en Windows. Op je gsm gebruik je Schermtijd (iPhone) of Digitaal welzijn (Android).</p><h3>Is Hup gratis?</h3><p>Ja, gratis en open source (MIT). Geen reclame, geen account, geen abonnement.</p>
+      <h2>Hup downloaden</h2>
+      <p>Hup is gratis voor Mac (macOS 12 of nieuwer) en Windows 10 of 11. <a href="/hup/">Bekijk Hup</a> voor de video, of download het rechtstreeks van <a href="https://github.com/Yvsleyen00941/Hup/releases/latest">GitHub</a>.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup voor Mac en Windows</strong>
+        <p>Gratis en open source. Hij sluit de feed, jij studeert verder.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Bekijk Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/stoppen-met-scrollen-tijdens-het-studeren/">Stoppen met scrollen tijdens het studeren →</a><a href="/guides/tiktok-blokkeren-laptop/">TikTok blokkeren op je laptop →</a><a href="/guides/instagram-reels-blokkeren/">Instagram Reels blokkeren op je laptop →</a><a href="/guides/youtube-shorts-blokkeren/">YouTube Shorts blokkeren op je laptop en YouTube houden →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
