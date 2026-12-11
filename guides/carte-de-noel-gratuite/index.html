@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carte de Noël animée gratuite avec de la neige, sans inscription — Yorben</title>
+  <meta name="description" content="Tapez un prénom et un message, et vous obtenez un lien vers une carte de Noël enneigée : la neige s’accumule sur les mots jusqu’au passage d’un petit chasse-neige rouge. Gratuit, sans inscription, sans appli, sur n’importe quel téléphone.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/carte-de-noel-gratuite/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/free-christmas-ecard/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/gratis-kerstkaart-sturen/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/kostenlose-weihnachtskarte/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/carte-de-noel-gratuite/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/tarjeta-navidad-gratis/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/free-christmas-ecard/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/carte-de-noel-gratuite/">
+  <meta property="og:title" content="Carte de Noël animée gratuite, avec de la neige qui tombe">
+  <meta property="og:description" content="Tapez un prénom et un message, et vous obtenez un lien vers une carte de Noël enneigée : la neige s’accumule sur les mots jusqu’au passage d’un petit chasse-neige rouge. Gratuit, sans inscription, sans appli, sur n’importe quel téléphone.">
+  <meta property="og:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Carte de Noël animée gratuite, avec de la neige qui tombe">
+  <meta name="twitter:description" content="Tapez un prénom et un message, et vous obtenez un lien vers une carte de Noël enneigée : la neige s’accumule sur les mots jusqu’au passage d’un petit chasse-neige rouge. Gratuit, sans inscription, sans appli, sur n’importe quel téléphone.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/let-it-snow.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <style>
+    .maker { display: grid; gap: 20px; margin: 28px 0 8px; }
+    @media (min-width: 860px) { .maker { grid-template-columns: 300px 1fr; align-items: start; } }
+    .maker-form { display: grid; gap: 12px; padding: 18px; border: 1px solid var(--hairline); border-radius: 16px; background: var(--glass); }
+    .maker-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 500; color: var(--muted); }
+    .maker-form input, .maker-form select { font: 16px var(--font); color: var(--ink); padding: 9px 11px; border: 1px solid var(--hairline); border-radius: 10px; background: #fff; width: 100%; box-sizing: border-box; }
+    .maker-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .maker-out { margin: 0; font: 12px var(--mono); color: var(--muted); overflow-wrap: anywhere; min-height: 1em; }
+    .maker-preview { position: relative; aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; background: #0b1428; box-shadow: var(--shadow-shot, 0 20px 50px rgba(0,0,0,.2)); }
+    .maker-preview iframe { position: absolute; top: 0; left: 0; width: 1280px; height: 800px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Envoyer une carte de Noël animée gratuite, avec de la neige qui tombe",
+      "description": "Tapez un prénom et un message, et vous obtenez un lien vers une carte de Noël enneigée : la neige s’accumule sur les mots jusqu’au passage d’un petit chasse-neige rouge. Gratuit, sans inscription, sans appli, sur n’importe quel téléphone.",
+      "inLanguage": "fr",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://yorben.me/assets/og/let-it-snow.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/carte-de-noel-gratuite/"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Let it snow",
+      "url": "https://yorben.me/let-it-snow/",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "Any (web browser)",
+      "inLanguage": "fr",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "description": "Créez une carte de Noël animée gratuite, avec de la neige qui s’accumule sur les mots. Partagez-la avec un lien."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "C’est gratuit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Pas de compte, pas d’adresse e-mail, pas de filigrane et pas de limite au nombre de cartes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le destinataire a-t-il besoin d’une appli ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. La carte est une page web normale, elle s’ouvre dans n’importe quel navigateur sur téléphone, tablette ou ordinateur. Il suffit de toucher le lien dans WhatsApp, Messenger, iMessage, Instagram ou un e-mail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon message est-il enregistré quelque part ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Les mots sont dans le lien lui-même : rien n’est enregistré sur un serveur et il n’y a pas de compte. Quiconque a le lien peut lire la carte, comme une carte postale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle longueur pour le message ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jusqu’à 40 caractères pour le message et 24 pour chaque prénom, pour tenir sur une ligne en grandes lettres. Court, c’est mieux : Joyeux Noël, Joyeuses fêtes, À bientôt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je choisir la quantité de neige ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Choisissez Légère, Neige ou Blizzard avant de copier le lien. Avec Blizzard, les mots sont vite ensevelis et le chasse-neige a du travail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on en renvoyer une ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. La carte a un bouton pour en renvoyer une, avec les prénoms déjà inversés. Répondre prend deux touches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le destinataire voit-il la carte en français ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les boutons de la carte suivent la langue de son navigateur : français, anglais, néerlandais, allemand ou espagnol. Vos mots restent tels que vous les avez tapés."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tous les guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Envoyer une carte de Noël animée gratuite, avec de la neige qui tombe",
+          "item": "https://yorben.me/guides/carte-de-noel-gratuite/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tous les guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Envoyer une carte de Noël animée gratuite, avec de la neige qui tombe</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Tapez un prénom et un message. Vous obtenez un lien. La personne l’ouvre, et la neige s’accumule sur son prénom jusqu’au passage d’un petit chasse-neige rouge. Gratuit, sans inscription, rien à installer.</p>
+      <div class="article-meta"><span>Par Yorben Vander Sleyen</span><span>•</span><span>Décembre 2026</span></div>
+    </header>
+    <main class="article-body">
+<h2>Créer votre carte</h2>
+<p>Remplissez un prénom et un court message. L’aperçu montre ce que la personne verra. Copiez ensuite le lien et envoyez-le comme vous voulez : WhatsApp, Messenger, iMessage, Instagram, un e-mail ou une discussion de groupe.</p>
+<div class="maker" id="maker">
+  <form class="maker-form" id="makerForm" autocomplete="off">
+    <label>Pour <input name="to" maxlength="24" placeholder="Mamie" value="Mamie"></label>
+    <label>Message <input name="m" maxlength="40" placeholder="Joyeux Noël !" value="Joyeux Noël !"></label>
+    <label>De <input name="from" maxlength="24" placeholder="Votre prénom"></label>
+    <label>Quantité de neige <select name="snow"><option value="light">Légère</option><option value="snowy" selected>Neige</option><option value="blizzard">Blizzard</option></select></label>
+    <div class="maker-actions">
+      <button class="btn btn-ink btn-sm" type="submit" id="makerShare">Copier le lien</button>
+      <a class="btn btn-glass btn-sm" id="makerOpen" href="/let-it-snow/?m=Joyeux+No%C3%ABl+%21&amp;to=Mamie" target="_blank" rel="noopener">Ouvrir la carte</a>
+    </div>
+    <p class="maker-out" id="makerOut" aria-live="polite"></p>
+  </form>
+  <div class="maker-preview" id="makerPreview" aria-label="Aperçu de la carte">
+    <iframe id="makerFrame" title="Aperçu de votre carte de neige" src="/let-it-snow/?m=Joyeux+No%C3%ABl+%21&amp;to=Mamie" loading="lazy" tabindex="-1"></iframe>
+  </div>
+</div>
+<h2>Ce que la personne voit</h2>
+<ul>
+<li>Son prénom et votre message en grandes lettres, dans un ciel d’hiver sombre.</li>
+<li>La neige tombe et s’accumule sur chaque mot, un peu plus à chaque seconde.</li>
+<li>De temps en temps, un petit chasse-neige rouge passe sur les mots et pousse la neige par-dessus le bord. On peut aussi l’envoyer soi-même.</li>
+<li>Un bouton <strong>En renvoyer une</strong>, avec les prénoms déjà inversés.</li>
+</ul>
+<figure class="guide-shot"><img src="/assets/work/frostline/let-it-snow.jpg" width="1600" height="1000" alt="De la neige tombe sur un écran bleu nuit et s’accumule sur les mots" loading="lazy" decoding="async"><figcaption>La même neige, sans prénom dans le ciel.</figcaption></figure>
+<h2>Pourquoi une carte de neige plutôt qu’une e-carte classique ?</h2>
+<p>La plupart des sites de cartes gratuites demandent votre adresse e-mail, celle du destinataire, ou les deux, et beaucoup ajoutent de la publicité ou une inscription. Celle-ci n’est qu’un lien. Rien n’est enregistré : vos mots sont dans le lien lui-même, donc pas de compte, et rien à supprimer ensuite. Et elle marche dans la discussion de groupe où tout le monde se trouve déjà, au lieu d’une boîte mail.</p>
+<h2>Quelques idées</h2>
+<ul>
+<li><strong>Les grands-parents :</strong> Pour : Papi et Mamie, Message : À très vite pour le réveillon !</li>
+<li><strong>Le groupe de la classe ou du bureau :</strong> Pour : Tout le monde, Message : Joyeuses fêtes. Laissez De vide, ou mettez le nom du groupe.</li>
+<li><strong>Père Noël secret :</strong> Pour : Sam, Message : Je suis ton Père Noël secret. Choisissez Blizzard pour que la lecture prenne un moment.</li>
+<li><strong>Quelqu’un de loin :</strong> Pour : son prénom, Message : Tu me manques.</li>
+</ul>
+<h2>De la neige sur votre propre écran ?</h2>
+<p>La neige de la carte vient de <a href="/frostline/">Frostline</a>, une appli gratuite que j’ai créée pour Windows 10, 11 et Mac. Elle fait neiger sur votre vrai bureau : les flocons s’accumulent sur chaque fenêtre ouverte, vous pouvez secouer une fenêtre pour faire tomber la neige, et toutes les heures un petit chasse-neige rouge déblaie tout. Vos clics passent à travers la neige. Pas à pas : <a href="/guides/neige-sur-le-bureau/">faire neiger sur le bureau</a>.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Télécharger depuis le Microsoft Store"></a></p>
+<p>Sur Mac : <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-arm64-v0.1.0.dmg">Apple silicon</a> ou <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.0/Frostline-macOS-x64-v0.1.0.dmg">Intel</a>. Ou restez dans le navigateur : <a href="/let-it-snow/">Let it snow</a>, c’est la même neige en plein écran, sans carte.</p>
+      <h2>Questions</h2>
+      <h3>C’est gratuit ?</h3><p>Oui. Pas de compte, pas d’adresse e-mail, pas de filigrane et pas de limite au nombre de cartes.</p><h3>Le destinataire a-t-il besoin d’une appli ?</h3><p>Non. La carte est une page web normale, elle s’ouvre dans n’importe quel navigateur sur téléphone, tablette ou ordinateur. Il suffit de toucher le lien dans WhatsApp, Messenger, iMessage, Instagram ou un e-mail.</p><h3>Mon message est-il enregistré quelque part ?</h3><p>Non. Les mots sont dans le lien lui-même : rien n’est enregistré sur un serveur et il n’y a pas de compte. Quiconque a le lien peut lire la carte, comme une carte postale.</p><h3>Quelle longueur pour le message ?</h3><p>Jusqu’à 40 caractères pour le message et 24 pour chaque prénom, pour tenir sur une ligne en grandes lettres. Court, c’est mieux : Joyeux Noël, Joyeuses fêtes, À bientôt.</p><h3>Puis-je choisir la quantité de neige ?</h3><p>Oui. Choisissez Légère, Neige ou Blizzard avant de copier le lien. Avec Blizzard, les mots sont vite ensevelis et le chasse-neige a du travail.</p><h3>Peut-on en renvoyer une ?</h3><p>Oui. La carte a un bouton pour en renvoyer une, avec les prénoms déjà inversés. Répondre prend deux touches.</p><h3>Le destinataire voit-il la carte en français ?</h3><p>Les boutons de la carte suivent la langue de son navigateur : français, anglais, néerlandais, allemand ou espagnol. Vos mots restent tels que vous les avez tapés.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Faites neiger sur l’écran de quelqu’un</strong>
+        <p>Créez une carte en dix secondes, ou installez Frostline pour de la neige sur votre propre bureau.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="#maker">Créer une carte</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Voir Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Autres guides</h2>
+    <div class="more"><a href="/guides/bureau-de-noel/">Mettre son bureau aux couleurs de Noël →</a><a href="/guides/neige-sur-le-bureau/">Faire neiger sur le bureau de votre Mac ou PC →</a><a href="/guides/fond-ecran-anime-neige/">Un fond d’écran animé de neige, gratuit →</a><a href="/guides/free-christmas-ecard/" hreflang="en" lang="en">Free animated Christmas e-card (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Étudiant à l’Université d’Anvers. Crée des apps pour Mac, iPad et iPhone, et Hup et Frostline pour Mac et Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var form = document.getElementById('makerForm'), frame = document.getElementById('makerFrame'),
+          box = document.getElementById('makerPreview'), open = document.getElementById('makerOpen'), out = document.getElementById('makerOut');
+      function clean(v, n) { return (v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
+      function card() {
+        var f = form.elements, u = new URL('/let-it-snow/', location.origin);
+        var m = clean(f.m.value, 40) || "Joyeux Noël !", to = clean(f.to.value, 24), from = clean(f.from.value, 24), s = f.snow.value;
+        u.searchParams.set('m', m);
+        if (to) u.searchParams.set('to', to);
+        if (from) u.searchParams.set('from', from);
+        if (s && s !== 'snowy') u.searchParams.set('snow', s);
+        return { url: 'https://yorben.me' + u.pathname + u.search, local: u.pathname + u.search, from: from };
+      }
+      function scale() { frame.style.transform = 'scale(' + (box.clientWidth / 1280) + ')'; }
+      var t;
+      function update() {
+        var c = card(); open.href = c.local; out.textContent = '';
+        clearTimeout(t); t = setTimeout(function () { frame.src = c.local; }, 450);
+      }
+      form.addEventListener('input', update);
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var c = card();
+        if (navigator.share && matchMedia('(hover: none)').matches) {
+          try { await navigator.share({ title: 'Let it snow', text: (c.from || "Quelqu’un") + " t’envoie un peu de neige ❄️", url: c.url }); out.textContent = c.url; return; }
+          catch (err) { if (err && err.name === 'AbortError') return; }
+        }
+        try { await navigator.clipboard.writeText(c.url); out.textContent = "Lien copié : " + c.url; }
+        catch (err) { out.textContent = c.url; }
+      });
+      addEventListener('resize', scale); scale();
+    })();
+  </script>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
