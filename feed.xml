@@ -9,6 +9,14 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Guide: How to Make It Snow on Your Chromebook</title>
+      <link>https://yorben.me/guides/snow-on-chromebook/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/snow-on-chromebook/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:04:00 GMT</pubDate>
+      <description><![CDATA[Snow apps for Windows and Mac don’t run on a Chromebook. Here’s how to get falling snow on your Chromebook screen anyway, in Chrome, full screen, with nothing to install.]]></description>
+    </item>
+
+    <item>
       <title>Guide: Google’s “Let It Snow” Trick Is Gone. Here’s How to Get the Snow Back</title>
       <link>https://yorben.me/guides/google-let-it-snow/</link>
       <guid isPermaLink="true">https://yorben.me/guides/google-let-it-snow/</guid>
