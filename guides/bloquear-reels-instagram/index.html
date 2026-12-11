@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cómo bloquear los Reels de Instagram en tu portátil y mantener tus mensajes (gratis) — Yorben</title>
+  <meta name="description" content="Instagram no tiene ningún botón para quitar los Reels, y si bloqueas instagram.com también pierdes tus mensajes. Cuatro formas gratis de bloquear u ocultar solo los Reels en un Mac o un portátil con Windows.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/bloquear-reels-instagram/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/block-instagram-reels/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/instagram-reels-blokkeren/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/instagram-reels-blockieren/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/bloquer-reels-instagram/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/bloquear-reels-instagram/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/block-instagram-reels/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/bloquear-reels-instagram/">
+  <meta property="og:title" content="Cómo bloquear los Reels de Instagram en tu portátil, gratis">
+  <meta property="og:description" content="Instagram no tiene ningún botón para quitar los Reels, y si bloqueas instagram.com también pierdes tus mensajes. Cuatro formas gratis de bloquear u ocultar solo los Reels en un Mac o un portátil con Windows.">
+  <meta property="og:image" content="https://yorben.me/assets/og/hup.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo bloquear los Reels de Instagram en tu portátil, gratis">
+  <meta name="twitter:description" content="Instagram no tiene ningún botón para quitar los Reels, y si bloqueas instagram.com también pierdes tus mensajes. Cuatro formas gratis de bloquear u ocultar solo los Reels en un Mac o un portátil con Windows.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/hup.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  
+    .article-body pre { background: var(--glass); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 0 0 20px; overflow-x: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 14px; line-height: 1.6; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cómo bloquear los Reels de Instagram en tu portátil (y mantener tus mensajes)",
+      "description": "Instagram no tiene ningún botón para quitar los Reels, y si bloqueas instagram.com también pierdes tus mensajes. Cuatro formas gratis de bloquear u ocultar solo los Reels en un Mac o un portátil con Windows.",
+      "inLanguage": "es",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://github.com/Yvsleyen00941"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "image": "https://yorben.me/assets/og/hup.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/bloquear-reels-instagram/",
+      "about": {
+        "@id": "https://yorben.me/hup/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se pueden desactivar los Reels en Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Instagram no tiene ningún ajuste que quite los Reels, ni en el móvil ni en el ordenador. En el ordenador, una lista de bloqueo o una extensión puede bloquearlos u ocultarlos por ti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿También bloqueo mis mensajes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No con LeechBlock NG configurado con instagram.com/reels e instagram.com/reel/: tu feed, los perfiles y tus mensajes siguen funcionando. Hup es más estricto: vigila todo Instagram. Toma su pausa de 10 minutos o desactiva Instagram en su menú cuando necesites tus mensajes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Instagram tiene un límite de tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la app del móvil puedes poner un límite diario en los ajustes. Cuando se acaba el tiempo, recibes un recordatorio. Puedes cerrarlo y seguir haciendo scroll."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Esto funciona también en mi móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, todo aquí es para un navegador en un portátil u ordenador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hup funciona con Instagram en Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. En Windows, Hup lee el título de la página y reconoce Instagram en Chrome, Edge, Brave, Firefox y otros navegadores. En Mac funciona en Safari, Chrome, Edge, Brave, Arc y otros."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Todas las guías",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cómo bloquear los Reels de Instagram en tu portátil (y mantener tus mensajes)",
+          "item": "https://yorben.me/guides/bloquear-reels-instagram/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Todas las guías</a>
+    <header class="article-header">
+      <div class="article-kicker">Guía</div>
+      <h1 class="article-title">Cómo bloquear los Reels de Instagram en tu portátil (y mantener tus mensajes)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Si bloqueas instagram.com, también pierdes tus mensajes. Así te quitas solo los Reels, en un Mac o un portátil con Windows, gratis.</p>
+      <div class="article-meta"><span>Por Yorben Vander Sleyen</span><span>•</span><span>Diciembre de 2026</span></div>
+    </header>
+    <main class="article-body">
+<p>Los Reels tienen sus propias direcciones: <code>instagram.com/reels</code> para el feed de Reels e <code>instagram.com/reel/…</code> para un solo Reel. Por eso es fácil bloquearlos en un portátil sin perder el resto de Instagram. Aquí tienes cuatro formas, desde un bloqueo total hasta un empujón amable.</p>
+<h2>1. Bloquear solo los Reels con LeechBlock NG (gratis)</h2>
+<p><a href="https://www.proginosko.com/leechblock/" rel="noopener">LeechBlock NG</a> es una extensión gratis y de código abierto para Chrome, Edge y Firefox. Puede bloquear una parte de un sitio en vez del sitio entero:</p>
+<ol>
+<li><strong>Instala LeechBlock NG</strong> desde la tienda de extensiones de tu navegador y abre sus opciones.</li>
+<li><strong>En Block Set 1, escribe estas dos líneas</strong> en la lista de sitios: <code>instagram.com/reels</code> e <code>instagram.com/reel/</code></li>
+<li><strong>Elige cuándo se aplica:</strong> todo el día, en tus horas de estudio o después de unos minutos al día. Haz clic en <strong>Save Options</strong>.</li>
+</ol>
+<p>Ahora la pestaña de Reels y cualquier enlace a un Reel están bloqueados, mientras tu feed, los perfiles y tus mensajes siguen funcionando. Un Reel que aparezca en tu feed todavía puede reproducirse ahí; una extensión (opción 2) también lo oculta. LeechBlock solo cubre el navegador donde lo instalas.</p>
+<h2>2. Ocultar los Reels con una extensión</h2>
+<p>Busca <em>hide Instagram Reels</em> en la tienda de extensiones de tu navegador. Estas extensiones quitan la pestaña de Reels y, según cuál elijas, también los Reels de tu feed y de Explorar. Elige una con muchos usuarios y reseñas recientes, y mira qué permisos pide: solo necesita acceso a instagram.com.</p>
+<p>Instagram cambia sus páginas a menudo, así que estas extensiones a veces se saltan Reels durante unos días hasta que se actualizan.</p>
+<h2>3. El límite diario de Instagram (app del móvil)</h2>
+<p>La app de Instagram en tu móvil tiene un límite diario en los ajustes. Cuando se acaba el tiempo, recibes un recordatorio. Nada más: lo cierras y sigues. Útil como aviso, no como muro.</p>
+<h2>4. Un empujón en vez de un muro: Hup (Mac y Windows)</h2>
+<p><a href="/hup/">Hup</a> es otra idea, y lo hice yo: no bloquea nada. Cuando llevas diez segundos en Instagram, un muñequito rojo con birrete trepa a tu navegador y te dice que vuelvas a estudiar. Si te vas, te anima. Si te quedas, hace una cuenta atrás, golpea la pestaña con su mazo hasta que se rompe y la cierra de verdad.</p>
+<p>Vigila todo Instagram, no solo los Reels. ¿Necesitas tus mensajes? Toma su pausa de 10 minutos en el menú o desactiva Instagram un rato. Además de Instagram, vigila TikTok, X, Reddit, Facebook, Snapchat y Threads, y en Mac también YouTube Shorts, cada uno se puede desactivar. Los vídeos normales de YouTube, Google Docs y los PDF no los toca.</p>
+<p>Descarga Hup para Mac (<a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Apple silicon</a> o <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-x64-v0.1.0.dmg">Intel</a>) o para <a href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>. Gratis y de código abierto.</p>
+<figure class="guide-shot"><img src="/assets/work/hup/hammer.webp" width="2000" height="1250" alt="Hup, un muñequito rojo con birrete, levanta su mazo sobre una pestaña que se está agrietando" loading="lazy" decoding="async"><figcaption>Hup a punto de cerrar una pestaña. Los vídeos normales y tus apuntes no los toca.</figcaption></figure>
+<h2>¿Cuál elijo?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Qué hace</th><th>Funciona en</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><th>LeechBlock NG</th><td>Bloquea la pestaña de Reels y los enlaces a Reels, todo el día o con horario</td><td>Chrome, Edge, Firefox</td><td>Gratis, código abierto</td></tr>
+<tr><th>Una extensión que oculta los Reels</th><td>Quita los Reels de las pestañas, y a menudo del feed y de Explorar</td><td>Depende de la extensión</td><td>Normalmente gratis</td></tr>
+<tr><th>Límite diario de Instagram</th><td>Te avisa cuando se acaba tu tiempo</td><td>La app del móvil</td><td>Gratis, integrado</td></tr>
+<tr><th>Hup</th><td>Un aviso después de 10 segundos en Instagram, luego cierra la pestaña</td><td>Mac y Windows</td><td>Gratis, código abierto</td></tr>
+</tbody></table></div>
+<p>Hup es mío, así que no soy neutral. Si necesitas un muro, usa LeechBlock NG. Si sobre todo necesitas a alguien que te pille en cuanto te distraes, para eso está Hup.</p>
+      <h2>Preguntas</h2>
+      <h3>¿Se pueden desactivar los Reels en Instagram?</h3><p>No. Instagram no tiene ningún ajuste que quite los Reels, ni en el móvil ni en el ordenador. En el ordenador, una lista de bloqueo o una extensión puede bloquearlos u ocultarlos por ti.</p><h3>¿También bloqueo mis mensajes?</h3><p>No con LeechBlock NG configurado con instagram.com/reels e instagram.com/reel/: tu feed, los perfiles y tus mensajes siguen funcionando. Hup es más estricto: vigila todo Instagram. Toma su pausa de 10 minutos o desactiva Instagram en su menú cuando necesites tus mensajes.</p><h3>¿Instagram tiene un límite de tiempo?</h3><p>En la app del móvil puedes poner un límite diario en los ajustes. Cuando se acaba el tiempo, recibes un recordatorio. Puedes cerrarlo y seguir haciendo scroll.</p><h3>¿Esto funciona también en mi móvil?</h3><p>No, todo aquí es para un navegador en un portátil u ordenador.</p><h3>¿Hup funciona con Instagram en Windows?</h3><p>Sí. En Windows, Hup lee el título de la página y reconoce Instagram en Chrome, Edge, Brave, Firefox y otros navegadores. En Mac funciona en Safari, Chrome, Edge, Brave, Arc y otros.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Hup para Mac y Windows</strong>
+        <p>Gratis y de código abierto. Él cierra el feed, tus apuntes siguen abiertos.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-macOS-arm64-v0.1.0.dmg">Mac</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Hup/releases/download/v0.1.0/Hup-Windows-x64-Setup-v0.1.0.exe">Windows</a>
+        <a class="btn btn-glass btn-sm" href="/hup/">Ver Hup</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Más guías</h2>
+    <div class="more"><a href="/guides/bloquear-youtube-shorts/">Cómo bloquear YouTube Shorts en tu portátil →</a><a href="/guides/dejar-de-hacer-scroll-mientras-estudias/">Dejar de hacer scroll mientras estudias →</a><a href="/guides/block-tiktok-on-laptop/" hreflang="en" lang="en">How to block TikTok on your laptop (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/hup.webp" width="56" height="56" alt="Hup">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Estudiante en la Universidad de Amberes. Hace apps para Mac, iPad y iPhone, y Hup y Frostline para Mac y Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
