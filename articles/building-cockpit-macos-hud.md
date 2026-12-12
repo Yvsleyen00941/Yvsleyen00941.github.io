@@ -4,6 +4,8 @@
 
 ---
 
+*This article is about Control Center, my iPad control surface with a Mac helper. It was first released under the name Cockpit. Today [Cockpit](https://yorben.me/cockpit/) is the daily dashboard for Mac and Windows.*
+
 As developers and students, our daily workflow is constantly fragmented. In any given hour, we alternate between a code editor, calendar notifications, music controls, Notion project trackers, and email threads. 
 
 Most modern tools attempt to solve this by introducing yet another Electron app or web dashboard that consumes 2GB of RAM and sends telemetry across the cloud. 
@@ -52,7 +54,7 @@ Rendering rich data cards with sub-millisecond response requires avoiding excess
 
 ## Open Source & Community
 
-Cockpit is completely free and open-source under the MIT license. 
+Control Center is completely free and open-source under the MIT license. 
 
 - **Live Showcase & Portfolio:** [yorben.me](https://yorben.me)
 - **GitHub Repository:** [github.com/Yvsleyen00941/Cockpit](https://github.com/Yvsleyen00941/Cockpit)

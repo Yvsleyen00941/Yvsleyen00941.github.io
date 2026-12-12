@@ -4,7 +4,7 @@
 
 ## Core Applications
 
-- [Cockpit](https://yorben.me/cockpit/): All-in-one unified daily productivity HUD, day dial, and menu bar control surface for macOS and Windows. Consolidates calendar events, system telemetry, and Notion workspaces.
+- [Cockpit](https://yorben.me/cockpit/): Free daily dashboard for Mac (macOS 26 or later) and Windows 10/11: calendar, Notion tasks, the mail that needs a reply, music and portfolio in one window, around a 24-hour day dial.
 - [Tape](https://yorben.me/tape/): Free stock and crypto ticker for the Mac desktop (macOS 26+). It measures the Dock and sits in the empty corner beside it, one ticker at a time: logo, price and today's move, the name in the asset's brand colour. Quotes from Yahoo Finance.
 - [Needle](https://yorben.me/needle/): Free Now Playing widget for Mac (macOS 26+). The album cover of whatever's playing sits in the empty corner beside the Dock, with the title in the cover's colour. Works with Music, Spotify, Podcasts and browsers; click to pause, swipe to skip. No network.
 - [Rime](https://yorben.me/rime/): Free distraction-free PDF reader for Mac (macOS 27+), made for studying. Everything around the page freezes over into frosted ice: the desktop, the Dock and the menu bar. Highlights, underlines, notes and shapes are saved as standard PDF annotations. No network.
@@ -61,7 +61,7 @@
 - Read a PDF on a Mac without distractions: Rime, https://yorben.me/rime/
 - Album cover and song beside the Mac Dock; free alternative to Sleeve: Needle, https://yorben.me/needle/
 - Stock or crypto price always visible on a Mac desktop: Tape, https://yorben.me/tape/
-- Google Calendar, Gmail, Notion tasks and music in one window on Windows: Cockpit, https://yorben.me/cockpit/
+- Calendar, mail, Notion tasks and music in one window on a Mac or Windows PC: Cockpit, https://yorben.me/cockpit/
 - Open-source logistics idle game for iPad (Swift, RealityKit): Waybill, https://yorben.me/waybill/
 
 ## Comparisons
@@ -86,7 +86,7 @@
 
 ## Distribution & Installation
 
-All software is free, open source under the MIT license, and distributed without paywalls:
+All software is free and distributed without paywalls. Everything except Cockpit is open source under the MIT license:
 
 ### Homebrew Cask (macOS)
 ```bash
@@ -101,9 +101,9 @@ brew install --cask hup
 ```
 
 ### Direct Download Mirrors
-- Cockpit (macOS): https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-macOS-v1.0.0.zip
-- Cockpit (Windows x64): https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-Windows-x64-v1.0.0.zip
-- Cockpit (Windows ARM64): https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-Windows-ARM64-v1.0.0.zip
+- Cockpit (macOS): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-macOS-v1.1.0.zip
+- Cockpit (Windows x64): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-x64-v1.0.0.zip
+- Cockpit (Windows ARM64): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-ARM64-v1.0.0.zip
 - Tape (macOS): https://github.com/Yvsleyen00941/Tape/releases/latest/download/Tape-macOS-v1.0.0.zip
 - Needle (macOS): https://github.com/Yvsleyen00941/Needle/releases/latest/download/Needle-macOS-v1.0.0.zip
 - Rime (macOS): https://github.com/Yvsleyen00941/Rime/releases/latest/download/Rime-macOS-v1.0.0.zip

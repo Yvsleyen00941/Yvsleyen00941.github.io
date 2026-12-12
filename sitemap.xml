@@ -563,7 +563,7 @@
   </url>
   <url>
     <loc>https://yorben.me/articles/building-cockpit-macos-hud.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -575,19 +575,19 @@
   </url>
   <url>
     <loc>https://yorben.me/uses.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://yorben.me/feed.xml</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yorben.me/feed.json</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -599,7 +599,7 @@
   </url>
   <url>
     <loc>https://yorben.me/cockpit-pad.xml</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

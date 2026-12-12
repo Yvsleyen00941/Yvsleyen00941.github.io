@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cockpit — Free Daily Dashboard: Calendar, Mail, Notion and Music in One Window</title>
-  <meta name="description" content="Cockpit is a free daily dashboard: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial. For Windows 10 and 11.">
+  <meta name="description" content="Cockpit is a free daily dashboard for Mac and Windows: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial.">
   <meta name="author" content="Yorben Vander Sleyen">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://yorben.me/cockpit/">
@@ -16,13 +16,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yorben.me/cockpit/">
   <meta property="og:title" content="Cockpit — Free Daily Dashboard: Calendar, Mail, Notion and Music in One Window">
-  <meta property="og:description" content="Cockpit is a free daily dashboard: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial. For Windows 10 and 11.">
+  <meta property="og:description" content="Cockpit is a free daily dashboard for Mac and Windows: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial.">
   <meta property="og:image" content="https://yorben.me/assets/og/cockpit.jpg">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cockpit — Free Daily Dashboard: Calendar, Mail, Notion and Music in One Window">
-  <meta name="twitter:description" content="Cockpit is a free daily dashboard: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial. For Windows 10 and 11.">
+  <meta name="twitter:description" content="Cockpit is a free daily dashboard for Mac and Windows: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial.">
   <meta name="twitter:image" content="https://yorben.me/assets/og/cockpit.jpg">
 
   <!-- Fonts & Styles -->
@@ -58,16 +58,16 @@
     {
       "@type": "SoftwareApplication",
       "name": "Cockpit",
-      "operatingSystem": "macOS 14.0 or later, Windows 10/11 (x64 and ARM64)",
+      "operatingSystem": "macOS 26 or later, Windows 10/11 (x64 and ARM64)",
       "applicationCategory": "ProductivityApplication",
       "offers": {
         "@type": "Offer",
         "price": "0.00",
         "priceCurrency": "USD"
       },
-      "downloadUrl": "https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-macOS-v1.0.0.zip",
-      "softwareVersion": "1.0.0",
-      "description": "Cockpit is a free daily dashboard: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial. For Windows 10 and 11.",
+      "downloadUrl": "https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-macOS-v1.1.0.zip",
+      "softwareVersion": "1.1.0",
+      "description": "Cockpit is a free daily dashboard for Mac and Windows: your calendar, the mail that needs a reply, Notion tasks, music and portfolio in one window, around a 24-hour day dial.",
       "author": {
         "@type": "Person",
         "name": "Yorben Vander Sleyen",
@@ -123,10 +123,18 @@
         },
         {
           "@type": "Question",
+          "name": "How do I install Cockpit on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the zip, unzip it and drag Cockpit to Applications, or use Homebrew. It needs macOS 26 or later and runs on Apple silicon and Intel. It isn’t notarized, so macOS won’t open it the first time: go to System Settings → Privacy & Security and click Open Anyway. Cockpit starts empty; the bar at the top connects your calendar, Mail, Notion and more."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can Cockpit send or delete my mail?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It only reads. Gmail is connected with a separate app password that you can revoke at any time, and your data stays on your PC."
+            "text": "No. It only reads. On a Mac it reads the Mail app that’s already on it, and Messages too. On Windows, Gmail is connected with a separate app password that you can revoke at any time. Your data stays on your computer."
           }
         },
         {
@@ -134,7 +142,15 @@
           "name": "Which music apps work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On Windows, everything that shows up in the Windows media controls: Spotify, Apple Music, VLC, a browser tab and more."
+            "text": "On a Mac, Apple Music. On Windows, everything that shows up in the Windows media controls: Spotify, Apple Music, VLC, a browser tab and more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cockpit use AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you want it to. Without a key, nothing from your mail, messages or calendar goes to an AI service. Add your own Gemini key and you can ask Cockpit things in plain words, and it writes your briefings; it then sends Google the text it needs for that."
           }
         },
         {
@@ -175,13 +191,13 @@
             <p class="detail-tag">My whole day in one window.</p>
           </div>
         </header>
-        <p class="detail-intro">Cockpit is a free daily dashboard. On Windows 10 and 11 it puts your Google Calendar, the Gmail that needs a reply, your Notion tasks, your music and your portfolio in one window, around a ring that shows how far along your day is. No ads and no account of its own.</p>
+        <p class="detail-intro">Cockpit is a free daily dashboard for Mac and Windows. It puts your calendar, the mail that needs a reply, your Notion tasks, your music and your portfolio in one window, around a ring that shows how far along your day is. No ads and no account of its own.</p>
         <div class="detail-meta">
-          <span class="chip">macOS</span><span class="chip">SwiftUI</span><span class="chip">In daily use</span>
-          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-macOS-v1.0.0.zip">Download for Mac (.zip)</a>
-          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-Windows-x64-v1.0.0.zip">Download for Windows (.zip)</a>
+          <span class="chip">macOS 26+</span><span class="chip">Windows 10 &amp; 11</span><span class="chip">Free</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-macOS-v1.1.0.zip">Download for Mac (.zip)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-x64-v1.0.0.zip">Download for Windows (.zip)</a>
           <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">★ Star on GitHub</a>
-          <a class="btn btn-glass btn-sm" href="../articles/building-cockpit-macos-hud.html">Case Study →</a>
+          <a class="btn btn-glass btn-sm" href="../articles/building-cockpit-macos-hud.html">The iPad control surface →</a>
           <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/cockpit/">Share link</button>
         </div>
         <p style="margin: 12px 0 0; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
@@ -197,7 +213,7 @@
         <ul class="facts">
           <li><strong>A day dial.</strong> One ring shows what’s done, what’s planned and what needs me next.</li>
           <li><strong>Signals, not inboxes.</strong> Mail and messages are sorted down to the few things that need a reply.</li>
-          <li><strong>One timeline.</strong> macOS Calendar and Notion tasks together, with clashes flagged.</li>
+          <li><strong>One timeline.</strong> Your calendar and Notion tasks together, with clashes flagged.</li>
           <li><strong>A window that follows the sky.</strong> Dawn, day, dusk and night looks change with the time.</li>
         </ul>
 
@@ -220,27 +236,31 @@
           <p>Five screens: Today (the day dial), Agenda, Signals, Media and Portfolio. Signals isn’t an inbox: it only keeps the mail that needs something from you.</p>
           <h3>How do I see Google Calendar and Notion tasks in one window on Windows?</h3>
           <p>Paste your calendar’s secret iCal link in Cockpit and sign in with Notion. Both appear on one timeline, with clashes flagged. Other free ways: <a href="/guides/windows-daily-dashboard/">a free daily dashboard for Windows</a>.</p>
+          <h3>How do I install Cockpit on a Mac?</h3>
+          <p>Download the zip, unzip it and drag Cockpit to Applications, or use Homebrew. It needs macOS 26 or later and runs on Apple silicon and Intel. It isn’t notarized, so macOS won’t open it the first time: go to System Settings → Privacy &amp; Security and click Open Anyway. Cockpit starts empty; the bar at the top connects your calendar, Mail, Notion and more.</p>
           <h3>Can Cockpit send or delete my mail?</h3>
-          <p>No. It only reads. Gmail is connected with a separate app password that you can revoke at any time, and your data stays on your PC.</p>
+          <p>No. It only reads. On a Mac it reads the Mail app that’s already on it, and Messages too. On Windows, Gmail is connected with a separate app password that you can revoke at any time. Your data stays on your computer.</p>
           <h3>Which music apps work?</h3>
-          <p>On Windows, everything that shows up in the Windows media controls: Spotify, Apple Music, VLC, a browser tab and more.</p>
+          <p>On a Mac, Apple Music. On Windows, everything that shows up in the Windows media controls: Spotify, Apple Music, VLC, a browser tab and more.</p>
+          <h3>Does Cockpit use AI?</h3>
+          <p>Only if you want it to. Without a key, nothing from your mail, messages or calendar goes to an AI service. Add your own Gemini key and you can ask Cockpit things in plain words, and it writes your briefings; it then sends Google the text it needs for that.</p>
           <h3>How do I install Cockpit on Windows?</h3>
           <p>Download the zip, unzip it and open Cockpit.exe. You don’t need admin rights. It isn’t code-signed, so SmartScreen may ask once: click More info → Run anyway. There’s an ARM64 version for Snapdragon laptops in the GitHub release, and a setup guide in the zip.</p>
         </section>
 
         <div class="detail-foot">
-          <p class="built">Built with SwiftUI, EventKit, the Notion API, Apple Music and Gemini.</p>
+          <p class="built">The Mac app is built with SwiftUI and EventKit. Screens show sample data.</p>
           <a class="next" href="https://yorben.me/tape/">Next: Tape <span aria-hidden="true">→</span></a>
         </div>
       </article>
 
     <div class="download-card">
       <h3>Get Cockpit</h3>
-      <p>Free, native, and open source for macOS and Windows.</p>
+      <p>Free for Mac (macOS 26 or later) and Windows 10 and 11.</p>
       <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
-        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-macOS-v1.0.0.zip">Download for Mac (.zip)</a>
-        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-Windows-x64-v1.0.0.zip">Download for Windows (.zip)</a>
-        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">View Source on GitHub ★</a>
+        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-macOS-v1.1.0.zip">Download for Mac (.zip)</a>
+        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-x64-v1.0.0.zip">Download for Windows (.zip)</a>
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">Cockpit on GitHub ★</a>
       </div>
       <div style="margin-top: 16px;">
         <code style="display: inline-block; padding: 7px 14px; background: rgba(0,0,0,0.05); border-radius: 8px; font-family: 'Geist Mono', monospace; font-size: 13px; color: var(--ink); border: 1px solid var(--hairline); cursor: pointer;" title="Click to copy" onclick="navigator.clipboard.writeText('brew install --cask yvsleyen00941/tap/cockpit'); this.innerText = 'Copied to clipboard!'; setTimeout(() => this.innerText = 'brew install --cask yvsleyen00941/tap/cockpit', 2000);">brew install --cask yvsleyen00941/tap/cockpit</code>

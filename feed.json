@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/cockpit/#v1.1.0",
+      "url": "https://yorben.me/cockpit/",
+      "title": "Cockpit 1.1.0: the daily dashboard, now for Mac",
+      "content_text": "Cockpit for Mac is out: your calendar, Notion tasks, the mail and messages that need a reply, music and portfolio in one window, around a 24-hour day dial. Free, for macOS 26 or later, on Apple silicon and Intel. Version 1.1.0 replaces the earlier Mac download, which was a different app.",
+      "date_published": "2026-12-12T10:21:32+00:00"
+    },
+    {
       "id": "https://yorben.me/guides/beste-schnee-apps/",
       "url": "https://yorben.me/guides/beste-schnee-apps/",
       "title": "Vergleich: Die besten kostenlosen Schnee-Apps für PC und Mac (2026)",
@@ -257,8 +264,8 @@
     {
       "id": "https://yorben.me/cockpit/",
       "url": "https://yorben.me/cockpit/",
-      "title": "Cockpit: Unified Daily Productivity HUD for macOS & Windows",
-      "content_text": "Cockpit unifies your daily schedule, Notion workspaces, and real-time hardware telemetry into a single distraction-free popover and 24-hour day dial. Built natively with sub-millisecond responsiveness (<0.1% CPU idle overhead) for macOS and now Windows (x64 and ARM64). Free and open source under MIT.",
+      "title": "Cockpit for Windows: your whole day in one window",
+      "content_text": "Cockpit puts your calendar, Notion tasks, the mail that needs a reply, music and portfolio in one window, around a 24-hour day dial. Free for Windows 10 and 11, x64 and ARM64.",
       "date_published": "2026-11-23T11:00:00Z"
     },
     {

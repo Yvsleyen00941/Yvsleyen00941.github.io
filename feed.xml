@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:21:32 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Cockpit 1.1.0: the daily dashboard, now for Mac</title>
+      <link>https://yorben.me/cockpit/</link>
+      <guid isPermaLink="false">https://yorben.me/cockpit/#v1.1.0</guid>
+      <pubDate>Sat, 12 Dec 2026 10:21:32 GMT</pubDate>
+      <description><![CDATA[Cockpit for Mac is out: your calendar, Notion tasks, the mail and messages that need a reply, music and portfolio in one window, around a 24-hour day dial. Free, for macOS 26 or later, on Apple silicon and Intel. Version 1.1.0 replaces the earlier Mac download, which was a different app.]]></description>
+    </item>
 
     <item>
       <title>Vergleich: Die besten kostenlosen Schnee-Apps für PC und Mac (2026)</title>
@@ -612,11 +620,11 @@
     </item>
 
     <item>
-      <title>Cockpit: Unified Daily Productivity HUD for macOS &amp; Windows</title>
+      <title>Cockpit for Windows: your whole day in one window</title>
       <link>https://yorben.me/cockpit/</link>
       <guid isPermaLink="true">https://yorben.me/cockpit/</guid>
       <pubDate>Mon, 23 Nov 2026 11:00:00 GMT</pubDate>
-      <description><![CDATA[Cockpit unifies your daily schedule, Notion workspaces, and real-time hardware telemetry into a single distraction-free popover and 24-hour day dial. Built natively with sub-millisecond responsiveness (<0.1% CPU idle overhead) for macOS and now Windows (x64 and ARM64). Free and open source under MIT.]]></description>
+      <description><![CDATA[Cockpit puts your calendar, Notion tasks, the mail that needs a reply, music and portfolio in one window, around a 24-hour day dial. Free for Windows 10 and 11, x64 and ARM64.]]></description>
     </item>
 
     <item>

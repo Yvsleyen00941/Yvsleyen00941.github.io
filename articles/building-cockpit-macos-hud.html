@@ -109,16 +109,18 @@
 
     <div class="cta-box">
       <div>
-        <strong>Explore or Install Cockpit</strong>
-        <p style="margin: 4px 0 0; font-size: 14px; color: var(--muted);">Free, open-source native Mac productivity HUD</p>
+        <strong>Looking for the Cockpit dashboard?</strong>
+        <p style="margin: 4px 0 0; font-size: 14px; color: var(--muted);">Your whole day in one window, free for Mac and Windows</p>
       </div>
       <div class="cta-box-actions">
-        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.0.0/Cockpit-macOS-v1.0.0.zip">Download .zip</a>
+        <a class="btn btn-ink btn-sm" href="/cockpit/">Go to Cockpit</a>
         <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">★ Star on GitHub</a>
       </div>
     </div>
 
     <main class="article-body">
+      <p><em>This article is about Control Center, my iPad control surface with a Mac helper. It was first released under the name Cockpit. Today <a href="/cockpit/">Cockpit</a> is the daily dashboard for Mac and Windows.</em></p>
+
       <p>As developers and students, our daily workflow is constantly fragmented. In any given hour, we alternate between an editor, calendar notifications, music controls, Notion project trackers, and email threads.</p>
 
       <p>Most modern tools attempt to solve this by introducing yet another Electron app or web dashboard that consumes 2GB of RAM and sends telemetry across third-party cloud servers. I wanted something fundamentally different: a <strong>purely native, zero-cloud productivity heads-up display (HUD)</strong> engineered specifically for the Apple ecosystem. That project is <a href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">Cockpit</a>.</p>
@@ -157,17 +159,12 @@
       <h3>2. High-Performance SwiftUI Layout</h3>
       <p>Rendering rich data cards with sub-millisecond response requires avoiding unnecessary view graph recalculations. Cockpit isolates each quadrant (<em>Vitals</em>, <em>Schedule</em>, <em>Focus</em>, <em>Media</em>) into independent Observable models with targeted state projections, keeping 120Hz ProMotion animation fluid.</p>
 
-      <h2>Installation via Homebrew</h2>
-      <p>You can install Cockpit on macOS with a single terminal command through the official Homebrew tap:</p>
+      <h2>How to run it</h2>
+      <p>Control Center is built from source with Xcode. The steps are in <a href="https://github.com/Yvsleyen00941/Cockpit/blob/main/docs/CONTROL-CENTER.md" target="_blank" rel="noopener">its page on GitHub</a>.</p>
 
-      <p>
-        <span class="pill-copy" onclick="navigator.clipboard.writeText('brew install --cask Yvsleyen00941/tap/cockpit'); alert('Copied to clipboard!')">
-          <code>brew install --cask Yvsleyen00941/tap/cockpit</code> 📋
-        </span>
-      </p>
 
       <h2>Open Source &amp; Community</h2>
-      <p>Cockpit is completely free and open-source under the MIT license. Explore the code, inspect the architectural patterns, or contribute:</p>
+      <p>Control Center is completely free and open-source under the MIT license. Explore the code, inspect the architectural patterns, or contribute:</p>
 
       <ul>
         <li><strong>GitHub Repository:</strong> <a href="https://github.com/Yvsleyen00941/Cockpit" target="_blank" rel="noopener">github.com/Yvsleyen00941/Cockpit</a></li>

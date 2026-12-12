@@ -39,19 +39,23 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 
 ## Detailed Application Catalog
 
-### 1. Cockpit — Unified Daily Heads-Up Display & Menu Bar Control Surface
-- **Category**: Productivity, System Monitoring, Menu Bar Utility
-- **Platform**: macOS 14.0+ (Universal Binary) & Windows 10/11 (x64 and ARM64)
-- **Tech Stack**: Swift, SwiftUI, AppKit, native system APIs
-- **Description**: Cockpit merges personal calendar events, system telemetry (CPU, RAM, disk, network), quick-access Notion workspaces, and daily dial scheduling into a sleek floating HUD and menu bar item.
+### 1. Cockpit — Your Whole Day in One Window
+- **Category**: Productivity, daily dashboard, day planner
+- **Platform**: macOS 26+ (Apple silicon and Intel) and Windows 10/11 (x64 and ARM64)
+- **Price**: free, no account, no ads
+- **Description**: Cockpit puts your calendar, Notion tasks, the mail that needs a reply, music and portfolio in one window, around a 24-hour day dial that shows what is done, what is planned and what comes next.
 - **Key Features**:
-  - Sub-millisecond responsiveness; CPU overhead < 0.1% when idling.
-  - Zero third-party web views or Electron containers.
-  - Cross-platform desktop release: fully functional native Windows build.
+  - Five screens: Today, Portfolio, Agenda, Signals and Media.
+  - Signals is not an inbox: it keeps only the mail (and on a Mac, the Messages) that needs something from you. It reads, it never sends or deletes.
+  - Calendar and Notion tasks on one timeline, with clashes flagged.
+  - Portfolio with positions you enter yourself, quotes from Yahoo Finance, dividends and price alerts.
+  - The window follows the sky: dawn, day, dusk and night.
+  - AI (Ask Cockpit and briefings) is optional and needs your own Gemini key.
+- **Install on a Mac**: `brew install --cask Yvsleyen00941/tap/cockpit`, or the zip. It isn't notarized: click Open Anyway in System Settings → Privacy & Security the first time.
 - **Download**:
-  - macOS: https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-macOS-v1.0.0.zip
-  - Windows x64: https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-Windows-x64-v1.0.0.zip
-  - Windows ARM64: https://github.com/Yvsleyen00941/Cockpit/releases/latest/download/Cockpit-Windows-ARM64-v1.0.0.zip
+  - macOS: https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-macOS-v1.1.0.zip
+  - Windows x64: https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-x64-v1.0.0.zip
+  - Windows ARM64: https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.0/Cockpit-Windows-ARM64-v1.0.0.zip
 - **Landing Page**: https://yorben.me/cockpit/
 
 ### 2. Tape — Dock Corner Financial Ticker
