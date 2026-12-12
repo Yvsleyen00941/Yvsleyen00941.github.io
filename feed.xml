@@ -5,8 +5,104 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:46:20 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Guide: The best snow apps for Mac (2026)</title>
+      <link>https://yorben.me/guides/best-snow-apps-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-snow-apps-mac/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:46:20 GMT</pubDate>
+      <description><![CDATA[Twelve apps that make it snow on your Mac desktop, compared: which pile snow on your windows, which are free and which run on an older macOS. Frostline, Snow Now, iSnow and more.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best snow apps for Windows 11 and 10 (2026)</title>
+      <link>https://yorben.me/guides/best-snow-apps-windows-11/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-snow-apps-windows-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:42:20 GMT</pubDate>
+      <description><![CDATA[Nine ways to let it snow on your Windows 11 or 10 desktop, compared: Frostline, Snowpane, Desktop Hygge, Snowy Desktop, DesktopSnowOK and more. Most are free, some from the Microsoft Store.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best free HazeOver alternatives for Mac (2026)</title>
+      <link>https://yorben.me/guides/hazeover-alternatives/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/hazeover-alternatives/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:38:20 GMT</pubDate>
+      <description><![CDATA[Free and open-source Mac apps that dim, blur or freeze your background windows, compared with HazeOver: Veil, Dimmer, Dimsum, Blurred and what macOS does by itself.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best now playing widgets and apps for Mac (2026)</title>
+      <link>https://yorben.me/guides/best-now-playing-apps-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-now-playing-apps-mac/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:34:20 GMT</pubDate>
+      <description><![CDATA[Seven apps that show the song and album cover on your Mac, compared: Needle, Silicio, boring.notch, NowPlayr, Music Widget, Sleeve and Tuneful. Five are free.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best free stock ticker apps for Mac (2026)</title>
+      <link>https://yorben.me/guides/best-stock-ticker-apps-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-stock-ticker-apps-mac/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:30:20 GMT</pubDate>
+      <description><![CDATA[Six free ways to see stock and crypto prices on a Mac, compared: Tape beside the Dock, StockDock, TickerBar and Stock Ticker in the menu bar, Swish Finance and Apple’s widget.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best free PDF readers for Mac, for studying (2026)</title>
+      <link>https://yorben.me/guides/best-free-pdf-readers-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-free-pdf-readers-mac/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:26:20 GMT</pubDate>
+      <description><![CDATA[Six free PDF readers for Mac compared for students: Preview, Rime, Skim, Sioyek, Zotero and Highlights. Which one is best for focus, for papers and for notes.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: The best free website blockers and focus apps for students (2026)</title>
+      <link>https://yorben.me/guides/best-website-blockers-students/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/best-website-blockers-students/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:22:20 GMT</pubDate>
+      <description><![CDATA[Seven ways to keep TikTok, Instagram and YouTube away while you study on a Mac or Windows laptop, compared: Hup, LeechBlock, SelfControl, Cold Turkey, Freedom and more.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: 11 free Mac apps for students that really are free (2026)</title>
+      <link>https://yorben.me/guides/free-mac-apps-students/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/free-mac-apps-students/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:18:20 GMT</pubDate>
+      <description><![CDATA[Free Mac apps for studying, without a subscription or trial: for focus, PDFs, flashcards, sources, notes and sharing files. Most are open source, and a few work on Windows too.]]></description>
+    </item>
+
+    <item>
+      <title>Guide: A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window</title>
+      <link>https://yorben.me/guides/windows-daily-dashboard/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/windows-daily-dashboard/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:14:20 GMT</pubDate>
+      <description><![CDATA[See your Google Calendar, Gmail, Notion tasks and music in one window on Windows: what Widgets, Notion Calendar and Rainmeter can do, and Cockpit, a free day dashboard.]]></description>
+    </item>
+
+    <item>
+      <title>Gids: De beste gratis sneeuw-apps voor je pc en Mac (2026)</title>
+      <link>https://yorben.me/guides/beste-sneeuw-apps/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/beste-sneeuw-apps/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:10:20 GMT</pubDate>
+      <description><![CDATA[Laat het sneeuwen op je bureaublad: acht gratis sneeuw-apps voor Windows 11, 10 en Mac vergeleken. Bij welke blijft de sneeuw op je vensters liggen, en waar haal je ze?]]></description>
+    </item>
+
+    <item>
+      <title>Gids: De beste gratis websiteblokkers en focusapps voor studenten (2026)</title>
+      <link>https://yorben.me/guides/beste-websiteblokkers-studenten/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/beste-websiteblokkers-studenten/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:06:20 GMT</pubDate>
+      <description><![CDATA[TikTok, Instagram en YouTube weghouden terwijl je studeert? Zes gratis apps voor Mac en Windows vergeleken: Hup, LeechBlock NG, SelfControl, Cold Turkey, Freedom en Schermtijd.]]></description>
+    </item>
+
+    <item>
+      <title>Gids: 11 gratis Mac-apps voor studenten die echt gratis zijn (2026)</title>
+      <link>https://yorben.me/guides/gratis-mac-apps-studenten/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/gratis-mac-apps-studenten/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:02:20 GMT</pubDate>
+      <description><![CDATA[Gratis apps voor je MacBook als student, zonder abonnement of proefperiode: voor focus, pdf’s, flashcards, bronnen en notities. De meeste zijn open source.]]></description>
+    </item>
 
     <item>
       <title>Gids: Bloktips tegen afleiding, minder scrollen tijdens de blok</title>

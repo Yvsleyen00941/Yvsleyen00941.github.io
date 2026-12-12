@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free HazeOver Alternatives for Mac: 6 Apps Compared (2026) — Yorben</title>
+  <meta name="description" content="Free and open-source Mac apps that dim, blur or freeze your background windows, compared with HazeOver: Veil, Dimmer, Dimsum, Blurred and what macOS does by itself.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/hazeover-alternatives/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/hazeover-alternatives/">
+  <meta property="og:title" content="The best free HazeOver alternatives for Mac (2026)">
+  <meta property="og:description" content="Free and open-source Mac apps that dim, blur or freeze your background windows, compared with HazeOver: Veil, Dimmer, Dimsum, Blurred and what macOS does by itself.">
+  <meta property="og:image" content="https://yorben.me/assets/og/veil.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The best free HazeOver alternatives for Mac (2026)">
+  <meta name="twitter:description" content="Free and open-source Mac apps that dim, blur or freeze your background windows, compared with HazeOver: Veil, Dimmer, Dimsum, Blurred and what macOS does by itself.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/veil.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The best free HazeOver alternatives for Mac (2026)",
+      "description": "Free and open-source Mac apps that dim, blur or freeze your background windows, compared with HazeOver: Veil, Dimmer, Dimsum, Blurred and what macOS does by itself.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "image": "https://yorben.me/assets/og/veil.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/hazeover-alternatives/",
+      "about": {
+        "@id": "https://yorben.me/veil/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free HazeOver alternatives for Mac",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Veil",
+          "url": "https://yorben.me/veil/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dimmer",
+          "url": "https://github.com/mathiasthu/dimmer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dimsum",
+          "url": "https://github.com/nshi/dimsum"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Blurred",
+          "url": "https://apps.apple.com/us/app/id1497527363"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "HazeOver",
+          "url": "https://hazeover.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Monocle",
+          "url": "https://monocle.heyiam.dk/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The best free HazeOver alternatives for Mac (2026)",
+          "item": "https://yorben.me/guides/hazeover-alternatives/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free version of HazeOver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HazeOver has a free trial but no free version. Free apps that do the same are Dimmer and Dimsum (both open source) and Blurred (Mac App Store). Veil is free too, but it covers the background in frosted ice instead of dimming it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an open-source HazeOver alternative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: Dimmer, Dimsum and Veil are all open source under the MIT license."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which app hides everything except one window on a Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Veil hides everything except one app, or two: the desktop, the other windows, the Dock and the menu bar all disappear under frosted ice. Without an app, ⌥⌘H hides all other apps, but your desktop and the Dock stay visible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do these apps need Accessibility or Screen Recording permission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Veil needs neither. Dimsum asks for Accessibility. For the other apps, check what macOS asks when you open them the first time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there something like HazeOver for Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All apps on this page are for the Mac only. On Windows, shaking a window by its title bar minimises the others if you turn on title bar window shake in Settings → System → Multitasking."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">The best free HazeOver alternatives for Mac (2026)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">HazeOver dims everything behind the window you’re using, for $4.99. These apps do something similar for free, and most of them are open source. Here’s which one fits you.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/veil/freezing.webp" width="1800" height="1169" alt="A Mac screen freezing over with frosted ice from the edges, with one document staying clear" loading="eager" decoding="async"><figcaption>Veil: everything but the app I’m in freezes over.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p><strong>Want a soft dim behind the front window, like HazeOver?</strong> Get <a href="#dimmer">Dimmer</a> (free, open source, macOS 14 or later) or <a href="#blurred">Blurred</a> (free on the Mac App Store, macOS 12 or later).</p>
+      <p><strong>Want everything else really gone, the Dock and the menu bar included?</strong> Get <a href="#veil">Veil</a> (free, open source, macOS 26 or later). That one is mine. It doesn’t dim: it freezes the whole screen over and keeps at most two apps clear.</p>
+      <p>I made Veil, so I’m not neutral. Everything about the other apps comes from their own pages or their App Store listing, as of 12 December 2026. Prices are US prices and can change.</p>
+      <h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Price</th><th>What it does to the background</th><th>Needs</th></tr></thead>
+<tbody>
+<tr><th><a href="/veil/">Veil</a></th><td>Free, open source (MIT)</td><td>Covers everything in frosted ice, Dock and menu bar too. One or two apps stay clear</td><td>macOS 26</td></tr>
+<tr><th>Dimmer</th><td>Free, open source (MIT)</td><td>Dims every window behind the one you’re in, 10% to 80%</td><td>macOS 14</td></tr>
+<tr><th>Dimsum</th><td>Free, open source (MIT)</td><td>Dims everything behind the active window</td><td>macOS 13, Accessibility permission</td></tr>
+<tr><th>Blurred</th><td>Free (Mac App Store)</td><td>Dims the windows behind, per screen or on one screen</td><td>macOS 12</td></tr>
+<tr><th>HazeOver</th><td>$4.99 once, free trial</td><td>Dims the windows behind the active one, per monitor if you want</td><td>macOS 14</td></tr>
+<tr><th>Monocle</th><td>Paid, 7-day trial</td><td>Blurs the background instead of dimming it</td><td>See its site</td></tr>
+<tr><th>Hide Others (⌥⌘H)</th><td>Built in</td><td>Hides the windows of every other app</td><td>Any Mac</td></tr>
+</tbody></table></div>
+      <h2 id="veil">1. Veil</h2>
+      <p>Press ⌥ Space and frost grows in from the edges of the screen until everything is frozen, except the app you’re in. You can thaw one more app, for example your notes next to a PDF. Never a third: when you switch to another app, it stays under the ice and Veil asks which of the two it should replace.</p>
+      <p>It’s free and open source, and it needs no Accessibility or Screen Recording permission and no internet connection. Push the pointer against an edge of the screen and the Dock or the menu bar thaws for a moment. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>.</p>
+      <p><strong>Good for:</strong> studying and writing, when a dimmed window is still too tempting.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/veil">brew install --cask Yvsleyen00941/tap/veil</button></p>
+      <h2 id="dimmer">2. Dimmer</h2>
+      <p><a href="https://github.com/mathiasthu/dimmer" rel="noopener">Dimmer</a> is the closest free copy of what HazeOver does. It fades out everything behind the window you’re working in, on every screen, with one slider in the menu bar. The app is a 66 KB download and its maker measured no CPU use while you’re not switching windows.</p>
+      <p><strong>Good for:</strong> HazeOver’s effect without paying, on a Mac with macOS 14 or later.</p>
+      <h2 id="dimsum">3. Dimsum</h2>
+      <p><a href="https://github.com/nshi/dimsum" rel="noopener">Dimsum</a> is another small open-source dimmer, for macOS 13 and later. It asks for the Accessibility permission to follow your windows, and it isn’t notarized either.</p>
+      <p><strong>Good for:</strong> macOS 13, if you prefer open source.</p>
+      <h2 id="blurred">4. Blurred</h2>
+      <p><a href="https://apps.apple.com/us/app/id1497527363" rel="noopener">Blurred</a> dims your inactive windows and comes from the Mac App Store, so there’s no warning when you open it. Choose between one focused window on the main screen or one per screen, and switch it on and off with a shortcut.</p>
+      <p><strong>Good for:</strong> the easiest install, and older Macs with macOS 12.</p>
+      <h2>5. HazeOver itself</h2>
+      <p><a href="https://hazeover.com/" rel="noopener">HazeOver</a> is the one all the others are compared with: more than 4,400 ratings, years of updates, and support for several monitors. It costs $4.99 once, with a free trial. If you like the effect, it’s worth the price of a coffee.</p>
+      <p><strong>Good for:</strong> something proven, from the App Store.</p>
+      <h2>6. Free and already on your Mac</h2>
+      <p><strong>⌥⌘H</strong> hides every app except the one in front. <strong>⌃⌘F</strong> makes a window full screen. Neither dims anything, but both cost nothing and take one second. More on those in <a href="/guides/dim-background-windows-mac/">how to dim or hide background windows on a Mac</a>.</p>
+      <figure class="guide-shot"><img src="/assets/work/veil/pair.webp" width="2000" height="1299" alt="Two apps side by side, clear, with everything around them under frosted ice" loading="lazy" decoding="async"><figcaption>Veil with two apps clear. The rest of the screen is ice.</figcaption></figure>
+      <h2>Questions</h2>
+      <h3>Is there a free version of HazeOver?</h3><p>HazeOver has a free trial but no free version. Free apps that do the same are Dimmer and Dimsum (both open source) and Blurred (Mac App Store). Veil is free too, but it covers the background in frosted ice instead of dimming it.</p><h3>Is there an open-source HazeOver alternative?</h3><p>Yes: Dimmer, Dimsum and Veil are all open source under the MIT license.</p><h3>Which app hides everything except one window on a Mac?</h3><p>Veil hides everything except one app, or two: the desktop, the other windows, the Dock and the menu bar all disappear under frosted ice. Without an app, ⌥⌘H hides all other apps, but your desktop and the Dock stay visible.</p><h3>Do these apps need Accessibility or Screen Recording permission?</h3><p>Veil needs neither. Dimsum asks for Accessibility. For the other apps, check what macOS asks when you open them the first time.</p><h3>Is there something like HazeOver for Windows?</h3><p>All apps on this page are for the Mac only. On Windows, shaking a window by its title bar minimises the others if you turn on title bar window shake in Settings → System → Multitasking.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Veil</strong>
+        <p>Everything freezes over, except the one or two apps you’re in. Free and open source.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/veil/">Get Veil</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Veil">Source on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/dim-background-windows-mac/">How to dim or hide background windows on a Mac →</a><a href="/guides/focus-on-writing-thesis/">How to focus on writing your thesis (Mac) →</a><a href="/guides/best-free-pdf-readers-mac/">The best free PDF readers for Mac →</a><a href="/guides/best-website-blockers-students/">The best website blockers for students →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/veil.webp" width="56" height="56" alt="Veil icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

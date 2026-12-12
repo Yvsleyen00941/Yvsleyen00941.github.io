@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free Daily Dashboard for Windows 11: Calendar, Mail, Notion — Yorben</title>
+  <meta name="description" content="See your Google Calendar, Gmail, Notion tasks and music in one window on Windows: what Widgets, Notion Calendar and Rainmeter can do, and Cockpit, a free day dashboard.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/windows-daily-dashboard/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/windows-daily-dashboard/">
+  <meta property="og:title" content="A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window">
+  <meta property="og:description" content="See your Google Calendar, Gmail, Notion tasks and music in one window on Windows: what Widgets, Notion Calendar and Rainmeter can do, and Cockpit, a free day dashboard.">
+  <meta property="og:image" content="https://yorben.me/assets/og/cockpit.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window">
+  <meta name="twitter:description" content="See your Google Calendar, Gmail, Notion tasks and music in one window on Windows: what Widgets, Notion Calendar and Rainmeter can do, and Cockpit, a free day dashboard.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/cockpit.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window",
+      "description": "See your Google Calendar, Gmail, Notion tasks and music in one window on Windows: what Widgets, Notion Calendar and Rainmeter can do, and Cockpit, a free day dashboard.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "image": "https://yorben.me/assets/og/cockpit.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/windows-daily-dashboard/",
+      "about": {
+        "@id": "https://yorben.me/cockpit/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free ways to get a daily dashboard on Windows",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cockpit",
+          "url": "https://yorben.me/cockpit/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Windows Widgets",
+          "url": "https://support.microsoft.com/windows"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Notion Calendar",
+          "url": "https://www.notion.com/product/calendar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Rainmeter",
+          "url": "https://www.rainmeter.net"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window",
+          "item": "https://yorben.me/guides/windows-daily-dashboard/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free dashboard app for Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cockpit is free and shows Google Calendar, the Gmail that needs a reply, Notion tasks, music and your portfolio in one window. Windows also has a Widgets board (Win+W), and Rainmeter is free if you want to build your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I see Google Calendar and Notion tasks together on Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cockpit puts both on one timeline and flags overlaps. Notion Calendar shows them in one week view."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Cockpit send or delete my mail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It reads Gmail with a separate app password that you can revoke at any time, and it never sends, moves or deletes anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cockpit work on Windows 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on Windows 10 version 1809 or later and on Windows 11, on x64 and ARM64."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cockpit cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It’s free, without ads or an account. You only need accounts for the services you choose to connect, such as Google or Notion."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">A free daily dashboard for Windows 11 and 10: calendar, mail, Notion and music in one window</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Calendar in one tab, mail in another, deadlines in Notion, music somewhere behind it all. Here are four free ways to see your day in one place on a Windows PC.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/cockpit/today.webp" width="2000" height="1250" alt="Cockpit’s Today view, with a round day dial that shows what is done, planned and next" loading="eager" decoding="async"><figcaption>Cockpit: the whole day around one dial.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p><strong>Agenda, mail that needs a reply, Notion tasks, music and your portfolio in one window:</strong> <a href="#cockpit">Cockpit</a> (free, no account). That one is mine. <strong>Your calendar and Notion deadlines in one week view:</strong> <a href="#notioncal">Notion Calendar</a> (free). <strong>Only a quick look at the weather and your agenda:</strong> the <a href="#widgets">Widgets</a> board that’s already in Windows. <strong>Build it yourself:</strong> <a href="#rainmeter">Rainmeter</a> (free, open source).</p>
+      <p>I made Cockpit, so I’m not neutral. Everything about the other apps comes from their own pages or their store listing, as of 12 December 2026. Prices are US prices and can change.</p>
+      <h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Price</th><th>Calendar</th><th>Mail</th><th>Notion tasks</th><th>Music</th></tr></thead>
+<tbody>
+<tr><th><a href="/cockpit/">Cockpit</a></th><td>Free</td><td>Google Calendar</td><td>Gmail, only what needs a reply</td><td>Yes, you can tick them off</td><td>Any player</td></tr>
+<tr><th>Widgets</th><td>Built in</td><td>Outlook Calendar</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><th>Notion Calendar</th><td>Free</td><td>Google and others</td><td>No</td><td>Yes, as dates in your week</td><td>No</td></tr>
+<tr><th>Rainmeter</th><td>Free, open source</td><td>With a skin</td><td>With a skin</td><td>With a skin</td><td>With a skin</td></tr>
+</tbody></table></div>
+      <h2 id="cockpit">1. Cockpit</h2>
+      <p>Cockpit puts your whole day around one ring: what’s done, what’s planned and what comes next. The rest is one key away, Ctrl+1 to Ctrl+5.</p>
+      <ul>
+        <li><strong>Agenda.</strong> Your Google Calendar and your Notion tasks on one timeline, and it flags where they clash.</li>
+        <li><strong>Signals.</strong> Not an inbox. It reads your Gmail and keeps only the mail that needs something from you.</li>
+        <li><strong>Media.</strong> Whatever is playing: Spotify, Apple Music, VLC or a browser tab.</li>
+        <li><strong>Portfolio.</strong> Your stocks and what moved today, with quotes from Yahoo Finance.</li>
+        <li><strong>Quick capture.</strong> Press Ctrl+Alt+N and type “Report friday 17:00”. It becomes a task or an event.</li>
+      </ul>
+      <p>How to get it: download the zip for a normal PC (x64) or a Snapdragon laptop (ARM64) from <a href="/cockpit/">the Cockpit page</a>, unzip it and open <code>Cockpit.exe</code>. There’s nothing to install and you don’t need admin rights. It isn’t code-signed, so SmartScreen may ask once: <strong>More info</strong>, then <strong>Run anyway</strong>. The setup guide is in the zip.</p>
+      <p>Everything is optional: connect only what you use. It only reads your mail, it never sends or deletes anything, and your data stays on your PC. AI summaries only work if you add your own free Gemini key. The Windows version is still young. If something breaks, <a href="https://github.com/Yvsleyen00941/Cockpit/issues" rel="noopener">tell me</a>.</p>
+      <p><strong>Good for:</strong> one window that stays open all day.</p>
+      <figure class="guide-shot"><img src="/assets/work/cockpit/signals.webp" width="1800" height="728" alt="Cockpit’s Signals: three messages that need a reply, with buttons to handle, park or mute them" loading="lazy" decoding="async"><figcaption>Signals: the few messages that need you. The pictures show the Mac look; on Windows the layout is the same.</figcaption></figure>
+      <h2 id="widgets">2. The Widgets board</h2>
+      <p>Press <strong>Win+W</strong>. Windows 11 shows weather, your Outlook Calendar, Microsoft To Do and news. You can turn the news off in the board’s settings. It opens over your work and closes again, so it’s a quick look, not a dashboard that stays.</p>
+      <p><strong>Good for:</strong> people who already use Outlook and To Do.</p>
+      <h2 id="notioncal">3. Notion Calendar</h2>
+      <p><a href="https://www.notion.com/product/calendar" rel="noopener">Notion Calendar</a> shows your calendars and the dates from your Notion databases in one view, and you can drag a deadline to another day. It’s a calendar, so mail and music stay somewhere else.</p>
+      <p><strong>Good for:</strong> people who live in Notion and mostly need an agenda.</p>
+      <h2 id="rainmeter">4. Rainmeter</h2>
+      <p><a href="https://www.rainmeter.net" rel="noopener">Rainmeter</a> puts skins on your desktop: clocks, weather, system load, now playing. There are thousands of them and you can change everything, if you’re ready to spend an evening on it. Mail and Notion need extra work.</p>
+      <p><strong>Good for:</strong> people who like building the thing as much as using it.</p>
+      <h2>Questions</h2>
+      <h3>Is there a free dashboard app for Windows 11?</h3><p>Yes. Cockpit is free and shows Google Calendar, the Gmail that needs a reply, Notion tasks, music and your portfolio in one window. Windows also has a Widgets board (Win+W), and Rainmeter is free if you want to build your own.</p><h3>How do I see Google Calendar and Notion tasks together on Windows?</h3><p>Cockpit puts both on one timeline and flags overlaps. Notion Calendar shows them in one week view.</p><h3>Can Cockpit send or delete my mail?</h3><p>No. It reads Gmail with a separate app password that you can revoke at any time, and it never sends, moves or deletes anything.</p><h3>Does Cockpit work on Windows 10?</h3><p>Yes, on Windows 10 version 1809 or later and on Windows 11, on x64 and ARM64.</p><h3>Does Cockpit cost anything?</h3><p>No. It’s free, without ads or an account. You only need accounts for the services you choose to connect, such as Google or Notion.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Cockpit for Windows</strong>
+        <p>Your whole day in one window. Free.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/cockpit/">Get Cockpit</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Cockpit/releases">Releases on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/best-website-blockers-students/">The best free website blockers for students →</a><a href="/guides/snow-on-windows-desktop/">How to make it snow on your Windows desktop →</a><a href="/guides/">All guides →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/cockpit.webp" width="56" height="56" alt="Cockpit icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

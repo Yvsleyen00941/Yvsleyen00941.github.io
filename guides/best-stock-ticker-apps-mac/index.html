@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Best Free Stock Ticker Apps for Mac: 6 Compared (2026) — Yorben</title>
+  <meta name="description" content="Six free ways to see stock and crypto prices on a Mac, compared: Tape beside the Dock, StockDock, TickerBar and Stock Ticker in the menu bar, Swish Finance and Apple’s widget.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/best-stock-ticker-apps-mac/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/best-stock-ticker-apps-mac/">
+  <meta property="og:title" content="The best free stock ticker apps for Mac (2026)">
+  <meta property="og:description" content="Six free ways to see stock and crypto prices on a Mac, compared: Tape beside the Dock, StockDock, TickerBar and Stock Ticker in the menu bar, Swish Finance and Apple’s widget.">
+  <meta property="og:image" content="https://yorben.me/assets/og/tape.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The best free stock ticker apps for Mac (2026)">
+  <meta name="twitter:description" content="Six free ways to see stock and crypto prices on a Mac, compared: Tape beside the Dock, StockDock, TickerBar and Stock Ticker in the menu bar, Swish Finance and Apple’s widget.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tape.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The best free stock ticker apps for Mac (2026)",
+      "description": "Six free ways to see stock and crypto prices on a Mac, compared: Tape beside the Dock, StockDock, TickerBar and Stock Ticker in the menu bar, Swish Finance and Apple’s widget.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "image": "https://yorben.me/assets/og/tape.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/best-stock-ticker-apps-mac/",
+      "about": {
+        "@id": "https://yorben.me/tape/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free stock ticker apps for Mac",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tape",
+          "url": "https://yorben.me/tape/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "StockDock",
+          "url": "https://stockdockapp.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TickerBar",
+          "url": "https://github.com/terrifiedbug/tickerbar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Stock Ticker",
+          "url": "https://apps.apple.com/us/app/id1581467954"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Swish Finance",
+          "url": "https://apps.apple.com/us/app/id1502923895"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Apple Stocks widget",
+          "url": "https://support.apple.com/guide/stocks/welcome/mac"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The best free stock ticker apps for Mac (2026)",
+          "item": "https://yorben.me/guides/best-stock-ticker-apps-mac/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best free stock ticker for Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a ticker on the desktop: Tape, which sits beside the Dock. For the menu bar with a portfolio: StockDock. Both are free and open source and need no account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have a stock ticker on my Mac desktop that’s always visible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Tape sits beside the Dock, so it stays visible while you work. Apple’s Stocks widget is on the desktop and disappears behind your windows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do they show crypto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tape and StockDock show crypto as well as stocks. Swish Finance allows one crypto widget in its free version."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the prices real-time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tape uses Yahoo Finance, which can be up to 15 minutes behind on some exchanges. Stock Ticker refreshes every 60 seconds and says it isn’t a real-time ticker. StockDock says it streams live quotes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an API key or an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for Tape and not for StockDock. You add a symbol and the price appears."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">The best free stock ticker apps for Mac (2026)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Prices beside the Dock, in the menu bar or as a widget: these six show your stocks on a Mac all day, for free. The difference is where they sit and how much they show.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/tape/corner.webp" width="1880" height="604" alt="A stock ticker with a logo, a price and the day’s move in the corner beside the Mac Dock" loading="eager" decoding="async"><figcaption>Tape: one stock at a time, beside the Dock.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p><strong>On the desktop, beside the Dock:</strong> <a href="#tape">Tape</a> (free, open source, that one is mine). <strong>In the menu bar, with your portfolio:</strong> <a href="#stockdock">StockDock</a> (free, open source). <strong>As a chart on the desktop:</strong> <a href="#swish">Swish Finance</a> (free for up to three widgets). <strong>No install at all:</strong> Apple’s own <a href="#apple">Stocks widget</a>.</p>
+      <p>I made Tape, so I’m not neutral. Everything about the other apps comes from their own pages or their App Store listing, as of 12 December 2026. Prices are US prices and can change. This page compares apps. It isn’t advice on what to buy.</p>
+      <h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Price</th><th>Where it sits</th><th>What it shows</th><th>Needs</th></tr></thead>
+<tbody>
+<tr><th><a href="/tape/">Tape</a></th><td>Free, open source (MIT)</td><td>Beside the Dock</td><td>One stock, fund, index or coin at a time: logo, price, today’s move</td><td>macOS 26</td></tr>
+<tr><th>StockDock</th><td>Free, open source (MIT)</td><td>Menu bar</td><td>Live quotes, crypto and currencies, plus your portfolio’s profit and loss</td><td>macOS 14</td></tr>
+<tr><th>TickerBar</th><td>Free, open source (MIT)</td><td>Menu bar</td><td>One pinned stock, or your watchlist in rotation; charts, alerts and holdings in the menu</td><td>macOS 14</td></tr>
+<tr><th>Stock Ticker</th><td>Free (Mac App Store)</td><td>Menu bar</td><td>All your tickers next to each other, every 60 seconds</td><td>macOS 13</td></tr>
+<tr><th>Swish Finance</th><td>Free for 3 widgets, then paid</td><td>Desktop widgets</td><td>Small charts of stocks and funds, up to one month back</td><td>macOS 13</td></tr>
+<tr><th>Stocks widget</th><td>Built in</td><td>Desktop or Notification Center</td><td>One symbol or your watchlist</td><td>macOS 14 for the desktop</td></tr>
+</tbody></table></div>
+      <h2 id="tape">1. Tape (beside the Dock)</h2>
+      <p>Tape measures your Dock and sits in the corner it leaves empty. It shows one ticker at a time, with the company’s logo, the price and today’s move in green or red, then the next one comes into focus. On a small laptop it becomes compact by itself.</p>
+      <p>Stocks, indexes, funds and crypto all work. The quotes come from Yahoo Finance, so some exchanges are up to 15 minutes behind. No account, no API key. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>.</p>
+      <p><strong>Good for:</strong> a calm glance at your watchlist, with a free menu bar.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/tape">brew install --cask Yvsleyen00941/tap/tape</button></p>
+      <h2 id="stockdock">2. StockDock (menu bar, with a portfolio)</h2>
+      <p><a href="https://stockdockapp.com" rel="noopener">StockDock</a> puts live quotes in the menu bar and keeps track of what your own portfolio gained or lost. It does stocks, funds, indices, crypto and currencies, needs no account and gets updates often.</p>
+      <p><strong>Good for:</strong> following your own positions, not just prices.</p>
+      <h2>3. TickerBar (menu bar)</h2>
+      <p><a href="https://github.com/terrifiedbug/tickerbar" rel="noopener">TickerBar</a> keeps one price in the menu bar, or rotates through your watchlist and skips markets that are closed. Open it for day charts, price alerts and your holdings. It’s notarized by Apple, so it opens without a warning.</p>
+      <p><strong>Good for:</strong> price alerts, and an install without a warning.</p>
+      <h2>4. Stock Ticker (menu bar)</h2>
+      <p><a href="https://apps.apple.com/us/app/id1581467954" rel="noopener">Stock Ticker</a> shows all the tickers you choose at once, refreshed every 60 seconds, in eight layouts. Its own page warns that it disappears when the menu bar runs out of room, so keep the list short on a laptop.</p>
+      <p><strong>Good for:</strong> two or three symbols, from the App Store.</p>
+      <h2 id="swish">5. Swish Finance (charts on the desktop)</h2>
+      <p><a href="https://apps.apple.com/us/app/id1502923895" rel="noopener">Swish Finance</a> places small charts on your desktop. Three widgets are free, and you can enter holdings to see your profit or loss. Longer time ranges and more widgets are in the paid version.</p>
+      <p><strong>Good for:</strong> charts instead of numbers.</p>
+      <h2 id="apple">6. Apple’s Stocks widget</h2>
+      <p>Right-click the desktop, choose Edit Widgets, search for Stocks and drag it where you want it. It’s free and already there. It hides behind your windows, though, and it doesn’t rotate through your list.</p>
+      <p><strong>Good for:</strong> everyone, as a first try.</p>
+      <figure class="guide-shot"><img src="/assets/work/tape/watchlist.webp" width="1069" height="1029" alt="Tape’s watchlist, with a logo and colour for each stock" loading="lazy" decoding="async"><figcaption>Tape’s watchlist. Each colour comes from the logo.</figcaption></figure>
+      <h2>Questions</h2>
+      <h3>What is the best free stock ticker for Mac?</h3><p>For a ticker on the desktop: Tape, which sits beside the Dock. For the menu bar with a portfolio: StockDock. Both are free and open source and need no account.</p><h3>Can I have a stock ticker on my Mac desktop that’s always visible?</h3><p>Yes. Tape sits beside the Dock, so it stays visible while you work. Apple’s Stocks widget is on the desktop and disappears behind your windows.</p><h3>Do they show crypto?</h3><p>Tape and StockDock show crypto as well as stocks. Swish Finance allows one crypto widget in its free version.</p><h3>Are the prices real-time?</h3><p>Tape uses Yahoo Finance, which can be up to 15 minutes behind on some exchanges. Stock Ticker refreshes every 60 seconds and says it isn’t a real-time ticker. StockDock says it streams live quotes.</p><h3>Do I need an API key or an account?</h3><p>Not for Tape and not for StockDock. You add a symbol and the price appears.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Tape</strong>
+        <p>One stock at a time, beside the Dock. Free and open source.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/tape/">Get Tape</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Tape">Source on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/stock-ticker-mac-desktop/">How to get a stock ticker on your Mac desktop, free →</a><a href="/guides/free-mac-apps-students/">Free open-source Mac apps for students →</a><a href="/guides/best-now-playing-apps-mac/">The best now playing apps for Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/tape.webp" width="56" height="56" alt="Tape icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
