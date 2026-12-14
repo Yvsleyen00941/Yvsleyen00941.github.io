@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/rime/#v1.1.1",
+      "url": "https://yorben.me/rime/",
+      "title": "Rime 1.1.1: quicker answers about your PDF",
+      "content_text": "Answers in Rime start sooner. It now asks Google’s quickest free Gemini model first; if that stays silent for 2.5 seconds, a second model gets the same question, and whichever writes first gives the answer. If nothing comes after 30 seconds, Rime says so. Free and open source, for macOS 27 or later.",
+      "date_published": "2026-12-14T18:36:20+00:00"
+    },
+    {
       "id": "https://yorben.me/rime/#v1.1.0",
       "url": "https://yorben.me/rime/",
       "title": "Rime 1.1.0: ask about your PDF, and two PDFs side by side",

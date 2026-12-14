@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:53:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:36:20 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Rime 1.1.1: quicker answers about your PDF</title>
+      <link>https://yorben.me/rime/</link>
+      <guid isPermaLink="false">https://yorben.me/rime/#v1.1.1</guid>
+      <pubDate>Mon, 14 Dec 2026 18:36:20 GMT</pubDate>
+      <description><![CDATA[Answers in Rime start sooner. It now asks Google’s quickest free Gemini model first; if that stays silent for 2.5 seconds, a second model gets the same question, and whichever writes first gives the answer. If nothing comes after 30 seconds, Rime says so. Free and open source, for macOS 27 or later.]]></description>
+    </item>
 
     <item>
       <title>Rime 1.1.0: ask about your PDF, and two PDFs side by side</title>

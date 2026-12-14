@@ -96,7 +96,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - Ask about the PDF (⌘K, or Explain, Simpler and Example on selected text): the answer appears beside the sentence it came from and can be kept as a note. Uses Google Gemini with the reader's own key, kept in the Keychain. The question, the PDF's text and a picture of the page go to Google only when asking.
   - Two PDFs side by side, each with its own zoom, controls and undo.
   - Free and open source (MIT), no tracking, no network access without a Gemini key.
-- **Download**: https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.0/Rime-macOS-v1.1.0.zip
+- **Download**: https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.1/Rime-macOS-v1.1.1.zip
 - **Landing Page**: https://yorben.me/rime/
 
 ### 5. Veil — System-Wide Frost for Two Apps
