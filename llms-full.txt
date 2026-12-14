@@ -86,7 +86,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 
 ### 4. Rime — Zero-Distraction PDF Engine
 - **Category**: Utilities, Productivity, Reading
-- **Platform**: macOS 27+
+- **Platform**: macOS 27+, iPadOS 26+
 - **Tech Stack**: Swift, PDFKit, SwiftUI
 - **Description**: Designed for deep reading and research. When active, Rime freezes out distracting background windows with an icy, frosted glass backdrop.
 - **Key Features**:
@@ -95,6 +95,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - Markup other apps understand: highlight, underline, notes, rectangles, ovals, lines and arrows in six colours, saved as standard PDF annotations, with autosave and undo.
   - Ask about the PDF (⌘K, or Explain, Simpler and Example on selected text): the answer appears beside the sentence it came from and can be kept as a note. Uses Google Gemini with the reader's own key, kept in the Keychain. The question, the PDF's text and a picture of the page go to Google only when asking.
   - Two PDFs side by side, each with its own zoom, controls and undo.
+  - On the iPad: the same ice, markup, questions and two PDFs, plus a PencilKit pen and notebooks of lined or plain paper. Not in the App Store; installed from the source with Xcode.
   - Free and open source (MIT), no tracking, no network access without a Gemini key.
 - **Download**: https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.1/Rime-macOS-v1.1.1.zip
 - **Landing Page**: https://yorben.me/rime/

@@ -412,7 +412,7 @@
               <img class="app-icon" src="assets/icons/rime.webp" width="256" height="256" alt="">
               <div>
                 <h3>Rime</h3>
-                <p class="platform">macOS · study</p>
+                <p class="platform">macOS · iPad · study</p>
               </div>
             </div>
             <p class="card-line">A PDF reader where only the page is left. Everything else on the screen freezes over.</p>
@@ -849,10 +849,10 @@
           </div>
         </header>
         <div class="detail-meta">
-          <span class="chip">macOS 27</span><span class="chip">PDFKit · Core Animation</span><span class="chip">Version 1.1.1</span>
+          <span class="chip">macOS 27</span><span class="chip">iPadOS 26</span><span class="chip">PDFKit · Core Animation</span><span class="chip">Version 1.1.1</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.1/Rime-macOS-v1.1.1.zip">Download for Mac (.zip)</a>
           <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Rime" target="_blank" rel="noopener">★ Star on GitHub</a>
-          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/rime/">Share link</button>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/rime/" style="margin-left: 0">Share link</button>
         </div>
 
         <figure class="shot shot-hero media-mac">
@@ -867,6 +867,7 @@
           <li><strong>Freezes, then melts.</strong> Ice grows in from the screen edges when I start reading and melts away when I switch apps.</li>
           <li><strong>Everything goes quiet.</strong> Widgets, icons, the Dock and the menu bar disappear under it. The controls fade as soon as I read.</li>
           <li><strong>Preview’s tools, kept.</strong> Pinch to zoom, highlight, underline, notes, shapes and export, saved as standard PDF markup.</li>
+          <li style="grid-column: 1 / -1"><strong>On the iPad too.</strong> The same ice, questions and two PDFs, plus a pen for Apple Pencil and notebooks of lined or plain paper. It isn’t in the App Store: <a href="https://github.com/Yvsleyen00941/Rime#install" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: underline; text-underline-offset: 3px">you install it with Xcode</a>, from a Mac.</li>
         </ul>
 
         <div class="shots">
@@ -888,10 +889,14 @@
           <div class="shot-row">
             <figure class="shot media-mac" style="--ar: 7.087"><img loading="lazy" decoding="async" src="assets/work/rime/controls.webp" width="1630" height="230" alt="The control capsule with shapes and colours"><figcaption>The capsule: page, zoom, tools, shapes and colours.</figcaption></figure>
           </div>
+          <div class="shot-row">
+            <figure class="shot media-ipad" style="--ar: 1.450"><img loading="lazy" decoding="async" src="assets/work/rime/ipad-ask.webp" width="1800" height="1241" alt="Rime on the iPad: lecture notes on frosted ice, with an answer in the margin beside the sentence it came from"><figcaption>On the iPad: an answer in the margin.</figcaption></figure>
+            <figure class="shot media-ipad" style="--ar: 1.450"><img loading="lazy" decoding="async" src="assets/work/rime/ipad-side-by-side.webp" width="1800" height="1241" alt="Rime on the iPad: lecture notes on the left and an exercise sheet on the right, each with its own controls"><figcaption>Notes and exercises side by side on the iPad.</figcaption></figure>
+          </div>
         </div>
 
         <div class="detail-foot">
-          <p class="built">Built with AppKit, PDFKit, SwiftUI, Core Image and Core Animation. Screens show demo lecture notes and demo answers.</p>
+          <p class="built">Built with AppKit, UIKit, PDFKit, PencilKit, SwiftUI, Core Image and Core Animation. Screens show demo lecture notes and demo answers.</p>
           <a class="next" href="#cockpit">Next: Cockpit <span aria-hidden="true">→</span></a>
         </div>
       </article>

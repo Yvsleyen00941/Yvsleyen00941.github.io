@@ -59,7 +59,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "Rime",
-      "operatingSystem": "macOS 27.0 or later",
+      "operatingSystem": "macOS 27.0 or later, iPadOS 26.0 or later",
       "applicationCategory": "UtilitiesApplication",
       "offers": {
         "@type": "Offer",
@@ -78,6 +78,7 @@
       "url": "https://yorben.me/rime/",
       "alternateName": [
         "Rime for Mac",
+        "Rime for iPad",
         "Rime PDF reader"
       ],
       "applicationSubCategory": "PDF reader",
@@ -166,6 +167,14 @@
         },
         {
           "@type": "Question",
+          "name": "Is there a Rime for iPad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for iPadOS 26 or later. It has the same ice, highlights, notes, questions and two PDFs side by side, plus a pen for Apple Pencil and notebooks of lined or plain paper. PDFs stay where they are in Files or iCloud Drive, so your markup also shows up on the Mac. It isn’t in the App Store: download the project, open Rime.xcodeproj in Xcode on a Mac, choose the Rime iPad scheme and your iPad, pick your own team and press Run. With a free Apple account you have to install it again every 7 days."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What’s the difference between Rime, Preview and Skim?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -202,12 +211,12 @@
             <p class="detail-tag">Only the page. The rest freezes over.</p>
           </div>
         </header>
-        <p class="detail-intro">Rime is a free, distraction-free PDF reader for Mac, made for studying. Open a PDF and everything around the page freezes over into frosted ice: the desktop, its widgets, the Dock and the menu bar. Highlights and notes are saved as standard PDF markup. You can ask questions about what you’re reading, with your own Gemini key, and put two PDFs side by side. It’s open source, and without a key it never goes online.</p>
+        <p class="detail-intro">Rime is a free, distraction-free PDF reader for Mac, made for studying. Open a PDF and everything around the page freezes over into frosted ice: the desktop, its widgets, the Dock and the menu bar. Highlights and notes are saved as standard PDF markup. You can ask questions about what you’re reading, with your own Gemini key, and put two PDFs side by side. There’s an iPad version too, with a pen for Apple Pencil. It’s open source, and without a key it never goes online.</p>
         <div class="detail-meta">
-          <span class="chip">macOS 27</span><span class="chip">PDFKit · Core Animation</span><span class="chip">Version 1.1.1</span>
+          <span class="chip">macOS 27</span><span class="chip">iPadOS 26</span><span class="chip">PDFKit · Core Animation</span><span class="chip">Version 1.1.1</span>
           <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.1/Rime-macOS-v1.1.1.zip">Download for Mac (.zip)</a>
           <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Rime" target="_blank" rel="noopener">★ Star on GitHub</a>
-          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/rime/">Share link</button>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/rime/" style="margin-left: 0">Share link</button>
         </div>
 
         <figure class="shot shot-hero media-mac">
@@ -222,6 +231,7 @@
           <li><strong>Freezes, then melts.</strong> Ice grows in from the screen edges when I start reading and melts away when I switch apps.</li>
           <li><strong>Everything goes quiet.</strong> Widgets, icons, the Dock and the menu bar disappear under it. The controls fade as soon as I read.</li>
           <li><strong>Preview’s tools, kept.</strong> Pinch to zoom, highlight, underline, notes, shapes and export, saved as standard PDF markup.</li>
+          <li style="grid-column: 1 / -1"><strong>On the iPad too.</strong> The same ice, questions and two PDFs, plus a pen for Apple Pencil and notebooks of lined or plain paper. It isn’t in the App Store: <a href="https://github.com/Yvsleyen00941/Rime#install" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: underline; text-underline-offset: 3px">you install it with Xcode</a>, from a Mac.</li>
         </ul>
 
         <div class="shots">
@@ -243,6 +253,10 @@
           <div class="shot-row">
             <figure class="shot media-mac" style="--ar: 7.087"><img loading="lazy" decoding="async" src="../assets/work/rime/controls.webp" width="1630" height="230" alt="The control capsule with shapes and colours"><figcaption>The capsule: page, zoom, tools, shapes and colours.</figcaption></figure>
           </div>
+          <div class="shot-row">
+            <figure class="shot media-ipad" style="--ar: 1.450"><img loading="lazy" decoding="async" src="../assets/work/rime/ipad-ask.webp" width="1800" height="1241" alt="Rime on the iPad: lecture notes on frosted ice, with an answer in the margin beside the sentence it came from"><figcaption>On the iPad: an answer in the margin.</figcaption></figure>
+            <figure class="shot media-ipad" style="--ar: 1.450"><img loading="lazy" decoding="async" src="../assets/work/rime/ipad-side-by-side.webp" width="1800" height="1241" alt="Rime on the iPad: lecture notes on the left and an exercise sheet on the right, each with its own controls"><figcaption>Notes and exercises side by side on the iPad.</figcaption></figure>
+          </div>
         </div>
 
         <section class="faq" aria-labelledby="faq-title">
@@ -261,13 +275,15 @@
           <p>Yes. In Settings you can choose to hide them while you read or keep them visible.</p>
           <h3>Is Rime free, and which Macs does it run on?</h3>
           <p>Rime is free and open source under the MIT license, with no tracking. It only goes online if you add your own Gemini key to ask questions. It needs macOS 27 or later. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway.</p>
+          <h3>Is there a Rime for iPad?</h3>
+          <p>Yes, for iPadOS 26 or later. It has the same ice, highlights, notes, questions and two PDFs side by side, plus a pen for Apple Pencil and notebooks of lined or plain paper. PDFs stay where they are in Files or iCloud Drive, so your markup also shows up on the Mac. It isn’t in the App Store: <a href="https://github.com/Yvsleyen00941/Rime#install" target="_blank" rel="noopener">download the project</a>, open Rime.xcodeproj in Xcode on a Mac, choose the Rime iPad scheme and your iPad, pick your own team and press Run. With a free Apple account you have to install it again every 7 days.</p>
           <h3>What’s the difference between Rime, Preview and Skim?</h3>
           <p>Preview is the all-rounder that’s already on your Mac. Skim is made for annotating papers. Rime is for focus: it covers the rest of the screen, so only the page is left. All three are free. Six readers side by side: <a href="/guides/best-free-pdf-readers-mac/">the best free PDF readers for Mac</a>.</p>
           <p class="faq-guide">Step by step: <a href="/guides/distraction-free-pdf-reader-mac/">How to read a PDF without distractions on a Mac</a>.</p>
         </section>
 
         <div class="detail-foot">
-          <p class="built">Built with AppKit, PDFKit, SwiftUI, Core Image and Core Animation. Screens show demo lecture notes and demo answers.</p>
+          <p class="built">Built with AppKit, UIKit, PDFKit, PencilKit, SwiftUI, Core Image and Core Animation. Screens show demo lecture notes and demo answers.</p>
           <a class="next" href="../cockpit/">Next: Cockpit <span aria-hidden="true">→</span></a>
         </div>
       </article>
@@ -292,7 +308,7 @@
     </a>
   </div>
 
-  <script defer src="/assets/handoff.js" data-app="Rime" data-os="Mac"></script>
+  <script defer src="/assets/handoff.js" data-app="Rime" data-os="Mac and iPad"></script>
 
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>

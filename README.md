@@ -4,7 +4,7 @@ Personal site of Yorben Vander Sleyen: native apps for iPhone, iPad and Mac.
 
 - **Frostline** (macOS, Windows): snow piles up on your windows, and a little red plow comes to clear it.
 - **Veil** (macOS): everything freezes over except the one or two apps you're working in.
-- **Rime** (macOS): a PDF reader where everything but the page freezes over.
+- **Rime** (macOS, iPadOS): a PDF reader where everything but the page freezes over.
 - **Cockpit** (macOS and Windows): the whole day in one window.
 - **Cairn** (iPhone): every market in one portfolio.
 - **Tape** (macOS): a stock ticker in the empty corner beside the Dock.
