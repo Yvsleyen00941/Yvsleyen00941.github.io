@@ -1,0 +1,79 @@
+/* Floating "Buy me a coffee" button and its Ko-fi panel (see kofi.js). Uses the variables from style.css. */
+.kofi {
+  position: fixed; z-index: 9;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, calc(env(safe-area-inset-bottom) + 10px));
+  opacity: 0; transform: translateY(16px) scale(0.96); pointer-events: none;
+  transition: opacity 0.6s var(--ease), transform 0.8s var(--spring);
+}
+.kofi.is-in { opacity: 1; transform: none; pointer-events: auto; }
+.kofi-spacer { height: 84px; }
+
+.kofi-cup {
+  flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(145deg, #ffcf94, #d9772e); color: #3a1c00;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 2px 6px rgba(217, 119, 46, 0.28);
+}
+.kofi-cup svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+
+.kofi-btn {
+  display: inline-flex; align-items: center; gap: 10px; height: 50px; padding: 0 18px 0 6px;
+  border-radius: 999px; border: 1px solid var(--edge); cursor: pointer;
+  background: var(--glass-strong); color: var(--ink);
+  -webkit-backdrop-filter: blur(24px) saturate(1.5); backdrop-filter: blur(24px) saturate(1.5);
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  font: 500 15px/1 var(--font); letter-spacing: -0.01em;
+  transition: transform 0.5s var(--spring), box-shadow 0.3s var(--ease), background 0.2s;
+}
+.kofi-btn:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.9); box-shadow: var(--shadow-shot), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+.kofi-btn:active { transform: scale(0.97); }
+.kofi-btn:focus-visible, .kofi-close:focus-visible, .kofi-out:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.kofi-btn .kofi-cup { transition: transform 0.5s var(--spring); }
+.kofi-btn:hover .kofi-cup { transform: rotate(-8deg); }
+.kofi-steam { stroke-dasharray: 4; animation: kofi-steam 2.4s var(--ease) infinite; }
+.kofi-btn:not(:hover) .kofi-steam { animation-play-state: paused; }
+@keyframes kofi-steam { 0% { stroke-dashoffset: 8; opacity: 0; } 40% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.kofi.is-open .kofi-btn { background: rgba(255, 255, 255, 0.9); }
+
+.kofi-panel {
+  position: absolute; right: 0; bottom: 62px;
+  display: flex; flex-direction: column; width: 360px; height: min(640px, calc(100dvh - 112px));
+  border-radius: var(--r-lg); border: 1px solid var(--edge); overflow: hidden;
+  background: rgba(255, 255, 255, 0.88);
+  -webkit-backdrop-filter: blur(30px) saturate(1.4); backdrop-filter: blur(30px) saturate(1.4);
+  box-shadow: var(--shadow-shot);
+  transform-origin: 85% 100%; opacity: 0; transform: translateY(12px) scale(0.96);
+  transition: opacity 0.25s var(--ease), transform 0.5s var(--spring);
+}
+.kofi-panel[hidden] { display: none; }
+.kofi.is-open .kofi-panel { opacity: 1; transform: none; }
+
+.kofi-head { display: flex; align-items: center; gap: 12px; padding: 14px 14px 13px 16px; border-bottom: 1px solid var(--hairline); }
+.kofi-head .kofi-cup { width: 34px; height: 34px; }
+.kofi-head .kofi-cup svg { width: 18px; height: 18px; }
+.kofi-title { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.kofi-title b { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+.kofi-title small { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.kofi-close {
+  flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  border: 0; background: rgba(28, 28, 30, 0.06); color: var(--ink-soft); cursor: pointer; transition: background 0.2s;
+}
+.kofi-close:hover { background: rgba(28, 28, 30, 0.12); }
+.kofi-close svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+
+.kofi-frame { position: relative; flex: 1; background: #fff; }
+.kofi-frame iframe { display: block; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity 0.4s var(--ease); }
+.kofi-frame.is-ready iframe { opacity: 1; }
+.kofi-wait { position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; color: var(--muted); }
+.kofi-frame.is-ready .kofi-wait { display: none; }
+.kofi-out { padding: 11px; border-top: 1px solid var(--hairline); text-align: center; font-size: 13px; color: var(--muted); transition: color 0.2s; }
+.kofi-out:hover { color: var(--ink); }
+
+@media (max-width: 560px) {
+  .kofi { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, calc(env(safe-area-inset-bottom) + 6px)); }
+  .kofi-btn { height: 46px; gap: 9px; padding-right: 16px; font-size: 14.5px; }
+  .kofi-btn .kofi-cup { width: 34px; height: 34px; }
+  .kofi-panel { width: calc(100vw - 24px); bottom: 56px; height: min(640px, calc(100dvh - 96px)); }
+  .kofi-spacer { height: 72px; }
+}
+@media print { .kofi, .kofi-spacer { display: none; } }
