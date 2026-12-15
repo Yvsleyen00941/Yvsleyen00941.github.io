@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/coffee/#2026-12-15",
+      "url": "https://yorben.me/",
+      "title": "Cockpit 1.1.1, Frostline 0.1.2 and Rime 1.1.2: a coffee button",
+      "content_text": "Cockpit, Frostline and Rime now have a “Buy me a coffee” button in Settings. It opens yorben.me/coffee, which sends you on to Ko-fi. The apps stay free; the button is only there if you want to use it. Nothing else changes.",
+      "date_published": "2026-12-15T16:28:15+00:00"
+    },
+    {
       "id": "https://yorben.me/rime/#v1.1.1",
       "url": "https://yorben.me/rime/",
       "title": "Rime 1.1.1: quicker answers about your PDF",
