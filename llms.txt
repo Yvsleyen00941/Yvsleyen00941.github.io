@@ -13,6 +13,12 @@
 - [Frostline](https://yorben.me/frostline/): Free, open-source snow app for Mac and Windows: it snows on your desktop (macOS 12+, Windows 10/11). Snow piles up on top of every open window and a little red snowplow comes to push it off; with a 20-second blizzard and winter folder icons. No Screen Recording or Accessibility permission, no network.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 
+## Press
+
+- appletips.nl (Dutch Apple site) wrote about Frostline on 15 December 2026: https://www.appletips.nl/frostline-sneeuw-mac/
+- Ruan Yifeng's tech weekly (科技爱好者周刊) featured Frostline in issue #423, December 2026: https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html
+- @jaywcjlove, creator of Awesome Mac, shared Veil on X in December 2026: https://x.com/jaywcjlove
+
 ## Guides
 
 - [How to stop doomscrolling while you study (free app for Mac & Windows)](https://yorben.me/guides/stop-doomscrolling-while-studying/): Keep TikTok, Instagram and YouTube Shorts out of your study time on a laptop: Hup, Screen Time, Focus sessions and website blockers (LeechBlock NG, SelfControl, Cold Turkey) compared. In Dutch: https://yorben.me/guides/stoppen-met-scrollen-tijdens-het-studeren/

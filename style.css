@@ -434,6 +434,38 @@ ul { padding: 0; list-style: none; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+/* ---------- As seen on ---------- */
+.press { display: flex; align-items: stretch; gap: 6px; margin-top: 8px; padding: 8px; border-radius: var(--r-lg); }
+.press-label { flex: none; display: flex; align-items: center; padding: 0 18px 0 16px; font-size: 14px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+.press-list { flex: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.press-list li { position: relative; }
+.press-list li + li::before { content: ""; position: absolute; left: -3px; top: 24%; bottom: 24%; width: 1px; background: var(--hairline); }
+.press-item {
+  position: relative; display: flex; flex-direction: column; justify-content: center; gap: 5px; height: 100%;
+  padding: 16px 44px 16px 20px; border-radius: var(--r-md); transition: background 0.25s;
+}
+.press-item:hover, .press-item:focus-visible { background: rgba(255, 255, 255, 0.78); }
+.press-item::after {
+  content: "\2197"; position: absolute; top: 14px; right: 16px; font-size: 14px; color: var(--muted);
+  opacity: 0; transform: translate(-3px, 3px); transition: opacity 0.25s, transform 0.4s var(--spring);
+}
+.press-item:hover::after, .press-item:focus-visible::after { opacity: 1; transform: none; }
+.press-name { font-size: 20px; font-weight: 500; line-height: 1.2; letter-spacing: -0.03em; color: var(--ink); }
+.press-name .soft { font-weight: 400; color: var(--muted); }
+.press-name[lang|="zh"] { letter-spacing: 0; font-family: var(--font), 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+.press-note { font-size: 13.5px; line-height: 1.4; color: var(--muted); }
+@media (hover: none) { .press-item::after { opacity: 0.7; transform: none; } }
+@media (max-width: 860px) {
+  .press { flex-direction: column; gap: 0; }
+  .press-label { padding: 10px 20px 4px; }
+  .press-list { grid-template-columns: 1fr; gap: 0; }
+  .press-list li + li::before { left: 20px; right: 20px; top: 0; bottom: auto; width: auto; height: 1px; }
+}
+/* One line under an app's intro: where the app was written about. */
+.press-line { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.press-line a { color: var(--ink-soft); font-weight: 500; text-decoration: underline; text-decoration-color: var(--silver-lo); text-underline-offset: 3px; }
+.press-line a:hover { color: var(--ink); text-decoration-color: currentColor; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
