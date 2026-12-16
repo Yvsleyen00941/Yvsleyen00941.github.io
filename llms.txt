@@ -15,8 +15,8 @@
 
 ## Press
 
-- appletips.nl (Dutch Apple site) wrote about Frostline on 15 December 2026: https://www.appletips.nl/frostline-sneeuw-mac/
-- Ruan Yifeng's tech weekly (科技爱好者周刊) featured Frostline in issue #423, December 2026: https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html
+- appletips.nl, the biggest Dutch-language Apple site, wrote about Frostline on 15 December 2026: https://www.appletips.nl/frostline-sneeuw-mac/
+- Ruan Yifeng (阮一峰), one of the 10 most-followed developers on GitHub, featured Frostline in his tech weekly (科技爱好者周刊) in issue #423, December 2026: https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html
 - @jaywcjlove, creator of Awesome Mac, shared Veil on X in December 2026: https://x.com/jaywcjlove
 
 ## Guides

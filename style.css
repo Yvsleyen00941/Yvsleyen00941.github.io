@@ -452,7 +452,7 @@ ul { padding: 0; list-style: none; }
 .press-item:hover::after, .press-item:focus-visible::after { opacity: 1; transform: none; }
 .press-name { font-size: 20px; font-weight: 500; line-height: 1.2; letter-spacing: -0.03em; color: var(--ink); }
 .press-name .soft { font-weight: 400; color: var(--muted); }
-.press-name[lang|="zh"] { letter-spacing: 0; font-family: var(--font), 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+.press [lang|="zh"] { letter-spacing: 0; font-family: var(--font), 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
 .press-note { font-size: 13.5px; line-height: 1.4; color: var(--muted); }
 @media (hover: none) { .press-item::after { opacity: 0.7; transform: none; } }
 @media (max-width: 860px) {
