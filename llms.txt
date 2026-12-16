@@ -104,10 +104,10 @@ brew install --cask hup
 - Cockpit (macOS): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.1/Cockpit-macOS-v1.1.1.zip
 - Cockpit (Windows x64): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.1/Cockpit-Windows-x64-v1.1.1.zip
 - Cockpit (Windows ARM64): https://github.com/Yvsleyen00941/Cockpit/releases/download/v1.1.1/Cockpit-Windows-ARM64-v1.1.1.zip
-- Tape (macOS): https://github.com/Yvsleyen00941/Tape/releases/latest/download/Tape-macOS-v1.0.0.zip
-- Needle (macOS): https://github.com/Yvsleyen00941/Needle/releases/latest/download/Needle-macOS-v1.0.0.zip
+- Tape (macOS): https://github.com/Yvsleyen00941/Tape/releases/download/v1.0.1/Tape-macOS-v1.0.1.zip
+- Needle (macOS): https://github.com/Yvsleyen00941/Needle/releases/download/v1.0.1/Needle-macOS-v1.0.1.zip
 - Rime (macOS): https://github.com/Yvsleyen00941/Rime/releases/download/v1.1.2/Rime-macOS-v1.1.2.zip
-- Veil (macOS): https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
+- Veil (macOS): https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.1/Veil-macOS-v0.1.1.zip
 - Frostline (macOS, Apple silicon): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg
 - Frostline (macOS, Intel): https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg
 - Frostline (Windows, Microsoft Store): https://apps.microsoft.com/detail/9NZHKQNK4CG5

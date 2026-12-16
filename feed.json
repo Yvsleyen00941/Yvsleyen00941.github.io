@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/coffee/#2026-12-16",
+      "url": "https://yorben.me/",
+      "title": "Veil 0.1.1, Tape 1.0.1, Needle 1.0.1 and Hup 0.1.1: a coffee button",
+      "content_text": "Veil, Tape, Needle and Hup now have a “Buy me a coffee” button too: in Settings for Tape and Needle, in the menu for Veil and Hup. It opens yorben.me/coffee, which sends you on to Ko-fi. The apps stay free; the button is only there if you want to use it. Nothing else changes.",
+      "date_published": "2026-12-16T13:29:33+00:00"
+    },
+    {
       "id": "https://yorben.me/coffee/#2026-12-15",
       "url": "https://yorben.me/",
       "title": "Cockpit 1.1.1, Frostline 0.1.2 and Rime 1.1.2: a coffee button",

@@ -68,7 +68,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - Sits flush in the lower corner without obscuring app windows or dock icons.
   - Cycles through a user-defined watchlist (stocks, ETFs, crypto).
   - Tints text and charts dynamically in the brand colors of the tracked company (e.g. Apple, Tesla, Bitcoin).
-- **Download**: https://github.com/Yvsleyen00941/Tape/releases/latest/download/Tape-macOS-v1.0.0.zip
+- **Download**: https://github.com/Yvsleyen00941/Tape/releases/download/v1.0.1/Tape-macOS-v1.0.1.zip
 - **Landing Page**: https://yorben.me/tape/
 
 ### 3. Needle — Dock Corner Now Playing Companion
@@ -81,7 +81,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - Displays high-resolution album artwork.
   - Real-time dominant color extraction from the cover art to tint typography.
   - Unobtrusive auto-fade when playback pauses.
-- **Download**: https://github.com/Yvsleyen00941/Needle/releases/latest/download/Needle-macOS-v1.0.0.zip
+- **Download**: https://github.com/Yvsleyen00941/Needle/releases/download/v1.0.1/Needle-macOS-v1.0.1.zip
 - **Landing Page**: https://yorben.me/needle/
 
 ### 4. Rime — Zero-Distraction PDF Engine
@@ -110,7 +110,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
   - The limit counts apps: every window of a clear app stays readable.
   - A small menu offers open apps and the ones you usually pair. A third app stays frozen until you swap it in.
   - No Accessibility or Screen Recording permission, no network access, no tracking.
-- **Download**: https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.0/Veil-macOS-v0.1.0.zip
+- **Download**: https://github.com/Yvsleyen00941/Veil/releases/download/v0.1.1/Veil-macOS-v0.1.1.zip
 - **Landing Page**: https://yorben.me/veil/
 
 ### 6. Frostline — Snow on the Desktop, With a Little Snowplow

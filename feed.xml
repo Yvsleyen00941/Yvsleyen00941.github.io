@@ -5,8 +5,16 @@
     <link>https://yorben.me/</link>
     <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:28:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:29:33 GMT</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Veil 0.1.1, Tape 1.0.1, Needle 1.0.1 and Hup 0.1.1: a coffee button</title>
+      <link>https://yorben.me/</link>
+      <guid isPermaLink="false">https://yorben.me/coffee/#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 13:29:33 GMT</pubDate>
+      <description><![CDATA[Veil, Tape, Needle and Hup now have a “Buy me a coffee” button too: in Settings for Tape and Needle, in the menu for Veil and Hup. It opens yorben.me/coffee, which sends you on to Ko-fi. The apps stay free; the button is only there if you want to use it. Nothing else changes.]]></description>
+    </item>
 
     <item>
       <title>Cockpit 1.1.1, Frostline 0.1.2 and Rime 1.1.2: a coffee button</title>
