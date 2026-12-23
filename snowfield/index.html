@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>One snowfield for the whole world</title>
+		<meta
+			name="description"
+			content="The whole Earth is covered in snow, and everybody shares it. Draw in the snow on your own town and people everywhere see it happen."
+		/>
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<link rel="canonical" href="https://yorben.me/snowfield/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://yorben.me/snowfield/" />
+		<meta property="og:title" content="One snowfield for the whole world" />
+		<meta
+			property="og:description"
+			content="The whole Earth is covered in snow, and everybody shares it. Draw on your own town and people everywhere see it happen."
+		/>
+		<meta property="og:image" content="https://yorben.me/assets/og/snowfield.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="https://yorben.me/assets/og/snowfield.jpg" />
+		<meta name="theme-color" content="#131b2e" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
+		/>
+		<script type="module" crossorigin src="/snowfield/assets/index-DK-DO4RU.js"></script>
+		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-CmidJf0z.css">
+	</head>
+	<body class="far">
+		<canvas
+			id="snow"
+			aria-label="A map of the world covered in snow you can draw in with your mouse or finger"
+			role="img"
+		></canvas>
+		<canvas id="names" aria-hidden="true"></canvas>
+		<canvas id="air" aria-hidden="true"></canvas>
+
+		<header>
+			<p class="pill" id="people" role="status">Walking outside…</p>
+			<div class="ranking">
+				<button type="button" class="pill" id="rank" aria-expanded="false" aria-controls="board">
+					Countries
+				</button>
+				<div class="board" id="board" hidden>
+					<h2>Who draws the most today</h2>
+					<ol id="scores"></ol>
+					<p id="ahead"></p>
+					<p id="yesterday"></p>
+				</div>
+			</div>
+		</header>
+
+		<section class="intro" id="intro">
+			<h1>One snowfield for the whole world.</h1>
+			<p>The snow lies on your town too. Draw in it, and everybody on Earth can see it.</p>
+			<button type="button" class="go" id="go">Go to my town</button>
+		</section>
+
+		<p class="toast" id="toast" role="status"></p>
+
+		<div class="zoom">
+			<button type="button" id="in" aria-label="Zoom in">+</button>
+			<button type="button" id="out" aria-label="Zoom out">−</button>
+		</div>
+
+		<footer>
+			<div class="bar close">
+				<div class="tools" role="group" aria-label="What your finger does">
+					<button type="button" data-tool="draw" aria-pressed="true">Draw</button>
+					<button type="button" data-tool="cover" aria-pressed="false">Throw snow</button>
+					<button type="button" data-tool="move" aria-pressed="false">Move</button>
+				</div>
+			</div>
+			<div class="bar">
+				<span class="pill hint">Tap a place to draw there</span>
+				<button type="button" class="pill close" id="world">Whole world</button>
+				<button type="button" class="pill" id="find">Find people</button>
+				<button type="button" class="pill close" id="share">
+					Share<span>&nbsp;this spot</span>
+				</button>
+			</div>
+			<p class="more">
+				<a href="https://yorben.me/frostline/">Snow on your desktop: Frostline</a>
+				<span>Towns: <a href="https://www.geonames.org/">GeoNames</a></span>
+			</p>
+		</footer>
+		<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+	</body>
+</html>

@@ -14,6 +14,12 @@
     <image:image><image:loc>https://yorben.me/assets/og/snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/snowfield/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/snowfield.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://yorben.me/let-it-snow/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
