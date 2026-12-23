@@ -43,7 +43,10 @@
     .sky h1.line, .sky h2.line { font-size: clamp(56px, 11vw, 132px); font-weight: 300; letter-spacing: -0.045em; line-height: .9; margin: 0; padding: 0 12px; white-space: nowrap; color: #e9eef7; }
     .sky .lines { display: flex; flex-direction: column; align-items: center; gap: .14em; margin: 0 0 30px; max-width: 100%; }
     .card-form { display: grid; gap: 10px; width: min(420px, 100%); margin: 22px auto 0; padding: 18px; border-radius: 20px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); text-align: left; }
-    .card-form[hidden] { display: none; }
+    .card-form[hidden], .pill[hidden] { display: none; }
+    .is-card #card { order: -2; }
+    .is-card #another { order: -1; }
+    @media (hover: none) { .is-card .levels, .is-card #fs { display: none; } }
     .card-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 500; color: rgba(233,238,247,.6); }
     .card-form input { height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(8,12,22,.45); color: #fff; font: 400 16px var(--font, 'Geist', system-ui, sans-serif); outline: none; }
     .card-form input:focus { border-color: rgba(255,255,255,.4); }
@@ -124,6 +127,7 @@
       </nav>
       <button class="pill" id="plow" type="button">Send the plow</button>
       <button class="pill" id="card" type="button" aria-expanded="false" aria-controls="cardForm">Send it as a card</button>
+      <button class="pill" id="another" type="button" aria-controls="cardForm" hidden>Make one for someone else</button>
     </div>
     <form class="card-form" id="cardForm" hidden>
       <label>Message <input name="m" maxlength="40" autocomplete="off" placeholder="Merry Christmas"></label>
@@ -204,19 +208,27 @@
       // A snow card: ?m=Merry%20Christmas&to=Anna&from=Sam puts the words in the sky, one line each, and the snow piles up on every line.
       function clean(v, n) { return (v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
       var sky = document.getElementById('sky'), title = document.getElementById('title'), sub = sky.querySelector('.sub');
-      var LT = { someone: 'Someone', sent: ' sent you a little snow. Watch it pile up on the words, then send the plow.', shareText: ' sent you a little snow ❄️', copied: 'Link copied: ', back: 'Send one back', note: 'A snow card from yorben.me/let-it-snow. The words are the sender’s.' };
+      var LT = { someone: 'Someone', sent: ' sent you a little snow. Watch it pile up on the words, then send the plow.', shareText: ' sent you a little snow ❄️', copied: 'Link copied: ', back: 'Send one back', other: 'Make one for someone else', hello: 'Merry Christmas', newYear: 'Happy New Year', note: 'A snow card from yorben.me/let-it-snow. The words are the sender’s.' };
       var LANGS = {
-        nl: { someone: 'Iemand', sent: ' stuurt je een beetje sneeuw. Kijk hoe hij op de woorden blijft liggen, en stuur dan de sneeuwruimer.', shareText: ' stuurt je een beetje sneeuw ❄️', copied: 'Link gekopieerd: ', back: 'Stuur er een terug', note: 'Een sneeuwkaart van yorben.me/let-it-snow. De woorden zijn van de afzender.',
+        nl: { someone: 'Iemand', sent: ' stuurt je een beetje sneeuw. Kijk hoe hij op de woorden blijft liggen, en stuur dan de sneeuwruimer.', shareText: ' stuurt je een beetje sneeuw ❄️', copied: 'Link gekopieerd: ', back: 'Stuur er een terug', other: 'Maak er een voor iemand anders', hello: 'Vrolijk kerstfeest', newYear: 'Gelukkig nieuwjaar', note: 'Een sneeuwkaart van yorben.me/let-it-snow. De woorden zijn van de afzender.',
           fs: 'Volledig scherm', light: 'Licht', snowy: 'Sneeuw', blizzard: 'Sneeuwstorm', plow: 'Stuur de sneeuwruimer', m: 'Bericht', to: 'Aan', from: 'Van', name: 'Je naam', share: 'Deel de link', hint: 'F voor volledig scherm · Esc om te stoppen', down: 'Sneeuw op je echte bureaublad ↓', downHref: '/guides/sneeuw-op-je-bureaublad/' },
-        de: { someone: 'Jemand', sent: ' schickt dir ein bisschen Schnee. Schau zu, wie er auf den Wörtern liegen bleibt, und schick dann den Schneepflug.', shareText: ' schickt dir ein bisschen Schnee ❄️', copied: 'Link kopiert: ', back: 'Eine zurückschicken', note: 'Eine Schneekarte von yorben.me/let-it-snow. Die Worte stammen vom Absender.',
+        de: { someone: 'Jemand', sent: ' schickt dir ein bisschen Schnee. Schau zu, wie er auf den Wörtern liegen bleibt, und schick dann den Schneepflug.', shareText: ' schickt dir ein bisschen Schnee ❄️', copied: 'Link kopiert: ', back: 'Eine zurückschicken', other: 'Eine für jemand anderen machen', hello: 'Frohe Weihnachten', newYear: 'Frohes neues Jahr', note: 'Eine Schneekarte von yorben.me/let-it-snow. Die Worte stammen vom Absender.',
           fs: 'Vollbild', light: 'Leicht', snowy: 'Schnee', blizzard: 'Schneesturm', plow: 'Schneepflug schicken', m: 'Nachricht', to: 'An', from: 'Von', name: 'Dein Name', share: 'Link teilen', hint: 'F für Vollbild · Esc zum Beenden', down: 'Schnee auf deinem echten Desktop ↓', downHref: '/guides/schnee-auf-dem-desktop/' },
-        fr: { someone: 'Quelqu’un', sent: ' t’envoie un peu de neige. Regarde-la s’accumuler sur les mots, puis envoie le chasse-neige.', shareText: ' t’envoie un peu de neige ❄️', copied: 'Lien copié : ', back: 'En renvoyer une', note: 'Une carte de neige de yorben.me/let-it-snow. Les mots sont ceux de l’expéditeur.',
+        fr: { someone: 'Quelqu’un', sent: ' t’envoie un peu de neige. Regarde-la s’accumuler sur les mots, puis envoie le chasse-neige.', shareText: ' t’envoie un peu de neige ❄️', copied: 'Lien copié : ', back: 'En renvoyer une', other: 'En faire une pour quelqu’un d’autre', hello: 'Joyeux Noël', newYear: 'Bonne année', note: 'Une carte de neige de yorben.me/let-it-snow. Les mots sont ceux de l’expéditeur.',
           fs: 'Plein écran', light: 'Légère', snowy: 'Neige', blizzard: 'Blizzard', plow: 'Envoyer le chasse-neige', m: 'Message', to: 'Pour', from: 'De', name: 'Ton prénom', share: 'Partager le lien', hint: 'F pour le plein écran · Échap pour quitter', down: 'De la neige sur ton vrai bureau ↓', downHref: '/guides/neige-sur-le-bureau/' },
-        es: { someone: 'Alguien', sent: ' te envía un poco de nieve. Mira cómo se acumula sobre las palabras y luego manda la quitanieves.', shareText: ' te envía un poco de nieve ❄️', copied: 'Enlace copiado: ', back: 'Enviar una de vuelta', note: 'Una tarjeta de nieve de yorben.me/let-it-snow. Las palabras son de quien la envía.',
-          fs: 'Pantalla completa', light: 'Ligera', snowy: 'Nieve', blizzard: 'Ventisca', plow: 'Mandar la quitanieves', m: 'Mensaje', to: 'Para', from: 'De', name: 'Tu nombre', share: 'Compartir el enlace', hint: 'F para pantalla completa · Esc para salir', down: 'Nieve en tu escritorio de verdad ↓', downHref: '/guides/nieve-en-el-escritorio/' }
+        es: { someone: 'Alguien', sent: ' te envía un poco de nieve. Mira cómo se acumula sobre las palabras y luego manda la quitanieves.', shareText: ' te envía un poco de nieve ❄️', copied: 'Enlace copiado: ', back: 'Enviar una de vuelta', other: 'Hacer una para otra persona', hello: 'Feliz Navidad', newYear: 'Feliz Año Nuevo', note: 'Una tarjeta de nieve de yorben.me/let-it-snow. Las palabras son de quien la envía.',
+          fs: 'Pantalla completa', light: 'Ligera', snowy: 'Nieve', blizzard: 'Ventisca', plow: 'Mandar la quitanieves', m: 'Mensaje', to: 'Para', from: 'De', name: 'Tu nombre', share: 'Compartir el enlace', hint: 'F para pantalla completa · Esc para salir', down: 'Nieve en tu escritorio de verdad ↓', downHref: '/guides/nieve-en-el-escritorio/' },
+        it: { someone: 'Qualcuno', sent: ' ti manda un po’ di neve. Guarda come si posa sulle parole, poi chiama lo spazzaneve.', shareText: ' ti manda un po’ di neve ❄️', copied: 'Link copiato: ', back: 'Mandane una indietro', other: 'Creane una per qualcun altro', hello: 'Buon Natale', newYear: 'Buon anno', note: 'Una cartolina di neve da yorben.me/let-it-snow. Le parole sono di chi l’ha mandata.',
+          fs: 'Schermo intero', light: 'Leggera', snowy: 'Neve', blizzard: 'Bufera', plow: 'Chiama lo spazzaneve', m: 'Messaggio', to: 'Per', from: 'Da', name: 'Il tuo nome', share: 'Condividi il link', hint: 'F per lo schermo intero · Esc per uscire', down: 'La neve sul tuo vero desktop ↓', downHref: '/guides/neve-sul-desktop/' },
+        pt: { someone: 'Alguém', sent: ' mandou um pouco de neve para você. Veja a neve se acumular nas palavras e depois chame o limpa-neve.', shareText: ' mandou um pouco de neve para você ❄️', copied: 'Link copiado: ', back: 'Mandar um de volta', other: 'Fazer um para outra pessoa', hello: 'Feliz Natal', newYear: 'Feliz Ano Novo', note: 'Um cartão de neve de yorben.me/let-it-snow. As palavras são de quem enviou.',
+          fs: 'Tela cheia', light: 'Leve', snowy: 'Neve', blizzard: 'Nevasca', plow: 'Chamar o limpa-neve', m: 'Mensagem', to: 'Para', from: 'De', name: 'Seu nome', share: 'Compartilhar o link', hint: 'F para tela cheia · Esc para sair', down: 'Neve na sua área de trabalho de verdade ↓', downHref: '/guides/neve-na-area-de-trabalho/' },
+        pl: { someone: 'Ktoś', sent: ' przesyła ci trochę śniegu. Zobacz, jak osiada na słowach, a potem wezwij pług.', shareText: ' przesyła ci trochę śniegu ❄️', copied: 'Skopiowano link: ', back: 'Odeślij kartkę', other: 'Zrób kartkę dla kogoś innego', hello: 'Wesołych Świąt', newYear: 'Szczęśliwego Nowego Roku', note: 'Śnieżna kartka z yorben.me/let-it-snow. Słowa pochodzą od nadawcy.',
+          fs: 'Pełny ekran', light: 'Lekki', snowy: 'Śnieg', blizzard: 'Zamieć', plow: 'Wezwij pług', m: 'Wiadomość', to: 'Dla', from: 'Od', name: 'Twoje imię', share: 'Udostępnij link', hint: 'F: pełny ekran · Esc: wyjście', down: 'Śnieg na twoim prawdziwym pulpicie ↓', downHref: '/guides/snieg-na-pulpicie/' }
       };
       var cardLang = (params.has('m') || params.has('to')) ? LANGS[String((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase()] : null;
       if (cardLang) LT = cardLang;
+      // From the day after Christmas until the end of January a card without words wishes a happy new year.
+      var today = new Date(), wish = (today.getMonth() === 11 && today.getDate() > 26) || today.getMonth() === 0 ? LT.newYear : LT.hello;
       var defaultSub = sub.textContent, linesBox = null;
       function fit() {
         if (!linesBox) return;
@@ -249,7 +261,7 @@
         fit();
       }
       var cm = clean(params.get('m'), 40), cto = clean(params.get('to'), 24), cfrom = clean(params.get('from'), 24);
-      if (cto && !cm) cm = 'Merry Christmas';
+      if (cto && !cm) cm = wish;
       var isCard = !!(cm || cto);
       if (isCard) {
         showCard(cm, cto, cfrom, false);
@@ -263,7 +275,15 @@
       addEventListener('resize', fit);
 
       var cardBtn = document.getElementById('card'), form = document.getElementById('cardForm'), linkOut = document.getElementById('cardLink');
-      if (isCard) cardBtn.textContent = LT.back;
+      var another = document.getElementById('another');
+      form.elements.m.placeholder = wish;
+      if (isCard) {
+        // Whoever gets a card: answering is the big button, and one for the next person sits beside it.
+        document.documentElement.classList.add('is-card');
+        cardBtn.textContent = cfrom ? LT.back : LT.other;
+        cardBtn.classList.add('primary'); document.getElementById('fs').classList.remove('primary');
+        another.textContent = LT.other; another.hidden = !cfrom;
+      }
       if (cardLang) {
         var setT = function (sel, t) { var e = document.querySelector(sel); if (e) e.textContent = t; };
         setT('#fs', cardLang.fs); setT('#plow', cardLang.plow); setT('#share', cardLang.share); setT('.hint', cardLang.hint);
@@ -275,22 +295,24 @@
       }
       function cardURL() {
         var u = new URL(location.origin + location.pathname), f = form.elements;
-        var m = clean(f.m.value, 40) || 'Merry Christmas', to = clean(f.to.value, 24), from = clean(f.from.value, 24);
+        var m = clean(f.m.value, 40) || wish, to = clean(f.to.value, 24), from = clean(f.from.value, 24);
         u.searchParams.set('m', m);
         if (to) u.searchParams.set('to', to);
         if (from) u.searchParams.set('from', from);
         if (q && levels[q] && q !== 'snowy') u.searchParams.set('snow', q);
         return { url: u.href, m: m, to: to, from: from };
       }
+      function openForm(to) {
+        form.hidden = false; cardBtn.setAttribute('aria-expanded', 'true'); linkOut.textContent = '';
+        if (isCard) { form.elements.to.value = to; form.elements.from.value = form.elements.from.value || cto; }
+        var c = cardURL(); showCard(c.m, c.to, c.from, true);
+        (isCard && !to ? form.elements.to : form.elements.m).focus();
+      }
       cardBtn.addEventListener('click', function () {
-        var open = form.hidden;
-        form.hidden = !open; cardBtn.setAttribute('aria-expanded', String(open));
-        if (open) {
-          if (isCard) { form.elements.to.value = cfrom; form.elements.from.value = cto; }
-          var c = cardURL(); showCard(c.m, c.to, c.from, true);
-          form.elements.m.focus();
-        }
+        if (form.hidden || (isCard && cfrom && form.elements.to.value !== cfrom)) return openForm(cfrom);
+        form.hidden = true; cardBtn.setAttribute('aria-expanded', 'false');
       });
+      another.addEventListener('click', function () { openForm(''); });
       form.addEventListener('input', function () { var c = cardURL(); showCard(c.m, c.to, c.from, true); linkOut.textContent = ''; });
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
@@ -333,7 +355,16 @@
     })();
   </script>
   <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-target="#desktop .cta" data-url="/frostline/"></script>
-  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <!-- Cloudflare Web Analytics --><script>
+    // The card previews in the guides show this page in a frame. Those are not visits, so they are not counted.
+    if (window.self === window.top) {
+      var beacon = document.createElement('script');
+      beacon.defer = true;
+      beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      beacon.setAttribute('data-cf-beacon', '{"token": "6a0b22985e364760aff75a8e9f5f2784"}');
+      document.body.appendChild(beacon);
+    }
+  </script><!-- End Cloudflare Web Analytics -->
   <script src="/assets/snowfield-now.js?v=2" defer></script>
 </body>
 </html>
