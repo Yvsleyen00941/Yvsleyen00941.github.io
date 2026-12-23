@@ -28,8 +28,8 @@
 			rel="stylesheet"
 			href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
 		/>
-		<script type="module" crossorigin src="/snowfield/assets/index-DFIb8TKL.js"></script>
-		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-DsqqH_QV.css">
+		<script type="module" crossorigin src="/snowfield/assets/index-Bx6sFlhi.js"></script>
+		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-DLIJ6q4N.css">
 	</head>
 	<body class="far">
 		<canvas
@@ -41,13 +41,14 @@
 		<canvas id="air" aria-hidden="true"></canvas>
 
 		<header>
-			<p class="pill" id="people" role="status">Walking outside…</p>
+			<p class="pill" id="people" role="status" data-say="outside">Walking outside…</p>
+			<button type="button" class="pill santa" id="santa" hidden></button>
 			<div class="ranking">
 				<button type="button" class="pill" id="rank" aria-expanded="false" aria-controls="board">
 					Countries
 				</button>
 				<div class="board" id="board" hidden>
-					<h2>Who draws the most today</h2>
+					<h2 data-say="most">Who draws the most today</h2>
 					<ol id="scores"></ol>
 					<p id="ahead"></p>
 					<button type="button" class="call" id="call" hidden>Call for help</button>
@@ -57,9 +58,10 @@
 		</header>
 
 		<section class="intro" id="intro">
-			<h1>One snowfield for the whole world.</h1>
-			<p>The snow lies on your town too. Draw in it, and everybody on Earth can see it.</p>
-			<button type="button" class="go" id="go">Go to my town</button>
+			<h1 data-say="title">One snowfield for the whole world.</h1>
+			<p data-say="intro">The snow lies on your town too. Draw in it, and everybody on Earth can see it.</p>
+			<button type="button" class="go" id="go" data-say="goTown">Go to my town</button>
+			<button type="button" class="follow" id="follow" data-say="where" hidden>Where is Santa right now?</button>
 		</section>
 
 		<p class="toast" id="toast" role="status"></p>
@@ -68,34 +70,32 @@
 			<img id="picture" alt="Your drawing in the snow" width="1080" height="1350" />
 			<div>
 				<button type="button" class="go" id="pass">Copy the link</button>
-				<button type="button" class="pill" id="save">Save the picture</button>
-				<button type="button" class="pill" id="done">Close</button>
+				<button type="button" class="pill" id="save" data-say="save">Save the picture</button>
+				<button type="button" class="pill" id="done" data-say="close">Close</button>
 			</div>
 		</section>
 
 		<div class="zoom">
-			<button type="button" id="in" aria-label="Zoom in">+</button>
-			<button type="button" id="out" aria-label="Zoom out">−</button>
+			<button type="button" id="in" aria-label="Zoom in" data-label="zoomIn">+</button>
+			<button type="button" id="out" aria-label="Zoom out" data-label="zoomOut">−</button>
 		</div>
 
 		<footer>
 			<div class="bar close">
 				<div class="tools" role="group" aria-label="What your finger does">
-					<button type="button" data-tool="draw" aria-pressed="true">Draw</button>
-					<button type="button" data-tool="cover" aria-pressed="false">Throw snow</button>
-					<button type="button" data-tool="move" aria-pressed="false">Move</button>
+					<button type="button" data-tool="draw" aria-pressed="true" data-say="draw">Draw</button>
+					<button type="button" data-tool="cover" aria-pressed="false" data-say="cover">Throw snow</button>
+					<button type="button" data-tool="move" aria-pressed="false" data-say="move">Move</button>
 				</div>
 			</div>
 			<div class="bar">
-				<span class="pill hint">Tap a place to draw there</span>
-				<button type="button" class="pill close" id="world">Whole world</button>
-				<button type="button" class="pill" id="find">Find people</button>
-				<button type="button" class="pill close" id="share">
-					Share<span>&nbsp;your drawing</span>
-				</button>
+				<span class="pill hint" data-say="tap">Tap a place to draw there</span>
+				<button type="button" class="pill close" id="world" data-say="world">Whole world</button>
+				<button type="button" class="pill" id="find" data-say="find">Find people</button>
+				<button type="button" class="pill close" id="share" data-say="share">Share</button>
 			</div>
 			<p class="more">
-				<a href="https://yorben.me/frostline/">Snow on your desktop: Frostline</a>
+				<a href="https://yorben.me/frostline/" data-say="desktop">Snow on your desktop: Frostline</a>
 				<span>Towns: <a href="https://www.geonames.org/">GeoNames</a></span>
 			</p>
 		</footer>

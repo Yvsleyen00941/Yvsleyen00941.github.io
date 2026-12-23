@@ -4,6 +4,20 @@
   if (!spots.length || !window.fetch) return;
   var wall = document.documentElement.classList.contains('wall');
   if (wall) return;
+  // Around Christmas the link goes to Santa. He leaves on 24 December at 9:30 UTC and is home 26.5 hours later.
+  var leaves = Date.UTC(new Date().getUTCFullYear(), 11, 24, 9, 30), wait = leaves - Date.now(), hour = 3600000;
+  if (wait < 18 * hour && wait > -30 * hour) {
+    var left = Math.max(1, Math.round(wait / hour));
+    var line = wait > 0 ? 'He leaves in ' + left + (left === 1 ? ' hour' : ' hours') : wait > -26.5 * hour ? 'He is flying over the snow' : 'He is home again';
+    document.querySelectorAll('[data-santa-link]').forEach(function (a) {
+      a.href = '/santa/';
+      var below = a.querySelector('[data-santa-line]');
+      a.querySelector('[data-santa-title]').textContent = 'Where is Santa right now?' + (below ? '' : ' ' + line);
+      if (below) { below.textContent = line; below.removeAttribute('data-snowfield'); }
+    });
+    spots = document.querySelectorAll('[data-snowfield]');
+    if (!spots.length) return;
+  }
   fetch('https://snowfield.yorben.workers.dev/now').then(function (r) { return r.json(); }).then(function (day) {
     var name = function (code) {
       try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(code) || code; } catch (e) { return code; }

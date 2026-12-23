@@ -14,6 +14,34 @@
     <image:image><image:loc>https://yorben.me/assets/og/snow.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://yorben.me/santa/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/nl/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/es/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/it/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://yorben.me/santa/pt/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://yorben.me/snowfield/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>

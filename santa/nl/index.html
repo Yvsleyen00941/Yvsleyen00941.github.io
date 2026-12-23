@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="nl" data-santa data-fixed="1">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>Waar is de Kerstman nu?</title>
+		<meta
+			name="description"
+			content="Volg de Kerstman live op een besneeuwde kaart van de echte wereld. Hij vertrekt op 24 december om 10.30 uur en komt in elke stad net na middernacht. Gratis, zonder account."
+		/>
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<link rel="canonical" href="https://yorben.me/santa/nl/" />
+		<link rel="alternate" hreflang="en" href="https://yorben.me/santa/" />
+		<link rel="alternate" hreflang="nl" href="https://yorben.me/santa/nl/" />
+		<link rel="alternate" hreflang="de" href="https://yorben.me/santa/de/" />
+		<link rel="alternate" hreflang="fr" href="https://yorben.me/santa/fr/" />
+		<link rel="alternate" hreflang="es" href="https://yorben.me/santa/es/" />
+		<link rel="alternate" hreflang="it" href="https://yorben.me/santa/it/" />
+		<link rel="alternate" hreflang="pt" href="https://yorben.me/santa/pt/" />
+		<link rel="alternate" hreflang="x-default" href="https://yorben.me/santa/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://yorben.me/santa/nl/" />
+		<meta property="og:title" content="Waar is de Kerstman nu?" />
+		<meta
+			property="og:description"
+			content="Volg de Kerstman live op een besneeuwde kaart van de echte wereld. Hij vertrekt op 24 december om 10.30 uur en komt in elke stad net na middernacht. Gratis, zonder account."
+		/>
+		<meta property="og:image" content="https://yorben.me/assets/og/santa.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="https://yorben.me/assets/og/santa.jpg" />
+		<meta name="theme-color" content="#131b2e" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
+		/>
+		<script type="module" crossorigin src="/snowfield/assets/index-Bx6sFlhi.js"></script>
+		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-DLIJ6q4N.css">
+	</head>
+	<body class="far">
+		<canvas
+			id="snow"
+			aria-label="A map of the world covered in snow you can draw in with your mouse or finger"
+			role="img"
+		></canvas>
+		<canvas id="names" aria-hidden="true"></canvas>
+		<canvas id="air" aria-hidden="true"></canvas>
+
+		<header>
+			<p class="pill" id="people" role="status" data-say="outside">Walking outside…</p>
+			<button type="button" class="pill santa" id="santa" hidden></button>
+			<div class="ranking">
+				<button type="button" class="pill" id="rank" aria-expanded="false" aria-controls="board">
+					Countries
+				</button>
+				<div class="board" id="board" hidden>
+					<h2 data-say="most">Who draws the most today</h2>
+					<ol id="scores"></ol>
+					<p id="ahead"></p>
+					<button type="button" class="call" id="call" hidden>Call for help</button>
+					<p id="yesterday"></p>
+				</div>
+			</div>
+		</header>
+
+		<section class="intro" id="intro">
+			<h1 data-say="where">Waar is de Kerstman nu?</h1>
+			<p data-say="whereLong">Hij vliegt over een besneeuwde kaart van de echte wereld. Iedereen ziet hem op dezelfde plek. Vlieg mee, of teken iets voor hem in de sneeuw.</p>
+			<button type="button" class="go" id="go" data-say="findSanta">Vind de Kerstman</button>
+			<button type="button" class="follow" id="follow" data-say="where" hidden>Where is Santa right now?</button>
+		</section>
+
+		<p class="toast" id="toast" role="status"></p>
+
+		<section class="send" id="send" aria-label="Share your drawing" hidden>
+			<img id="picture" alt="Your drawing in the snow" width="1080" height="1350" />
+			<div>
+				<button type="button" class="go" id="pass">Copy the link</button>
+				<button type="button" class="pill" id="save" data-say="save">Save the picture</button>
+				<button type="button" class="pill" id="done" data-say="close">Close</button>
+			</div>
+		</section>
+
+		<div class="zoom">
+			<button type="button" id="in" aria-label="Zoom in" data-label="zoomIn">+</button>
+			<button type="button" id="out" aria-label="Zoom out" data-label="zoomOut">−</button>
+		</div>
+
+		<footer>
+			<div class="bar close">
+				<div class="tools" role="group" aria-label="What your finger does">
+					<button type="button" data-tool="draw" aria-pressed="true" data-say="draw">Draw</button>
+					<button type="button" data-tool="cover" aria-pressed="false" data-say="cover">Throw snow</button>
+					<button type="button" data-tool="move" aria-pressed="false" data-say="move">Move</button>
+				</div>
+			</div>
+			<div class="bar">
+				<span class="pill hint" data-say="tap">Tap a place to draw there</span>
+				<button type="button" class="pill close" id="world" data-say="world">Whole world</button>
+				<button type="button" class="pill" id="find" data-say="find">Find people</button>
+				<button type="button" class="pill close" id="share" data-say="share">Share</button>
+			</div>
+			<p class="more">
+				<a href="https://yorben.me/frostline/" data-say="desktop">Snow on your desktop: Frostline</a>
+				<span>Towns: <a href="https://www.geonames.org/">GeoNames</a></span>
+			</p>
+		</footer>
+		<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+	</body>
+</html>
