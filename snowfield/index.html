@@ -28,8 +28,8 @@
 			rel="stylesheet"
 			href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
 		/>
-		<script type="module" crossorigin src="/snowfield/assets/index-gyLs2Ndn.js"></script>
-		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-CmidJf0z.css">
+		<script type="module" crossorigin src="/snowfield/assets/index-DFIb8TKL.js"></script>
+		<link rel="stylesheet" crossorigin href="/snowfield/assets/index-DsqqH_QV.css">
 	</head>
 	<body class="far">
 		<canvas
@@ -50,6 +50,7 @@
 					<h2>Who draws the most today</h2>
 					<ol id="scores"></ol>
 					<p id="ahead"></p>
+					<button type="button" class="call" id="call" hidden>Call for help</button>
 					<p id="yesterday"></p>
 				</div>
 			</div>
@@ -62,6 +63,15 @@
 		</section>
 
 		<p class="toast" id="toast" role="status"></p>
+
+		<section class="send" id="send" aria-label="Share your drawing" hidden>
+			<img id="picture" alt="Your drawing in the snow" width="1080" height="1350" />
+			<div>
+				<button type="button" class="go" id="pass">Copy the link</button>
+				<button type="button" class="pill" id="save">Save the picture</button>
+				<button type="button" class="pill" id="done">Close</button>
+			</div>
+		</section>
 
 		<div class="zoom">
 			<button type="button" id="in" aria-label="Zoom in">+</button>
@@ -81,7 +91,7 @@
 				<button type="button" class="pill close" id="world">Whole world</button>
 				<button type="button" class="pill" id="find">Find people</button>
 				<button type="button" class="pill close" id="share">
-					Share<span>&nbsp;this spot</span>
+					Share<span>&nbsp;your drawing</span>
 				</button>
 			</div>
 			<p class="more">
