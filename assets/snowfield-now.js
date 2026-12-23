@@ -14,6 +14,10 @@
       var gap = first[1] - second[1];
       text = gap > 0 ? name(second[0]) + ' is ' + gap.toLocaleString('en') + (gap === 1 ? ' point' : ' points') + ' behind ' + name(first[0]) : name(first[0]) + ' and ' + name(second[0]) + ' are tied';
     } else if (first) text = name(first[0]) + ' leads today';
-    if (text) spots.forEach(function (el) { el.textContent = text; });
+    var lead = first ? '. ' + name(first[0]) + ' leads today' : '';
+    spots.forEach(function (el) {
+      var words = el.getAttribute('data-snowfield') === 'lead' ? lead : text;
+      if (words) el.textContent = words;
+    });
   }).catch(function () {});
 })();

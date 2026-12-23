@@ -286,6 +286,7 @@
     .new-pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px 7px 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(20, 20, 30, 0.07); font-size: 14.5px; font-weight: 500; color: inherit; text-decoration: none; }
     .new-pill b { padding: 3px 10px; border-radius: 999px; background: #3f5a9b; color: #fff; font-weight: 500; }
     .new-pill:hover { background: #fff; }
+    @media (max-width: 760px) { .new-pill .now { display: none; } }
     .snowfield { position: relative; display: block; overflow: hidden; margin: 8px 0 22px; border-radius: 24px; color: #1b2233; text-decoration: none; background: #cfd9ee; box-shadow: 0 18px 50px rgba(40, 60, 110, 0.16); }
     .snowfield img { display: block; width: 100%; height: clamp(380px, 36vw, 480px); object-fit: cover; object-position: 78% 40%; transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1); }
     .snowfield:hover img { transform: scale(1.025); }
@@ -340,7 +341,7 @@
     <!-- Hero -->
     <section class="hero shell">
       <div class="hero-copy">
-        <a class="new-pill" href="/snowfield/" data-reveal><b>Live</b> <span data-snowfield>One snowfield for the whole world</span> <span aria-hidden="true">→</span></a>
+        <a class="new-pill" href="/snowfield/" data-reveal><b>Live</b> <span>One snowfield for the whole world<span class="now" data-snowfield="lead"></span></span> <span aria-hidden="true">→</span></a>
         <h1 class="display" data-reveal>I build apps for<br>the way I live.</h1>
         <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a little guy who smashes my doomscroll tabs shut, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
         <div class="hero-actions" data-reveal>
