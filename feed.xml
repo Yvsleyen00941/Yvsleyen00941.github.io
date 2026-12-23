@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>New Year wishes written in fireworks</title>
+      <link>https://yorben.me/new-year/</link>
+      <guid>https://yorben.me/new-year/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:15:00 +0000</pubDate>
+      <description>Type a name and a message, and fireworks write it in the sky above a snowy village. Send the link; the other person lights the fuse and can send one back. With a countdown to midnight for your TV. Free, no account, in 15 languages.</description>
+    </item>
+    <item>
       <title>Veil 0.1.1, Tape 1.0.1, Needle 1.0.1 and Hup 0.1.1: a coffee button</title>
       <link>https://yorben.me/</link>
       <guid isPermaLink="false">https://yorben.me/coffee/#2026-12-16</guid>

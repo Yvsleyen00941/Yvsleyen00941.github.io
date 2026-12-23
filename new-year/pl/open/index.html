@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 Fajerwerki dla ciebie</title>
+  <meta name="description" content="Otwórz link i podpal lont. Najlepiej z dźwiękiem.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/new-year/pl/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/new-year/pl/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 Fajerwerki dla ciebie">
+  <meta property="og:description" content="Otwórz link i podpal lont. Najlepiej z dźwiękiem.">
+  <meta property="og:image" content="https://yorben.me/assets/og/new-year/pl-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fajerwerki dla ciebie">
+  <meta name="twitter:description" content="Otwórz link i podpal lont. Najlepiej z dźwiękiem.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/new-year/pl-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=04ebbbb7">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/new-year/pl/">yorben.me/new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Włącz dźwięk</span></button>
+      
+      <button class="chip" id="leave" type="button">Zamknij</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Ktoś odpalił dla ciebie fajerwerki</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">Podpal lont</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">Odpal dla kogoś innego</button>
+      <button class="btnx soft" id="other" type="button">Odpal dla kogoś innego</button>
+      <button class="btnx soft" id="again" type="button">Obejrzyj jeszcze raz</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Napisz życzenia noworoczne fajerwerkami</h2>
+      <p class="lead">Wpisz imię i zobacz, jak wybucha na niebie. Potem wyślij link.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>Dla<input name="to" maxlength="24" placeholder="Mama" enterkeyhint="next"></label>
+          <label class="wide">Życzenia<input name="m" maxlength="60" placeholder="Szczęśliwego Nowego Roku" enterkeyhint="next"></label>
+          <label>Od<input name="from" maxlength="24" placeholder="Twoje imię" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Skopiuj link</button><a class="btnx soft" id="chat" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div>
+        </div>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/new-year/pl/open/" target="_blank" rel="noopener">Zobacz, co dostaną</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "whatsapp", "hello": "Szczęśliwego Nowego Roku", "copied": "Link skopiowany. Wklej go na czacie.", "sent": "Wysłane. Odpalamy kolejny?", "send": "Wyślij", "soundOn": "Włącz dźwięk", "soundOff": "Wyłącz dźwięk", "count": "{t} do Nowego Roku", "countDays": "{d} dni {t} do Nowego Roku", "until": "do {y}", "shareFrom": "Fajerwerki dla ciebie od: {from}", "shareSomeone": "Ktoś odpalił dla ciebie fajerwerki", "openFrom": "Fajerwerki dla ciebie od: {from}", "openSomeone": "Ktoś odpalił dla ciebie fajerwerki", "openFor": "Dla: {to}", "back": "Odeślij życzenia do: {from}", "lang": "pl", "home": "/new-year/pl/", "open": true};</script>
+  <script src="/new-year/fireworks.js?v=ec1238a4"></script>
+  <script src="/new-year/ui.js?v=606ff655"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

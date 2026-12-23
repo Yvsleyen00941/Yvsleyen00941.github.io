@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 Fireworks for you</title>
+  <meta name="description" content="Open it and light the fuse. Best with sound on.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/new-year/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/new-year/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 Fireworks for you">
+  <meta property="og:description" content="Open it and light the fuse. Best with sound on.">
+  <meta property="og:image" content="https://yorben.me/assets/og/new-year/en-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fireworks for you">
+  <meta name="twitter:description" content="Open it and light the fuse. Best with sound on.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/new-year/en-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=04ebbbb7">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/new-year/">yorben.me/new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Sound on</span></button>
+      
+      <button class="chip" id="leave" type="button">Close</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Someone lit fireworks for you</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">Light the fuse</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">Light one for someone else</button>
+      <button class="btnx soft" id="other" type="button">Light one for someone else</button>
+      <button class="btnx soft" id="again" type="button">Watch again</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Write your New Year wish in fireworks</h2>
+      <p class="lead">Type a name and watch it explode in the sky. Then send them the link.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>For<input name="to" maxlength="24" placeholder="Mum" enterkeyhint="next"></label>
+          <label class="wide">Message<input name="m" maxlength="60" placeholder="Happy New Year" enterkeyhint="next"></label>
+          <label>From<input name="from" maxlength="24" placeholder="Your name" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Copy the link</button><a class="btnx soft" id="chat" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div>
+        </div>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/new-year/open/" target="_blank" rel="noopener">See what they get</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "whatsapp", "hello": "Happy New Year", "copied": "Link copied. Paste it in any chat.", "sent": "Sent. Light another one?", "send": "Send it", "soundOn": "Sound on", "soundOff": "Sound off", "count": "{t} to New Year", "countDays": "{d} days {t} to New Year", "until": "until {y}", "shareFrom": "{from} lit fireworks for you", "shareSomeone": "Someone lit fireworks for you", "openFrom": "{from} lit fireworks for you", "openSomeone": "Someone lit fireworks for you", "openFor": "For {to}", "back": "Send one back to {from}", "lang": "en", "home": "/new-year/", "open": true};</script>
+  <script src="/new-year/fireworks.js?v=ec1238a4"></script>
+  <script src="/new-year/ui.js?v=606ff655"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

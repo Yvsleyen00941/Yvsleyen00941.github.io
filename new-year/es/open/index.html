@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 Fuegos artificiales para ti</title>
+  <meta name="description" content="Abre el enlace y enciende la mecha. Mejor con sonido.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/new-year/es/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/new-year/es/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 Fuegos artificiales para ti">
+  <meta property="og:description" content="Abre el enlace y enciende la mecha. Mejor con sonido.">
+  <meta property="og:image" content="https://yorben.me/assets/og/new-year/es-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fuegos artificiales para ti">
+  <meta name="twitter:description" content="Abre el enlace y enciende la mecha. Mejor con sonido.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/new-year/es-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=04ebbbb7">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/new-year/es/">yorben.me/new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Activar sonido</span></button>
+      
+      <button class="chip" id="leave" type="button">Cerrar</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Alguien ha encendido fuegos artificiales para ti</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">Encender la mecha</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">Encender uno para otra persona</button>
+      <button class="btnx soft" id="other" type="button">Encender uno para otra persona</button>
+      <button class="btnx soft" id="again" type="button">Ver otra vez</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Escribe tu felicitación con fuegos artificiales</h2>
+      <p class="lead">Escribe un nombre y mira cómo explota en el cielo. Luego envía el enlace.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>Para<input name="to" maxlength="24" placeholder="Mamá" enterkeyhint="next"></label>
+          <label class="wide">Mensaje<input name="m" maxlength="60" placeholder="Feliz Año Nuevo" enterkeyhint="next"></label>
+          <label>De<input name="from" maxlength="24" placeholder="Tu nombre" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Copiar el enlace</button><a class="btnx soft" id="chat" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div>
+        </div>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/new-year/es/open/" target="_blank" rel="noopener">Ver cómo lo reciben</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "whatsapp", "hello": "Feliz Año Nuevo", "copied": "Enlace copiado. Pégalo en un chat.", "sent": "Enviado. ¿Encendemos otro?", "send": "Enviar", "soundOn": "Activar sonido", "soundOff": "Quitar sonido", "count": "{t} para el Año Nuevo", "countDays": "{d} días {t} para el Año Nuevo", "until": "para {y}", "shareFrom": "{from} ha encendido fuegos artificiales para ti", "shareSomeone": "Alguien ha encendido fuegos artificiales para ti", "openFrom": "{from} ha encendido fuegos artificiales para ti", "openSomeone": "Alguien ha encendido fuegos artificiales para ti", "openFor": "Para {to}", "back": "Enviar uno a {from}", "lang": "es", "home": "/new-year/es/", "open": true};</script>
+  <script src="/new-year/fireworks.js?v=ec1238a4"></script>
+  <script src="/new-year/ui.js?v=606ff655"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

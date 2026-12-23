@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 당신을 위한 불꽃놀이</title>
+  <meta name="description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/new-year/ko/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/new-year/ko/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 당신을 위한 불꽃놀이">
+  <meta property="og:description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta property="og:image" content="https://yorben.me/assets/og/new-year/ko-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="당신을 위한 불꽃놀이">
+  <meta name="twitter:description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/new-year/ko-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=04ebbbb7">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/new-year/ko/">yorben.me/new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>소리 켜기</span></button>
+      
+      <button class="chip" id="leave" type="button">닫기</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">누군가 불꽃놀이를 보냈어요</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">불 붙이기</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">다른 사람에게도 쏘아 올리기</button>
+      <button class="btnx soft" id="other" type="button">다른 사람에게도 쏘아 올리기</button>
+      <button class="btnx soft" id="again" type="button">다시 보기</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">새해 인사를 불꽃놀이로 써 보세요</h2>
+      <p class="lead">이름을 쓰면 밤하늘에서 불꽃이 됩니다. 그다음 링크를 보내세요.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>받는 사람<input name="to" maxlength="24" placeholder="엄마" enterkeyhint="next"></label>
+          <label class="wide">인사말<input name="m" maxlength="60" placeholder="새해 복 많이 받으세요" enterkeyhint="next"></label>
+          <label>보내는 사람<input name="from" maxlength="24" placeholder="내 이름" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">링크 복사</button></div>
+        </div>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/new-year/ko/open/" target="_blank" rel="noopener">받는 화면 미리 보기</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "", "hello": "새해 복 많이 받으세요", "copied": "링크를 복사했어요. 채팅에 붙여 넣으세요.", "sent": "보냈어요. 하나 더 쏘아 올릴까요?", "send": "보내기", "soundOn": "소리 켜기", "soundOff": "소리 끄기", "count": "새해까지 {t}", "countDays": "새해까지 {d}일 {t}", "until": "{y}년까지", "shareFrom": "{from}님이 불꽃놀이를 보냈어요", "shareSomeone": "누군가 불꽃놀이를 보냈어요", "openFrom": "{from}님이 불꽃놀이를 보냈어요", "openSomeone": "누군가 불꽃놀이를 보냈어요", "openFor": "{to}님에게", "back": "{from}님에게 답장하기", "lang": "ko", "home": "/new-year/ko/", "open": true};</script>
+  <script src="/new-year/fireworks.js?v=ec1238a4"></script>
+  <script src="/new-year/ui.js?v=606ff655"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
