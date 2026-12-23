@@ -1,4 +1,4 @@
-/* yorben.me/new-year */
+/* yorben.me/new-year and yorben.me/birthday */
 .ny { --night: #060914; color: #e9eef7; background: var(--night); }
 .ny body { margin: 0; background: var(--night); }
 .stage { position: relative; height: 100vh; height: 100svh; min-height: 620px; overflow: hidden; background: var(--night); }
@@ -60,6 +60,19 @@
 .chip.lang { text-decoration: none; }
 @media (max-height: 560px) and (min-width: 600px) { .stage { min-height: 420px; } .panel .lead { display: none; } }
 @media (prefers-reduced-motion: reduce) { .envelope .btnx { animation: none; } }
+/* the birthday cake */
+.cake { display: block; width: min(300px, 66vw, 38vh); height: auto; margin: 14px 0 -4px; overflow: visible; }
+.flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flick .34s ease-in-out infinite alternate; transition: opacity .18s; }
+.candle:nth-of-type(2n) .flame { animation-duration: .27s; } .candle:nth-of-type(3n) .flame { animation-duration: .41s; }
+@keyframes flick { from { transform: rotate(calc(-3deg + var(--lean, 0deg))) scale(1, .94); } to { transform: rotate(calc(4deg + var(--lean, 0deg))) scale(.94, 1.06); } }
+.smoke { opacity: 0; fill: none; stroke: rgba(214,222,242,.75); stroke-width: 2.4; stroke-linecap: round; }
+.out .flame, .out .halo { opacity: 0; } .halo { transition: opacity .3s; }
+.out .smoke { animation: wisp 1.5s ease-out both; }
+@keyframes wisp { 0% { opacity: 0; transform: translateY(6px); } 22% { opacity: .9; } 100% { opacity: 0; transform: translateY(-26px); } }
+.envelope .micbtn { margin-top: 10px; padding: 10px 16px; border: 0; background: none; color: rgba(233,238,247,.78); font: 500 15px var(--font); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.envelope .micbtn:hover { color: #fff; } .envelope .micbtn.hot { color: #ffcd78; text-decoration: none; font-size: 18px; }
+.has-cake .envelope { padding-bottom: 6vh; gap: 6px; } .has-cake .envelope .btnx { margin-top: 14px; }
+@media (prefers-reduced-motion: reduce) { .flame { animation: none; } }
 /* below the sky */
 .ny .paper { background: var(--page); color: var(--ink); }
 .ny .shell { width: min(860px, 100% - 36px); margin: 0 auto; padding: 76px 0 90px; }

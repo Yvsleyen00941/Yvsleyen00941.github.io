@@ -1,3 +1,13 @@
+// The card with the name in fireworks: New Year until 3 January, birthdays the rest of the year until December.
+(function () {
+  var now = new Date(), card = document.querySelector('.wish');
+  if (!card || now.getMonth() === 11 || now.getMonth() === 0 && now.getDate() < 4) return;
+  var form = card.querySelector('form'), other = card.querySelector('[data-other-wish]');
+  card.querySelector('picture source').srcset = 'assets/og/birthday/en.jpg'; card.querySelector('picture img').src = 'assets/work/birthday.jpg';
+  card.querySelector('a').href = '/birthday/'; form.setAttribute('action', '/birthday/');
+  card.querySelector('h2').textContent = 'Write a birthday wish in fireworks.';
+  if (other) { other.parentNode.textContent = 'Type a name and send the link. They blow out the candles first, then their name explodes in the sky. Free, in 15 languages.'; }
+})();
 // Fills [data-snowfield] with how the day goes on yorben.me/snowfield/. Without an answer the page keeps its own words.
 (function () {
   var spots = document.querySelectorAll('[data-snowfield]');

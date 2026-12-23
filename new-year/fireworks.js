@@ -1,9 +1,11 @@
-/* New Year fireworks that write your words. By Yorben Vander Sleyen, yorben.me/new-year */
+/* Fireworks that write your words: a snowy village for New Year, a summer night for birthdays.
+   By Yorben Vander Sleyen, yorben.me/new-year and yorben.me/birthday */
 (function () {
   'use strict';
-  var T = window.WISH, doc = document, root = doc.documentElement;
+  var T = window.WISH || {}, doc = document, root = doc.documentElement;
   var sceneC = doc.getElementById('scene'), fxC = doc.getElementById('fx');
   var sctx = sceneC.getContext('2d'), ctx = fxC.getContext('2d');
+  var party = T.theme === 'birthday';
   var params = new URLSearchParams(location.search), manual = params.has('manual');
   var calm = !manual && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -54,6 +56,7 @@
     for (var i = 0; i < 4; i++) {
       var w = s * (0.17 + i * 0.085), t = y - s + i * s * 0.2, b = t + s * 0.36;
       c.fillStyle = dark; c.beginPath(); c.moveTo(x, t); c.lineTo(x + w, b); c.lineTo(x - w, b); c.closePath(); c.fill();
+      if (party) { m.fillStyle = 'rgba(255,255,255,.16)'; m.beginPath(); m.moveTo(x, t); m.lineTo(x + w, b); m.lineTo(x - w, b); m.closePath(); m.fill(); continue; }
       [c, m].forEach(function (k, j) {
         k.fillStyle = j ? 'rgba(255,255,255,.8)' : 'rgba(150,172,216,.42)';
         k.beginPath(); k.moveTo(x, t); k.lineTo(x + w * 0.62, t + (b - t) * 0.62); k.quadraticCurveTo(x + w * 0.2, t + (b - t) * 0.5, x, t + (b - t) * 0.7); k.quadraticCurveTo(x - w * 0.24, t + (b - t) * 0.46, x - w * 0.62, t + (b - t) * 0.62); k.closePath(); k.fill();
@@ -65,7 +68,7 @@
     c.fillStyle = '#141b30'; c.fillRect(x, y - h, w, h);
     c.fillStyle = 'rgba(120,145,200,.10)'; c.fillRect(x, y - h, w * 0.5, h);
     [c, m].forEach(function (k, j) {
-      k.fillStyle = j ? '#fff' : '#5a6c98';
+      k.fillStyle = j ? (party ? 'rgba(255,255,255,.5)' : '#fff') : party ? '#6b3a4c' : '#5a6c98';
       k.beginPath(); k.moveTo(x - w * 0.12, y - h); k.lineTo(x + w * 0.5, y - h - roof); k.lineTo(x + w * 1.12, y - h); k.quadraticCurveTo(x + w * 1.1, y - h + 3, x + w, y - h + 2.5); k.lineTo(x, y - h + 2.5); k.quadraticCurveTo(x - w * 0.1, y - h + 3, x - w * 0.12, y - h); k.closePath(); k.fill();
     });
     var n = w > 24 ? 2 : 1, ww = Math.max(2.4, w * 0.16), wh = ww * 1.25;
@@ -82,15 +85,15 @@
     var c = sctx, m = mx, keep = seed; seed = 77; windows = [];
     c.setTransform(D, 0, 0, D, 0, 0); m.setTransform(1 / LQ, 0, 0, 1 / LQ, 0, 0); m.clearRect(0, 0, W, H);
     var g = c.createLinearGradient(0, 0, 0, ground);
-    g.addColorStop(0, '#04060f'); g.addColorStop(0.45, '#0a1124'); g.addColorStop(0.82, '#16203d'); g.addColorStop(1, '#26304f');
+    (party ? ['#070716', '#120f2c', '#2b1f49', '#5a3a5e'] : ['#04060f', '#0a1124', '#16203d', '#26304f']).forEach(function (q, k) { g.addColorStop([0, 0.45, 0.82, 1][k], q); });
     c.fillStyle = g; c.fillRect(0, 0, W, H);
     for (var i = 0; i < W * ground / 3600; i++) {
       var sx = srand() * W, sy = Math.pow(srand(), 1.35) * ground * 0.95, a = 0.12 + srand() * 0.6;
       c.fillStyle = 'rgba(214,226,255,' + (a * (1 - sy / ground * 0.75)).toFixed(3) + ')'; var ss = srand() < 0.08 ? 1.7 : 0.95; c.fillRect(sx, sy, ss, ss);
     }
     var u = clamp(W / 1000, 0.52, 1.25);
-    ridge(c, ground - 34 * u, 40 * u, 1.2, 8, '#1b2644', H); ridge(m, ground - 34 * u, 40 * u, 1.2, 8, 'rgba(255,255,255,.26)', H);
-    ridge(c, ground - 12 * u, 26 * u, 4.4, 8, '#141d37', H); m.globalCompositeOperation = 'destination-out'; ridge(m, ground - 12 * u, 26 * u, 4.4, 8, '#fff', H); m.globalCompositeOperation = 'source-over'; ridge(m, ground - 12 * u, 26 * u, 4.4, 8, 'rgba(255,255,255,.4)', H);
+    ridge(c, ground - 34 * u, 40 * u, 1.2, 8, party ? '#2a2145' : '#1b2644', H); ridge(m, ground - 34 * u, 40 * u, 1.2, 8, party ? 'rgba(255,255,255,.16)' : 'rgba(255,255,255,.26)', H);
+    ridge(c, ground - 12 * u, 26 * u, 4.4, 8, party ? '#1a1a35' : '#141d37', H); m.globalCompositeOperation = 'destination-out'; ridge(m, ground - 12 * u, 26 * u, 4.4, 8, '#fff', H); m.globalCompositeOperation = 'source-over'; ridge(m, ground - 12 * u, 26 * u, 4.4, 8, party ? 'rgba(255,255,255,.22)' : 'rgba(255,255,255,.4)', H);
     var x;
     for (x = -10; x < W + 20; x += r2(9, 20) * u) pine(c, m, x, ridgeY(x, ground - 9 * u, 26 * u, 4.4) + 4, r2(15, 31) * u, '#0a1022');
     function r2(a, b) { return a + (b - a) * srand(); }
@@ -100,8 +103,8 @@
       k.beginPath(); k.moveTo(-10, H); k.lineTo(-10, shore - 6 * u);
       for (var q = -10; q <= W + 10; q += 12) k.lineTo(q, shore - 7 * u - Math.sin(q * 0.011 + 0.6) * 5 * u - Math.sin(q * 0.027) * 2 * u);
       k.lineTo(W + 10, H); k.closePath();
-      if (j) { k.globalCompositeOperation = 'destination-out'; k.fillStyle = '#fff'; k.fill(); k.globalCompositeOperation = 'source-over'; k.fillStyle = 'rgba(255,255,255,.85)'; }
-      else { var gg = c.createLinearGradient(0, shore - 14 * u, 0, shore + 20 * u); gg.addColorStop(0, '#5a6b98'); gg.addColorStop(1, '#33416a'); k.fillStyle = gg; }
+      if (j) { k.globalCompositeOperation = 'destination-out'; k.fillStyle = '#fff'; k.fill(); k.globalCompositeOperation = 'source-over'; k.fillStyle = party ? 'rgba(255,255,255,.42)' : 'rgba(255,255,255,.85)'; }
+      else { var gg = c.createLinearGradient(0, shore - 14 * u, 0, shore + 20 * u); gg.addColorStop(0, party ? '#38543f' : '#5a6b98'); gg.addColorStop(1, party ? '#1f3530' : '#33416a'); k.fillStyle = gg; }
       k.fill();
     });
     // houses, and the church in the middle of them
@@ -116,8 +119,8 @@
     house(c, m, tx - 2 * u, ty, 34 * u, 19 * u, [true, true]);
     c.fillStyle = '#10172b'; c.fillRect(tx - 12 * u, ty - 44 * u, 13 * u, 44 * u);
     c.fillStyle = '#ffd793'; c.fillRect(tx - 7.4 * u, ty - 36 * u, 3.6 * u, 6.4 * u);
-    [c, m].forEach(function (k, j) { k.fillStyle = j ? 'rgba(255,255,255,.9)' : '#52638f'; k.beginPath(); k.moveTo(tx - 14 * u, ty - 43 * u); k.lineTo(tx - 5.5 * u, ty - 82 * u); k.lineTo(tx + 3 * u, ty - 43 * u); k.closePath(); k.fill(); });
-    // the frozen lake
+    [c, m].forEach(function (k, j) { k.fillStyle = j ? (party ? 'rgba(255,255,255,.45)' : 'rgba(255,255,255,.9)') : party ? '#5d3547' : '#52638f'; k.beginPath(); k.moveTo(tx - 14 * u, ty - 43 * u); k.lineTo(tx - 5.5 * u, ty - 82 * u); k.lineTo(tx + 3 * u, ty - 43 * u); k.closePath(); k.fill(); });
+    // the lake, frozen in winter
     lakeTop = shore + 9 * u; lakeBottom = Math.min(H, lakeTop + Math.max(70, (H - lakeTop) * 0.62));
     var lg = c.createLinearGradient(0, lakeTop, 0, lakeBottom); lg.addColorStop(0, '#1d2847'); lg.addColorStop(0.5, '#121a33'); lg.addColorStop(1, '#0c1226');
     c.fillStyle = lg; c.fillRect(0, lakeTop, W, H - lakeTop);
@@ -133,12 +136,27 @@
       k.beginPath(); k.moveTo(-10, H + 10); k.lineTo(-10, bank);
       for (var q = -10; q <= W + 10; q += 14) k.lineTo(q, bankY(q, bank, u));
       k.lineTo(W + 10, H + 10); k.closePath();
-      if (j) k.fillStyle = 'rgba(255,255,255,.62)';
-      else { var bg = c.createLinearGradient(0, bank - 16 * u, 0, H); bg.addColorStop(0, '#6d7fae'); bg.addColorStop(0.12, '#4a5a87'); bg.addColorStop(0.55, '#27335a'); bg.addColorStop(1, '#141c36'); k.fillStyle = bg; }
+      if (j) k.fillStyle = party ? 'rgba(255,255,255,.36)' : 'rgba(255,255,255,.62)';
+      else { var bg = c.createLinearGradient(0, bank - 16 * u, 0, H); (party ? ['#4f7350', '#34533f', '#1c3230', '#0f1c22'] : ['#6d7fae', '#4a5a87', '#27335a', '#141c36']).forEach(function (q, z) { bg.addColorStop([0, 0.12, 0.55, 1][z], q); }); k.fillStyle = bg; }
       k.fill();
     });
     bankAt = bank; unit = u;
+    if (party) garland(c, u);
     seed = keep;
+  }
+  // Coloured lights on poles along the water, for a birthday.
+  function garland(c, u) {
+    var gap = clamp(230 * u, 130, 260), x0 = (W % gap) / 2 - gap, tall = 46 * u, cols = [GOLD, RED, MINT, BLUE, PINK, AMBER];
+    for (var x = x0, n = 0; x < W + gap; x += gap) {
+      var ya = bankY(x, bankAt, u) + 4 * u, yb = bankY(x + gap, bankAt, u) + 4 * u;
+      c.strokeStyle = '#0b1218'; c.lineWidth = 2.2 * u; c.beginPath(); c.moveTo(x, ya); c.lineTo(x, ya - tall); c.stroke();
+      c.lineWidth = 1; c.strokeStyle = 'rgba(10,14,24,.9)'; c.beginPath(); c.moveTo(x, ya - tall); c.quadraticCurveTo(x + gap / 2, (ya + yb) / 2 - tall + 34 * u, x + gap, yb - tall); c.stroke();
+      for (var k = 1; k < 8; k++) {
+        var t = k / 8, px = x + gap * t, py = (1 - t) * (1 - t) * (ya - tall) + 2 * t * (1 - t) * ((ya + yb) / 2 - tall + 34 * u) + t * t * (yb - tall) + 3 * u, col = COLORS[cols[n++ % cols.length]], rr2 = 15 * u;
+        var g = c.createRadialGradient(px, py, 0, px, py, rr2); g.addColorStop(0, 'rgba(' + col + ',.5)'); g.addColorStop(1, 'rgba(' + col + ',0)'); c.fillStyle = g; c.fillRect(px - rr2, py - rr2, rr2 * 2, rr2 * 2);
+        c.fillStyle = 'rgb(' + col + ')'; c.beginPath(); c.arc(px, py, 2.5 * u + 0.4, 0, 7); c.fill();
+      }
+    }
   }
   var bankAt = 0, unit = 1;
   function bankY(x, b, u) { return b - Math.sin(x * 0.006 + 1.1) * 9 * u - Math.sin(x * 0.017 + 2) * 3.4 * u; }
@@ -165,6 +183,11 @@
         for (var j = 1; j <= 11; j++) spark(x, y, ca * j * 21 * s, sa * j * 21 * s, r(1.9, 2.3), j % 3 ? WHITE : BLUE, { g: 26, tw: 0.5 });
         [5, 8].forEach(function (b) { for (var q = 1; q <= 3; q++) [-1, 1].forEach(function (d) { var e = a + d * 1.02; spark(x, y, (ca * b * 21 + Math.cos(e) * q * 20) * s, (sa * b * 21 + Math.sin(e) * q * 20) * s, r(1.9, 2.2), BLUE, { g: 26, tw: 0.5 }); }); }); }
     },
+    star: function (x, y, s, c) {
+      var a0 = -1.5708 + r(-0.2, 0.2), v = []; for (var k = 0; k < 11; k++) { var q = k % 2 ? 0.42 : 1; v.push([Math.cos(a0 + k * 0.6283) * q, Math.sin(a0 + k * 0.6283) * q]); }
+      for (k = 0; k < 10; k++) for (var j = 0; j < 8; j++) { var t = j / 8; spark(x, y, (v[k][0] + (v[k + 1][0] - v[k][0]) * t) * 250 * s, (v[k][1] + (v[k + 1][1] - v[k][1]) * t) * 250 * s, r(1.9, 2.3), c === WHITE ? GOLD : c, { g: 24, tw: 0.4 }); }
+      ball(x, y, 26, 60 * s, 1.2, WHITE, {});
+    },
     heart: function (x, y, s) { for (var i = 0; i < 84; i++) { var t = i / 84 * 6.2832, hx = 16 * Math.pow(Math.sin(t), 3), hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)); spark(x, y, hx * 12.4 * s, hy * 12.4 * s, r(2.1, 2.5), i % 5 ? RED : PINK, { g: 24, tw: 0.4 }); } }
   };
   function ball(x, y, n, sp, life, c, o) {
@@ -180,6 +203,7 @@
   }
   function burst(s) {
     var k = size();
+    if (party && s.kind === 'snowflake') s.kind = 'star';
     if (s.then) { s.then(s.x, s.y); flash(s.x, s.y, s.c, 0.95); puff(s.x, s.y, 3, 70 * k); sound.boom(0.85, s.x / W); return; }
     KINDS[s.kind](s.x, s.y, k * s.scale * r(0.8, 1.12), s.c);
     flash(s.x, s.y, s.kind === 'willow' || s.kind === 'crackle' ? GOLD : s.kind === 'snowflake' ? BLUE : s.kind === 'heart' ? RED : s.c, 1);
@@ -353,12 +377,28 @@
     c.save(); c.beginPath(); c.moveTo(0, lakeTop); c.lineTo(W, lakeTop); for (var bx = W; bx >= 0; bx -= 40) c.lineTo(bx, bankY(bx, bankAt, unit) - 1); c.lineTo(0, bankY(0, bankAt, unit) - 1); c.closePath(); c.clip();
     var srcH = lakeTop / BA;
     for (i = 0; i < strips; i++) {
-      var y0 = i / strips, y1 = (i + 1) / strips, sy0 = srcH * (1 - y1), sh = srcH / strips, wob = Math.sin(time * 1.6 + i * 1.7) * (1.2 + i * 0.35);
+      var y0 = i / strips, y1 = (i + 1) / strips, sy0 = srcH * (1 - y1), sh = srcH / strips, wob = Math.sin(time * 1.6 + i * 1.7) * (1.2 + i * 0.35) * (party ? 2.2 : 1);
       c.globalAlpha = 0.62 * (1 - y0 * 0.72);
       c.save(); c.translate(wob, lakeTop + lh * y1); c.scale(1, -1); c.drawImage(bloomA, 0, sy0, bloomA.width, sh, 0, 0, W, lh / strips + 0.6); c.restore();
     }
     c.restore(); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
-    drawPlow(dt);
+    if (party) drawBalloons(dt); else drawPlow(dt);
+  }
+
+  // ---------- balloons, for a birthday ----------
+  var balloons = [];
+  function drawBalloons(dt) {
+    var c = ctx, cols = ['#ff5f6d', '#ffcd78', '#6fc3ff', '#ff9ec4', '#7ce8c4'];
+    while (balloons.length < 5) { var b0 = balloons.length; balloons.push({ x: [0.045, 0.935, 0.105, 0.975, 0.03][b0], y: ground * [0.36, 0.5, 0.86, 1.02, 1.36][b0], c: cols[b0], ph: b0 * 1.7, v: 11 + b0 % 3, s: [1.05, 0.9, 0.8, 1, 0.88][b0] }); }
+    balloons.forEach(function (b, i) {
+      b.y -= b.v * dt; if (b.y < -70) { b.y = lakeBottom + 40; }
+      var x = b.x * W + Math.sin(time * 0.5 + b.ph) * 9, w = 15 * b.s * Math.max(0.72, unit), h = w * 1.22, tilt = Math.sin(time * 0.5 + b.ph + 1.2) * 0.1;
+      c.save(); c.translate(x, b.y); c.rotate(tilt);
+      c.strokeStyle = 'rgba(230,235,250,.35)'; c.lineWidth = 1; c.beginPath(); c.moveTo(0, h + 3); c.bezierCurveTo(5, h + 18, -6, h + 30, 2, h + 46); c.stroke();
+      c.fillStyle = b.c; c.beginPath(); c.ellipse(0, 0, w, h, 0, 0, 6.2832); c.fill(); c.beginPath(); c.moveTo(-3, h + 4); c.lineTo(3, h + 4); c.lineTo(0, h - 1); c.closePath(); c.fill();
+      var g = c.createRadialGradient(-w * 0.35, -h * 0.4, 0, 0, 0, h * 1.15); g.addColorStop(0, 'rgba(255,255,255,.55)'); g.addColorStop(0.28, 'rgba(255,255,255,.08)'); g.addColorStop(1, 'rgba(8,6,26,.55)'); c.fillStyle = g; c.beginPath(); c.ellipse(0, 0, w, h, 0, 0, 6.2832); c.fill();
+      c.restore();
+    });
   }
 
   // ---------- the little red plow ----------
@@ -394,13 +434,27 @@
       var s = ac.createBufferSource(); s.buffer = noise; s.loop = true; s.loopStart = Math.random(); var f = ac.createBiquadFilter(); f.type = type; f.frequency.setValueAtTime(f0, at); f.frequency.exponentialRampToValueAtTime(f1, at + dur); f.Q.value = type === 'bandpass' ? 3 : 0.4;
       var g = ac.createGain(); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(vol, at + Math.min(0.03, dur * 0.2)); g.gain.exponentialRampToValueAtTime(0.0001, at + dur); s.connect(f); f.connect(g); g.connect(chain(pan, 1)); s.start(at, Math.random()); s.stop(at + dur + 0.05);
     }
-    var last = 0;
+    var last = 0, soft = party ? 0.5 : 1;
+    function bell(m, at, long) {
+      var f = 440 * Math.pow(2, (m - 69) / 12), to = chain(0.5, 1);
+      [[1, 0.13, 0.9], [2, 0.2, 1.5], [4.02, 0.06, 0.6], [6.1, 0.02, 0.3]].forEach(function (q) {
+        var o = ac.createOscillator(), g = ac.createGain(), d = q[2] * (long ? 1.7 : 1); o.frequency.value = f * q[0]; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(q[1], at + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, at + d); o.connect(g); g.connect(to); o.start(at); o.stop(at + d + 0.05);
+      });
+    }
     return {
+      // Happy Birthday on a music box (the song has been in the public domain since 2016/2017).
+      tune: function () {
+        if (!on || !ac) return; var at = ac.currentTime + 0.6;
+        '67.75 67.25 69 67 72 71:2 67.75 67.25 69 67 74 72:2 67.75 67.25 79 76 72 71 69:2 77.75 77.25 76 72 74 72:3'.split(' ').forEach(function (q) {
+          var m = parseInt(q, 10), len = /:/.test(q) ? +q.split(':')[1] : /\./.test(q) ? +('0.' + q.split('.')[1]) : 1; bell(m, at, len > 1); if (len > 1) bell(m - 12, at, true); at += len * 0.5;
+        });
+      },
+      puff: function () { if (on && ac) hiss(ac.currentTime, 0.4, 'lowpass', 1800, 300, 0.3, 0.5); },
       get on() { return on; },
       set: function (v) { on = v; if (v) { start(); if (ac && ac.state === 'suspended') ac.resume(); } else if (ac) ac.suspend(); },
       lift: function (pan) { if (on && ac) hiss(ac.currentTime, 0.75, 'bandpass', 700, 2600, 0.05, pan); },
       boom: function (v, pan) {
-        if (!on || !ac) return; var t = ac.currentTime + 0.1; if (t - last < 0.05) return; last = t;
+        if (!on || !ac) return; v *= soft; var t = ac.currentTime + 0.1; if (t - last < 0.05) return; last = t;
         var o = ac.createOscillator(), g = ac.createGain(); o.frequency.setValueAtTime(110, t); o.frequency.exponentialRampToValueAtTime(34, t + 0.35); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.75 * v, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.7); o.connect(g); g.connect(chain(pan, 0.8)); o.start(t); o.stop(t + 0.75);
         hiss(t, 0.5, 'lowpass', 2400, 160, 0.5 * v, pan);
       },

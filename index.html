@@ -304,6 +304,7 @@
     .wish-bar { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 22px 28px 24px; }
     .wish h2 { font-size: clamp(22px, 2vw, 28px); font-weight: 500; line-height: 1.15; letter-spacing: -0.03em; }
     .wish p { margin-top: 6px; font-size: 16px; line-height: 1.45; color: #b9c3df; }
+    .wish p a { color: #ffd27a; text-decoration: underline; text-underline-offset: 3px; }
     .wish form { display: flex; gap: 10px; flex: none; }
     .wish input { width: 190px; padding: 13px 18px; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 999px; background: rgba(255, 255, 255, 0.08); color: #fff; font: inherit; font-size: 16px; }
     .wish input::placeholder { color: #98a4c6; }
@@ -400,9 +401,9 @@
         <div class="wish-bar">
           <div>
             <h2 id="wish-title">Write a New Year wish in fireworks.</h2>
-            <p>Type a name, watch it explode over a snowy village, and send the link. Free, in 15 languages.</p>
+            <p>Type a name, watch it explode over a snowy village, and send the link. Free, in 15 languages. <a href="/birthday/" data-other-wish>For a birthday, they get a cake first.</a></p>
           </div>
-          <form action="/new-year/" onsubmit="var n = this.to.value.trim(); location.href = '/new-year/' + (n ? '#to=' + encodeURIComponent(n) : ''); return false">
+          <form action="/new-year/" onsubmit="var n = this.to.value.trim(); location.href = this.getAttribute('action') + (n ? '#to=' + encodeURIComponent(n) : ''); return false">
             <input name="to" maxlength="24" autocomplete="off" aria-label="A name" placeholder="A name, like Mum">
             <button type="submit">Light it</button>
           </form>
@@ -1337,6 +1338,6 @@
   <script src="script.js?v=20261207"></script>
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
   <script defer src="/assets/kofi.js"></script>
-  <script src="/assets/snowfield-now.js?v=3" defer></script>
+  <script src="/assets/snowfield-now.js?v=4" defer></script>
 </body>
 </html>

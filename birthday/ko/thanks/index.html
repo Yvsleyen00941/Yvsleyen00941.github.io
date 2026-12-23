@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 당신을 위한 불꽃놀이</title>
+  <meta name="description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#070716">
+  <link rel="canonical" href="https://yorben.me/birthday/ko/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/birthday/ko/thanks/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 당신을 위한 불꽃놀이">
+  <meta property="og:description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta property="og:image" content="https://yorben.me/assets/og/birthday/ko-thanks.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="당신을 위한 불꽃놀이">
+  <meta name="twitter:description" content="링크를 열고 불을 붙이세요. 소리를 켜면 더 좋아요.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/birthday/ko-thanks.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=accf45d0">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/birthday/ko/">yorben.me/birthday</a>
+      <span class="gap"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>소리 켜기</span></button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">누군가 불꽃놀이를 보냈어요</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">불 붙이기</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">다른 사람에게도 만들기</button>
+      <button class="btnx soft" id="other" type="button">다른 사람에게도 만들기</button>
+      <button class="btnx soft" id="again" type="button">다시 보기</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">불꽃놀이로 생일 축하 메시지를 쓰세요</h2>
+      <p class="lead">이름을 입력하고 밤하늘에서 터지는 모습을 보세요. 상대방은 먼저 촛불이 켜진 케이크를 받아요.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>받는 사람<input name="to" maxlength="24" placeholder="엄마" enterkeyhint="next"></label>
+          <label class="wide">인사말<input name="m" maxlength="60" placeholder="생일 축하해요" enterkeyhint="next"></label>
+          <label>보내는 사람<input name="from" maxlength="24" placeholder="내 이름" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">링크 복사</button></div>
+        </div>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/birthday/ko/open/" target="_blank" rel="noopener">받는 화면 미리 보기</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "", "hello": "고마워요!", "copied": "링크를 복사했어요. 채팅에 붙여 넣으세요.", "sent": "보냈어요. 하나 더 쏘아 올릴까요?", "send": "보내기", "soundOn": "소리 켜기", "soundOff": "소리 끄기", "shareFrom": "{from} 님이 생일 케이크를 보냈어요", "shareSomeone": "누군가 생일 케이크를 보냈어요", "openFrom": "{from}님이 불꽃놀이를 보냈어요", "openSomeone": "누군가 불꽃놀이를 보냈어요", "openFor": "{to}님에게", "back": "{from} 님에게 고맙다고 하기", "micOn": "소원을 빌고, 후!", "thanks": "고마워요!", "lang": "ko", "home": "/birthday/ko/", "open": true, "theme": "birthday", "kind": "thanks", "litFrom": "{from}님이 불꽃놀이를 보냈어요", "litSomeone": "누군가 불꽃놀이를 보냈어요"};</script>
+  <script src="/new-year/fireworks.js?v=7dd21677"></script>
+  <script src="/new-year/ui.js?v=f683e185"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

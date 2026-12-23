@@ -1,7 +1,7 @@
 /* The buttons, the link and the countdown around the fireworks. */
 (function () {
   'use strict';
-  var T = window.WISH, F = window.Fireworks, doc = document, root = doc.documentElement, C = F.colors;
+  var T = window.WISH, F = window.Fireworks, doc = document, root = doc.documentElement, C = F.colors, party = T.theme === 'birthday';
   var $ = function (id) { return doc.getElementById(id); };
   var now = new Date(), Y = now.getMonth() >= 6 ? now.getFullYear() + 1 : now.getFullYear(), year = String(Y);
   var form = $('form'), panel = $('panel'), out = $('out'), say = $('say');
@@ -19,7 +19,7 @@
     var list = [], last = function () { if (end) { var f = end; end = null; f(); } };
     if (v.to) list.push({ words: v.to, c: C.GOLD, hold: 1.8 });
     list.push({ words: v.m || hello, c: [C.WHITE, C.GOLD], hold: 2.6 });
-    if (!v.m || v.m === hello) list.push({ words: year, c: C.RED, hold: 1.7 });
+    if (!party && (!v.m || v.m === hello)) list.push({ words: year, c: C.RED, hold: 1.7 });
     list.push({ call: last });
     if (v.from) { list.push({ words: v.from, c: C.PINK, hold: 2 }); }
     list.push({ salvo: 7, wait: 2.6 });
@@ -32,14 +32,16 @@
     var h = new URLSearchParams();
     if (v.to) h.set('to', v.to); if (v.from) h.set('from', v.from); if (v.m && v.m !== hello) h.set('m', v.m);
     var q = h.toString().replace(/\+/g, '%20');
-    return location.origin + T.home + 'open/' + (q ? '#' + q : '');
+    // A thank-you goes to a page without a cake.
+    var page = party && T.thanks && v.m === T.thanks ? 'thanks/' : 'open/';
+    return (T.base || location.origin + T.home + page) + (q ? '#' + q : '');
   }
   // Puts a name in a sentence; in Japanese a name that already has an honorific does not get a second one.
   function name(line, key, n) {
     if (T.lang === 'ja' && /(さん|さま|様|ちゃん|くん|君)$/.test(n)) line = line.replace(key + 'さん', key);
     return line.replace(key, function () { return n; });
   }
-  function words(v) { return (v.from ? name(T.shareFrom, '{from}', v.from) : T.shareSomeone) + ' 🎆'; }
+  function words(v) { if (party && v.m === T.thanks) return (v.from ? name(T.litFrom, '{from}', v.from) : T.litSomeone) + ' 🎆'; return (v.from ? name(T.shareFrom, '{from}', v.from) : T.shareSomeone) + (party ? ' 🎂' : ' 🎆'); }
   function chat(v) {
     var u = encodeURIComponent(link(v)), t = encodeURIComponent(words(v));
     if (T.chat === 'line') return 'https://line.me/R/share?text=' + t + '%20' + u;
@@ -73,15 +75,15 @@
 
   // ---------- sound ----------
   var snd = $('sound');
-  function setSound(v) { F.sound.set(v); snd.setAttribute('aria-pressed', String(v)); snd.querySelector('span').textContent = v ? T.soundOff : T.soundOn; }
+  function setSound(v) { F.sound.set(v); if (v && party && T.kind !== 'thanks') F.sound.tune(); snd.setAttribute('aria-pressed', String(v)); snd.querySelector('span').textContent = v ? T.soundOff : T.soundOn; }
   snd.addEventListener('click', function () { setSound(!F.sound.on); });
 
   // ---------- countdown ----------
   var midnight = new Date(Y, 0, 1, 0, 0, 0).getTime(), clock = $('clock'), big = $('big'), lastSec = null, lock = null, done = false;
-  if (Date.now() - new Date(now.getFullYear(), 0, 1).getTime() < 864e5 * 40 && now.getMonth() < 2) { midnight = 0; }
+  if (party || Date.now() - new Date(now.getFullYear(), 0, 1).getTime() < 864e5 * 40 && now.getMonth() < 2) { midnight = 0; }
   function two(n) { return n < 10 ? '0' + n : '' + n; }
   function tick() {
-    if (!midnight) { clock.hidden = true; return; }
+    if (!midnight) { if (clock) clock.hidden = true; return; }
     var left = Math.ceil((midnight - Date.now()) / 1000);
     if (left === lastSec) return; lastSec = left;
     if (left <= 0) { if (!done) { done = true; if (left > -20) midnightNow(); } clock.hidden = true; return; }
@@ -110,12 +112,12 @@
     }
   }
   var tvBtn = $('tv'); if (tvBtn) tvBtn.addEventListener('click', function () { tv(true); });
-  $('leave').addEventListener('click', function () { tv(false); });
+  if ($('leave')) $('leave').addEventListener('click', function () { tv(false); });
   doc.addEventListener('fullscreenchange', function () { if (!doc.fullscreenElement && root.classList.contains('tv') && !root.classList.contains('last')) tv(false); });
   function rehearse() { scrollTo(0, 0); done = false; lastSec = null; midnight = Date.now() + 12000; clock.hidden = false; tv(true); setTimeout(function () { midnight = new Date(Y, 0, 1).getTime(); done = false; lastSec = null; clock.hidden = false; }, 60000); }
   doc.querySelectorAll('[data-rehearse]').forEach(function (b) { b.addEventListener('click', function () { setSound(true); rehearse(); }); });
   doc.querySelectorAll('[data-tv]').forEach(function (b) { b.addEventListener('click', function () { tv(true); }); });
-  setInterval(tick, 200); tick();
+  if (!party) { setInterval(tick, 200); tick(); }
 
   // ---------- opening a wish ----------
   function fill(to, from) { var f = form.elements; f.to.value = to; f.from.value = from; f.m.value = ''; }
@@ -124,18 +126,48 @@
     $('who').textContent = got.from ? name(T.openFrom, '{from}', got.from) : T.openSomeone;
     $('whom').textContent = got.to ? name(T.openFor, '{to}', got.to) : '';
     F.lively(0.35);
+    var candles = [].slice.call(env.querySelectorAll('.candle')), ear = null;
     var light = function (withSound) {
-      if (lit) return; lit = true; if (withSound) setSound(true); env.classList.add('gone'); F.lively(1); F.loop(true);
+      if (lit) return; lit = true; if (ear) ear(); if (withSound) setSound(true); env.classList.add('gone'); F.lively(1); F.loop(true);
       show(got, function () { root.classList.add('answer'); });
     };
-    $('light').addEventListener('click', function () { light(true); });
-    setTimeout(function () { light(false); }, 9000);
+    // The candles go out one after the other, and then the sky takes over.
+    var blowing = false;
+    var blow = function () { var c = candles.filter(function (q) { return !q.classList.contains('out'); })[0]; if (c) c.classList.add('out'); return candles.filter(function (q) { return !q.classList.contains('out'); }).length; };
+    var blowAll = function (withSound) {
+      if (blowing || lit) return; if (!candles.length) return light(withSound); blowing = true; if (ear) ear();
+      if (withSound) { F.sound.set(true); F.sound.puff(); }
+      (function next() { if (blow()) setTimeout(next, 110); else setTimeout(function () { light(withSound); }, 850); })();
+    };
+    $('light').addEventListener('click', function () { blowAll(true); });
+    setTimeout(function () { if (!ear) blowAll(false); }, party ? 16000 : 9000);
+    // Really blowing: the microphone only gives a loudness, and nothing is kept or sent.
+    var mic = $('mic');
+    if (mic && !(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && (window.AudioContext || window.webkitAudioContext))) mic.hidden = true;
+    if (mic) mic.addEventListener('click', function () {
+      if (ear || blowing || lit) return;
+      var AC = window.AudioContext || window.webkitAudioContext, ac = new AC(); ear = function () {};
+      navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (stream) {
+        if (lit || blowing) { stream.getTracks().forEach(function (q) { q.stop(); }); ac.close(); return; }
+        var an = ac.createAnalyser(), low = ac.createBiquadFilter(), buf, base = 0, n = 0, loud = 0, timer; an.fftSize = 1024; low.type = 'lowpass'; low.frequency.value = 500; buf = new Float32Array(an.fftSize);
+        ac.createMediaStreamSource(stream).connect(low); low.connect(an); if (ac.state === 'suspended') ac.resume();
+        mic.textContent = T.micOn; mic.classList.add('hot');
+        ear = function () { clearInterval(timer); stream.getTracks().forEach(function (q) { q.stop(); }); ac.close(); ear = null; };
+        timer = setInterval(function () {
+          an.getFloatTimeDomainData(buf); var sum = 0; for (var i = 0; i < buf.length; i++) sum += buf[i] * buf[i]; var v = Math.sqrt(sum / buf.length);
+          if (n < 6) { base += v / 6; n++; return; }
+          loud = v > Math.max(0.035, Math.min(base, 0.03) * 3.2) ? loud + 1 : Math.max(0, loud - 1);
+          candles.forEach(function (q) { q.style.setProperty('--lean', Math.min(38, v * 420).toFixed(0) + 'deg'); });
+          if (loud >= 3) { loud = 0; if (!blow()) { ear(); blowing = true; setTimeout(function () { light(true); }, 850); } }
+        }, 50);
+      }, function () { ear = null; ac.close(); mic.hidden = true; });
+    });
     var back = $('back'), other = $('other');
-    if (got.from) back.textContent = name(T.back, '{from}', got.from); else back.hidden = true;
+    if (got.from && T.kind !== 'thanks') back.textContent = name(T.back, '{from}', got.from); else back.hidden = true;
     var openForm = function (to) { fill(to, got.to); root.classList.add('answer', 'writing'); F.clear(); F.resize(); show(values()); setTimeout(function () { (to ? form.elements.m : form.elements.to).focus({ preventScroll: true }); }, 60); };
-    back.addEventListener('click', function () { openForm(got.from); });
+    back.addEventListener('click', function () { openForm(got.from); if (party) { form.elements.m.value = T.thanks; show(values()); } });
     other.addEventListener('click', function () { openForm(''); });
-    $('again').addEventListener('click', function () { root.classList.remove('writing'); F.clear(); F.resize(); show(got); });
+    $('again').addEventListener('click', function () { root.classList.remove('writing'); F.clear(); F.resize(); show(got); if (party && T.kind !== 'thanks') F.sound.tune(); });
   } else {
     var pre = hash(); if (pre.to || pre.from || pre.m) { form.elements.to.value = pre.to; form.elements.from.value = pre.from; form.elements.m.value = pre.m; }
     F.loop(true);
