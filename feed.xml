@@ -9,6 +9,20 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>A volume slider with a tide in it, for any website</title>
+      <link>https://yorben.me/slider/</link>
+      <guid isPermaLink="true">https://yorben.me/slider/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:04:32 +0000</pubDate>
+      <description>Selkie’s two sliders as free web components: one line, 5 KB, no dependencies. They work like input type="range".</description>
+    </item>
+    <item>
+      <title>How to make a vertical volume slider in HTML and CSS</title>
+      <link>https://yorben.me/guides/html-volume-slider/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/html-volume-slider/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:04:32 +0000</pubDate>
+      <description>One input and a few lines of CSS. Plus why half sounds too loud, and why an iPhone ignores it.</description>
+    </item>
+    <item>
       <title>A free, animated New Year e-card for 2027, with their name in it</title>
       <link>https://yorben.me/guides/free-new-year-ecard/</link>
       <guid isPermaLink="true">https://yorben.me/guides/free-new-year-ecard/</guid>

@@ -1304,4 +1304,16 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/og/tide/ko.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/slider/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/slider.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/html-volume-slider/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/slider.jpg</image:loc></image:image>
+  </url>
 </urlset>

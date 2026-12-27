@@ -10,6 +10,20 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/slider/",
+      "url": "https://yorben.me/slider/",
+      "title": "A volume slider with a tide in it, for any website",
+      "content_text": "Selkie’s two sliders as free web components: one line, 5 KB, no dependencies. They work like input type=\"range\".",
+      "date_published": "2026-12-27T19:04:32+00:00"
+    },
+    {
+      "id": "https://yorben.me/guides/html-volume-slider/",
+      "url": "https://yorben.me/guides/html-volume-slider/",
+      "title": "How to make a vertical volume slider in HTML and CSS",
+      "content_text": "One input and a few lines of CSS. Plus why half sounds too loud, and why an iPhone ignores it.",
+      "date_published": "2026-12-27T19:04:32+00:00"
+    },
+    {
       "id": "https://yorben.me/guides/free-new-year-ecard/",
       "url": "https://yorben.me/guides/free-new-year-ecard/",
       "title": "A free, animated New Year e-card for 2027, with their name in it",

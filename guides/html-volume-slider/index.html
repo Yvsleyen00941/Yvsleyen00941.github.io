@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vertical Volume Slider in HTML and CSS (2026) — Yorben</title>
+  <meta name="description" content="A vertical volume slider with one input and a few lines of CSS. Plus the two things that go wrong: half volume sounds too loud, and iPhones ignore it.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/html-volume-slider/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/html-volume-slider/">
+  <meta property="og:title" content="How to make a vertical volume slider in HTML and CSS">
+  <meta property="og:description" content="A vertical volume slider with one input and a few lines of CSS. Plus the two things that go wrong: half volume sounds too loud, and iPhones ignore it.">
+  <meta property="og:image" content="https://yorben.me/assets/og/slider.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to make a vertical volume slider in HTML and CSS">
+  <meta name="twitter:description" content="A vertical volume slider with one input and a few lines of CSS. Plus the two things that go wrong: half volume sounds too loud, and iPhones ignore it.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/slider.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: 16px; padding: 18px 20px; overflow-x: auto; margin: 0 0 22px; }
+    .code-box pre { margin: 0; } .code-box code { font: inherit; background: none; padding: 0; color: inherit; } .code-box i { font-style: normal; }
+    .code-box .c { color: #8E8E93; } .code-box .s { color: #F7C8A8; } .code-box .n { color: #C4D2F1; } .code-box .k { color: #8FB2F6; }
+    @media (max-width: 600px) { .code-box { font-size: 12.5px; padding: 16px; } }
+    .article-body code { font-family: var(--mono); font-size: .86em; background: rgba(0,0,0,.05); padding: 2px 6px; border-radius: 6px; } .code-box code { font-size: inherit; background: none; padding: 0; }
+    .try { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 44px; padding: 32px 24px; margin: 0 0 24px; border-radius: 20px; background: linear-gradient(120deg, #f6d9c6, #e2dbe6 45%, #cbd9f3); }
+    .try .plain { writing-mode: vertical-lr; direction: rtl; height: 200px; }
+    .try .volume { appearance: none; -webkit-appearance: none; writing-mode: vertical-lr; direction: rtl; width: 28px; height: 200px; margin: 0; border-radius: 14px; background: linear-gradient(to top, #6d97ec var(--level, 50%), #fff9 var(--level, 50%)); }
+    .try .volume::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 28px; height: 28px; border-radius: 50%; background: #fff; box-shadow: 0 1px 6px #0003; }
+    .try .volume::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 1px 6px #0003; }
+    .try tide-slider { width: 56px; height: 200px; border-radius: 18px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "How to make a vertical volume slider in HTML and CSS",
+      "description": "A vertical volume slider with one input and a few lines of CSS. Plus the two things that go wrong: half volume sounds too loud, and iPhones ignore it.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/slider.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/html-volume-slider/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to make a vertical volume slider in HTML and CSS",
+          "item": "https://yorben.me/guides/html-volume-slider/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I make a range input vertical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Give it writing-mode: vertical-lr and direction: rtl. The second one puts the lowest value at the bottom. It works in Chrome and Edge from version 124, Firefox from 120 and Safari from 16.5."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does half volume sound louder than half?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because volume sets the amplitude, and ears don’t work that way. At 0.5 the sound is only 6 dB quieter. It takes about 10 dB to sound half as loud. Square the value of the slider and it feels right."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn’t my volume slider work on an iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On iOS and iPadOS, video.volume always stays 1, whatever you set. Send the sound through a Web Audio GainNode and change the gain instead."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="/slider/tide-slider.js" defer></script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide · Web</div>
+      <h1 class="article-title">How to make a vertical volume slider in HTML and CSS</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">One <code>&lt;input type="range"&gt;</code> and a few lines of CSS. Then the two things that go wrong with every volume slider: half sounds too loud, and an iPhone ignores it.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <main class="article-body">
+      <h2 style="margin-top:0">The short answer</h2>
+<div class="code-box"><pre><code>&lt;<i class="k">label</i> for=<i class="s">"volume"</i>&gt;Volume&lt;/<i class="k">label</i>&gt;
+&lt;<i class="k">input</i> type=<i class="s">"range"</i> id=<i class="s">"volume"</i> min=<i class="s">"0"</i> max=<i class="s">"100"</i> value=<i class="s">"70"</i>&gt;</code></pre></div>
+<div class="code-box"><pre><code>#volume {
+  <i class="k">writing-mode</i>: vertical-lr; <i class="c">/* stand up */</i>
+  <i class="k">direction</i>: rtl;            <i class="c">/* loud at the top */</i>
+}</code></pre></div>
+<div class="code-box"><pre><code><i class="k">const</i> video = document.querySelector(<i class="s">'video'</i>);
+<i class="k">const</i> slider = document.querySelector(<i class="s">'#volume'</i>);
+
+slider.addEventListener(<i class="s">'input'</i>, () =&gt; {
+  video.volume = (slider.valueAsNumber / <i class="n">100</i>) ** <i class="n">2</i>;
+});</code></pre></div>
+      <p>That’s a working slider with a keyboard and a screen reader included. It needs Chrome or Edge 124, Firefox 120, or Safari 16.5. You may still find <code>appearance: slider-vertical</code> in older answers. It was never a standard, so leave it.</p>
+
+      <h2>Give it a look</h2>
+      <p>Turn off the browser’s own look with <code>appearance: none</code>, and draw the track yourself. The filled part is a gradient that stops at the level, and one line of JavaScript keeps that level up to date.</p>
+      <div class="try"><input class="plain" type="range" value="70" aria-label="The browser’s own"><input class="volume" type="range" value="70" style="--level:70%" aria-label="With your own look"><tide-slider value="70" label="With a tide"></tide-slider></div>
+<div class="code-box"><pre><code>#volume {
+  <i class="k">appearance</i>: none;
+  <i class="k">writing-mode</i>: vertical-lr;
+  <i class="k">direction</i>: rtl;
+  <i class="k">width</i>: 28px;
+  <i class="k">height</i>: 200px;
+  <i class="k">border-radius</i>: 14px;
+  <i class="k">background</i>: linear-gradient(to top, #6d97ec var(--level, 50%), #dfe3ec var(--level, 50%));
+}
+
+<i class="c">/* The two can't share a rule: a browser skips the whole rule if it doesn't know one of them. */</i>
+#volume::-webkit-slider-thumb {
+  <i class="k">appearance</i>: none;
+  <i class="k">width</i>: 28px;
+  <i class="k">height</i>: 28px;
+  <i class="k">border-radius</i>: 50%;
+  <i class="k">background</i>: white;
+}
+#volume::-moz-range-thumb {
+  <i class="k">width</i>: 28px;
+  <i class="k">height</i>: 28px;
+  <i class="k">border</i>: 0;
+  <i class="k">border-radius</i>: 50%;
+  <i class="k">background</i>: white;
+}</code></pre></div>
+<div class="code-box"><pre><code><i class="k">const</i> show = () =&gt; slider.style.setProperty(<i class="s">'--level'</i>, slider.value + <i class="s">'%'</i>);
+slider.addEventListener(<i class="s">'input'</i>, show);
+show();</code></pre></div>
+
+      <h2>Why half sounds too loud</h2>
+      <p><code>video.volume = 0.5</code> halves the amplitude. That’s 6 dB less, and it takes about 10 dB to sound half as loud. So with a plain slider most of the change sits in the bottom bit, and the top half hardly seems to do anything.</p>
+      <p>Squaring fixes most of that. At the middle you get 0.25, which is 12 dB less: close to half as loud.</p>
+      <div class="table-wrap"><table><thead><tr><th>Slider</th><th>Plain</th><th>Squared</th></tr></thead><tbody>
+        <tr><td>100</td><td>0 dB</td><td>0 dB</td></tr><tr><td>75</td><td>−2.5 dB</td><td>−5 dB</td></tr><tr><td>50</td><td>−6 dB</td><td>−12 dB</td></tr><tr><td>25</td><td>−12 dB</td><td>−24 dB</td></tr><tr><td>10</td><td>−20 dB</td><td>−40 dB</td></tr>
+      </tbody></table></div>
+      <p>Setting the slider from the volume, for example when the page loads? Go the other way: <code>slider.value = Math.sqrt(video.volume) * 100</code>.</p>
+
+      <h2>Why an iPhone ignores it</h2>
+      <p>On iOS and iPadOS the volume belongs to the buttons on the side. <code>video.volume</code> is always 1 there, and setting it does nothing. Web Audio does work: put a <code>GainNode</code> between the video and the speaker.</p>
+<div class="code-box"><pre><code><i class="k">let</i> gain;
+
+<i class="k">function</i> connect() {
+  <i class="k">const</i> audio = <i class="k">new</i> AudioContext();
+  gain = audio.createGain();
+  gain.gain.value = (slider.valueAsNumber / <i class="n">100</i>) ** <i class="n">2</i>;
+  audio.createMediaElementSource(video).connect(gain).connect(audio.destination);
+}
+
+slider.addEventListener(<i class="s">'input'</i>, () =&gt; {
+  <i class="k">if</i> (gain) gain.gain.value = (slider.valueAsNumber / <i class="n">100</i>) ** <i class="n">2</i>;
+});
+
+<i class="c">// Sound may only start after a tap or a click.</i>
+playButton.addEventListener(<i class="s">'click'</i>, () =&gt; {
+  <i class="k">if</i> (!gain) connect();
+  video.play();
+});</code></pre></div>
+      <p>Two catches. A video can be connected only once, hence the <code>if</code>. And if the file comes from another domain, that server has to allow it (CORS, plus <code>crossorigin="anonymous"</code> on the video), or you hear nothing at all.</p>
+
+      <h2>Or take one that’s done</h2>
+      <p>The one on the right above is <a href="/slider/">tide-slider</a>, a free web component I made. It’s a range input with a tide in it: same attributes, same events, 5 KB, open source.</p>
+<div class="code-box"><pre><code>&lt;<i class="k">script</i> src=<i class="s">"https://yorben.me/slider/tide-slider.js"</i> defer&gt;&lt;/<i class="k">script</i>&gt;
+&lt;<i class="k">tide-slider</i> value=<i class="s">"70"</i>&gt;&lt;/<i class="k">tide-slider</i>&gt;</code></pre></div>
+      <div class="cta-box">
+        <div><strong>The same tide on your Mac</strong><p>Selkie, my free Mac app: hold right ⌘ and slide along the edge of the trackpad. For macOS 26 or later.</p></div>
+        <div class="cta-box-actions"><a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="/slider/">Try the sliders</a></div>
+      </div>
+
+      <h2>Questions</h2>
+      <h3>How do I make a range input vertical?</h3>
+      <p>Give it <code>writing-mode: vertical-lr</code> and <code>direction: rtl</code>. The second one puts the lowest value at the bottom. It works in Chrome and Edge from version 124, Firefox from 120 and Safari from 16.5.</p>
+      <h3>Why does half volume sound louder than half?</h3>
+      <p>Because <code>volume</code> sets the amplitude, and ears don’t work that way. At 0.5 the sound is only 6 dB quieter. It takes about 10 dB to sound half as loud. Square the value of the slider and it feels right.</p>
+      <h3>Why doesn’t my volume slider work on an iPhone?</h3>
+      <p>On iOS and iPadOS, <code>video.volume</code> always stays 1, whatever you set. Send the sound through a Web Audio <code>GainNode</code> and change the gain instead.</p>
+
+      <h2>More guides</h2>
+      <div class="more">
+        <a href="/snow/">Snow for your website, one line of code →</a>
+        <a href="/guides/change-mac-volume-with-trackpad/">Control the volume of a Mac with the trackpad →</a>
+        <a href="/articles/reading-fingers-mac-trackpad.html">Reading every finger on a Mac’s trackpad, in Swift →</a>
+      </div>
+    </main>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes free apps for Mac, Windows and iPad.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelector('.try .volume').addEventListener('input', (event) => event.target.style.setProperty('--level', event.target.value + '%'));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

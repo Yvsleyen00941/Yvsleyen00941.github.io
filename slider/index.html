@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free volume slider for your website: a tide (web component) — Yorben</title>
+  <meta name="description" content="Two free sliders for any website: a volume slider that is a tide and a brightness slider that is a sunrise. They work like &lt;input type=&quot;range&quot;&gt;. One file, 5 KB, MIT.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/slider/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/slider/">
+  <meta property="og:title" content="Volume slider for your website: a tide, and a sun for brightness">
+  <meta property="og:description" content="Two free sliders for any website: a volume slider that is a tide and a brightness slider that is a sunrise. They work like &lt;input type=&quot;range&quot;&gt;. One file, 5 KB, MIT.">
+  <meta property="og:image" content="https://yorben.me/assets/og/slider.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Volume slider for your website: a tide, and a sun for brightness">
+  <meta name="twitter:description" content="Two free sliders for any website: a volume slider that is a tide and a brightness slider that is a sunrise. They work like &lt;input type=&quot;range&quot;&gt;. One file, 5 KB, MIT.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/slider.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; }
+    .back-nav:hover { color: var(--ink); }
+    .kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .title { font-size: clamp(34px, 5.4vw, 56px); font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; color: var(--ink); margin: 0 0 18px; }
+    .lead { font-size: 19px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 28px; max-width: 680px; }
+    .snip { display: flex; align-items: stretch; gap: 0; background: #1C1C1E; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.14); margin: 0 0 14px; }
+    .snip code { flex: 1; color: #F4F4F2; font: 14px/1.5 var(--mono); padding: 18px 20px; overflow-x: auto; white-space: nowrap; }
+    .snip button { border: 0; background: #8FB2F6; color: #14204a; font: 600 14px var(--font); padding: 0 22px; cursor: pointer; }
+    .snip button:hover { background: #a9c4f8; }
+    .small { font-size: 14px; color: var(--muted); margin: 0 0 40px; }
+    .small a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 48px; }
+    .controls button { height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--glass-strong); font: 500 14px var(--font); color: var(--ink); cursor: pointer; }
+    .controls button:hover { background: #fff; }
+    .body { font-size: 17px; line-height: 1.7; color: var(--ink-soft); }
+    .body h2 { font-size: 26px; font-weight: 600; color: var(--ink); margin: 56px 0 16px; letter-spacing: -0.01em; }
+    .body h3 { font-size: 18px; font-weight: 600; color: var(--ink); margin: 28px 0 8px; }
+    .body p { margin: 0 0 18px; }
+    .body ul { margin: 0 0 22px 20px; list-style: disc; }
+    .body li { margin-bottom: 9px; }
+    .body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .body code { font: 14px var(--mono); background: rgba(0,0,0,.05); padding: 2px 6px; border-radius: 6px; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .body table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .body th, .body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); }
+    .body th { color: var(--ink); font-weight: 500; white-space: nowrap; }
+    .cta { background: var(--glass-strong); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 22px 24px; margin: 48px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: 16px; padding: 18px 20px; overflow-x: auto; margin: 0 0 22px; }
+    .code-box pre { margin: 0; } .code-box code { font: inherit; background: none; padding: 0; color: inherit; } .code-box i { font-style: normal; }
+    .code-box .c { color: #8E8E93; } .code-box .s { color: #F7C8A8; } .code-box .n { color: #C4D2F1; } .code-box .k { color: #8FB2F6; }
+    @media (max-width: 600px) { .code-box { font-size: 12.5px; padding: 16px; } }
+    html { transition: background-color .8s; }
+    html.night { --page: #13172c; --ink: #f3f4fb; --ink-soft: #cdd1e6; --muted: #979dbd; --hairline: rgba(255,255,255,.12); --glass: rgba(255,255,255,.06); --glass-strong: rgba(255,255,255,.09); --edge: rgba(255,255,255,.14); --silver-hi: #1a1f3a; --silver: #171b33; --silver-lo: #0f1224; background: #13172c; color-scheme: dark; }
+    html.night body { background: #13172c; }
+    html.night .body code { background: rgba(255,255,255,.1); }
+    html.night .btn-ink { background: #f3f4fb; color: #13172c; }
+    html.night .controls button:hover { background: rgba(255,255,255,.18); }
+    .stage { position: relative; overflow: hidden; display: grid; gap: 28px; justify-items: center; align-items: center; border-radius: 26px; padding: 44px 24px 40px; margin: 8px 0 16px; background: linear-gradient(var(--high, #8ba7ec), var(--low, #f8cfb4)); box-shadow: var(--shadow-shot); }
+    .stage tide-slider, .stage sun-slider { width: 84px; height: 300px; border-radius: 24px; box-shadow: 0 16px 44px rgba(20, 28, 70, .22); }
+    .stage tide-slider::part(track) { background: rgba(255,255,255,.28); }
+    .pair { display: flex; gap: 30px; }
+    .pair > div { display: grid; gap: 14px; justify-items: center; font: 500 14px var(--font); color: var(--say, #1c2347); }
+    .pair output { font-variant-numeric: tabular-nums; }
+    .stage p { margin: 0; max-width: 300px; font-size: 17px; line-height: 1.55; color: var(--say, #1c2347); text-align: center; }
+    .stage button { margin-top: 18px; height: 44px; padding: 0 22px; border: 0; border-radius: 999px; background: rgba(255,255,255,.82); color: #1c2347; font: 600 15px var(--font); cursor: pointer; }
+    .stage button:hover { background: #fff; }
+    .stage .words { display: grid; justify-items: center; }
+    @media (min-width: 720px) { .stage { grid-template-columns: auto 1fr; gap: 56px; padding: 56px 64px; } .stage p { text-align: left; font-size: 20px; } .stage .words { justify-items: start; } }
+    .controls button[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: transparent; }
+    .also { display: grid; gap: 10px; margin-top: 16px; } .also a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://yorben.me/slider/#code",
+      "name": "tide-slider",
+      "description": "Two free sliders for any website: a volume slider that is a tide and a brightness slider that is a sunrise. They work like <input type=\"range\">. One file, 5 KB, MIT.",
+      "url": "https://yorben.me/slider/",
+      "codeRepository": "https://github.com/Yvsleyen00941/tide-slider",
+      "programmingLanguage": "JavaScript",
+      "runtimePlatform": "Any web browser",
+      "license": "https://opensource.org/licenses/MIT",
+      "version": "1.0.0",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "isBasedOn": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for any site, personal or commercial. It’s open source under the MIT license, with no account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with React, Vue and Svelte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. They’re custom elements, so you write &lt;tide-slider&gt; like any other tag and listen for input. In React that works directly from version 19."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can people use it with a keyboard or a screen reader?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. There is a real range input inside. It takes the arrow keys, Home and End, and it’s what VoiceOver and other screen readers talk to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it slow my page down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It’s one file of about 5 KB compressed. It draws nothing while it’s off screen, empty or full, and calm water draws at half speed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which browsers does it need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Safari 16.4 (March 2023), Chrome or Edge 93, or Firefox 98, or later. It’s tested in Chrome and in WebKit, the engine of Safari, not in Firefox yet."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="/slider/tide-slider.js" defer></script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/" class="back-nav"><span aria-hidden="true">←</span> yorben.me</a>
+    <p class="kicker">For websites</p>
+    <h1 class="title">A volume slider with a tide in it</h1>
+    <p class="lead">And one for brightness, with a sun that climbs. They work like <code>&lt;input type="range"&gt;</code>, only nicer to touch. Free, for any website.</p>
+
+    <div class="stage" id="stage">
+      <div class="pair">
+        <div><sun-slider id="sun" value="72" label="Daylight"></sun-slider><output id="sun-out">72</output></div>
+        <div><tide-slider id="tide" value="45" label="Sea volume"></tide-slider><output id="tide-out">45</output></div>
+      </div>
+      <div class="words">
+        <p id="say">Pull the sun down and this page goes to sleep.</p>
+        <button type="button" id="sea" aria-pressed="false">Turn on the sea</button>
+      </div>
+    </div>
+    <div class="controls" id="colours" role="group" aria-label="Colour of the water">
+      <button type="button" aria-pressed="true" data-c="">Sea</button>
+      <button type="button" aria-pressed="false" data-c="#9fe3d0,#45b79c,#1f7f6b,#f0fffa">Lagoon</button>
+      <button type="button" aria-pressed="false" data-c="#ffd27a,#ff8a3d,#c2331f,#fff1c9">Lava</button>
+      <button type="button" aria-pressed="false" data-c="#e6b98a,#b5733c,#6d3d1d,#fff3df">Coffee</button>
+    </div>
+
+    <div class="snip"><code id="line">&lt;script src="https://yorben.me/slider/tide-slider.js" defer&gt;&lt;/script&gt;</code><button type="button" id="copy">Copy</button></div>
+    <p class="small">Put this line in your page, then write <code>&lt;tide-slider&gt;&lt;/tide-slider&gt;</code> or <code>&lt;sun-slider&gt;&lt;/sun-slider&gt;</code> where you want one. <a href="/slider/tide-slider.js" download>Download the file</a> · <a href="https://github.com/Yvsleyen00941/tide-slider" target="_blank" rel="noopener">Code on GitHub</a></p>
+
+    <main class="body">
+      <h2>Hook it up</h2>
+<div class="code-box"><pre><code><i class="k">const</i> video = document.querySelector(<i class="s">'video'</i>);
+<i class="k">const</i> tide = document.querySelector(<i class="s">'tide-slider'</i>);
+
+tide.addEventListener(<i class="s">'input'</i>, () =&gt; {
+  <i class="c">// squared, because that's closer to how loud it sounds</i>
+  video.volume = (tide.valueAsNumber / <i class="n">100</i>) ** <i class="n">2</i>;
+});</code></pre></div>
+      <p>On an iPhone or iPad a page can’t change <code>video.volume</code>. There’s a way around it: <a href="/guides/html-volume-slider/">how to make a volume slider in HTML and CSS</a>.</p>
+
+      <h2>Attributes</h2>
+      <div class="table-wrap"><table><thead><tr><th>Attribute</th><th>What it does</th><th>Default</th></tr></thead><tbody>
+        <tr><td><code>value</code></td><td>Where it starts</td><td>the middle</td></tr>
+        <tr><td><code>min</code> <code>max</code> <code>step</code></td><td>As on <code>&lt;input type="range"&gt;</code></td><td>0, 100, 1</td></tr>
+        <tr><td><code>orientation</code></td><td><code>vertical</code> or <code>horizontal</code></td><td>vertical</td></tr>
+        <tr><td><code>label</code></td><td>What a screen reader calls it. A <code>&lt;label for&gt;</code> works too</td><td>Volume, Brightness</td></tr>
+        <tr><td><code>name</code> <code>disabled</code></td><td>As on any form field</td><td></td></tr>
+      </tbody></table></div>
+      <p><code>input</code> fires while it moves, <code>change</code> when you let go. It sends its value along with a form, and goes back when the form is reset.</p>
+
+      <h2>Your size, your water</h2>
+<div class="code-box"><pre><code>tide-slider {
+  <i class="k">width</i>: 48px;
+  <i class="k">height</i>: 200px;
+  <i class="k">border-radius</i>: 24px;
+
+  <i class="k">--tide-shallow</i>: #9fe3d0;
+  <i class="k">--tide-water</i>: #45b79c;
+  <i class="k">--tide-deep</i>: #1f7f6b;
+  <i class="k">--tide-foam</i>: #f0fffa;
+}</code></pre></div>
+
+      <h2>Questions</h2>
+      <h3>Is it free?</h3>
+      <p>Yes, for any site, personal or commercial. It’s open source under the MIT license, with no account.</p>
+      <h3>Does it work with React, Vue and Svelte?</h3>
+      <p>Yes. They’re custom elements, so you write <code>&lt;tide-slider&gt;</code> like any other tag and listen for <code>input</code>. In React that works directly from version 19.</p>
+      <h3>Can people use it with a keyboard or a screen reader?</h3>
+      <p>Yes. There is a real range input inside. It takes the arrow keys, Home and End, and it’s what VoiceOver and other screen readers talk to.</p>
+      <h3>Will it slow my page down?</h3>
+      <p>It’s one file of about 5 KB compressed. It draws nothing while it’s off screen, empty or full, and calm water draws at half speed.</p>
+      <h3>Which browsers does it need?</h3>
+      <p>Safari 16.4 (March 2023), Chrome or Edge 93, or Firefox 98, or later. It’s tested in Chrome and in WebKit, the engine of Safari, not in Firefox yet.</p>
+
+      <h2>Where it comes from</h2>
+      <p>These are the two sliders of <a href="/selkie/">Selkie</a>, my free Mac app. Hold right ⌘ and slide a finger along the edge of the trackpad: the volume rises like this on the right, and the sun climbs on the left. The web version is made for this page and has the same waves, colours and rules.</p>
+      <div class="cta">
+        <div><strong>Want it on your trackpad?</strong><p>Selkie is free and open source. For macOS 26 or later.</p></div>
+        <div class="cta-actions"><a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">★ Star on GitHub</a></div>
+      </div>
+
+      <h2>More to play with</h2>
+      <div class="also">
+        <a href="/volume/">One volume slider for the whole world →</a>
+        <a href="/tide/">Hide a message under the tide →</a>
+        <a href="/snow/">Snow for your website, one line of code →</a>
+      </div>
+      <p class="small" style="margin:40px 0 0">For SwiftUI there is <a href="https://github.com/Yvsleyen00941/SelkieSliders" target="_blank" rel="noopener">SelkieSliders</a>. Made with the help of AI (Claude).</p>
+    </main>
+  </div>
+  <script>
+    addEventListener('DOMContentLoaded', () => {
+      const $ = (id) => document.getElementById(id), stage = $('stage'), sun = $('sun'), tide = $('tide');
+      const mix = (a, b, p) => 'rgb(' + [16, 8, 0].map((s) => Math.round((a >> s & 255) + ((b >> s & 255) - (a >> s & 255)) * p)).join(' ') + ')';
+      const sky = (n, k, d, l) => (l < .45 ? mix(n, k, l / .45) : mix(k, d, (l - .45) / .55));
+      const light = () => {
+        const level = sun.valueAsNumber / 100;
+        stage.style.setProperty('--high', sky(0x1c2347, 0x8793d6, 0x8db6f6, level));
+        stage.style.setProperty('--low', sky(0x4b4579, 0xf3ae8b, 0xfbe3cf, level));
+        stage.style.setProperty('--say', level < .32 ? '#f3f4fb' : '#1c2347');
+        document.documentElement.classList.toggle('night', level < .25);
+        $('sun-out').value = sun.value;
+        if (level < .25) $('say').textContent = 'Good night. Push it back up for morning.';
+        else if ($('say').textContent.startsWith('Good night')) $('say').textContent = 'Good morning.';
+      };
+      // The sea: noise, dulled, that swells and falls. Its gain is what the tide sets.
+      let audio, loud;
+      const gain = () => (tide.valueAsNumber / 100) ** 2 * .9;
+      const start = () => {
+        audio = new (window.AudioContext || window.webkitAudioContext)();
+        const rate = audio.sampleRate, noise = audio.createBuffer(1, rate * 6, rate), data = noise.getChannelData(0);
+        for (let i = 0, last = 0; i < data.length; i++) { last = (last + (Math.random() * 2 - 1) * .04) / 1.02; data[i] = last * 5; }
+        for (let i = 0, fade = rate / 2; i < fade; i++) data[i] = data[i] * (i / fade) + data[data.length - fade + i | 0] * (1 - i / fade);
+        const source = Object.assign(audio.createBufferSource(), { buffer: noise, loop: true, loopEnd: 5.5 });
+        const dull = Object.assign(audio.createBiquadFilter(), { type: 'lowpass' }), swell = audio.createGain(), slow = audio.createOscillator(), depth = audio.createGain(), open = audio.createGain();
+        dull.frequency.value = 700; swell.gain.value = .6; slow.frequency.value = .11; depth.gain.value = .35; open.gain.value = 350;
+        loud = audio.createGain(); loud.gain.value = 0;
+        slow.connect(depth).connect(swell.gain); slow.connect(open).connect(dull.frequency);
+        source.connect(dull).connect(swell).connect(loud).connect(audio.destination);
+        source.start(); slow.start();
+      };
+      $('sea').addEventListener('click', async (event) => {
+        if (!audio) start();
+        const on = event.currentTarget.getAttribute('aria-pressed') !== 'true';
+        event.currentTarget.setAttribute('aria-pressed', on); event.currentTarget.textContent = on ? 'Turn off the sea' : 'Turn on the sea';
+        if (on) { await audio.resume(); loud.gain.setTargetAtTime(gain(), audio.currentTime, .3); if (!document.documentElement.classList.contains('night')) $('say').textContent = 'Now move the tide.'; }
+        else { loud.gain.setTargetAtTime(0, audio.currentTime, .15); setTimeout(() => { if ($('sea').getAttribute('aria-pressed') !== 'true') audio.suspend(); }, 900); }
+      });
+      sun.addEventListener('input', light);
+      tide.addEventListener('input', () => {
+        $('tide-out').value = tide.value;
+        if ($('sea').getAttribute('aria-pressed') === 'true') loud.gain.setTargetAtTime(gain(), audio.currentTime, .05);
+      });
+      light();
+      $('colours').addEventListener('click', (event) => {
+        const pick = event.target.closest('button'); if (!pick) return;
+        for (const one of $('colours').children) one.setAttribute('aria-pressed', one === pick);
+        const set = pick.dataset.c.split(',');
+        ['shallow', 'water', 'deep', 'foam'].forEach((name, i) => (set[i] ? tide.style.setProperty('--tide-' + name, set[i]) : tide.style.removeProperty('--tide-' + name)));
+      });
+      $('copy').addEventListener('click', async (event) => {
+        const button = event.currentTarget;
+        try { await navigator.clipboard.writeText($('line').textContent); button.textContent = 'Copied'; }
+        catch { getSelection().selectAllChildren($('line')); button.textContent = 'Press ⌘C'; }
+        setTimeout(() => (button.textContent = 'Copy'), 1800);
+      });
+    });
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
