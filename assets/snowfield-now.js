@@ -32,11 +32,12 @@
   var today = new Date(), next = new Date(today.getMonth() ? today.getFullYear() + 1 : today.getFullYear(), 0, 1), days = Math.ceil((next - today) / (24 * hour));
   if (wait <= -30 * hour && days > -2 && days < 8) {
     document.querySelectorAll('[data-santa-link]').forEach(function (a) {
-      a.href = '/new-year/';
+      var close = days <= 2; // the last two evenings are for the countdown
+      a.href = close ? '/new-year/countdown/' : '/new-year/';
       var below = a.querySelector('[data-santa-line]'), badge = a.querySelector('b:not([data-santa-title])');
       if (badge) badge.textContent = 'New';
-      a.querySelector('[data-santa-title]').textContent = 'Write a New Year wish in fireworks';
-      if (below) { below.textContent = 'Type a name and send the link'; below.removeAttribute('data-snowfield'); }
+      a.querySelector('[data-santa-title]').textContent = close ? 'New Year countdown with fireworks, for your TV' : 'Write a New Year wish in fireworks';
+      if (below) { below.textContent = close ? 'Full screen, with your own words at midnight' : 'Type a name and send the link'; below.removeAttribute('data-snowfield'); }
     });
     spots = document.querySelectorAll('[data-snowfield]');
     if (!spots.length) return;

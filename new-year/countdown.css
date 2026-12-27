@@ -1,0 +1,29 @@
+/* yorben.me/new-year/countdown */
+.cd .big { display: flex; inset: auto 0 auto 0; padding: 0; transition: opacity .5s; }
+.cd.words .big, .cd.last .big { opacity: 0; }
+.cd .big .days { font-size: clamp(26px, min(5.2vw, 7vh), 92px); font-weight: 400; letter-spacing: -.03em; line-height: 1.1; color: #ffcd78; }
+.cd .big b { font-size: min(19.5vw, 27vh); text-shadow: 0 2px 26px rgba(4,6,15,.75), 0 0 70px rgba(255,205,120,.3); }
+.cd .big i { font-size: clamp(18px, min(3vw, 4.4vh), 54px); margin-top: .5vh; color: rgba(233,238,247,.86); text-shadow: 0 1px 12px rgba(4,6,15,.9); padding: 0 20px; text-wrap: balance; }
+.cd .big .world { margin: 2.2vh 0 0; padding: 0 20px; font-size: clamp(15px, min(1.7vw, 2.5vh), 30px); line-height: 1.45; color: rgba(233,238,247,.8); text-shadow: 0 1px 10px rgba(4,6,15,.95); font-variant-numeric: tabular-nums; text-wrap: balance; }
+.cd .big .world:empty { display: none; } .cd .big .world + .world { margin-top: .4vh; color: rgba(233,238,247,.62); }
+.cd.tv .big { padding: 0; }
+.cd .row { grid-template-columns: 1fr auto; } .cd .row .wide { grid-column: auto; order: 0; }
+.cd.tv .top > #sound { display: inline-flex !important; opacity: .35; } .cd.tv .top > #sound:hover { opacity: 1; }
+.cd .under button { border: 0; padding: 0; background: none; color: rgba(233,238,247,.75); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; } .cd .under button:hover { color: #fff; }
+.cd .links a { text-decoration: underline; }
+.cd .links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.cd .mid { display: grid; grid-template-columns: 1fr; }
+.when { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; color: var(--ink-soft); margin: 6px 0 0; }
+.when th { text-align: start; font-weight: 500; font-size: 14px; color: var(--muted); padding: 0 16px 8px 0; }
+.when td { vertical-align: top; padding: 10px 16px 10px 0; border-top: 1px solid var(--line, rgba(20,30,60,.12)); }
+.when td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--ink); width: 1%; padding-inline-end: 26px; }
+.when strong { font-weight: 600; color: var(--ink); } .when .past td { opacity: .5; } .when .mine td { background: rgba(255,205,120,.22); }
+.cd code { font-size: .88em; background: rgba(20,30,60,.07); border-radius: 6px; padding: 2px 6px; overflow-wrap: anywhere; }
+@media (max-width: 860px) {
+  .cd .row { grid-template-columns: 1fr; } .cd .row .go { grid-column: auto; }
+  .cd .big b { font-size: min(24.5vw, 26vh); }
+}
+/* for OBS and other streaming programs: only the clock and the fireworks, on nothing */
+.cd.overlay, .cd.overlay body, .cd.overlay .stage { background: transparent !important; }
+.cd.overlay #scene, .cd.overlay .top, .cd.overlay .panel, .cd.overlay .paper { display: none !important; }
+.cd.overlay body { overflow: hidden; }

@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/new-year/countdown/",
+      "url": "https://yorben.me/new-year/countdown/",
+      "title": "New Year countdown with fireworks",
+      "content_text": "A full-screen countdown to midnight with fireworks, for your TV, laptop or stream. The last ten seconds are written in the sky, and at midnight the fireworks write your own words. Every time another country gets to 2027, its name lights up too. Free, in 15 languages.",
+      "date_published": "2026-12-27T11:00:00+00:00"
+    },
+    {
       "id": "https://yorben.me/birthday/",
       "url": "https://yorben.me/birthday/",
       "title": "Birthday wishes written in fireworks",

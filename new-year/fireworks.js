@@ -6,7 +6,7 @@
   var sceneC = doc.getElementById('scene'), fxC = doc.getElementById('fx');
   var sctx = sceneC.getContext('2d'), ctx = fxC.getContext('2d');
   var party = T.theme === 'birthday';
-  var params = new URLSearchParams(location.search), manual = params.has('manual');
+  var params = new URLSearchParams(location.search), manual = params.has('manual'), bare = params.has('overlay'); // bare: only the fireworks, for a stream
   var calm = !manual && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- helpers ----------
@@ -356,6 +356,7 @@
     for (i = 0; i < n5; i++) { var ch = chain[i]; ch.x.globalCompositeOperation = 'copy'; ch.x.globalAlpha = 1; ch.x.drawImage(from, 0, 0, ch.c.width, ch.c.height); from = ch.c; }
     for (i = n5 - 2; i >= 1; i--) { ch = chain[i]; ch.x.globalCompositeOperation = 'lighter'; ch.x.globalAlpha = 0.85; ch.x.drawImage(chain[i + 1].c, 0, 0, ch.c.width, ch.c.height); }
     c.globalAlpha = 0.95 * many; c.drawImage(bloomA, 0, 0, W, H); c.globalAlpha = 1;
+    if (bare) { for (i = flashes.length - 1; i >= 0; i--) { flashes[i].age += dt; if (flashes[i].age > 2.6) flashes.splice(i, 1); } c.globalCompositeOperation = 'source-over'; return; }
     // light on the snow
     lx.globalCompositeOperation = 'source-over'; lx.setTransform(1, 0, 0, 1, 0, 0); lx.clearRect(0, 0, light.width, light.height); lx.setTransform(1 / LQ, 0, 0, 1 / LQ, 0, 0); lx.globalCompositeOperation = 'lighter';
     var any = false;
