@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac Volume or Brightness Keys Not Working? 6 Things to Check — Yorben</title>
+  <meta name="description" content="Volume or brightness keys on your Mac do nothing? Check the Fn setting, the sound output and your monitor, and change the volume without the keyboard.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <meta property="og:title" content="Mac volume or brightness keys not working: what to check">
+  <meta property="og:description" content="Volume or brightness keys on your Mac do nothing? Check the Fn setting, the sound output and your monitor, and change the volume without the keyboard.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac volume or brightness keys not working: what to check">
+  <meta name="twitter:description" content="Volume or brightness keys on your Mac do nothing? Check the Fn setting, the sound output and your monitor, and change the volume without the keyboard.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mac volume or brightness keys not working: what to check",
+      "description": "Volume or brightness keys on your Mac do nothing? Check the Fn setting, the sound output and your monitor, and change the volume without the keyboard.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-volume-keys-not-working/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "What to check when Mac volume or brightness keys do nothing",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "The function key setting",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The sound output",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "An HDMI or DisplayPort monitor",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Brightness of an external display",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "A keyboard from another brand",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Restart",
+          "url": "https://yorben.me/guides/mac-volume-keys-not-working/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mac volume or brightness keys not working: what to check",
+          "item": "https://yorben.me/guides/mac-volume-keys-not-working/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do my Mac volume keys only work with Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the top row is set to standard function keys. Turn off “Use F1, F2, etc. keys as standard function keys” in System Settings → Keyboard → Keyboard Shortcuts → Function Keys."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the volume slider on my Mac grey?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The sound goes to a device that sets its own volume, usually an HDMI or DisplayPort monitor or a TV. Change it there, or pick another output in System Settings → Sound."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I turn up the volume on a Mac without the keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click Control Center in the menu bar and drag the sound slider. Or add a trackpad gesture with a free app like Selkie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I change the volume in smaller steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hold Option + Shift while you press the volume keys. The volume then moves a quarter of a step at a time. It works for brightness too."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Mac volume or brightness keys not working: what to check</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Usually it’s one setting or the monitor, not a broken keyboard. Here’s what to check, the most likely cause first, and how to change the volume without those keys in the meantime.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="A trackpad with a sun on the left edge that sets the brightness of the screen to 40 percent" loading="eager" decoding="async"><figcaption>No keys needed: brightness on the left edge of the trackpad, with Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>Quick test</h2>
+      <p>Hold the <strong>Fn</strong> (or 🌐) key and press the volume key again. If it works now, it’s <a href="#fn">the function key setting</a>. If you see the volume bar move but hear no change, or the slider is grey, it’s <a href="#output">the sound output</a> or <a href="#monitor">your monitor</a>.</p>
+      <h2 id="fn">1. The keys are set to F1, F2 and so on</h2>
+      <p>macOS can use the top row as plain function keys. Then the volume keys only work together with Fn. To change it:</p>
+      <ol>
+        <li>Open the Apple menu → System Settings → Keyboard.</li>
+        <li>Click <strong>Keyboard Shortcuts</strong>, then <strong>Function Keys</strong>.</li>
+        <li>Turn off <strong>Use F1, F2, etc. keys as standard function keys</strong>.</li>
+      </ol>
+      <p>These are <a href="https://support.apple.com/en-us/102439" rel="noopener">Apple’s own steps</a> for macOS Ventura and later.</p>
+      <h2 id="output">2. The sound goes somewhere else</h2>
+      <p>The keys change the volume of the device that’s playing. If your Mac is still connected to headphones in another room or to a TV, you’re turning that one up and down. Go to System Settings → Sound → Output and pick the right device. Check there that mute is off, too.</p>
+      <h2 id="monitor">3. The sound comes from an HDMI or DisplayPort monitor</h2>
+      <p>With many monitors and TVs, macOS sends the sound at a fixed level and the monitor decides how loud it is. The slider in Sound settings is grey then, and the keys do nothing. That isn’t a fault. Use the buttons or the remote of the monitor, or pick your Mac’s own speakers or headphones as the output.</p>
+      <h2 id="brightness">4. The brightness keys and an external display</h2>
+      <p>The brightness keys work for the built-in screen of a MacBook or iMac and for Apple’s displays. Most other monitors ignore them. Use the buttons on the monitor, or a free app like <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, which talks to many monitors over DDC. Is it the built-in screen that keeps changing by itself? Then look at automatic brightness in System Settings → Displays.</p>
+      <h2 id="keyboard">5. The keyboard isn’t from Apple</h2>
+      <p>Keyboards from other brands often have their own Fn key or a Windows/Mac switch, and their media keys can sit in another place. If the Function Keys setting from step 1 isn’t there, Apple says you may need the software of the keyboard’s maker.</p>
+      <h2 id="restart">6. Restart, and test the key itself</h2>
+      <p>If the keys stopped working all of a sudden, restart your Mac: that also restarts the part of macOS that handles sound. Still nothing? Test with another keyboard. If that one works, a key on yours is broken.</p>
+      <h2>Change the volume without the keyboard</h2>
+      <ul>
+        <li><strong>Control Center.</strong> Click it in the menu bar and drag the slider for the sound or the display.</li>
+        <li><strong>System Settings → Sound.</strong> The output volume is at the bottom of the window.</li>
+        <li><strong>The trackpad.</strong> With <a href="/selkie/">Selkie</a> you hold the right ⌘ key and slide along the edge of the trackpad: volume on the right, brightness on the left. It’s free and open source, and I made it. It needs macOS 26 or later, and it can’t do more than macOS can: a monitor with a fixed level stays fixed. <a href="/guides/change-mac-volume-with-trackpad/">How to set it up</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> sets the volume to 40 percent.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="A finger slides along the edges of the trackpad for volume and brightness"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume and brightness without the keys, with Selkie. No sound.</figcaption></figure>
+      <h2>Questions</h2>
+      <h3>Why do my Mac volume keys only work with Fn?</h3><p>Because the top row is set to standard function keys. Turn off “Use F1, F2, etc. keys as standard function keys” in System Settings → Keyboard → Keyboard Shortcuts → Function Keys.</p><h3>Why is the volume slider on my Mac grey?</h3><p>The sound goes to a device that sets its own volume, usually an HDMI or DisplayPort monitor or a TV. Change it there, or pick another output in System Settings → Sound.</p><h3>How do I turn up the volume on a Mac without the keyboard?</h3><p>Click Control Center in the menu bar and drag the sound slider. Or add a trackpad gesture with a free app like Selkie.</p><h3>How do I change the volume in smaller steps?</h3><p>Hold Option + Shift while you press the volume keys. The volume then moves a quarter of a step at a time. It works for brightness too.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume and brightness on the edges of your trackpad. Free, for macOS 26 and later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="/guides/change-mac-volume-with-trackpad/">How it works</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/change-mac-volume-with-trackpad/">Control Mac volume and brightness with the trackpad →</a><a href="/guides/free-bettertouchtool-alternatives/">Free BetterTouchTool alternatives for the trackpad →</a><a href="/guides/dim-background-windows-mac/">How to dim background windows on a Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

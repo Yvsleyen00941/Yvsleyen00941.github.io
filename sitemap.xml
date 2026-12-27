@@ -1112,4 +1112,46 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-volume-keys-not-working/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/change-mac-volume-with-trackpad/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/free-bettertouchtool-alternatives/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/cover.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/brightness.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/brightness.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/teclas-volumen-mac-no-funcionan/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/brightness.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-onryo-key-kikanai/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/brightness.webp</image:loc></image:image>
+  </url>
 </urlset>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Touches de volume ou de luminosité du Mac en panne ? 6 pistes — Yorben</title>
+  <meta name="description" content="Les touches de volume ou de luminosité de votre Mac ne font rien ? Vérifiez le réglage Fn, la sortie audio et l’écran, et changez le volume sans le clavier en attendant.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <meta property="og:title" content="Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier">
+  <meta property="og:description" content="Les touches de volume ou de luminosité de votre Mac ne font rien ? Vérifiez le réglage Fn, la sortie audio et l’écran, et changez le volume sans le clavier en attendant.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier">
+  <meta name="twitter:description" content="Les touches de volume ou de luminosité de votre Mac ne font rien ? Vérifiez le réglage Fn, la sortie audio et l’écran, et changez le volume sans le clavier en attendant.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier",
+      "description": "Les touches de volume ou de luminosité de votre Mac ne font rien ? Vérifiez le réglage Fn, la sortie audio et l’écran, et changez le volume sans le clavier en attendant.",
+      "inLanguage": "fr",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Le réglage des touches de fonction",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "La sortie audio",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Un écran en HDMI ou DisplayPort",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "La luminosité d’un écran externe",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Un clavier d’une autre marque",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Redémarrer",
+          "url": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier",
+          "item": "https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pourquoi les touches de volume du Mac ne marchent-elles qu’avec Fn ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parce que la rangée du haut est réglée sur les touches de fonction standard. Désactivez « Utiliser les touches F1, F2 etc. comme des touches de fonction standard » dans Réglages Système → Clavier → Raccourcis clavier → Touches de fonction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi le curseur de volume du Mac est-il gris ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le son part vers un appareil qui règle lui-même son volume, en général un écran ou un téléviseur en HDMI ou DisplayPort. Changez le volume sur cet appareil, ou choisissez une autre sortie dans Réglages Système → Son."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment changer le volume plus finement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maintenez Option et Majuscule pendant que vous appuyez sur les touches de volume. Le volume change alors par quarts de cran. Cela marche aussi pour la luminosité."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tous les guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Les touches de volume ou de luminosité du Mac ne fonctionnent plus : que vérifier</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Le plus souvent, c’est un réglage ou l’écran, pas un clavier cassé. Voici quoi vérifier, en commençant par le plus probable, et comment changer le volume sans ces touches en attendant.</p>
+      <div class="article-meta"><span>Par Yorben Vander Sleyen</span><span>•</span><span>Décembre 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Un trackpad avec un soleil sur le bord gauche qui règle la luminosité de l’écran à 40 pour cent" loading="eager" decoding="async"><figcaption>Sans aucune touche : la luminosité sur le bord gauche du trackpad, avec Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>Le test rapide</h2>
+      <p>Maintenez la touche <strong>Fn</strong> (ou 🌐) et appuyez de nouveau sur la touche de volume. Si cela marche, c’est <a href="#fn">le réglage des touches de fonction</a>. Si l’indicateur bouge mais pas le son, ou si le curseur est gris, c’est <a href="#output">la sortie audio</a> ou <a href="#monitor">votre écran</a>.</p>
+      <h2 id="fn">1. Les touches sont réglées sur F1, F2, etc.</h2>
+      <p>macOS peut utiliser la rangée du haut comme touches de fonction classiques. Elles ne changent alors le volume qu’avec Fn. Pour modifier ce réglage :</p>
+      <ol>
+        <li>Dans le menu Pomme, ouvrez Réglages Système, puis Clavier.</li>
+        <li>Cliquez sur <strong>Raccourcis clavier</strong>, puis sur <strong>Touches de fonction</strong>.</li>
+        <li>Désactivez <strong>« Utiliser les touches F1, F2 etc. comme des touches de fonction standard »</strong>.</li>
+      </ol>
+      <p>C’est la méthode décrite par <a href="https://support.apple.com/fr-fr/102439" rel="noopener">Apple</a> pour macOS Ventura et les versions suivantes.</p>
+      <h2 id="output">2. Le son sort d’un autre appareil</h2>
+      <p>Les touches changent le volume de l’appareil en cours d’utilisation. Si votre Mac est encore connecté à un casque dans une autre pièce ou à un téléviseur, c’est lui que vous réglez. Ouvrez Réglages Système → Son → Sortie et choisissez le bon appareil. Vérifiez aussi que le son n’est pas coupé.</p>
+      <h2 id="monitor">3. Le son sort d’un écran en HDMI ou DisplayPort</h2>
+      <p>Avec beaucoup d’écrans et de téléviseurs, macOS envoie le son à un niveau fixe et c’est l’écran qui décide du volume. Le curseur est alors gris dans les réglages Son et les touches ne font rien. Ce n’est pas une panne. Utilisez les boutons ou la télécommande de l’écran, ou choisissez les haut-parleurs du Mac ou un casque comme sortie.</p>
+      <h2 id="brightness">4. Les touches de luminosité et un écran externe</h2>
+      <p>Ces touches agissent sur l’écran intégré et sur les écrans d’Apple. La plupart des autres n’y réagissent pas. Utilisez les boutons de l’écran, ou une app gratuite comme <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, qui commande beaucoup d’écrans par DDC.</p>
+      <h2 id="keyboard">5. Le clavier n’est pas un clavier Apple</h2>
+      <p>Les claviers d’autres marques ont souvent leur propre touche Fn ou un bouton Windows/Mac. Si le réglage de l’étape 1 n’apparaît pas, Apple indique qu’il faut parfois le logiciel du fabricant.</p>
+      <h2 id="restart">6. Redémarrer, puis tester la touche</h2>
+      <p>Si les touches se sont arrêtées d’un coup, redémarrez le Mac : la partie de macOS qui gère le son redémarre aussi. Toujours rien ? Essayez un autre clavier. S’il fonctionne, c’est une touche du vôtre qui est cassée.</p>
+      <h2>Changer le volume sans le clavier</h2>
+      <ul>
+        <li><strong>Le centre de contrôle.</strong> Cliquez dessus dans la barre des menus et faites glisser le curseur du son ou de l’écran.</li>
+        <li><strong>Réglages Système → Son.</strong> Vous y trouvez un curseur pour le volume de sortie.</li>
+        <li><strong>Le trackpad.</strong> Avec <a href="/selkie/">Selkie</a>, vous maintenez la touche ⌘ de droite et vous glissez le long du bord du trackpad : volume à droite, luminosité à gauche. L’app est gratuite et open source, et c’est moi qui l’ai faite. Elle est en anglais et demande macOS 26 ou plus récent. Elle ne peut pas plus que macOS : un écran au volume fixe reste fixe.</li>
+        <li><strong>Le Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> règle le volume à 40 pour cent.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Un doigt glisse le long des bords du trackpad pour le volume et la luminosité"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume et luminosité sans les touches, avec Selkie. Sans son.</figcaption></figure>
+      <h2>Questions</h2>
+      <h3>Pourquoi les touches de volume du Mac ne marchent-elles qu’avec Fn ?</h3><p>Parce que la rangée du haut est réglée sur les touches de fonction standard. Désactivez « Utiliser les touches F1, F2 etc. comme des touches de fonction standard » dans Réglages Système → Clavier → Raccourcis clavier → Touches de fonction.</p><h3>Pourquoi le curseur de volume du Mac est-il gris ?</h3><p>Le son part vers un appareil qui règle lui-même son volume, en général un écran ou un téléviseur en HDMI ou DisplayPort. Changez le volume sur cet appareil, ou choisissez une autre sortie dans Réglages Système → Son.</p><h3>Comment changer le volume plus finement ?</h3><p>Maintenez Option et Majuscule pendant que vous appuyez sur les touches de volume. Le volume change alors par quarts de cran. Cela marche aussi pour la luminosité.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Le volume et la luminosité au bord du trackpad. Gratuit, à partir de macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Télécharger Selkie</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">Voir sur GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Plus de guides</h2>
+    <div class="more"><a href="/guides/meilleurs-bloqueurs-de-sites-etudiants/">Les meilleurs bloqueurs de sites pour étudiants →</a><a href="/guides/arreter-de-scroller-en-revisant/">Arrêter de scroller en révisant →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icône">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Étudiant à l’Université d’Anvers. Crée des apps pour Mac, iPad et iPhone, et Hup et Frostline pour Mac et Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to Control Mac Volume and Brightness With the Trackpad — Yorben</title>
+  <meta name="description" content="macOS has no trackpad gesture for volume or brightness. A small free app adds one: slide along the edge. How to set it up, plus ways without an app.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/change-mac-volume-with-trackpad/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/change-mac-volume-with-trackpad/">
+  <meta property="og:title" content="How to control the volume and brightness of a Mac with the trackpad">
+  <meta property="og:description" content="macOS has no trackpad gesture for volume or brightness. A small free app adds one: slide along the edge. How to set it up, plus ways without an app.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to control the volume and brightness of a Mac with the trackpad">
+  <meta name="twitter:description" content="macOS has no trackpad gesture for volume or brightness. A small free app adds one: slide along the edge. How to set it up, plus ways without an app.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to control the volume and brightness of a Mac with the trackpad",
+      "description": "macOS has no trackpad gesture for volume or brightness. A small free app adds one: slide along the edge. How to set it up, plus ways without an app.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/change-mac-volume-with-trackpad/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Ways to change the volume of a Mac",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trackpad edges with Selkie",
+          "url": "https://yorben.me/selkie/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Control Center",
+          "url": "https://yorben.me/guides/change-mac-volume-with-trackpad/#without"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Volume keys",
+          "url": "https://yorben.me/guides/change-mac-volume-with-trackpad/#small-steps"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to control the volume and brightness of a Mac with the trackpad",
+          "item": "https://yorben.me/guides/change-mac-volume-with-trackpad/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you change the volume with the trackpad on a Mac without an app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with a gesture. You can drag the sound slider in Control Center with the trackpad, but macOS has no swipe for volume or brightness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with a Magic Trackpad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Selkie works with a built-in trackpad and with a Magic Trackpad, so also on an iMac, Mac mini or Mac Studio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the brightness of an external monitor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selkie changes the brightness of Apple displays. Most other monitors don’t listen to macOS for brightness, so use the buttons on the monitor or an app that talks to it over DDC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Selkie need Accessibility access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, not for the sliders and the standard buttons. Only copy, paste and undo ask for a permission, and only if you put them on the top edge."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to control the volume and brightness of a Mac with the trackpad</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">macOS has no trackpad gesture for volume or brightness. With a small free app you slide a finger along the edge of the trackpad instead: up is louder, down is quieter.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="A trackpad with a blue tide on the right edge for the volume at 63 percent and a sun on the left edge for the brightness" loading="eager" decoding="async"><figcaption>Selkie: the right edge is the volume, the left edge is the brightness.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p>Install <a href="/selkie/">Selkie</a> (free, open source, macOS 26 or later). Hold the right ⌘ key and slide one finger along the right edge of the trackpad for the volume, or along the left edge for the brightness. Let go of the key and it’s a normal trackpad again. On an older macOS, use <a href="#older">one of the other free apps</a> below.</p>
+      <p>I made Selkie, so I’m not neutral. What I say about the other apps comes from their own pages, as of 27 December 2026.</p>
+      <h2>Set it up in two minutes</h2>
+      <ol>
+        <li>Download Selkie from <a href="/selkie/">its page</a>, unzip it and move it to Applications. Or use Homebrew: <button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></li>
+        <li>Open it. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>.</li>
+        <li>The first window shows your own trackpad, live. Hold right ⌘ and try both edges.</li>
+        <li>Want the volume on the left? You can swap the two edges in the settings, and pick another key than the right ⌘.</li>
+      </ol>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Selkie in eleven seconds: a finger slides the volume on the right edge, then the brightness on the left edge"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume, brightness and one of the buttons along the top. Eleven seconds, no sound.</figcaption></figure>
+      <h2>Why you hold a key</h2>
+      <p>Your fingers rest on the edges of the trackpad all day: while scrolling, while dragging a window, while your palm lies there. If the edges always listened, the volume would jump by accident. With Selkie nothing happens until you hold the key, and only a touch that starts on an edge counts. Shortcuts with the right ⌘ keep working.</p>
+      <p>You see a small bar at the bottom of the screen while you slide, and the trackpad ticks softly under your finger. Along the top edge there are four buttons: play/pause, next track, all your windows and a screenshot.</p>
+      <h2 id="older">On an older Mac, or without holding a key</h2>
+      <p>Selkie needs macOS 26. These are free and open source too, and run on older versions. Here the edges always listen; SlideSense and Ledge can wait for a key if you turn that on:</p>
+      <ul>
+        <li><a href="https://github.com/shashvat1965/slidesense" rel="noopener">SlideSense</a>, macOS 13 or later. Volume right, brightness left, and the bottom edge skips tracks. </li>
+        <li><a href="https://github.com/CTAGRAM/ledge" rel="noopener">Ledge</a>, macOS 14 or later. Very fine steps, and it can put both sliders on the top edge like a Touch Bar. Asks for Accessibility access.</li>
+        <li><a href="https://github.com/getguruhat/tocapad-macos" rel="noopener">TocaPad</a>, macOS 13 or later, Apple silicon. Every control on any edge.</li>
+      </ul>
+      <p>More of them, side by side: <a href="/guides/free-bettertouchtool-alternatives/">free BetterTouchTool alternatives for the trackpad</a>.</p>
+      <h2 id="without">Without an app</h2>
+      <p>Click Control Center in the menu bar. There’s a slider for the display and one for the sound, and you can drag them with the trackpad. You can also keep the sound control in the menu bar all the time: open System Settings and look for Sound under the menu bar settings.</p>
+      <h2 id="small-steps">Smaller steps with the keys</h2>
+      <p>Hold <strong>Option + Shift</strong> while you press a volume or brightness key. The level then moves a quarter of a step at a time. Do the keys do nothing at all? Then see <a href="/guides/mac-volume-keys-not-working/">what to check when the volume or brightness keys don’t work</a>.</p>
+      <h2>Questions</h2>
+      <h3>Can you change the volume with the trackpad on a Mac without an app?</h3><p>Not with a gesture. You can drag the sound slider in Control Center with the trackpad, but macOS has no swipe for volume or brightness.</p><h3>Does it work with a Magic Trackpad?</h3><p>Yes. Selkie works with a built-in trackpad and with a Magic Trackpad, so also on an iMac, Mac mini or Mac Studio.</p><h3>Can I change the brightness of an external monitor?</h3><p>Selkie changes the brightness of Apple displays. Most other monitors don’t listen to macOS for brightness, so use the buttons on the monitor or an app that talks to it over DDC.</p><h3>Does Selkie need Accessibility access?</h3><p>No, not for the sliders and the standard buttons. Only copy, paste and undo ask for a permission, and only if you put them on the top edge.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Slide for volume and brightness while you hold a key. Free and open source.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">View on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/mac-volume-keys-not-working/">Volume or brightness keys not working on a Mac →</a><a href="/guides/free-bettertouchtool-alternatives/">Free BetterTouchTool alternatives for the trackpad →</a><a href="/guides/free-mac-apps-students/">Free Mac apps for students →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free BetterTouchTool Alternatives for Mac: 9 Compared (2026) — Yorben</title>
+  <meta name="description" content="Nine free, open-source apps for trackpad gestures on a Mac: OpenGestures, Jitouch Modern, SlideSense, Ledge, Selkie and more, compared side by side.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/free-bettertouchtool-alternatives/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/free-bettertouchtool-alternatives/">
+  <meta property="og:title" content="Free BetterTouchTool alternatives for the Mac trackpad (2026)">
+  <meta property="og:description" content="Nine free, open-source apps for trackpad gestures on a Mac: OpenGestures, Jitouch Modern, SlideSense, Ledge, Selkie and more, compared side by side.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free BetterTouchTool alternatives for the Mac trackpad (2026)">
+  <meta name="twitter:description" content="Nine free, open-source apps for trackpad gestures on a Mac: OpenGestures, Jitouch Modern, SlideSense, Ledge, Selkie and more, compared side by side.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Free BetterTouchTool alternatives for the Mac trackpad (2026)",
+      "description": "Nine free, open-source apps for trackpad gestures on a Mac: OpenGestures, Jitouch Modern, SlideSense, Ledge, Selkie and more, compared side by side.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/free-bettertouchtool-alternatives/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free alternatives to BetterTouchTool for the Mac trackpad",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "OpenGestures",
+          "url": "https://github.com/01wil/OpenGestures"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jitouch Modern",
+          "url": "https://github.com/kitjub/Jitouch"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Selkie",
+          "url": "https://yorben.me/selkie/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "SlideSense",
+          "url": "https://github.com/shashvat1965/slidesense"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Ledge",
+          "url": "https://github.com/CTAGRAM/ledge"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "TocaPad",
+          "url": "https://github.com/getguruhat/tocapad-macos"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Nook",
+          "url": "https://github.com/jinyang-ai/nook"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Kinara",
+          "url": "https://github.com/0x1p0/kinara"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "EdgePad",
+          "url": "https://github.com/forkiron/EdgePad"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free BetterTouchTool alternatives for the Mac trackpad (2026)",
+          "item": "https://yorben.me/guides/free-bettertouchtool-alternatives/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free version of BetterTouchTool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There’s a free trial of 45 days, but no free version. For trackpad gestures, OpenGestures is a free and open-source alternative."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What’s the best free app to change the volume with the trackpad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On macOS 26 or later, Selkie: you hold a key, so it never happens by accident, and it needs no permission. On an older macOS, try SlideSense or Ledge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do these apps ask for Accessibility access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "macOS only lets an app press keys, scroll or act in other apps if you allow it under Accessibility. Apps that only change the volume and the brightness can do without."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a macOS update break these apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Apple has no public way to read single fingers on the trackpad, so apps like these use a part of macOS that isn’t documented. An update can break them for a while."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Free BetterTouchTool alternatives for the Mac trackpad (2026)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">BetterTouchTool can do almost anything, for $15 and some patience. If you only want a few gestures, or volume and brightness on the edges of your trackpad, there are free apps for that. Here are nine.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/cover.webp" width="1600" height="1000" alt="A trackpad with four buttons along the top, a brightness slider on the left edge and a volume slider on the right edge" loading="eager" decoding="async"><figcaption>Selkie: two sliders and four buttons on the edges, only while you hold a key.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p><strong>Your own gestures for everything:</strong> <a href="#opengestures">OpenGestures</a>. It comes closest to BetterTouchTool for the trackpad. <strong>Only volume and brightness on the edges:</strong> <a href="#slidesense">SlideSense</a> or <a href="#ledge">Ledge</a>. <strong>The same, but never by accident and without permissions:</strong> <a href="#selkie">Selkie</a>. That one is mine.</p>
+      <p>I made Selkie, so I’m not neutral. Everything about the other apps comes from their own pages, as of 27 December 2026. All nine are free and open source. None of them is notarized by Apple as far as their pages say, so the first time macOS makes you click Open Anyway in System Settings → Privacy &amp; Security. (Nook is installed with a Terminal command instead.)</p>
+      <h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>License</th><th>Needs</th><th>Best at</th></tr></thead>
+<tbody>
+<tr><th><a href="https://github.com/01wil/OpenGestures" rel="noopener">OpenGestures</a></th><td>GPL-3.0</td><td>macOS 14, Accessibility</td><td>Any gesture for any action, window snapping</td></tr>
+<tr><th><a href="https://github.com/kitjub/Jitouch" rel="noopener">Jitouch Modern</a></th><td>GPL-3.0</td><td>macOS 13, Apple silicon, Accessibility and Input Monitoring</td><td>One-hand gestures for tabs and windows, also Magic Mouse</td></tr>
+<tr><th><a href="/selkie/">Selkie</a></th><td>MIT</td><td>macOS 26, no permission to start with</td><td>Volume, brightness and four buttons while you hold a key</td></tr>
+<tr><th><a href="https://github.com/shashvat1965/slidesense" rel="noopener">SlideSense</a></th><td>MIT</td><td>macOS 13, Accessibility for some parts</td><td>Volume, brightness and a media strip</td></tr>
+<tr><th><a href="https://github.com/CTAGRAM/ledge" rel="noopener">Ledge</a></th><td>MIT</td><td>macOS 14, Accessibility</td><td>Fine steps, or both sliders on the top edge</td></tr>
+<tr><th><a href="https://github.com/getguruhat/tocapad-macos" rel="noopener">TocaPad</a></th><td>MIT</td><td>macOS 13, Apple silicon, no permission for sliding</td><td>Any control on any edge, corner taps</td></tr>
+<tr><th><a href="https://github.com/jinyang-ai/nook" rel="noopener">Nook</a></th><td>MIT</td><td>macOS 14, Accessibility for key actions</td><td>Double-tap a corner, a level that drops out of the notch</td></tr>
+<tr><th><a href="https://github.com/0x1p0/kinara" rel="noopener">Kinara</a></th><td>MIT</td><td>macOS 13, Accessibility</td><td>A fader for every app, 53 actions</td></tr>
+<tr><th><a href="https://github.com/forkiron/EdgePad" rel="noopener">EdgePad</a></th><td>MIT</td><td>macOS 13, Accessibility</td><td>Scrubbing through video on the top edge</td></tr>
+</tbody></table></div>
+      <h2 id="opengestures">1. OpenGestures: your own gestures</h2>
+      <p>You build a gesture as a sentence, or you just do it and the app fills the sentence in. Snap windows from the title bar, middle click with three fingers, slide along an edge for volume. Everything can be switched off or changed into a shortcut, an app or a script.</p>
+      <p><strong>Good for:</strong> people who would really use BetterTouchTool.</p>
+      <h2>2. Jitouch Modern: the old favourite</h2>
+      <p>Jitouch is a classic with gestures you can do with one hand, like changing tabs while a finger rests on the trackpad. The <a href="https://github.com/sukolsak/jitouch" rel="noopener">original code</a> hasn’t changed since 2021, but two projects carry it on. Jitouch Modern keeps the gestures, adds a new settings window and runs on Apple silicon with a current macOS. The other one is <a href="https://github.com/JitouchApp/Jitouch-project" rel="noopener">Jitouch by JitouchApp</a>.</p>
+      <p><strong>Good for:</strong> anyone who misses Jitouch.</p>
+      <h2 id="selkie">3. Selkie: only while you hold a key</h2>
+      <p>Hold the right ⌘ key and slide: volume is a tide on the right edge, brightness is a sun on the left. Along the top there are four buttons for play/pause, the next track, all your windows and a screenshot. Without the key, the trackpad is completely normal, so your palm never changes the volume.</p>
+      <p>The sliders and the standard buttons need no permission, and it never goes online. It can’t make your own gestures, and it needs macOS 26 or later. <a href="/guides/change-mac-volume-with-trackpad/">How to set it up</a>.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p><strong>Good for:</strong> volume and brightness that never jump by accident.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Selkie in eleven seconds: volume on the right edge, brightness on the left edge, a button along the top"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Selkie in eleven seconds, no sound.</figcaption></figure>
+      <h2 id="slidesense">4. SlideSense: the simple one</h2>
+      <p>Right edge for volume, left edge for brightness, and the bottom edge to skip a track or pause. The pointer stays still while you slide. If the edges react too often, you can ask for Fn, Option or Control first.</p>
+      <p><strong>Good for:</strong> older Macs, from macOS 13.</p>
+      <h2 id="ledge">5. Ledge: the precise one</h2>
+      <p>Ledge moves in steps of 1%, ignores palms and waits a moment after you type. It can put both sliders side by side on the top edge, like the Touch Bar. Double-tap one of six areas to open an app or run a Shortcut.</p>
+      <p><strong>Good for:</strong> fine control, and people who miss the Touch Bar.</p>
+      <h2>6 to 9. The others</h2>
+      <p><a href="https://github.com/getguruhat/tocapad-macos" rel="noopener">TocaPad</a> lets you choose which edge does what, and needs no permission for sliding. <a href="https://github.com/jinyang-ai/nook" rel="noopener">Nook</a> is about the corners: double-tap one to mute, lock the screen or take a screenshot. <a href="https://github.com/0x1p0/kinara" rel="noopener">Kinara</a> goes furthest, with a volume fader for each app and 53 actions. <a href="https://github.com/forkiron/EdgePad" rel="noopener">EdgePad</a> is made for video: slide along the top to scrub.</p>
+      <h2>When BetterTouchTool is still the better choice</h2>
+      <p><a href="https://folivora.ai/" rel="noopener">BetterTouchTool</a> also does the mouse, the keyboard, floating menus and window snapping, with different settings for each app. You can try it for 45 days, and then it’s $15 with two years of updates or $25 for life. A paid app that only does the edges is <a href="https://slidr.xyz/" rel="noopener">Slidr</a> ($4.99, macOS 12 or later). It also dims external monitors that support DDC.</p>
+      <h2>Questions</h2>
+      <h3>Is there a free version of BetterTouchTool?</h3><p>There’s a free trial of 45 days, but no free version. For trackpad gestures, OpenGestures is a free and open-source alternative.</p><h3>What’s the best free app to change the volume with the trackpad?</h3><p>On macOS 26 or later, Selkie: you hold a key, so it never happens by accident, and it needs no permission. On an older macOS, try SlideSense or Ledge.</p><h3>Why do these apps ask for Accessibility access?</h3><p>macOS only lets an app press keys, scroll or act in other apps if you allow it under Accessibility. Apps that only change the volume and the brightness can do without.</p><h3>Can a macOS update break these apps?</h3><p>Yes. Apple has no public way to read single fingers on the trackpad, so apps like these use a part of macOS that isn’t documented. An update can break them for a while.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume and brightness on the edges of your trackpad, only while you hold a key. Free.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">View on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/change-mac-volume-with-trackpad/">Control Mac volume and brightness with the trackpad →</a><a href="/guides/mac-volume-keys-not-working/">Volume or brightness keys not working on a Mac →</a><a href="/guides/hazeover-alternatives/">The best free HazeOver alternatives for Mac →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

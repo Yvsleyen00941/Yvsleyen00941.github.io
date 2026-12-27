@@ -10,6 +10,27 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/mac-volume-keys-not-working/",
+      "url": "https://yorben.me/guides/mac-volume-keys-not-working/",
+      "title": "Mac volume or brightness keys not working? 6 things to check",
+      "content_text": "The Fn setting, the sound output, your monitor. And how to change the volume without the keyboard.",
+      "date_published": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "https://yorben.me/guides/change-mac-volume-with-trackpad/",
+      "url": "https://yorben.me/guides/change-mac-volume-with-trackpad/",
+      "title": "Control the volume and brightness of a Mac with the trackpad",
+      "content_text": "Slide along the edge of the trackpad. Set up in two minutes, free.",
+      "date_published": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "https://yorben.me/guides/free-bettertouchtool-alternatives/",
+      "url": "https://yorben.me/guides/free-bettertouchtool-alternatives/",
+      "title": "Free BetterTouchTool alternatives for Mac (2026): 9 compared",
+      "content_text": "For gestures, or just volume and brightness on the edges of the trackpad.",
+      "date_published": "2026-12-27T20:00:00+00:00"
+    },
+    {
       "id": "https://yorben.me/selkie/",
       "url": "https://yorben.me/selkie/",
       "title": "Selkie 0.1.0: the edges of the trackpad as sliders",

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Macの音量キー・輝度キーが効かないときに確認する6つのこと — Yorben</title>
+  <meta name="description" content="Macの音量キーや輝度キーを押しても変わらないときは、fnキーの設定、サウンドの出力先、外部モニタを確認します。キーボードを使わずに音量を変える方法も紹介します。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <meta property="og:title" content="Macの音量キーや輝度キーが効かないときに確認すること">
+  <meta property="og:description" content="Macの音量キーや輝度キーを押しても変わらないときは、fnキーの設定、サウンドの出力先、外部モニタを確認します。キーボードを使わずに音量を変える方法も紹介します。">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Macの音量キーや輝度キーが効かないときに確認すること">
+  <meta name="twitter:description" content="Macの音量キーや輝度キーを押しても変わらないときは、fnキーの設定、サウンドの出力先、外部モニタを確認します。キーボードを使わずに音量を変える方法も紹介します。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Macの音量キーや輝度キーが効かないときに確認すること",
+      "description": "Macの音量キーや輝度キーを押しても変わらないときは、fnキーの設定、サウンドの出力先、外部モニタを確認します。キーボードを使わずに音量を変える方法も紹介します。",
+      "inLanguage": "ja",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-onryo-key-kikanai/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Macの音量キーや輝度キーが効かないときに確認すること",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ファンクションキーの設定",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "サウンドの出力先",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HDMIやDisplayPortのモニタ",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "外部モニタの明るさ",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Apple製ではないキーボード",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "再起動",
+          "url": "https://yorben.me/guides/mac-onryo-key-kikanai/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macの音量キーや輝度キーが効かないときに確認すること",
+          "item": "https://yorben.me/guides/mac-onryo-key-kikanai/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Macの音量キーがfnキーと一緒でないと効かないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最上段のキーが標準のファンクションキーに設定されているためです。「システム設定」→「キーボード」→「キーボードショートカット」→「ファンクションキー」で「F1、F2などのキーを標準のファンクションキーとして使用」をオフにしてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macの音量スライダがグレーになっているのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "音量を自分で決める機器に音が送られているためです。多くはHDMIやDisplayPortのモニタやテレビです。その機器で調整するか、「システム設定」→「サウンド」で別の出力先を選んでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "音量をもっと細かく調整できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OptionキーとShiftキーを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。明るさも同じです。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> ガイド一覧</a>
+    <header class="article-header">
+      <div class="article-kicker">ガイド</div>
+      <h1 class="article-title">Macの音量キーや輝度キーが効かないときに確認すること</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">原因の多くはキーボードの故障ではなく、設定か外部モニタです。可能性の高い順に確認する場所と、そのあいだキーを使わずに音量を変える方法をまとめました。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026年12月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="トラックパッドの左端にある太陽で画面の明るさを40パーセントにしているところ" loading="eager" decoding="async"><figcaption>キーを使わずに、トラックパッドの左端で明るさを調整（Selkie）。</figcaption></figure>
+    <main class="article-body">
+<h2>まず試すこと</h2>
+      <p><strong>fn</strong>（または 🌐）キーを押しながら、もう一度音量キーを押してください。これで変わるなら、原因は<a href="#fn">ファンクションキーの設定</a>です。表示は動くのに音が変わらない、またはスライダがグレーになっている場合は、<a href="#output">サウンドの出力先</a>か<a href="#monitor">モニタ</a>が原因です。</p>
+      <h2 id="fn">1. キーがF1、F2などとして設定されている</h2>
+      <p>macOSでは、最上段のキーを標準のファンクションキーとして使えます。その場合、音量はfnキーと一緒に押したときだけ変わります。変更する手順は次のとおりです。</p>
+      <ol>
+        <li>アップルメニューから「システム設定」を開き、「キーボード」をクリックします。</li>
+        <li><strong>「キーボードショートカット」</strong>をクリックし、<strong>「ファンクションキー」</strong>を選びます。</li>
+        <li><strong>「F1、F2などのキーを標準のファンクションキーとして使用」</strong>をオフにします。</li>
+      </ol>
+      <p>macOS Ventura以降の手順です（<a href="https://support.apple.com/ja-jp/102439" rel="noopener">Appleのサポートページ</a>）。</p>
+      <h2 id="output">2. 別の機器から音が出ている</h2>
+      <p>音量キーで変わるのは、いま音を出している機器の音量です。別の部屋のヘッドフォンやテレビにつながったままだと、そちらの音量が変わります。「システム設定」→「サウンド」→「出力」で正しい機器を選び、消音になっていないかも確認してください。</p>
+      <h2 id="monitor">3. HDMIやDisplayPortのモニタから音が出ている</h2>
+      <p>多くのモニタやテレビでは、macOSは一定の音量で音を送り、実際の音量はモニタ側で決まります。このとき「サウンド」のスライダはグレーになり、キーを押しても変わりません。故障ではありません。モニタのボタンやリモコンで調整するか、Macのスピーカーやヘッドフォンを出力先に選んでください。</p>
+      <h2 id="brightness">4. 輝度キーと外部モニタ</h2>
+      <p>輝度キーが効くのは、内蔵ディスプレイとApple製のディスプレイです。ほかのモニタの多くは反応しません。モニタのボタンを使うか、DDCで多くのモニタを操作できる無料アプリ <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> を試してください。</p>
+      <h2 id="keyboard">5. Apple製ではないキーボードを使っている</h2>
+      <p>他社製のキーボードには、独自のfnキーやWindows/Macの切り替えスイッチがあることがよくあります。手順1の設定が表示されない場合は、メーカーのソフトウェアが必要になることがあるとAppleは説明しています。</p>
+      <h2 id="restart">6. 再起動して、キーそのものを確認する</h2>
+      <p>急に効かなくなったときは、Macを再起動してください。音を担当するmacOSの機能も一緒に再起動します。それでも変わらなければ、別のキーボードで試します。そちらで動くなら、キーの故障です。</p>
+      <h2>キーボードを使わずに音量を変える</h2>
+      <ul>
+        <li><strong>コントロールセンター。</strong>メニューバーから開き、サウンドやディスプレイのスライダを動かします。</li>
+        <li><strong>「システム設定」→「サウンド」。</strong>出力音量のスライダがあります。</li>
+        <li><strong>トラックパッド。</strong><a href="/selkie/">Selkie</a> を使うと、右の⌘キーを押しながらトラックパッドの端をなぞって、右端で音量、左端で明るさを変えられます。無料のオープンソースアプリで、私が作りました。表示は英語で、macOS 26以降が必要です。macOSで変えられない音量（音量が固定のモニタなど）は、Selkieでも変えられません。</li>
+        <li><strong>ターミナル。</strong><code>osascript -e "set volume output volume 40"</code> で音量が40パーセントになります。</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="トラックパッドの端を指でなぞって音量と明るさを変えているところ"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>キーを使わずに音量と明るさを変更（Selkie、音声なし）。</figcaption></figure>
+      <h2>よくある質問</h2>
+      <h3>Macの音量キーがfnキーと一緒でないと効かないのはなぜですか？</h3><p>最上段のキーが標準のファンクションキーに設定されているためです。「システム設定」→「キーボード」→「キーボードショートカット」→「ファンクションキー」で「F1、F2などのキーを標準のファンクションキーとして使用」をオフにしてください。</p><h3>Macの音量スライダがグレーになっているのはなぜですか？</h3><p>音量を自分で決める機器に音が送られているためです。多くはHDMIやDisplayPortのモニタやテレビです。その機器で調整するか、「システム設定」→「サウンド」で別の出力先を選んでください。</p><h3>音量をもっと細かく調整できますか？</h3><p>OptionキーとShiftキーを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。明るさも同じです。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>トラックパッドの端で音量と明るさを調整。無料、macOS 26以降。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Selkieを見る</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">GitHubで見る</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">ほかのガイド</h2>
+    <div class="more"><a href="/guides/desktop-ni-yuki/">デスクトップに雪を降らせる →</a><a href="/guides/change-mac-volume-with-trackpad/">Control Mac volume with the trackpad (English) →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie アイコン">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>アントワープ大学の学生。Mac、iPad、iPhone のアプリと、Mac と Windows 用の Hup と Frostline を作っています。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

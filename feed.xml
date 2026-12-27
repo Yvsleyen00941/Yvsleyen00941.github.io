@@ -9,6 +9,27 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Mac volume or brightness keys not working? 6 things to check</title>
+      <link>https://yorben.me/guides/mac-volume-keys-not-working/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/mac-volume-keys-not-working/</guid>
+      <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+      <description>The Fn setting, the sound output, your monitor. And how to change the volume without the keyboard.</description>
+    </item>
+    <item>
+      <title>Control the volume and brightness of a Mac with the trackpad</title>
+      <link>https://yorben.me/guides/change-mac-volume-with-trackpad/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/change-mac-volume-with-trackpad/</guid>
+      <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+      <description>Slide along the edge of the trackpad. Set up in two minutes, free.</description>
+    </item>
+    <item>
+      <title>Free BetterTouchTool alternatives for Mac (2026): 9 compared</title>
+      <link>https://yorben.me/guides/free-bettertouchtool-alternatives/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/free-bettertouchtool-alternatives/</guid>
+      <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+      <description>For gestures, or just volume and brightness on the edges of the trackpad.</description>
+    </item>
+    <item>
       <title>Selkie 0.1.0: the edges of the trackpad as sliders</title>
       <link>https://yorben.me/selkie/</link>
       <guid isPermaLink="true">https://yorben.me/selkie/</guid>

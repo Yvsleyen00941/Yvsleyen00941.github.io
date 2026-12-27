@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac: Lautstärke- oder Helligkeitstasten funktionieren nicht? 6 Tipps — Yorben</title>
+  <meta name="description" content="Die Tasten für Lautstärke oder Helligkeit am Mac tun nichts? Prüfe die Fn-Einstellung, die Tonausgabe und den Monitor. Und so änderst du die Lautstärke ohne Tastatur.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <meta property="og:title" content="Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen">
+  <meta property="og:description" content="Die Tasten für Lautstärke oder Helligkeit am Mac tun nichts? Prüfe die Fn-Einstellung, die Tonausgabe und den Monitor. Und so änderst du die Lautstärke ohne Tastatur.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen">
+  <meta name="twitter:description" content="Die Tasten für Lautstärke oder Helligkeit am Mac tun nichts? Prüfe die Fn-Einstellung, die Tonausgabe und den Monitor. Und so änderst du die Lautstärke ohne Tastatur.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen",
+      "description": "Die Tasten für Lautstärke oder Helligkeit am Mac tun nichts? Prüfe die Fn-Einstellung, die Tonausgabe und den Monitor. Und so änderst du die Lautstärke ohne Tastatur.",
+      "inLanguage": "de",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Die Einstellung für Funktionstasten",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Die Tonausgabe",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ein Monitor über HDMI oder DisplayPort",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Helligkeit eines externen Monitors",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Eine Tastatur eines anderen Herstellers",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Neustart",
+          "url": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen",
+          "item": "https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum funktionieren die Lautstärketasten am Mac nur mit Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weil die oberste Reihe auf Standard-Funktionstasten gestellt ist. Schalte „Die Tasten F1, F2 usw. als Standard-Funktionstasten verwenden“ aus: Systemeinstellungen → Tastatur → Tastaturkurzbefehle → Funktionstasten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist der Lautstärkeregler am Mac grau?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Ton geht an ein Gerät, das seine Lautstärke selbst regelt, meist ein Monitor oder Fernseher über HDMI oder DisplayPort. Ändere sie dort oder wähl unter Systemeinstellungen → Ton eine andere Ausgabe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie ändere ich die Lautstärke in kleineren Schritten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Halte Option und Umschalt gedrückt, während du die Lautstärketasten drückst. Dann ändert sie sich in Viertelschritten. Das geht auch bei der Helligkeit."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle Anleitungen</a>
+    <header class="article-header">
+      <div class="article-kicker">Anleitung</div>
+      <h1 class="article-title">Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht: das kannst du prüfen</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Meist liegt es an einer Einstellung oder am Monitor, nicht an einer kaputten Tastatur. Hier steht, was du prüfen kannst, das Wahrscheinlichste zuerst, und wie du die Lautstärke bis dahin ohne diese Tasten änderst.</p>
+      <div class="article-meta"><span>Von Yorben Vander Sleyen</span><span>•</span><span>Dezember 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Ein Trackpad mit einer Sonne am linken Rand, die die Bildschirmhelligkeit auf 40 Prozent stellt" loading="eager" decoding="async"><figcaption>Ganz ohne Tasten: Helligkeit am linken Rand des Trackpads, mit Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>Der schnelle Test</h2>
+      <p>Halte die Taste <strong>Fn</strong> (oder 🌐) gedrückt und drück die Lautstärketaste noch einmal. Klappt es jetzt, liegt es an <a href="#fn">der Einstellung für die Funktionstasten</a>. Bewegt sich die Anzeige, aber der Ton bleibt gleich, oder ist der Regler grau, liegt es an <a href="#output">der Tonausgabe</a> oder <a href="#monitor">am Monitor</a>.</p>
+      <h2 id="fn">1. Die Tasten sind auf F1, F2 usw. gestellt</h2>
+      <p>macOS kann die oberste Reihe als normale Funktionstasten verwenden. Dann ändern sie die Lautstärke nur zusammen mit Fn. So stellst du das um:</p>
+      <ol>
+        <li>Öffne im Apple-Menü die Systemeinstellungen und klick auf „Tastatur“.</li>
+        <li>Klick auf <strong>„Tastaturkurzbefehle“</strong> und dann auf <strong>„Funktionstasten“</strong>.</li>
+        <li>Schalte <strong>„Die Tasten F1, F2 usw. als Standard-Funktionstasten verwenden“</strong> aus.</li>
+      </ol>
+      <p>So beschreibt es <a href="https://support.apple.com/de-de/102439" rel="noopener">Apple</a> für macOS Ventura und neuer.</p>
+      <h2 id="output">2. Der Ton kommt aus einem anderen Gerät</h2>
+      <p>Die Tasten ändern die Lautstärke des Geräts, das gerade spielt. Ist dein Mac noch mit Kopfhörern im Nebenzimmer oder mit einem Fernseher verbunden, regelst du die. Öffne Systemeinstellungen → Ton → Ausgabe und wähl das richtige Gerät. Schau dort auch nach, ob der Ton stummgeschaltet ist.</p>
+      <h2 id="monitor">3. Der Ton kommt aus einem Monitor über HDMI oder DisplayPort</h2>
+      <p>Bei vielen Monitoren und Fernsehern schickt macOS den Ton mit fester Lautstärke, und der Monitor bestimmt, wie laut es wird. Der Regler in den Toneinstellungen ist dann grau und die Tasten tun nichts. Das ist kein Defekt. Nimm die Tasten oder die Fernbedienung des Monitors, oder wähl die Lautsprecher des Mac oder Kopfhörer als Ausgabe.</p>
+      <h2 id="brightness">4. Die Helligkeitstasten und ein externer Monitor</h2>
+      <p>Die Helligkeitstasten wirken auf den eingebauten Bildschirm und auf Displays von Apple. Die meisten anderen Monitore reagieren nicht darauf. Nimm dann die Tasten am Monitor oder eine kostenlose App wie <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, die viele Monitore über DDC steuert.</p>
+      <h2 id="keyboard">5. Die Tastatur ist nicht von Apple</h2>
+      <p>Tastaturen anderer Hersteller haben oft eine eigene Fn-Taste oder einen Schalter für Windows und Mac. Fehlt die Einstellung aus Schritt 1, brauchst du laut Apple eventuell das Programm des Herstellers.</p>
+      <h2 id="restart">6. Neu starten und die Taste selbst testen</h2>
+      <p>Haben die Tasten plötzlich aufgehört, starte den Mac neu. Damit startet auch der Teil von macOS neu, der für den Ton zuständig ist. Hilft das nicht, probier eine andere Tastatur. Klappt es damit, ist an deiner eine Taste defekt.</p>
+      <h2>Lautstärke ohne Tastatur ändern</h2>
+      <ul>
+        <li><strong>Kontrollzentrum.</strong> Klick es in der Menüleiste an und zieh den Regler für Ton oder Display.</li>
+        <li><strong>Systemeinstellungen → Ton.</strong> Dort gibt es einen Regler für die Ausgabelautstärke.</li>
+        <li><strong>Das Trackpad.</strong> Mit <a href="/selkie/">Selkie</a> hältst du die rechte ⌘-Taste und streichst am Rand des Trackpads entlang: rechts Lautstärke, links Helligkeit. Die App ist kostenlos und Open Source, und sie ist von mir. Sie braucht macOS 26 oder neuer und ist auf Englisch. Mehr als macOS kann sie nicht: Ein Monitor mit fester Lautstärke bleibt fest.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> stellt die Lautstärke auf 40 Prozent.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Ein Finger streicht am Rand des Trackpads entlang und ändert Lautstärke und Helligkeit"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Lautstärke und Helligkeit ohne Tasten, mit Selkie. Ohne Ton.</figcaption></figure>
+      <h2>Fragen</h2>
+      <h3>Warum funktionieren die Lautstärketasten am Mac nur mit Fn?</h3><p>Weil die oberste Reihe auf Standard-Funktionstasten gestellt ist. Schalte „Die Tasten F1, F2 usw. als Standard-Funktionstasten verwenden“ aus: Systemeinstellungen → Tastatur → Tastaturkurzbefehle → Funktionstasten.</p><h3>Warum ist der Lautstärkeregler am Mac grau?</h3><p>Der Ton geht an ein Gerät, das seine Lautstärke selbst regelt, meist ein Monitor oder Fernseher über HDMI oder DisplayPort. Ändere sie dort oder wähl unter Systemeinstellungen → Ton eine andere Ausgabe.</p><h3>Wie ändere ich die Lautstärke in kleineren Schritten?</h3><p>Halte Option und Umschalt gedrückt, während du die Lautstärketasten drückst. Dann ändert sie sich in Viertelschritten. Das geht auch bei der Helligkeit.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Lautstärke und Helligkeit am Rand des Trackpads. Kostenlos, ab macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Selkie laden</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">Auf GitHub ansehen</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Weitere Anleitungen</h2>
+    <div class="more"><a href="/guides/beste-website-blocker-studium/">Die besten Website-Blocker fürs Studium →</a><a href="/guides/doomscrolling-beim-lernen-stoppen/">Beim Lernen nicht mehr scrollen →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie Symbol">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student an der Universität Antwerpen. Baut Apps für Mac, iPad und iPhone, und Hup und Frostline für Mac und Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
