@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MacBook Neoの初期設定：初心者が最初にやること10 — Yorben</title>
+  <meta name="description" content="MacBook Neoの初期設定を初心者向けに。充電はどちらのポートか、うるさいクリック音の消し方、右クリック、ジェスチャ、音量、バッテリー、スクリーンショットまで。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/macbook-neo-shoki-settei/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/macbook-neo-tips/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/macbook-neo-tipps/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/macbook-neo-trucos/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/macbook-neo-astuces/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/macbook-neo-dicas/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/macbook-neo-shoki-settei/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/macbook-neo-tips/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/macbook-neo-shoki-settei/">
+  <meta property="og:title" content="MacBook Neoを買ったら最初にやること10">
+  <meta property="og:description" content="MacBook Neoの初期設定を初心者向けに。充電はどちらのポートか、うるさいクリック音の消し方、右クリック、ジェスチャ、音量、バッテリー、スクリーンショットまで。">
+  <meta property="og:image" content="https://yorben.me/assets/og/macbook-neo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MacBook Neoを買ったら最初にやること10">
+  <meta name="twitter:description" content="MacBook Neoの初期設定を初心者向けに。充電はどちらのポートか、うるさいクリック音の消し方、右クリック、ジェスチャ、音量、バッテリー、スクリーンショットまで。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/macbook-neo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "MacBook Neoを買ったら最初にやること10",
+      "description": "MacBook Neoの初期設定を初心者向けに。充電はどちらのポートか、うるさいクリック音の消し方、右クリック、ジェスチャ、音量、バッテリー、スクリーンショットまで。",
+      "inLanguage": "ja",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/macbook-neo.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/macbook-neo-shoki-settei/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "MacBook Neoを買ったら最初にやること10",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "充電は右、左は空けておく",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#ports"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "「タップでクリック」をオンにする",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#tap"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "右クリックは2本指で",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#right-click"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "ポインタを速くする",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#speed"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "ジェスチャを3つ覚える",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#gestures"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "音量と明るさ、キーでもトラックパッドでも",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#volume"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "バッテリーを見えるところに",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#battery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "スクリーンショットを撮る",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#screenshot"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "アプリはきちんと終了する",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#quit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Windowsから乗り換えたら、Ctrlの代わりに⌘",
+          "url": "https://yorben.me/guides/macbook-neo-shoki-settei/#windows"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacBook Neoを買ったら最初にやること10",
+          "item": "https://yorben.me/guides/macbook-neo-shoki-settei/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "MacBook Neoはどちらのポートで充電しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "どちらでも充電できます。Appleがすすめるのは右、ヒンジから遠いほうです。ディスプレイと高速なドライブに対応しているのは左だけだからです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacBook Neoのトラックパッドがうるさいときは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "機械式なので、クリック音そのものは消せません。「システム設定」→「トラックパッド」で「タップでクリック」をオンにすれば、押さずに使えます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacBook Neoのキーボードは光りますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "光りません。設定にもありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacBook Neoに外部ディスプレイは何台つなげますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1台、最大4K/60Hzです。左のポートにつなぎます。Neo本体の画面も同時に使えます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> ガイド一覧</a>
+    <header class="article-header">
+      <div class="article-kicker">ガイド</div>
+      <h1 class="article-title">MacBook Neoを買ったら最初にやること10</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">充電は右のポートで。「タップでクリック」をオンに。右クリックは2本指で。この3つでいちばん変わります。残りの7つと合わせて紹介します。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026年12月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/macbook-neo/ports.webp" width="1600" height="1000" alt="MacBook Neoの左側面。ヒンジに近いポートはディスプレイ用、その隣は充電用、さらに隣はヘッドホン端子" loading="eager" decoding="async"><figcaption>ヒンジに近いほうが速いポート。空けておいて、充電はもう片方で。</figcaption></figure>
+    <main class="article-body">
+<p>内容とメニュー名は、macOS 27向けの<a href="https://support.apple.com/ja-jp/guide/macbook-neo/welcome/mac" rel="noopener">Apple公式のMacBook Neo入門ガイド</a>で確認しました（2026年12月28日時点）。</p>
+      <h2 id="ports">1. 充電は右、左は空けておく</h2>
+      <p>2つのUSB-Cポートは見た目が同じでも中身が違います。モニターをつなげるのは左だけで、高速な外付けSSDなら最大で約20倍速くなります。充電はどちらでもできるので、Appleは右での充電をすすめています。</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>左のポート（ヒンジ側）</th><th>右のポート</th></tr></thead>
+<tbody>
+<tr><th>充電</th><td>できる</td><td>できる</td></tr>
+<tr><th>外部ディスプレイ</th><td>1台、最大4K/60Hz</td><td>つなげない</td></tr>
+<tr><th>速度</th><td>USB 3、最大10Gb/s</td><td>USB 2、最大480Mb/s</td></tr>
+</tbody></table></div>
+      <h2 id="tap">2. 「タップでクリック」をオンにする</h2>
+      <p>Neoのトラックパッドは押すと本当にカチッと鳴り、静かな教室では意外と響きます。「システム設定」→「トラックパッド」で<strong>「タップでクリック」</strong>をオンにすると、軽く触れるだけでクリックできます。</p>
+      <h2 id="right-click">3. 右クリックは2本指で</h2>
+      <p>右ボタンはありません。2本指を置いてクリックするか、上の設定をオンにしていれば2本指でタップします。controlキーを押しながらのクリックでも同じです。<a href="/right-click/ja/">練習用のフォルダで試す</a>と、できたかどうかがわかります。</p>
+      <h2 id="speed">4. ポインタを速くする</h2>
+      <p>画面の端まで3回もなぞるなら、ポインタが遅すぎます。同じ「システム設定」→「トラックパッド」で、軌跡の速さを1回で届くくらいまで上げてください。</p>
+      <h2 id="gestures">5. ジェスチャを3つ覚える</h2>
+      <ul><li><strong>2本指で左右：</strong>ウェブページを戻る、進む。</li><li><strong>4本か5本の指をすぼめる：</strong>すべてのアプリ。</li><li><strong>3本か4本の指で左右：</strong>フルスクリーンのアプリを切り替え。</li></ul><p>全部で15あります。<a href="/trackpad/ja/">トラックパッドの操作を動く図で見る</a>ことも、1枚の画像で保存することもできます。</p>
+      <h2 id="volume">6. 音量と明るさ、キーでもトラックパッドでも</h2>
+      <p>F1とF2が明るさ、F10からF12が音です。option＋shiftを一緒に押すと、4分の1ずつ変わります。</p><p>私が作った無料アプリ<a href="/selkie/ja/">Selkie</a>を使うと、トラックパッドでも変えられます。右の⌘キーを押したまま、右端をなぞると音量、左端をなぞると明るさです。macOS 26以降が必要で、表示は英語です。Appleシリコン搭載Macで動作を確認していますが、Neoではまだ試せていません。MacBook Airで指に伝わる小さな手応えは別の方式のトラックパッドが必要なので、Neoでは画面のバーだけが動きます。先に<a href="/tide/ja/">ブラウザで試せます</a>。</p>
+      <h2 id="battery">7. バッテリーを見えるところに</h2>
+      <p>「システム設定」→「メニューバー」→「バッテリー」。「バッテリー」の設定には、電源のない日に役立つ低電力モードと、しばらくつないだままになりそうなときに80%で充電を待つ「バッテリー充電の最適化」もあります。後者はオンのままがおすすめです。</p>
+      <h2 id="screenshot">8. スクリーンショットを撮る</h2>
+      <p><strong>⌘ shift 5</strong>で、画面全体、ウインドウ、一部、動画を選べます。<strong>⌘ shift 3</strong>なら画面全体をすぐに撮影。ファイルはデスクトップに保存されます。</p>
+      <h2 id="quit">9. アプリはきちんと終了する</h2>
+      <p>赤いボタンで閉じるのはウインドウだけで、アプリは動いたままです。Dockのアイコンの下に点があれば起動中。<strong>⌘ Q</strong>で終了できます。Neoのメモリは8GBなので、使い終わった重いアプリは終了しておくと安心です。</p>
+      <h2 id="windows">10. Windowsから乗り換えたら、Ctrlの代わりに⌘</h2>
+      <p>コピーは⌘ C、ペーストは⌘ V、⌘ スペースでスタートメニューのように何でも探せます。ほかは、<a href="/windows-to-mac/ja/">覚えているWindowsのショートカットを押すとMacのキーが出るページ</a>でどうぞ。</p>
+      <h2 id="missing">Neoにないもの</h2>
+      <p>設定を探し回らなくてすむように。キーボードのバックライトはありません。トラックパッドを強く押しても追加の動作はありません。Touch IDは512GBモデルだけで、もう一方のモデルではそのキーが画面ロックになります。</p>
+      <h2>よくある質問</h2>
+      <h3>MacBook Neoはどちらのポートで充電しますか？</h3><p>どちらでも充電できます。Appleがすすめるのは右、ヒンジから遠いほうです。ディスプレイと高速なドライブに対応しているのは左だけだからです。</p><h3>MacBook Neoのトラックパッドがうるさいときは？</h3><p>機械式なので、クリック音そのものは消せません。「システム設定」→「トラックパッド」で「タップでクリック」をオンにすれば、押さずに使えます。</p><h3>MacBook Neoのキーボードは光りますか？</h3><p>光りません。設定にもありません。</p><h3>MacBook Neoに外部ディスプレイは何台つなげますか？</h3><p>1台、最大4K/60Hzです。左のポートにつなぎます。Neo本体の画面も同時に使えます。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>トラックパッドの操作、ぜんぶ動く図で</strong>
+        <p>15の操作を1ページに。画像で保存もできます。無料、登録なし。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/trackpad/ja/">操作を見る</a><a class="btn btn-glass btn-sm" href="/right-click/ja/">右クリックを練習</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">ほかのガイド</h2>
+    <div class="more"><a href="/guides/macbook-neo-osusume-app/">MacBook Neoにおすすめの無料アプリ →</a><a href="/windows-to-mac/ja/">WindowsのショートカットをMacで →</a><a href="/guides/mac-onryo-komakaku/">Macの音量を細かく調整する方法 →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie アイコン">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>アントワープ大学の学生。Mac、iPad、iPhone のアプリと、Mac と Windows 用の Hup と Frostline を作っています。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

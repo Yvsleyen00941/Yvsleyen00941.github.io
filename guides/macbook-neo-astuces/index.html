@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MacBook Neo : 10 astuces et réglages pour débuter — Yorben</title>
+  <meta name="description" content="Nouveau MacBook Neo ? Quel port pour charger, comment éviter le clic bruyant, clic droit, gestes, volume, batterie et captures. Dix astuces, dix minutes.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/macbook-neo-astuces/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/macbook-neo-tips/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/macbook-neo-tipps/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/macbook-neo-trucos/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/macbook-neo-astuces/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/macbook-neo-dicas/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/macbook-neo-shoki-settei/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/macbook-neo-tips/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/macbook-neo-astuces/">
+  <meta property="og:title" content="MacBook Neo : 10 réglages à faire en premier">
+  <meta property="og:description" content="Nouveau MacBook Neo ? Quel port pour charger, comment éviter le clic bruyant, clic droit, gestes, volume, batterie et captures. Dix astuces, dix minutes.">
+  <meta property="og:image" content="https://yorben.me/assets/og/macbook-neo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MacBook Neo : 10 réglages à faire en premier">
+  <meta name="twitter:description" content="Nouveau MacBook Neo ? Quel port pour charger, comment éviter le clic bruyant, clic droit, gestes, volume, batterie et captures. Dix astuces, dix minutes.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/macbook-neo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "MacBook Neo : 10 réglages à faire en premier",
+      "description": "Nouveau MacBook Neo ? Quel port pour charger, comment éviter le clic bruyant, clic droit, gestes, volume, batterie et captures. Dix astuces, dix minutes.",
+      "inLanguage": "fr",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/macbook-neo.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/macbook-neo-astuces/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "MacBook Neo : 10 réglages à faire en premier",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Chargez à droite, gardez la gauche libre",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#ports"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Activez « Toucher pour cliquer »",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#tap"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Clic droit avec deux doigts",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#right-click"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Accélérez le pointeur",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#speed"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Apprenez trois gestes",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#gestures"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Volume et luminosité, avec ou sans les touches",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#volume"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Affichez la batterie",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#battery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Faites une capture d’écran",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#screenshot"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Quittez vraiment les apps",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#quit"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Vous venez de Windows ? ⌘ remplace Ctrl",
+          "url": "https://yorben.me/guides/macbook-neo-astuces/#windows"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MacBook Neo : 10 réglages à faire en premier",
+          "item": "https://yorben.me/guides/macbook-neo-astuces/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sur quel port charger le MacBook Neo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les deux fonctionnent. Apple conseille celui de droite, le plus loin de la charnière, car seul celui de gauche accepte un écran et des disques rapides."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on rendre le trackpad du MacBook Neo plus silencieux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas le clic lui-même, il est mécanique. Mais avec « Toucher pour cliquer » dans Réglages Système → Trackpad, vous n’avez plus besoin d’appuyer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le MacBook Neo a-t-il un clavier rétroéclairé ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, et il n’y a pas de réglage pour ça."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien d’écrans peut-on brancher sur le MacBook Neo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un seul, jusqu’à 4K à 60 Hz, sur le port de gauche. L’écran du Neo reste utilisable à côté."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tous les guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">MacBook Neo : 10 réglages à faire en premier</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Chargez sur le port de droite, activez « Toucher pour cliquer » et apprenez le clic droit à deux doigts. Ce sont les trois qui changent le plus. Les voici, avec sept autres.</p>
+      <div class="article-meta"><span>Par Yorben Vander Sleyen</span><span>•</span><span>Décembre 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/macbook-neo/ports.webp" width="1600" height="1000" alt="Le côté gauche d’un MacBook Neo : le port près de la charnière sert à un écran, celui d’à côté au chargeur, puis vient la prise casque" loading="eager" decoding="async"><figcaption>Le port près de la charnière est le plus rapide. Gardez-le libre et chargez sur l’autre.</figcaption></figure>
+    <main class="article-body">
+<p>Les informations et les noms des menus viennent du <a href="https://support.apple.com/fr-fr/guide/macbook-neo/welcome/mac" rel="noopener">guide d’Apple pour le MacBook Neo</a> avec macOS 27, au 28 décembre 2026.</p>
+      <h2 id="ports">1. Chargez à droite, gardez la gauche libre</h2>
+      <p>Les deux ports USB-C se ressemblent, mais ils sont différents. Seul celui de gauche accepte un écran, et il est jusqu’à vingt fois plus rapide avec un SSD. Les deux chargent, c’est pourquoi Apple conseille celui de droite.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Port de gauche, près de la charnière</th><th>Port de droite</th></tr></thead>
+<tbody>
+<tr><th>Recharge</th><td>Oui</td><td>Oui</td></tr>
+<tr><th>Écran externe</th><td>Oui, un, jusqu’à 4K à 60 Hz</td><td>Non</td></tr>
+<tr><th>Vitesse</th><td>USB 3, jusqu’à 10 Gbit/s</td><td>USB 2, jusqu’à 480 Mbit/s</td></tr>
+</tbody></table></div>
+      <h2 id="tap">2. Activez « Toucher pour cliquer »</h2>
+      <p>Le trackpad du Neo clique vraiment quand on appuie, et dans un amphi silencieux, ça s’entend. Ouvrez Réglages Système → Trackpad et activez <strong>« Toucher pour cliquer »</strong>. Un léger toucher suffit alors.</p>
+      <h2 id="right-click">3. Clic droit avec deux doigts</h2>
+      <p>Il n’y a pas de bouton droit. Posez deux doigts sur le trackpad et cliquez, ou touchez si vous l’avez activé. Cliquer avec la touche Contrôle enfoncée marche aussi. <a href="/right-click/fr/">Essayez sur un dossier d’entraînement</a> : il vous dit si c’est réussi.</p>
+      <h2 id="speed">4. Accélérez le pointeur</h2>
+      <p>S’il faut glisser trois fois pour traverser l’écran, le pointeur est trop lent. C’est au même endroit, Réglages Système → Trackpad : augmentez la vitesse de déplacement jusqu’à ce qu’un seul geste suffise.</p>
+      <h2 id="gestures">5. Apprenez trois gestes</h2>
+      <ul><li><strong>Deux doigts vers la gauche ou la droite :</strong> page précédente ou suivante.</li><li><strong>Rapprochez quatre ou cinq doigts :</strong> toutes vos apps.</li><li><strong>Trois ou quatre doigts vers les côtés :</strong> d’une app en plein écran à la suivante.</li></ul><p>Il y en a quinze au total. <a href="/trackpad/fr/">Voyez tous les gestes en mouvement</a>, ou enregistrez-les en une image.</p>
+      <h2 id="volume">6. Volume et luminosité, avec ou sans les touches</h2>
+      <p>F1 et F2 règlent la luminosité, F10 à F12 le son. Avec Option + Majuscule en plus, on avance par quarts de cran.</p><p>On peut aussi le faire sur le trackpad avec <a href="/selkie/fr/">Selkie</a>, une app gratuite que j’ai créée : maintenez la touche ⌘ droite et glissez un doigt le long du bord droit pour le volume, du bord gauche pour la luminosité. Il faut macOS 26 ou plus récent, et l’app est en anglais. Elle est testée sur des Mac à puce Apple, mais pas encore sur un Neo. Les petits crans que l’on sent sur un MacBook Air demandent un autre type de trackpad : sur un Neo, vous voyez seulement la barre bouger. <a href="/tide/fr/">Essayez d’abord dans le navigateur</a>.</p>
+      <h2 id="battery">7. Affichez la batterie</h2>
+      <p>Réglages Système → Barre des menus → Batterie. Dans les réglages Batterie, vous trouverez aussi le mode économie d’énergie, pour une journée sans chargeur, et la recharge optimisée, qui attend à 80 % si vous restez sans doute branché longtemps. Celle-là, laissez-la activée.</p>
+      <h2 id="screenshot">8. Faites une capture d’écran</h2>
+      <p><strong>⌘ Majuscule 5</strong> ouvre la barre de capture : tout l’écran, une fenêtre, une partie ou une vidéo. <strong>⌘ Majuscule 3</strong> capture tout d’un coup. Le fichier arrive sur le bureau.</p>
+      <h2 id="quit">9. Quittez vraiment les apps</h2>
+      <p>Le bouton rouge ferme la fenêtre, pas l’app. Un point sous l’icône dans le Dock veut dire qu’elle tourne encore. <strong>⌘ Q</strong> la quitte. Le Neo a 8 Go de mémoire, autant quitter les grosses apps quand vous avez fini.</p>
+      <h2 id="windows">10. Vous venez de Windows ? ⌘ remplace Ctrl</h2>
+      <p>Copier, c’est ⌘ C, coller, c’est ⌘ V, et ⌘ Espace trouve tout, comme le menu Démarrer. Pour le reste, une page vous laisse <a href="/windows-to-mac/fr/">taper le raccourci Windows que vous connaissez et montre celui du Mac</a>.</p>
+      <h2 id="missing">Ce que le Neo n’a pas</h2>
+      <p>Pour ne pas chercher le réglage : le clavier n’est pas rétroéclairé, appuyer plus fort sur le trackpad ne fait rien de plus, et Touch ID n’existe que sur le modèle de 512 Go. Sur l’autre, cette touche verrouille l’écran.</p>
+      <h2>Questions</h2>
+      <h3>Sur quel port charger le MacBook Neo ?</h3><p>Les deux fonctionnent. Apple conseille celui de droite, le plus loin de la charnière, car seul celui de gauche accepte un écran et des disques rapides.</p><h3>Peut-on rendre le trackpad du MacBook Neo plus silencieux ?</h3><p>Pas le clic lui-même, il est mécanique. Mais avec « Toucher pour cliquer » dans Réglages Système → Trackpad, vous n’avez plus besoin d’appuyer.</p><h3>Le MacBook Neo a-t-il un clavier rétroéclairé ?</h3><p>Non, et il n’y a pas de réglage pour ça.</p><h3>Combien d’écrans peut-on brancher sur le MacBook Neo ?</h3><p>Un seul, jusqu’à 4K à 60 Hz, sur le port de gauche. L’écran du Neo reste utilisable à côté.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Tous les gestes du trackpad, en mouvement</strong>
+        <p>Les quinze sur une page, et en image à garder. Gratuit, sans compte.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/trackpad/fr/">Voir les gestes</a><a class="btn btn-glass btn-sm" href="/right-click/fr/">S’entraîner au clic droit</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Plus de guides</h2>
+    <div class="more"><a href="/windows-to-mac/fr/">Les raccourcis Windows sur un Mac →</a><a href="/guides/touches-volume-mac-ne-fonctionnent-plus/">Touches de volume du Mac en panne ? →</a><a href="/selkie/fr/">Selkie, volume et luminosité sur le trackpad →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icône">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Étudiant à l’Université d’Anvers. Crée des apps pour Mac, iPad et iPhone, et Hup et Frostline pour Mac et Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
