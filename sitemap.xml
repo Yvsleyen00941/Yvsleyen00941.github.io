@@ -1154,4 +1154,10 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://yorben.me/assets/work/selkie/brightness.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/tide/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/tide.jpg</image:loc></image:image>
+  </url>
 </urlset>

@@ -1,0 +1,92 @@
+/* Hide a message under the tide. Colours are Selkie's own. */
+:root { --ink: #1d1f27; --soft: #4a4f61; --muted: #6b7084; --water: #6d97ec; --deep: #4470cf; --foam: #e6efff; --peach: #f7d3bf; --line: rgba(29,31,39,.1); --card: rgba(255,255,255,.86); --page: #f5f6fb; --sans: Geist, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1f3fa; --soft: #c5cade; --muted: #979db4; --line: rgba(255,255,255,.14); --card: rgba(30,35,54,.88); --page: #12162a; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--page); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; overscroll-behavior: none; }
+body.locked { position: fixed; inset: 0; overflow: hidden; }
+body.locked main { display: none; }
+button, input { font: inherit; color: inherit; }
+:lang(ja) { word-break: auto-phrase; }
+:lang(ko) { word-break: keep-all; }
+a { color: inherit; }
+
+.beach { position: relative; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; background: #a9c3f2; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+body.locked .beach { height: 100%; min-height: 0; }
+.beach canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.zone { position: absolute; top: 0; bottom: 0; width: 26%; max-width: 260px; touch-action: none; cursor: grab; -webkit-tap-highlight-color: transparent; }
+.zone:active { cursor: grabbing; }
+.zone.sun { left: 0; }
+.zone.tide { right: 0; }
+body.locked .zone { width: 50%; max-width: none; }
+
+/* The two edges, drawn like Selkie draws them. */
+.edge { position: absolute; top: 50%; translate: 0 -50%; width: 38px; height: min(46%, 360px); border-radius: 14px; overflow: hidden; background: rgba(255,255,255,.26); box-shadow: inset 0 0 0 1px rgba(255,255,255,.6), 0 6px 20px rgba(29,31,39,.1); transition: box-shadow .25s; }
+.zone.sun .edge { left: max(10px, env(safe-area-inset-left)); }
+.zone.tide .edge { right: max(10px, env(safe-area-inset-right)); }
+.zone.on .edge, .command .edge { box-shadow: inset 0 0 0 1.5px #fff, 0 0 26px rgba(255,255,255,.75); }
+.writing .edge { top: 31%; height: min(34%, 300px); }
+.zone:focus-visible { outline: none; }
+.zone:focus-visible .edge { outline: 3px solid #fff; outline-offset: 3px; }
+.edge i { position: absolute; display: block; }
+.zone.tide .edge i { left: 0; right: 0; bottom: 0; height: calc(var(--v) * 100%); background: linear-gradient(#8fb2f6, var(--water), var(--deep)); border-top: 2px solid var(--foam); }
+.zone.sun .edge { background: linear-gradient(var(--hi, #8db6f6), var(--lo, #fbe3cf)); }
+.zone.sun .edge i { left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; bottom: calc(9px + var(--v) * (100% - 38px)); background: linear-gradient(#fff7e6, #ffd9a0); box-shadow: 0 0 16px 5px rgba(255,233,196,.75); }
+
+/* A finger that shows what to do. */
+.ghost { position: absolute; top: 50%; width: 34px; height: 34px; margin: -17px 0 0; border-radius: 50%; background: rgba(255,255,255,.62); box-shadow: 0 0 0 1.5px #fff, 0 3px 10px rgba(29,31,39,.3); opacity: 0; pointer-events: none; }
+.zone.sun .ghost { left: calc(max(10px, env(safe-area-inset-left)) + 2px); }
+.zone.tide .ghost { right: calc(max(10px, env(safe-area-inset-right)) + 2px); }
+.zone.show .ghost { animation: slide 2.2s cubic-bezier(.45,0,.3,1) infinite; }
+@keyframes slide { 0% { opacity: 0; transform: translateY(-110px) scale(1.25); } 18% { opacity: 1; transform: translateY(-110px); } 72% { opacity: 1; transform: translateY(110px); } 90%, 100% { opacity: 0; transform: translateY(110px) scale(1.25); } }
+
+.top { position: absolute; inset: max(12px, env(safe-area-inset-top)) 12px auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; pointer-events: none; }
+.top > * { pointer-events: auto; }
+.pill { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 0; border-radius: 20px; background: rgba(255,255,255,.72); color: #1d1f27; font-size: 14px; font-weight: 500; text-decoration: none; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); cursor: pointer; }
+.pill img { width: 22px; height: 22px; border-radius: 6px; margin-left: -4px; }
+.pill svg { width: 18px; height: 18px; display: block; }
+.pill.round { padding: 0; width: 40px; justify-content: center; }
+
+.say { position: absolute; left: 60px; right: 60px; bottom: calc(max(20px, env(safe-area-inset-bottom)) + 8px); margin: 0; text-align: center; font-size: 17px; line-height: 1.4; font-weight: 500; color: #fff; text-shadow: 0 1px 12px rgba(21,26,48,.6), 0 0 2px rgba(21,26,48,.5); text-wrap: balance; pointer-events: none; opacity: 0; transition: opacity .5s; }
+.say.on { opacity: 1; }
+.ready .say { bottom: calc(max(20px, env(safe-area-inset-bottom)) + 58px); }
+
+.bar { position: absolute; left: 12px; right: 12px; bottom: max(16px, env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; pointer-events: none; }
+.bar > * { pointer-events: auto; }
+.btn { min-height: 46px; padding: 0 20px; border: 0; border-radius: 23px; background: var(--ink); color: var(--page); font-size: 16px; font-weight: 500; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+.btn.light { background: rgba(255,255,255,.82); color: #1d1f27; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.btn:focus-visible, .pill:focus-visible { outline: 3px solid var(--water); outline-offset: 2px; }
+
+/* On the beach it is always day or dusk, so the cards stay light. */
+.beach { --ink: #1d1f27; --soft: #4a4f61; --muted: #666b80; --line: rgba(29,31,39,.12); --card: rgba(255,255,255,.88); --page: #fff; }
+.card { position: absolute; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); translate: -50% 0; width: min(440px, 100% - 24px); padding: 20px; border-radius: 24px; color: var(--ink); background: var(--card); -webkit-backdrop-filter: blur(22px) saturate(1.3); backdrop-filter: blur(22px) saturate(1.3); box-shadow: 0 16px 50px rgba(29,31,39,.22); }
+.card h1, .card h2 { margin: 0 0 6px; font-size: 25px; line-height: 1.15; font-weight: 600; letter-spacing: -.02em; text-wrap: balance; }
+.card p { margin: 0 0 14px; font-size: 15px; line-height: 1.45; color: var(--soft); }
+.card label { display: block; margin: 0 0 10px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.card input { display: block; width: 100%; height: 46px; margin-top: 5px; padding: 0 14px; border: 1px solid var(--line); border-radius: 13px; background: rgba(127,140,180,.1); font-size: 17px; color: var(--ink); user-select: text; -webkit-user-select: text; }
+.card input:focus { outline: 2px solid var(--water); outline-offset: 0; }
+.card input::placeholder { color: var(--muted); opacity: .75; }
+.card .row { display: flex; gap: 8px; margin-top: 14px; }
+.card .row .btn { flex: 1; padding: 0 12px; }
+.card .btn { background: var(--ink); color: var(--page); }
+.card .btn.light { background: rgba(127,140,180,.18); color: var(--ink); }
+.card.gift { text-align: center; bottom: auto; top: 50%; translate: -50% -50%; padding: 28px 22px 24px; }
+.card.gift .btn { width: 100%; }
+.mac { margin: 12px 0 0 !important; font-size: 13px !important; color: var(--muted) !important; text-align: center; }
+
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 80px; }
+main h2 { margin: 44px 0 10px; font-size: 26px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+main h2:first-child { margin-top: 0; }
+main h3 { margin: 24px 0 6px; font-size: 17px; font-weight: 600; }
+main p, main li { font-size: 17px; line-height: 1.6; color: var(--soft); }
+main p { margin: 0 0 12px; }
+main ol { padding-left: 22px; margin: 0 0 12px; }
+main a { text-underline-offset: 3px; }
+main .btn { margin: 8px 8px 0 0; }
+main .btn.light { background: rgba(127,140,180,.18); color: var(--ink); }
+main video { display: block; width: 100%; height: auto; margin: 18px 0; border-radius: 16px; }
+main footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+
+@media (max-height: 560px) { .card { padding: 14px; } .card p { margin-bottom: 8px; } .card h1 { font-size: 20px; } .edge { height: 60%; } }
+@media (prefers-reduced-motion: reduce) { .zone.show .ghost { animation: none; opacity: 1; } .say { transition: none; } }
