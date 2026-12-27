@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>把悄悄话藏在潮水下：免费的隐藏留言链接</title>
+  <meta name="description" content="在沙滩上写一句话，把链接发给对方。海水盖住它，直到对方用手指把潮水滑开。免费，无需注册，手机和电脑都能打开。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/zh/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="潮水下藏着一句话">
+  <meta property="og:description" content="用手指把海水滑开就能看到。">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="潮水下藏着一句话">
+  <meta name="twitter:description" content="用手指把海水滑开就能看到。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/zh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"把悄悄话藏在潮水下","url":"https://yorben.me/tide/zh/","inLanguage":"zh","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/zh.jpg","description":"在沙滩上写一句话，把链接发给对方。海水盖住它，直到对方用手指把潮水滑开。免费，无需注册，手机和电脑都能打开。","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"把悄悄话藏在潮水下","item":"https://yorben.me/tide/zh/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎样给别人发隐藏留言？","acceptedAnswer":{"@type":"Answer","text":"写好内容，点“发送链接”，选择聊天。链接打开的是涨潮的沙滩。对方用手指沿屏幕右边缘向下滑，海水退去，沙滩上就是你写的话。"}},{"@type":"Question","name":"别人能看到我的留言吗？","acceptedAnswer":{"@type":"Answer","text":"内容就在链接里，位于 # 号之后，浏览器不会把这一部分发给网站。不用注册，服务器上也不保存任何东西。不过拿到链接的人都能打开，所以不要用来发密码或真正的秘密。"}},{"@type":"Question","name":"iPhone 和安卓都能用吗？","acceptedAnswer":{"@type":"Answer","text":"可以，用手机、平板和电脑的普通浏览器就行。在电脑上用鼠标沿边缘拖动。在 Mac 上也可以按住右 ⌘ 键滚动。"}},{"@type":"Question","name":"免费吗？","acceptedAnswer":{"@type":"Answer","text":"免费，不用注册，也没有广告。"}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="潮水下藏着一句话">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">操作方式和 Selkie 一样</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">把悄悄话藏在潮水下</h1>
+      <p data-t="p">你写在沙滩上，对方用一根手指让海水退去，就能读到。</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">写在沙滩上</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="我喜欢你"></label>
+      <label><span data-t="stars">日落后出现在星空里（可不填）</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="非常"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">先看看</button><button class="btn" type="button" id="send" data-t="send">发送链接</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">在 Mac 上：按住右 ⌘ 并滚动</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">有人给你藏了一句话</h2>
+      <p data-t="giftP">它写在沙滩上，在海水下面。</p>
+      <button class="btn" type="button" id="open" data-t="go">去海边</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">修改</button><button class="btn" type="button" id="send2" data-t="send">发送链接</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">也藏一句</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>怎样发送隐藏留言</h2>
+    <ol>
+      <li>在沙滩上写一句简短的话。愿意的话，再给星空写一句。</li>
+      <li>点<b>发送链接</b>，选择聊天。</li>
+      <li>对方看到的是涨潮的沙滩。手指沿右边缘向下滑，海水退去，你的话就出现了。</li>
+      <li>如果你也写了星空里的话，滑动左边缘就能让太阳落下。</li>
+    </ol>
+    <p>链接预览不会透露内容，只会说潮水下藏着东西。</p>
+
+    <h2>什么时候发</h2>
+    <ul>
+      <li><b>新年：</b>一句要亲手找到的祝福，星空里写着 2027。</li>
+      <li><b>情人节：</b>问题写在沙滩上，回答也用同样的方式寄回来。</li>
+      <li><b>考试前：</b>祝对方好运，顺便在海边安静一分钟。</li>
+      <li><b>道歉或感谢：</b>有些话写在沙滩上更容易说出口。</li>
+    </ul>
+
+    <h2>滑动边缘的玩法来自一款 Mac 应用</h2>
+    <p>这片沙滩的操作方式和 <a href="/selkie/">Selkie</a> 一样，那是我为 Mac 做的免费开源应用。按住右 ⌘ 键，沿触控板边缘滑动：右边是音量，画成潮水；左边是亮度，画成太阳。</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="十一秒看懂 Selkie：手指在触控板右边缘滑动潮水，再在左边缘滑动太阳"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>需要 macOS 26 或更高版本。应用没有经过 Apple 公证，第一次打开时要在“隐私与安全性”里允许。</p>
+    <p id="get"><a class="btn" href="/selkie/">看看 Mac 版 Selkie</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">GitHub 上的代码</a></p>
+
+    <h2>常见问题</h2>
+    <h3>别人能看到我的留言吗？</h3>
+    <p>内容就在链接里，位于 # 号之后，浏览器不会把这一部分发给网站。不用注册，服务器上也不保存任何东西。不过拿到链接的人都能打开，所以不要用来发密码或真正的秘密。</p>
+    <h3>iPhone 和安卓都能用吗？</h3>
+    <p>可以，用手机、平板和电脑的普通浏览器就行。在电脑上用鼠标沿边缘拖动。在 Mac 上也可以按住右 ⌘ 键滚动。</p>
+    <h3>selkie 是什么？</h3>
+    <p>在苏格兰和爱尔兰的传说里，selkie 在海里是海豹，上了岸就变成人。浪里漂着的就是它，点一下试试。</p>
+    <h3>免费吗？</h3>
+    <p>免费，不用注册，也没有广告。</p>
+
+    <h2>其他语言</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/tide/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/tide/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>还可以发: <a href="/new-year/zh/">写着名字的新年烟花</a> · <a href="/birthday/zh/">插着蜡烛的生日蛋糕</a> · <a href="/let-it-snow/">飘雪的贺卡</a>. 作者： <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

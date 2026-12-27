@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>隠しメッセージをリンクで送る：潮の下に言葉を隠そう（無料）</title>
+  <meta name="description" content="砂浜に言葉を書いてリンクを送るだけ。相手が指で海を引かせるまで、メッセージは波の下です。無料、登録なし、スマホでもパソコンでも使えます。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/ja/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="潮の下にメッセージがあります">
+  <meta property="og:description" content="指で海を引かせると読めます。">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="潮の下にメッセージがあります">
+  <meta name="twitter:description" content="指で海を引かせると読めます。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/ja.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"潮の下にメッセージを隠そう","url":"https://yorben.me/tide/ja/","inLanguage":"ja","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/ja.jpg","description":"砂浜に言葉を書いてリンクを送るだけ。相手が指で海を引かせるまで、メッセージは波の下です。無料、登録なし、スマホでもパソコンでも使えます。","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"潮の下にメッセージを隠そう","item":"https://yorben.me/tide/ja/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"隠しメッセージはどうやって送りますか？","acceptedAnswer":{"@type":"Answer","text":"メッセージを書いて「リンクを送る」をタップし、相手を選びます。リンクを開くと満ち潮の浜辺が出ます。相手が画面の右端を指で下になぞると海が引き、砂の上にあなたの言葉が見えます。"}},{"@type":"Question","name":"ほかの人に読まれませんか？","acceptedAnswer":{"@type":"Answer","text":"メッセージはリンクの#より後ろに入っていて、ブラウザはその部分をサイトに送りません。登録はなく、サーバーにも何も保存されません。ただしリンクを知っている人は誰でも開けるので、パスワードや本当の秘密には使わないでください。"}},{"@type":"Question","name":"iPhoneやAndroidでも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。スマホ、タブレット、パソコンのふつうのブラウザで動きます。パソコンではマウスで端をドラッグします。Macでは右⌘キーを押しながらスクロールもできます。"}},{"@type":"Question","name":"無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。登録も広告もありません。"}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="潮の下にメッセージがあります">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">Selkieと同じ動き</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">潮の下にメッセージを隠そう</h1>
+      <p data-t="p">砂に書いた言葉を、相手が指一本で海を引かせて読みます。</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">砂に書く言葉</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="好きだよ"></label>
+      <label><span data-t="stars">日が沈んだら星に出る言葉（なくてもOK）</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="とっても"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">先に見る</button><button class="btn" type="button" id="send" data-t="send">リンクを送る</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">Macでは右⌘を押しながらスクロール</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">あなたへのメッセージが隠されています</h2>
+      <p data-t="giftP">海の下、砂の上に書いてあります。</p>
+      <button class="btn" type="button" id="open" data-t="go">海辺へ</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">編集</button><button class="btn" type="button" id="send2" data-t="send">リンクを送る</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">返事を隠す</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>隠しメッセージの送り方</h2>
+    <ol>
+      <li>砂に短い言葉を書きます。よければ、星に出すもう一言も。</li>
+      <li><b>リンクを送る</b>をタップして、相手を選びます。</li>
+      <li>相手には満ち潮の浜辺が見えます。右端を指で下になぞると海が引いて、あなたの言葉が現れます。</li>
+      <li>星にも書いた場合は、左端をなぞると太陽が沈みます。</li>
+    </ol>
+    <p>リンクのプレビューに内容は出ません。潮の下に何かあるとだけ表示されます。</p>
+
+    <h2>こんなときに</h2>
+    <ul>
+      <li><b>お正月：</b>自分で見つける新年のあいさつ。星には2027。</li>
+      <li><b>バレンタイン：</b>砂に書いた質問に、同じ方法で返事が届きます。</li>
+      <li><b>試験の前に：</b>応援の言葉と、海辺での静かな一分。</li>
+      <li><b>ごめんね、ありがとう：</b>砂になら書きやすい言葉もあります。</li>
+    </ul>
+
+    <h2>端をなぞるしくみは、Macアプリから</h2>
+    <p>この浜辺は、わたしがMac用に作った無料のオープンソースアプリ <a href="/selkie/">Selkie</a> と同じ動きをします。右⌘キーを押しながらトラックパッドの端をなぞると、右端が音量（潮）、左端が明るさ（太陽）になります。</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="11秒でわかるSelkie：指がトラックパッドの右端で潮を、左端で太陽を動かす"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>macOS 26以降が必要です。Appleの公証を受けていないため、初回だけ「プライバシーとセキュリティ」で許可してください。</p>
+    <p id="get"><a class="btn" href="/selkie/">Mac用のSelkieを見る</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">GitHubのコード</a></p>
+
+    <h2>よくある質問</h2>
+    <h3>ほかの人に読まれませんか？</h3>
+    <p>メッセージはリンクの#より後ろに入っていて、ブラウザはその部分をサイトに送りません。登録はなく、サーバーにも何も保存されません。ただしリンクを知っている人は誰でも開けるので、パスワードや本当の秘密には使わないでください。</p>
+    <h3>iPhoneやAndroidでも使えますか？</h3>
+    <p>はい。スマホ、タブレット、パソコンのふつうのブラウザで動きます。パソコンではマウスで端をドラッグします。Macでは右⌘キーを押しながらスクロールもできます。</p>
+    <h3>セルキーとは？</h3>
+    <p>スコットランドやアイルランドの昔話で、海ではアザラシ、陸では人になる生き物です。波に浮かんでいるのがセルキー。タップしてみてください。</p>
+    <h3>無料ですか？</h3>
+    <p>はい。登録も広告もありません。</p>
+
+    <h2>ほかの言語</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/tide/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/tide/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/zh/" hreflang="zh" lang="zh">中文</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>ほかにも送れます: <a href="/new-year/ja/">新年の花火に名前</a> · <a href="/birthday/ja/">ろうそくつきの誕生日ケーキ</a> · <a href="/let-it-snow/">雪がふるカード</a>. <a href="/volume/">世界にひとつだけの音量スライダー</a>. 作った人： <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

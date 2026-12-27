@@ -23,14 +23,48 @@
     ja: { h: '潮の下にメッセージを隠そう', p: '砂に書いた言葉を、相手が指一本で海を引かせて読みます。', sand: '砂に書く言葉', sandX: '好きだよ', stars: '日が沈んだら星に出る言葉（なくてもOK）', starsX: 'とっても', see: '先に見る', send: 'リンクを送る', edit: '編集', copied: 'リンクをコピーしました', gift: 'あなたへのメッセージが隠されています', giftP: '海の下、砂の上に書いてあります。', go: '海辺へ', tide: '右端を下になぞると、潮が引きます。', sun: '次は左端。太陽を沈めてみて。', reply: '返事を隠す', share: '潮の下にメッセージを隠したよ：', mac: 'Macでは右⌘を押しながらスクロール', app: 'Selkieと同じ動き' },
     ko: { h: '바닷물 아래에 메시지를 숨겨요', p: '모래에 적은 글을, 상대가 손가락으로 바다를 밀어내고 읽어요.', sand: '모래에 쓸 말', sandX: '좋아해', stars: '해가 지면 별에 나타날 말 (선택)', starsX: '아주 많이', see: '먼저 보기', send: '링크 보내기', edit: '수정', copied: '링크를 복사했어요', gift: '누군가 당신에게 메시지를 숨겨 두었어요', giftP: '바다 아래, 모래 위에 적혀 있어요.', go: '바닷가로', tide: '오른쪽 가장자리를 아래로 밀면 물이 빠져요.', sun: '이제 왼쪽 가장자리. 해를 지게 해 보세요.', reply: '나도 숨기기', share: '바닷물 아래에 메시지를 숨겨 뒀어:', mac: 'Mac에서는 오른쪽 ⌘를 누른 채 스크롤', app: 'Selkie처럼 움직여요' },
     zh: { h: '把悄悄话藏在潮水下', p: '你写在沙滩上，对方用一根手指让海水退去，就能读到。', sand: '写在沙滩上', sandX: '我喜欢你', stars: '日落后出现在星空里（可不填）', starsX: '非常', see: '先看看', send: '发送链接', edit: '修改', copied: '链接已复制', gift: '有人给你藏了一句话', giftP: '它写在沙滩上，在海水下面。', go: '去海边', tide: '沿屏幕右边缘向下滑，潮水就会退去。', sun: '再滑左边缘，让太阳落下。', reply: '也藏一句', share: '我在潮水下给你藏了一句话：', mac: '在 Mac 上：按住右 ⌘ 并滚动', app: '操作方式和 Selkie 一样' },
+    pl: { h: 'Ukryj wiadomość pod falami', p: 'Piszesz ją na piasku. Żeby ją przeczytać, trzeba jednym palcem odsunąć morze.', sand: 'Na piasku', sandX: 'Lubię cię', stars: 'Wśród gwiazd, gdy zajdzie słońce (opcjonalnie)', starsX: 'bardzo', see: 'Najpierw zobacz', send: 'Wyślij link', edit: 'Zmień', copied: 'Link skopiowany', gift: 'Ktoś ukrył dla ciebie wiadomość', giftP: 'Jest napisana na piasku, pod wodą.', go: 'Na plażę', tide: 'Przesuń palcem w dół wzdłuż prawej krawędzi. Morze się cofnie.', sun: 'Teraz lewa krawędź. Niech słońce zajdzie.', reply: 'Ukryj coś w odpowiedzi', share: 'Pod falami czeka wiadomość dla ciebie:', mac: 'Na Macu: przytrzymaj prawy ⌘ i przewijaj', app: 'Działa jak Selkie' },
+    tr: { h: 'Dalgaların altına bir mesaj sakla', p: 'Sen kuma yazarsın. Okumak için denizi tek parmakla çekmek gerekir.', sand: 'Kumda', sandX: 'Senden hoşlanıyorum', stars: 'Yıldızlarda, güneş batınca (isteğe bağlı)', starsX: 'hem de çok', see: 'Önce gör', send: 'Linki gönder', edit: 'Düzenle', copied: 'Link kopyalandı', gift: 'Biri senin için bir mesaj sakladı', giftP: 'Kumda, denizin altında yazıyor.', go: 'Sahile git', tide: 'Sağ kenarda aşağı kaydır. Deniz çekilir.', sun: 'Şimdi sol kenar. Güneşi batır.', reply: 'Sen de bir tane sakla', share: 'Dalgaların altına senin için bir şey sakladım:', mac: 'Mac’te: sağ ⌘ tuşunu basılı tutup kaydır', app: 'Selkie gibi çalışır' },
+    hi: { h: 'लहरों के नीचे संदेश छिपाओ', p: 'तुम रेत पर लिखते हो। पढ़ने के लिए सामने वाला एक उँगली से समुद्र को हटाता है।', sand: 'रेत पर', sandX: 'तुम मुझे पसंद हो', stars: 'तारों में, जब सूरज ढल जाए (वैकल्पिक)', starsX: 'बहुत ज़्यादा', see: 'पहले देखो', send: 'लिंक भेजो', edit: 'बदलो', copied: 'लिंक कॉपी हो गया', gift: 'किसी ने तुम्हारे लिए एक संदेश छिपाया है', giftP: 'वह रेत पर लिखा है, समुद्र के नीचे।', go: 'समुद्र तट पर चलो', tide: 'दाएँ किनारे पर नीचे की ओर सरकाओ। समुद्र पीछे हटेगा।', sun: 'अब बायाँ किनारा। सूरज को ढलने दो।', reply: 'तुम भी एक छिपाओ', share: 'लहरों के नीचे तुम्हारे लिए कुछ छिपा है:', mac: 'Mac पर: दायाँ ⌘ दबाकर स्क्रॉल करो', app: 'Selkie की तरह चलता है' },
+    ru: { h: 'Спрячь послание под волнами', p: 'Ты пишешь его на песке. Чтобы прочитать, нужно одним пальцем отодвинуть море.', sand: 'На песке', sandX: 'Ты мне нравишься', stars: 'Среди звёзд, когда сядет солнце (необязательно)', starsX: 'очень', see: 'Посмотреть', send: 'Отправить', edit: 'Изменить', copied: 'Ссылка скопирована', gift: 'Для тебя спрятали послание', giftP: 'Оно написано на песке, под водой.', go: 'На пляж', tide: 'Проведи пальцем вниз по правому краю. Море отступит.', sun: 'Теперь левый край. Пусть солнце сядет.', reply: 'Спрятать в ответ', share: 'Под волнами спрятано послание для тебя:', mac: 'На Mac: держи правый ⌘ и прокручивай', app: 'Работает как Selkie' },
   };
-  const asked = new URLSearchParams(location.search).get('lang');
+  // Something to start from, per language: New Year, love, missing someone, thanks, sorry, Valentine, birthday, exams.
+  const IDEAS = {
+    en: ['Happy New Year|{y}', 'I love you|so much', 'I miss you|come over soon', 'Thank you|for everything', 'I’m sorry|really', 'Will you be my Valentine?|say yes', 'Happy birthday|make a wish', 'Good luck with your exam|you can do this'],
+    nl: ['Gelukkig nieuwjaar|{y}', 'Ik hou van je|heel veel', 'Ik mis je|kom je snel?', 'Dankjewel|voor alles', 'Sorry|echt waar', 'Wil je mijn Valentijn zijn?|zeg ja', 'Gelukkige verjaardag|doe een wens', 'Succes met je examen|je kan dit'],
+    de: ['Frohes neues Jahr|{y}', 'Ich liebe dich|so sehr', 'Du fehlst mir|komm bald vorbei', 'Danke|für alles', 'Tut mir leid|wirklich', 'Willst du mein Valentinsdate sein?|sag ja', 'Alles Gute zum Geburtstag|wünsch dir was', 'Viel Glück bei der Prüfung|du schaffst das'],
+    fr: ['Bonne année|{y}', 'Je t’aime|très fort', 'Tu me manques|viens vite', 'Merci|pour tout', 'Pardon|vraiment', 'On passe la Saint-Valentin ensemble ?|dis oui', 'Joyeux anniversaire|fais un vœu', 'Bonne chance pour ton examen|tu vas y arriver'],
+    es: ['Feliz Año Nuevo|{y}', 'Te quiero|muchísimo', 'Te echo de menos|ven pronto', 'Gracias|por todo', 'Lo siento|de verdad', '¿Quieres ser mi San Valentín?|di que sí', 'Feliz cumpleaños|pide un deseo', 'Suerte en el examen|tú puedes'],
+    pt: ['Feliz Ano Novo|{y}', 'Eu te amo|muito', 'Saudades de você|vem logo', 'Valeu|por tudo', 'Me desculpa|de verdade', 'Quer namorar comigo?|diz que sim', 'Feliz aniversário|faça um pedido', 'Boa sorte na prova|você consegue'],
+    it: ['Buon anno|{y}', 'Ti amo|tantissimo', 'Mi manchi|vieni presto', 'Grazie|di tutto', 'Scusa|davvero', 'Vuoi essere il mio San Valentino?|dimmi di sì', 'Buon compleanno|esprimi un desiderio', 'In bocca al lupo per l’esame|ce la fai'],
+    pl: ['Szczęśliwego Nowego Roku|{y}', 'Kocham cię|bardzo', 'Tęsknię za tobą|wpadnij szybko', 'Dziękuję|za wszystko', 'Przepraszam|naprawdę', 'Będziesz moją walentynką?|powiedz tak', 'Wszystkiego najlepszego|pomyśl życzenie', 'Powodzenia na egzaminie|dasz radę'],
+    tr: ['Mutlu yıllar|{y}', 'Seni seviyorum|hem de çok', 'Seni özledim|çabuk gel', 'Teşekkür ederim|her şey için', 'Özür dilerim|gerçekten', 'Sevgilim olur musun?|evet de', 'İyi ki doğdun|bir dilek tut', 'Sınavında başarılar|yapabilirsin'],
+    id: ['Selamat Tahun Baru|{y}', 'Aku sayang kamu|banget', 'Aku kangen kamu|cepat ke sini', 'Terima kasih|untuk semuanya', 'Maafkan aku|sungguh', 'Mau jadi Valentine-ku?|bilang iya', 'Selamat ulang tahun|buat permohonan', 'Semangat ujiannya|kamu pasti bisa'],
+    hi: ['नया साल मुबारक हो|{y}', 'मुझे तुमसे प्यार है|बहुत ज़्यादा', 'तुम्हारी याद आती है|जल्दी आओ', 'शुक्रिया|हर चीज़ के लिए', 'मुझे माफ़ कर दो|सच में', 'क्या तुम मेरे वैलेंटाइन बनोगे?|हाँ कहो', 'जन्मदिन मुबारक|एक इच्छा माँगो', 'परीक्षा के लिए शुभकामनाएँ|तुम कर लोगे'],
+    ru: ['С Новым годом|{y}', 'Я тебя люблю|очень', 'Скучаю по тебе|приезжай скорее', 'Спасибо|за всё', 'Прости меня|правда', 'Будешь моей валентинкой?|скажи да', 'С днём рождения|загадай желание', 'Удачи на экзамене|всё получится'],
+    zh: ['新年快乐|{y}', '我爱你|非常非常', '我想你了|快来找我', '谢谢你|为了一切', '对不起|真的', '情人节和我一起过吧|说好', '生日快乐|许个愿吧', '考试加油|你可以的'],
+    ja: ['あけましておめでとう|{y}', '大好き|すごく', '会いたい|はやく来てね', 'ありがとう|いつも', 'ごめんね|ほんとうに', 'バレンタイン、一緒にどう？|はい、と言って', 'お誕生日おめでとう|願いごとをどうぞ', '試験がんばって|きっとできる'],
+    ko: ['새해 복 많이 받아|{y}', '사랑해|정말 많이', '보고 싶어|빨리 와', '고마워|전부 다', '미안해|진심이야', '내 발렌타인이 되어 줄래?|좋다고 해 줘', '생일 축하해|소원을 빌어 봐', '시험 잘 봐|넌 할 수 있어'],
+  };
+  // yorben.me/tide/ has a page per language. Elsewhere it is one page that follows the browser, and ?lang=nl forces one.
+  const root = document.documentElement, pages = root.dataset.pages || '';
+  const asked = new URLSearchParams(location.search).get('lang') || (root.lang !== 'en' ? root.lang : '');
   const lang = [asked, ...(navigator.languages || [navigator.language])].filter(Boolean).map(l => l.toLowerCase().split('-')[0]).find(l => T[l]) || 'en';
   const t = T[lang];
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; el.lang = lang; });
   $('sand').placeholder = t.sandX;
   $('stars').placeholder = t.starsX;
   if (mac) $('mac').hidden = false;
+  {
+    const d = new Date(), day = (d.getMonth() + 1) * 100 + d.getDate(), year = d.getFullYear() + (day > 600 ? 1 : 0);
+    const order = day >= 1220 || day <= 107 ? [0, 1, 2, 3, 7, 4, 6] : day <= 214 ? [5, 1, 2, 7, 3, 4, 6] : [1, 2, 3, 6, 4, 7];
+    for (const n of order) {
+      const [a, b] = IDEAS[lang][n].replace('{y}', year).split('|'), chip = document.createElement('button');
+      chip.type = 'button'; chip.textContent = a; chip.lang = lang;
+      chip.addEventListener('click', () => { $('sand').value = a; $('stars').value = b; });
+      $('ideas').append(chip);
+    }
+  }
 
   // ---- the message in the link ----
   const pack = m => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(m)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -68,7 +102,11 @@
         else if (line) { lines.push(p); if (c.measureText(p).width > w) ok = false; }
         else ok = false;
       }
-      if (ok && lines.length <= rows && lines.length * size * 1.05 <= h) return { lines, size };
+      if (ok && lines.length <= rows && lines.length * size * 1.05 <= h) {
+        if (!chars || lines.length < 2) return { lines, size };
+        const per = Math.ceil(chars.length / lines.length);          // no single character left on the last line
+        return { lines: lines.map((_, i) => chars.slice(i * per, (i + 1) * per).join('')).filter(Boolean), size };
+      }
     }
     c.font = font(12);
     return { lines: [text], size: 12 };
@@ -88,6 +126,9 @@
     pass(0, 0, '#a9774a'); pass(0, 1.6, 'rgba(196,146,98,.75)');
     sandArt = { o, h: h + 40 };
   }
+
+  // The font comes in parts (Latin, Cyrillic, ...): ask for the letters in this message and write it again.
+  function letters() { document.fonts?.load('700 40px Caveat', msg.a || 'a').then(f => { if (f.length) writeSand(); }).catch(() => {}); }
 
   function writeStars() {
     words = [];
@@ -313,10 +354,11 @@
 
   function begin() {
     now.tide = want.tide = msg.a ? .86 : .3; now.sun = want.sun = .82; wet = now.tide;
-    set('tide', want.tide); set('sun', want.sun); writeSand(); writeStars(); hint(msg.a ? 'tide' : 'sun');
+    set('tide', want.tide); set('sun', want.sun); writeSand(); writeStars(); letters(); hint(msg.a ? 'tide' : 'sun');
   }
   const fields = () => ({ a: $('sand').value.trim() || (!$('stars').value.trim() ? t.sandX : ''), b: $('stars').value.trim() });
-  const link = () => `${location.origin}${location.pathname}#m=${pack(fields())}`;
+  const home = pages ? pages + (lang === 'en' ? '' : lang + '/') : location.pathname + (lang === 'en' ? '' : '?lang=' + lang);
+  const link = () => `${location.origin}${home}#m=${pack(fields())}`;
   function write() {
     mode = 'write'; document.body.classList.remove('locked'); $('beach').classList.add('writing'); $('beach').classList.remove('ready'); hint(null);
     for (const id of ['gift', 'end', 'preview']) $(id).hidden = true;
@@ -340,12 +382,14 @@
   $('send2').addEventListener('click', e => send(e.currentTarget));
   $('edit').addEventListener('click', write);
   $('open').addEventListener('click', () => { listen(); $('gift').hidden = true; begin(); });
-  $('reply').addEventListener('click', () => { history.replaceState(null, '', location.pathname + location.search); write(); });
+  $('reply').addEventListener('click', () => { history.replaceState(null, '', location.pathname + location.search); $('sand').value = $('stars').value = ''; write(); });
   addEventListener('hashchange', () => { const m = inLink(); if (m) read(m); });
 
   new ResizeObserver(size).observe(cv);
+  // On a phone the two edges stay in the free space above the card.
+  new ResizeObserver(() => { const top = $('write').offsetTop; if (top) $('beach').style.setProperty('--free', top + 'px'); }).observe($('write'));
   document.addEventListener('visibilitychange', () => { if (document.hidden) { asleep = true; audio?.c.suspend(); } else { if (!quiet) audio?.c.resume(); if (asleep) { asleep = false; requestAnimationFrame(frame); } } });
   const m = inLink(); if (m) read(m); else write();
   now.tide = want.tide; size(); if (W) draw(0); if (!document.hidden) { asleep = false; requestAnimationFrame(frame); }
-  document.fonts?.load('700 40px Caveat').then(() => { writeSand(); }).catch(() => {});
+  letters();
 })();

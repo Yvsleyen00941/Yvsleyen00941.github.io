@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kirim Pesan Tersembunyi Lewat Link, di Bawah Ombak (Gratis)</title>
+  <meta name="description" content="Tulis pesan di pasir lalu kirim linknya lewat WhatsApp. Laut menutupinya sampai dia menggeser air dengan jari. Gratis, tanpa akun, bisa di HP apa saja.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/id/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Ada pesan tersembunyi di bawah ombak">
+  <meta property="og:description" content="Geser lautnya dengan jarimu untuk membacanya.">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/id.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ada pesan tersembunyi di bawah ombak">
+  <meta name="twitter:description" content="Geser lautnya dengan jarimu untuk membacanya.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/id.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Sembunyikan pesan di bawah ombak","url":"https://yorben.me/tide/id/","inLanguage":"id","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/id.jpg","description":"Tulis pesan di pasir lalu kirim linknya lewat WhatsApp. Laut menutupinya sampai dia menggeser air dengan jari. Gratis, tanpa akun, bisa di HP apa saja.","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"Sembunyikan pesan di bawah ombak","item":"https://yorben.me/tide/id/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mengirim pesan tersembunyi?","acceptedAnswer":{"@type":"Answer","text":"Ketik pesanmu, ketuk Kirim link, lalu pilih chat. Link itu membuka pantai saat air pasang. Dia menggeser satu jari ke bawah di tepi kanan layar, lautnya surut, dan kata-katamu ada di pasir."}},{"@type":"Question","name":"Apakah orang lain bisa membaca pesanku?","acceptedAnswer":{"@type":"Answer","text":"Pesannya ada di dalam link itu sendiri, setelah tanda #, dan browser tidak mengirim bagian itu ke situs web. Tidak ada akun dan tidak ada yang disimpan di server. Siapa pun yang punya link bisa membukanya, jadi jangan dipakai untuk kata sandi atau rahasia sungguhan."}},{"@type":"Question","name":"Bisa di iPhone dan Android?","acceptedAnswer":{"@type":"Answer","text":"Bisa, di browser biasa pada HP, tablet, dan komputer. Di komputer, seret mouse di sepanjang tepi. Di Mac, kamu bisa menahan tombol ⌘ kanan lalu menggulir."}},{"@type":"Question","name":"Gratis?","acceptedAnswer":{"@type":"Answer","text":"Ya, tanpa akun dan tanpa iklan."}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="Ada pesan tersembunyi di bawah ombak">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">Cara kerjanya seperti Selkie</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">Sembunyikan pesan di bawah ombak</h1>
+      <p data-t="p">Kamu menulisnya di pasir. Dia menggeser laut dengan satu jari untuk membacanya.</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">Di pasir</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="Aku suka kamu"></label>
+      <label><span data-t="stars">Di bintang, saat matahari terbenam (opsional)</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="banget"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">Lihat dulu</button><button class="btn" type="button" id="send" data-t="send">Kirim link</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">Di Mac: tahan ⌘ kanan lalu gulir</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">Ada pesan tersembunyi untukmu</h2>
+      <p data-t="giftP">Tertulis di pasir, di bawah laut.</p>
+      <button class="btn" type="button" id="open" data-t="go">Ke pantai</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">Ubah</button><button class="btn" type="button" id="send2" data-t="send">Kirim link</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">Balas dengan pesanmu</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>Cara mengirim pesan tersembunyi</h2>
+    <ol>
+      <li>Tulis sesuatu yang singkat di pasir. Kalau mau, tambah kalimat kedua untuk di bintang.</li>
+      <li>Ketuk <b>Kirim link</b> dan pilih chat.</li>
+      <li>Dia melihat pantai saat air pasang. Geser satu jari ke bawah di tepi kanan, lautnya surut, dan kata-katamu muncul.</li>
+      <li>Kalau kamu juga menulis di bintang, tepi kiri membuat matahari terbenam.</li>
+    </ol>
+    <p>Pratinjau link tidak membocorkan pesanmu. Di sana hanya tertulis bahwa ada sesuatu di bawah ombak.</p>
+
+    <h2>Kapan dikirim</h2>
+    <ul>
+      <li><b>Tahun Baru:</b> ucapan yang harus dia temukan sendiri, dengan 2027 di bintang.</li>
+      <li><b>Hari Valentine:</b> pertanyaannya di pasir, jawabannya kembali dengan cara yang sama.</li>
+      <li><b>Sebelum ujian:</b> semangat, sekaligus satu menit tenang di tepi laut.</li>
+      <li><b>Maaf atau terima kasih:</b> ada hal yang lebih mudah ditulis di pasir.</li>
+    </ul>
+
+    <h2>Trik di tepi layar ini berasal dari aplikasi Mac</h2>
+    <p>Pantai ini bekerja seperti <a href="/selkie/">Selkie</a>, aplikasi Mac gratis dan open source buatanku. Di sana kamu menahan tombol ⌘ kanan lalu menggeser jari di tepi trackpad: tepi kanan untuk volume, digambar sebagai air pasang, dan tepi kiri untuk kecerahan, digambar sebagai matahari.</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="Selkie dalam sebelas detik: satu jari menggeser air pasang di tepi kanan trackpad, lalu matahari di tepi kiri"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>Butuh macOS 26 atau lebih baru. Aplikasinya belum dinotarisasi Apple, jadi saat pertama kali harus diizinkan di Privasi &amp; Keamanan.</p>
+    <p id="get"><a class="btn" href="/selkie/">Lihat Selkie untuk Mac</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">Kode di GitHub</a></p>
+
+    <h2>Pertanyaan</h2>
+    <h3>Apakah orang lain bisa membaca pesanku?</h3>
+    <p>Pesannya ada di dalam link itu sendiri, setelah tanda #, dan browser tidak mengirim bagian itu ke situs web. Tidak ada akun dan tidak ada yang disimpan di server. Siapa pun yang punya link bisa membukanya, jadi jangan dipakai untuk kata sandi atau rahasia sungguhan.</p>
+    <h3>Bisa di iPhone dan Android?</h3>
+    <p>Bisa, di browser biasa pada HP, tablet, dan komputer. Di komputer, seret mouse di sepanjang tepi. Di Mac, kamu bisa menahan tombol ⌘ kanan lalu menggulir.</p>
+    <h3>Apa itu selkie?</h3>
+    <p>Dalam cerita rakyat Skotlandia dan Irlandia, selkie adalah anjing laut di air dan manusia di darat. Dialah yang terapung di ombak. Coba ketuk.</p>
+    <h3>Gratis?</h3>
+    <p>Ya, tanpa akun dan tanpa iklan.</p>
+
+    <h2>Bahasa lain</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/tide/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/zh/" hreflang="zh" lang="zh">中文</a> <a href="/tide/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>Kirim yang lain juga: <a href="/new-year/id/">nama di kembang api Tahun Baru</a> · <a href="/birthday/id/">kue ulang tahun dengan lilin</a> · <a href="/let-it-snow/">kartu dengan salju turun</a>. <a href="/volume/">Satu pengatur volume untuk seluruh dunia</a>. Dibuat oleh <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mensagem secreta por link: esconda debaixo da maré (grátis)</title>
+  <meta name="description" content="Escreva uma mensagem na areia e envie o link. O mar cobre tudo até alguém afastar a água com o dedo. Grátis, sem cadastro, em qualquer celular.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/pt/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Tem uma mensagem debaixo da maré">
+  <meta property="og:description" content="Afaste o mar com o dedo para ler.">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/pt.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tem uma mensagem debaixo da maré">
+  <meta name="twitter:description" content="Afaste o mar com o dedo para ler.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/pt.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Esconda uma mensagem debaixo da maré","url":"https://yorben.me/tide/pt/","inLanguage":"pt","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/pt.jpg","description":"Escreva uma mensagem na areia e envie o link. O mar cobre tudo até alguém afastar a água com o dedo. Grátis, sem cadastro, em qualquer celular.","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"Esconda uma mensagem debaixo da maré","item":"https://yorben.me/tide/pt/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como envio uma mensagem escondida para alguém?","acceptedAnswer":{"@type":"Answer","text":"Digite a mensagem, toque em Enviar o link e escolha uma conversa. O link abre uma praia com a maré alta. A outra pessoa desliza um dedo para baixo na borda direita da tela, o mar recua e as suas palavras aparecem na areia."}},{"@type":"Question","name":"Outra pessoa pode ler a minha mensagem?","acceptedAnswer":{"@type":"Answer","text":"A mensagem fica dentro do próprio link, depois do sinal #, e os navegadores não enviam essa parte para os sites. Não tem cadastro e nada é guardado em um servidor. Quem tiver o link pode abrir, então não use para senhas nem segredos de verdade."}},{"@type":"Question","name":"Funciona no iPhone e no Android?","acceptedAnswer":{"@type":"Answer","text":"Sim, no navegador normal de celulares, tablets e computadores. No computador, você arrasta com o mouse pela borda. No Mac, dá para segurar a tecla ⌘ direita e rolar."}},{"@type":"Question","name":"É grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim, sem cadastro e sem anúncios."}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="Tem uma mensagem debaixo da maré">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">Funciona como o Selkie</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">Esconda uma mensagem debaixo da maré</h1>
+      <p data-t="p">Você escreve na areia. Para ler, é preciso afastar o mar com um dedo.</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">Na areia</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="Gosto de você"></label>
+      <label><span data-t="stars">Nas estrelas, quando o sol se puser (opcional)</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="muito"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">Ver antes</button><button class="btn" type="button" id="send" data-t="send">Enviar o link</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">No Mac: segure ⌘ direita e role</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">Alguém escondeu uma mensagem para você</h2>
+      <p data-t="giftP">Está escrita na areia, debaixo do mar.</p>
+      <button class="btn" type="button" id="open" data-t="go">Ir à praia</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">Editar</button><button class="btn" type="button" id="send2" data-t="send">Enviar o link</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">Esconder outra</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>Como enviar uma mensagem escondida</h2>
+    <ol>
+      <li>Escreva algo curto na areia. Se quiser, coloque outra frase nas estrelas.</li>
+      <li>Toque em <b>Enviar o link</b> e escolha uma conversa.</li>
+      <li>A outra pessoa vê uma praia com a maré alta. Com um dedo para baixo na borda direita, o mar recua e as suas palavras aparecem.</li>
+      <li>Se você também escreveu nas estrelas, a borda esquerda faz o sol se pôr.</li>
+    </ol>
+    <p>A prévia do link não entrega a sua mensagem. Ela só diz que tem algo escondido debaixo da maré.</p>
+
+    <h2>Quando enviar</h2>
+    <ul>
+      <li><b>Ano Novo:</b> um desejo para descobrir com o dedo, com 2027 nas estrelas.</li>
+      <li><b>Dia dos Namorados:</b> a pergunta na areia, e a resposta volta do mesmo jeito.</li>
+      <li><b>Antes de uma prova:</b> boa sorte, com um minuto de calma à beira-mar.</li>
+      <li><b>Desculpa ou obrigado:</b> algumas coisas são mais fáceis de escrever na areia.</li>
+    </ul>
+
+    <h2>O truque das bordas vem de um app para Mac</h2>
+    <p>Esta praia funciona como o <a href="/selkie/">Selkie</a>, um app gratuito e de código aberto que eu fiz para Mac. Você segura a tecla ⌘ direita e desliza pela borda do trackpad: à direita fica o volume, desenhado como a maré, e à esquerda o brilho, desenhado como o sol.</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="O Selkie em onze segundos: um dedo move a maré na borda direita de um trackpad e depois o sol na borda esquerda"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>Ele precisa do macOS 26 ou mais recente e não é autenticado pela Apple, então na primeira vez é preciso permitir em Privacidade e Segurança.</p>
+    <p id="get"><a class="btn" href="/selkie/">Ver o Selkie para Mac</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">Código no GitHub</a></p>
+
+    <h2>Perguntas</h2>
+    <h3>Outra pessoa pode ler a minha mensagem?</h3>
+    <p>A mensagem fica dentro do próprio link, depois do sinal #, e os navegadores não enviam essa parte para os sites. Não tem cadastro e nada é guardado em um servidor. Quem tiver o link pode abrir, então não use para senhas nem segredos de verdade.</p>
+    <h3>Funciona no iPhone e no Android?</h3>
+    <p>Sim, no navegador normal de celulares, tablets e computadores. No computador, você arrasta com o mouse pela borda. No Mac, dá para segurar a tecla ⌘ direita e rolar.</p>
+    <h3>O que é uma selkie?</h3>
+    <p>Nas lendas da Escócia e da Irlanda, uma selkie é uma foca no mar e uma pessoa em terra firme. É ela que boia nas ondas. Toque nela.</p>
+    <h3>É grátis?</h3>
+    <p>Sim, sem cadastro e sem anúncios.</p>
+
+    <h2>Outros idiomas</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/tide/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/tide/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/zh/" hreflang="zh" lang="zh">中文</a> <a href="/tide/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>Mais para enviar: <a href="/new-year/pt/">um nome nos fogos de Ano Novo</a> · <a href="/birthday/pt/">um bolo de aniversário com velas</a> · <a href="/let-it-snow/">um cartão com neve caindo</a>. <a href="/volume/">Um só controle de volume para o mundo inteiro</a>. Feito por <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ukryta wiadomość w linku: schowaj ją pod falami (za darmo)</title>
+  <meta name="description" content="Napisz wiadomość na piasku i wyślij link. Morze ją przykrywa, dopóki ktoś nie odsunie wody palcem. Za darmo, bez konta, na każdym telefonie.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/pl/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Pod falami jest wiadomość">
+  <meta property="og:description" content="Odsuń morze palcem, żeby ją przeczytać.">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/pl.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pod falami jest wiadomość">
+  <meta name="twitter:description" content="Odsuń morze palcem, żeby ją przeczytać.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/pl.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Ukryj wiadomość pod falami","url":"https://yorben.me/tide/pl/","inLanguage":"pl","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/pl.jpg","description":"Napisz wiadomość na piasku i wyślij link. Morze ją przykrywa, dopóki ktoś nie odsunie wody palcem. Za darmo, bez konta, na każdym telefonie.","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"Ukryj wiadomość pod falami","item":"https://yorben.me/tide/pl/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Jak wysłać komuś ukrytą wiadomość?","acceptedAnswer":{"@type":"Answer","text":"Wpisz wiadomość, kliknij Wyślij link i wybierz czat. Link otwiera plażę podczas przypływu. Druga osoba przesuwa palcem w dół wzdłuż prawej krawędzi ekranu, morze się cofa, a twoje słowa są na piasku."}},{"@type":"Question","name":"Czy ktoś inny może przeczytać moją wiadomość?","acceptedAnswer":{"@type":"Answer","text":"Wiadomość jest w samym linku, za znakiem #, a przeglądarki nie wysyłają tej części do stron. Nie ma konta i nic nie jest zapisywane na serwerze. Każdy, kto ma link, może go otworzyć, więc nie używaj go do haseł ani prawdziwych tajemnic."}},{"@type":"Question","name":"Czy działa na iPhonie i Androidzie?","acceptedAnswer":{"@type":"Answer","text":"Tak, w zwykłej przeglądarce na telefonie, tablecie i komputerze. Na komputerze przeciągasz myszą wzdłuż krawędzi. Na Macu możesz przytrzymać prawy klawisz ⌘ i przewijać."}},{"@type":"Question","name":"Czy to jest darmowe?","acceptedAnswer":{"@type":"Answer","text":"Tak, bez konta i bez reklam."}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="Pod falami jest wiadomość">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">Działa jak Selkie</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">Ukryj wiadomość pod falami</h1>
+      <p data-t="p">Piszesz ją na piasku. Żeby ją przeczytać, trzeba jednym palcem odsunąć morze.</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">Na piasku</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="Lubię cię"></label>
+      <label><span data-t="stars">Wśród gwiazd, gdy zajdzie słońce (opcjonalnie)</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="bardzo"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">Najpierw zobacz</button><button class="btn" type="button" id="send" data-t="send">Wyślij link</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">Na Macu: przytrzymaj prawy ⌘ i przewijaj</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">Ktoś ukrył dla ciebie wiadomość</h2>
+      <p data-t="giftP">Jest napisana na piasku, pod wodą.</p>
+      <button class="btn" type="button" id="open" data-t="go">Na plażę</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">Zmień</button><button class="btn" type="button" id="send2" data-t="send">Wyślij link</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">Ukryj coś w odpowiedzi</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>Jak wysłać ukrytą wiadomość</h2>
+    <ol>
+      <li>Napisz coś krótkiego na piasku. Jeśli chcesz, dodaj drugie zdanie wśród gwiazd.</li>
+      <li>Kliknij <b>Wyślij link</b> i wybierz czat.</li>
+      <li>Druga osoba widzi plażę podczas przypływu. Wystarczy przesunąć palcem w dół wzdłuż prawej krawędzi, a morze się cofnie i odsłoni twoje słowa.</li>
+      <li>Jeśli coś jest też wśród gwiazd, lewa krawędź sprawi, że zajdzie słońce.</li>
+    </ol>
+    <p>Podgląd linku nie zdradza wiadomości. Mówi tylko, że coś jest ukryte pod falami.</p>
+
+    <h2>Kiedy ją wysłać</h2>
+    <ul>
+      <li><b>Nowy Rok:</b> życzenia, które trzeba odkryć, z 2027 wśród gwiazd.</li>
+      <li><b>Walentynki:</b> pytanie na piasku, a odpowiedź wraca tą samą drogą.</li>
+      <li><b>Przed egzaminem:</b> powodzenia i minuta spokoju nad morzem.</li>
+      <li><b>Przepraszam albo dziękuję:</b> niektóre rzeczy łatwiej napisać na piasku.</li>
+    </ul>
+
+    <h2>Sztuczka z krawędziami pochodzi z aplikacji na Maca</h2>
+    <p>Ta plaża działa jak <a href="/selkie/">Selkie</a>, darmowa aplikacja open source na Maca mojego autorstwa. Przytrzymujesz prawy klawisz ⌘ i przesuwasz palcem wzdłuż krawędzi gładzika: prawa to głośność, narysowana jako przypływ, a lewa to jasność, narysowana jako słońce.</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="Selkie w jedenaście sekund: palec przesuwa przypływ na prawej krawędzi gładzika, a potem słońce na lewej"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>Wymaga systemu macOS 26 lub nowszego i nie jest notaryzowana przez Apple, więc za pierwszym razem trzeba na nią zezwolić w sekcji Prywatność i ochrona.</p>
+    <p id="get"><a class="btn" href="/selkie/">Zobacz Selkie na Maca</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">Kod na GitHubie</a></p>
+
+    <h2>Pytania</h2>
+    <h3>Czy ktoś inny może przeczytać moją wiadomość?</h3>
+    <p>Wiadomość jest w samym linku, za znakiem #, a przeglądarki nie wysyłają tej części do stron. Nie ma konta i nic nie jest zapisywane na serwerze. Każdy, kto ma link, może go otworzyć, więc nie używaj go do haseł ani prawdziwych tajemnic.</p>
+    <h3>Czy działa na iPhonie i Androidzie?</h3>
+    <p>Tak, w zwykłej przeglądarce na telefonie, tablecie i komputerze. Na komputerze przeciągasz myszą wzdłuż krawędzi. Na Macu możesz przytrzymać prawy klawisz ⌘ i przewijać.</p>
+    <h3>Kim jest selkie?</h3>
+    <p>W szkockich i irlandzkich opowieściach selkie w morzu jest foką, a na lądzie człowiekiem. To ta, która kołysze się na falach. Dotknij jej.</p>
+    <h3>Czy to jest darmowe?</h3>
+    <p>Tak, bez konta i bez reklam.</p>
+
+    <h2>Inne języki</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/tide/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/zh/" hreflang="zh" lang="zh">中文</a> <a href="/tide/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>Co jeszcze możesz wysłać: <a href="/new-year/pl/">imię w noworocznych fajerwerkach</a> · <a href="/birthday/pl/">tort urodzinowy ze świeczkami</a> · <a href="/let-it-snow/">kartka z padającym śniegiem</a>. <a href="/volume/">Jeden suwak głośności dla całego świata</a>. Autor: <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

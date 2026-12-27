@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr" data-pages="/tide/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gizli mesaj linki: mesajını dalgaların altına sakla (ücretsiz)</title>
+  <meta name="description" content="Kuma bir mesaj yaz ve linki gönder. Biri denizi parmağıyla çekene kadar mesajın suyun altında kalır. Ücretsiz, hesap yok, her telefonda çalışır.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#8db6f6">
+  <link rel="canonical" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/tide/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/tide/nl/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/tide/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/tide/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/tide/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/tide/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/tide/it/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/tide/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/tide/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/tide/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/tide/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/tide/ru/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/tide/zh/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/tide/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/tide/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/tide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/tide/tr/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Dalgaların altında bir mesaj var">
+  <meta property="og:description" content="Okumak için denizi parmağınla çek.">
+  <meta property="og:image" content="https://yorben.me/assets/og/tide/tr.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dalgaların altında bir mesaj var">
+  <meta name="twitter:description" content="Okumak için denizi parmağınla çek.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/tide/tr.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tide/tide.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Dalgaların altına bir mesaj sakla","url":"https://yorben.me/tide/tr/","inLanguage":"tr","applicationCategory":"EntertainmentApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD"},"image":"https://yorben.me/assets/og/tide/tr.jpg","description":"Kuma bir mesaj yaz ve linki gönder. Biri denizi parmağıyla çekene kadar mesajın suyun altında kalır. Ücretsiz, hesap yok, her telefonda çalışır.","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"Dalgaların altına bir mesaj sakla","item":"https://yorben.me/tide/tr/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Birine gizli mesaj nasıl gönderirim?","acceptedAnswer":{"@type":"Answer","text":"Mesajını yaz, Linki gönder’e dokun ve bir sohbet seç. Link, suların yükseldiği bir sahil açar. Karşındaki parmağını ekranın sağ kenarında aşağı kaydırır, deniz çekilir ve sözlerin kumda görünür."}},{"@type":"Question","name":"Mesajımı başkası okuyabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Mesaj linkin içinde, # işaretinden sonra durur ve tarayıcılar bu kısmı sitelere göndermez. Hesap yok, sunucuda hiçbir şey saklanmaz. Linke sahip olan herkes açabilir, bu yüzden şifreler ya da gerçek sırlar için kullanma."}},{"@type":"Question","name":"iPhone ve Android’de çalışır mı?","acceptedAnswer":{"@type":"Answer","text":"Evet; telefon, tablet ve bilgisayarda normal tarayıcıda çalışır. Bilgisayarda fareyle kenar boyunca sürüklersin. Mac’te sağ ⌘ tuşunu basılı tutup kaydırabilirsin."}},{"@type":"Question","name":"Ücretsiz mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Hesap da reklam da yok."}}]}]}</script>
+</head>
+<body>
+  <section class="beach" id="beach" aria-label="Dalgaların altında bir mesaj var">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div class="zone sun" id="sunny" role="slider" tabindex="0" aria-label="Sun" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82" style="--v:.82"><span class="edge"><i></i></span><span class="ghost"></span></div>
+    <div class="zone tide" id="tide" role="slider" tabindex="0" aria-label="Tide" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="--v:.5"><span class="edge"><i></i></span><span class="ghost"></span></div>
+
+    <div class="top">
+      <a class="pill" href="/selkie/"><img src="/assets/icons/selkie.webp" width="22" height="22" alt=""><span data-t="app">Selkie gibi çalışır</span></a>
+      <button class="pill round" id="sound" type="button" aria-pressed="true" aria-label="Sound of the sea">
+        <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
+        <svg class="off" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p class="say" id="say" role="status"></p>
+
+    <form class="card" id="write" autocomplete="off">
+      <h1 data-t="h">Dalgaların altına bir mesaj sakla</h1>
+      <p data-t="p">Sen kuma yazarsın. Okumak için denizi tek parmakla çekmek gerekir.</p>
+      <div class="ideas" id="ideas"></div>
+      <label><span data-t="sand">Kumda</span><input id="sand" type="text" maxlength="60" enterkeyhint="done" placeholder="Senden hoşlanıyorum"></label>
+      <label><span data-t="stars">Yıldızlarda, güneş batınca (isteğe bağlı)</span><input id="stars" type="text" maxlength="24" enterkeyhint="done" placeholder="hem de çok"></label>
+      <div class="row"><button class="btn light" type="submit" data-t="see">Önce gör</button><button class="btn" type="button" id="send" data-t="send">Linki gönder</button></div>
+      <p class="mac" id="mac" hidden data-t="mac">Mac’te: sağ ⌘ tuşunu basılı tutup kaydır</p>
+    </form>
+
+    <div class="card gift" id="gift" hidden>
+      <h2 data-t="gift">Biri senin için bir mesaj sakladı</h2>
+      <p data-t="giftP">Kumda, denizin altında yazıyor.</p>
+      <button class="btn" type="button" id="open" data-t="go">Sahile git</button>
+    </div>
+
+    <div class="bar" id="preview" hidden><button class="btn light" type="button" id="edit" data-t="edit">Düzenle</button><button class="btn" type="button" id="send2" data-t="send">Linki gönder</button></div>
+    <div class="bar" id="end" hidden><button class="btn" type="button" id="reply" data-t="reply">Sen de bir tane sakla</button></div>
+    <noscript><p class="say on">This beach needs JavaScript to make the tide move.</p></noscript>
+  </section>
+
+  <main>
+    <h2>Gizli mesaj nasıl gönderilir</h2>
+    <ol>
+      <li>Kuma kısa bir şey yaz. İstersen yıldızlar için ikinci bir cümle ekle.</li>
+      <li><b>Linki gönder</b>’e dokun ve bir sohbet seç.</li>
+      <li>Karşındaki, suların yükseldiği bir sahil görür. Sağ kenarda parmağını aşağı kaydırınca deniz çekilir ve sözlerin ortaya çıkar.</li>
+      <li>Yıldızlara da yazdıysan, sol kenar güneşi batırır.</li>
+    </ol>
+    <p>Link önizlemesi mesajını ele vermez. Sadece dalgaların altında bir şey saklı olduğunu söyler.</p>
+
+    <h2>Ne zaman gönderilir</h2>
+    <ul>
+      <li><b>Yeni yıl:</b> yıldızlarda 2027 ile, keşfedilmeyi bekleyen bir dilek.</li>
+      <li><b>Sevgililer Günü:</b> soru kumda, cevap da aynı yoldan geri gelir.</li>
+      <li><b>Sınavdan önce:</b> bol şans, yanında deniz kenarında sakin bir dakika.</li>
+      <li><b>Özür ya da teşekkür:</b> bazı şeyleri kuma yazmak daha kolay.</li>
+    </ul>
+
+    <h2>Kenar numarası bir Mac uygulamasından geliyor</h2>
+    <p>Bu sahil, Mac için yaptığım ücretsiz ve açık kaynaklı <a href="/selkie/">Selkie</a> uygulaması gibi çalışır. Orada sağ ⌘ tuşunu basılı tutup parmağını izleme dörtgeninin kenarında kaydırırsın: sağ kenar ses düzeyi, yani deniz; sol kenar parlaklık, yani güneş.</p>
+    <video muted loop playsinline controls preload="none" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" aria-label="On bir saniyede Selkie: bir parmak izleme dörtgeninin sağ kenarında denizi, sonra sol kenarında güneşi kaydırıyor"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video>
+    <p>macOS 26 veya sonrası gerekir. Uygulama Apple tarafından onaylanmadığı için ilk açılışta Gizlilik ve Güvenlik bölümünden izin vermen gerekir.</p>
+    <p id="get"><a class="btn" href="/selkie/">Mac için Selkie’ye bak</a><a class="btn light" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">GitHub’daki kod</a></p>
+
+    <h2>Sorular</h2>
+    <h3>Mesajımı başkası okuyabilir mi?</h3>
+    <p>Mesaj linkin içinde, # işaretinden sonra durur ve tarayıcılar bu kısmı sitelere göndermez. Hesap yok, sunucuda hiçbir şey saklanmaz. Linke sahip olan herkes açabilir, bu yüzden şifreler ya da gerçek sırlar için kullanma.</p>
+    <h3>iPhone ve Android’de çalışır mı?</h3>
+    <p>Evet; telefon, tablet ve bilgisayarda normal tarayıcıda çalışır. Bilgisayarda fareyle kenar boyunca sürüklersin. Mac’te sağ ⌘ tuşunu basılı tutup kaydırabilirsin.</p>
+    <h3>Selkie nedir?</h3>
+    <p>İskoç ve İrlanda masallarında selkie, denizde fok, karada insan olan bir varlıktır. Dalgaların üzerinde sallanan odur. Ona dokun.</p>
+    <h3>Ücretsiz mi?</h3>
+    <p>Evet. Hesap da reklam da yok.</p>
+
+    <h2>Diğer diller</h2>
+    <nav class="langs"><a href="/tide/" hreflang="en" lang="en">English</a> <a href="/tide/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/tide/de/" hreflang="de" lang="de">Deutsch</a> <a href="/tide/fr/" hreflang="fr" lang="fr">Français</a> <a href="/tide/es/" hreflang="es" lang="es">Español</a> <a href="/tide/pt/" hreflang="pt" lang="pt">Português</a> <a href="/tide/it/" hreflang="it" lang="it">Italiano</a> <a href="/tide/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/tide/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/tide/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/tide/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tide/zh/" hreflang="zh" lang="zh">中文</a> <a href="/tide/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/tide/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+    <footer>Gönderebileceğin başka şeyler: <a href="/new-year/tr/">yılbaşı havai fişeklerinde bir isim</a> · <a href="/birthday/tr/">mumlu bir doğum günü pastası</a> · <a href="/let-it-snow/">kar yağan bir kart</a>. <a href="/volume/">Bütün dünya için tek ses ayarı</a>. Yapan: <a href="/">Yorben</a>.</footer>
+  </main>
+
+  <script src="/tide/tide.js?v=2"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>
