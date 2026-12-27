@@ -45,8 +45,9 @@
   function calmDown() { F.lively(overlay ? 0 : 0.45); }
   function midnightNow() {
     root.classList.remove('last'); F.clear(); F.lively(3.2); F.salvo(9); say.textContent = word() || hello;
-    var w = word();
-    sky([{ salvo: 9, wait: 0.7 }, { words: String(Y), c: [C.GOLD], hold: 4.2 }, { salvo: 9, wait: 1.6 }, { words: hello, c: [C.WHITE, C.GOLD], hold: 3.4 }, { salvo: 9, wait: 1.4 }]
+    var w = word(), has = w && w.toLowerCase().indexOf(hello.toLowerCase()) >= 0; // "Happy New Year Mum": then not first without the name
+    sky([{ salvo: 9, wait: 0.7 }, { words: String(Y), c: [C.GOLD], hold: 4.2 }, { salvo: 9, wait: 1.6 }]
+      .concat(has ? [] : [{ words: hello, c: [C.WHITE, C.GOLD], hold: 3.4 }, { salvo: 9, wait: 1.4 }])
       .concat(w && w !== hello ? [{ words: w, c: [C.PINK, C.GOLD], hold: 4.6 }, { salvo: 9, wait: 1.4 }] : []).concat([{ salvo: 9, wait: 1.2 }, { salvo: 9, wait: 1.2 }, { salvo: 9, wait: 3 }]), calmDown);
   }
 
@@ -134,8 +135,8 @@
   if (there) { var chip = doc.createElement('a'); chip.className = 'chip lang'; chip.href = there.getAttribute('href') + location.hash; chip.lang = way; chip.textContent = there.textContent; snd.parentNode.insertBefore(chip, snd); }
   F.resize(); F.loop(false); calmDown(); place(); rows(); tick(); setInterval(tick, 200);
   if (window.ResizeObserver) { var tmo; new ResizeObserver(function () { clearTimeout(tmo); tmo = setTimeout(place, 220); }).observe(doc.querySelector('.stage')); }
-  // Someone who opens a link with words in it sees them right away.
-  if (word()) { var first = function () { sky([{ words: word(), c: [C.WHITE, C.GOLD], hold: 3.2 }]); }; if (doc.fonts && doc.fonts.load) Promise.race([doc.fonts.load('600 80px Geist', word()), new Promise(function (ok) { setTimeout(ok, 1200); })]).then(first, first); else first(); }
+  // Someone who opens a link with words in it sees them right away. Not on a stream: there they are for midnight.
+  if (word() && !overlay) { var first = function () { sky([{ words: word(), c: [C.WHITE, C.GOLD], hold: 3.2 }]); }; if (doc.fonts && doc.fonts.load) Promise.race([doc.fonts.load('600 80px Geist', word()), new Promise(function (ok) { setTimeout(ok, 1200); })]).then(first, first); else first(); }
   addEventListener('hashchange', function () { location.reload(); });
   window.Countdown = { get state() { return { year: Y, own: own, now: now(), zones: zones, words: root.className, last: last }; } };
 })();
