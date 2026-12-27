@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi" class="ny lunar is-open has-gift">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🧧 Bạn có một bao lì xì</title>
+  <meta name="description" content="Chọn một trong ba bao và xem lộc năm 2027 của bạn.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0d0512">
+  <link rel="canonical" href="https://yorben.me/lunar-new-year/vi/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/lunar-new-year/vi/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🧧 Bạn có một bao lì xì">
+  <meta property="og:description" content="Chọn một trong ba bao và xem lộc năm 2027 của bạn.">
+  <meta property="og:image" content="https://yorben.me/assets/og/lunar-new-year/vi-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bạn có một bao lì xì">
+  <meta name="twitter:description" content="Chọn một trong ba bao và xem lộc năm 2027 của bạn.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/lunar-new-year/vi-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/lunar-new-year/style.css?v=8ccaf55a">
+  <style>:root { --font: 'Geist', 'Be Vietnam Pro', system-ui, sans-serif; } :root { --font: 'Be Vietnam Pro', system-ui, sans-serif; }</style>
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/lunar-new-year/vi/">yorben.me/lunar-new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Bật âm thanh</span></button>
+      
+      <button class="chip" id="leave" type="button">Đóng</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Có người gửi bạn một bao lì xì</p>
+      <p class="whom" id="whom"></p>
+      <div class="picks"><button class="pick" type="button" aria-label="Chọn một bao (1)"><svg viewBox="0 0 120 164" aria-hidden="true"><defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ee3b2f"/><stop offset="1" stop-color="#b5161a"/></linearGradient><linearGradient id="red2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4503f"/><stop offset="1" stop-color="#cc1f1f"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".55" stop-color="#f6c358"/><stop offset="1" stop-color="#d9962f"/></linearGradient></defs><g class="note"><rect x="16" y="14" width="88" height="90" rx="6" fill="url(#gold)"/><path d="M26 26h68M26 34h44" stroke="#c98a2b" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><rect x="6" y="8" width="108" height="150" rx="9" fill="url(#red)"/><path d="M6 148c18-10 36 4 54-6s36-4 54 4v3a9 9 0 0 1-9 9H15a9 9 0 0 1-9-9z" fill="#f6c358" opacity=".3"/><rect x="12" y="14" width="96" height="138" rx="5" fill="none" stroke="#f6c358" stroke-width="1.1" opacity=".55"/><g class="sealed"></g><g class="flap"><path d="M6 17a9 9 0 0 1 9-9h90a9 9 0 0 1 9 9v26c-16 20-36 30-54 30S22 63 6 43z" fill="url(#red2)"/><path d="M6 43c16 20 36 30 54 30s38-10 54-30" fill="none" stroke="#f6c358" stroke-width="1.6" opacity=".85"/></g><circle cx="60" cy="74" r="23" fill="url(#gold)"/><circle cx="60" cy="74" r="19.5" fill="none" stroke="#a8241d" stroke-width="1.2" opacity=".55"/><text x="60" y="81" text-anchor="middle" font-size="21" font-weight="700" fill="#a51d18" font-family="Be Vietnam Pro, serif">Lộc</text></svg></button><button class="pick" type="button" aria-label="Chọn một bao (2)"><svg viewBox="0 0 120 164" aria-hidden="true"><g class="note"><rect x="16" y="14" width="88" height="90" rx="6" fill="url(#gold)"/><path d="M26 26h68M26 34h44" stroke="#c98a2b" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><rect x="6" y="8" width="108" height="150" rx="9" fill="url(#red)"/><path d="M6 148c18-10 36 4 54-6s36-4 54 4v3a9 9 0 0 1-9 9H15a9 9 0 0 1-9-9z" fill="#f6c358" opacity=".3"/><rect x="12" y="14" width="96" height="138" rx="5" fill="none" stroke="#f6c358" stroke-width="1.1" opacity=".55"/><g class="sealed"></g><g class="flap"><path d="M6 17a9 9 0 0 1 9-9h90a9 9 0 0 1 9 9v26c-16 20-36 30-54 30S22 63 6 43z" fill="url(#red2)"/><path d="M6 43c16 20 36 30 54 30s38-10 54-30" fill="none" stroke="#f6c358" stroke-width="1.6" opacity=".85"/></g><circle cx="60" cy="74" r="23" fill="url(#gold)"/><circle cx="60" cy="74" r="19.5" fill="none" stroke="#a8241d" stroke-width="1.2" opacity=".55"/><text x="60" y="81" text-anchor="middle" font-size="21" font-weight="700" fill="#a51d18" font-family="Be Vietnam Pro, serif">Lộc</text></svg></button><button class="pick" type="button" aria-label="Chọn một bao (3)"><svg viewBox="0 0 120 164" aria-hidden="true"><g class="note"><rect x="16" y="14" width="88" height="90" rx="6" fill="url(#gold)"/><path d="M26 26h68M26 34h44" stroke="#c98a2b" stroke-width="2" stroke-linecap="round" opacity=".6"/></g><rect x="6" y="8" width="108" height="150" rx="9" fill="url(#red)"/><path d="M6 148c18-10 36 4 54-6s36-4 54 4v3a9 9 0 0 1-9 9H15a9 9 0 0 1-9-9z" fill="#f6c358" opacity=".3"/><rect x="12" y="14" width="96" height="138" rx="5" fill="none" stroke="#f6c358" stroke-width="1.1" opacity=".55"/><g class="sealed"></g><g class="flap"><path d="M6 17a9 9 0 0 1 9-9h90a9 9 0 0 1 9 9v26c-16 20-36 30-54 30S22 63 6 43z" fill="url(#red2)"/><path d="M6 43c16 20 36 30 54 30s38-10 54-30" fill="none" stroke="#f6c358" stroke-width="1.6" opacity=".85"/></g><circle cx="60" cy="74" r="23" fill="url(#gold)"/><circle cx="60" cy="74" r="19.5" fill="none" stroke="#a8241d" stroke-width="1.2" opacity=".55"/><text x="60" y="81" text-anchor="middle" font-size="21" font-weight="700" fill="#a51d18" font-family="Be Vietnam Pro, serif">Lộc</text></svg></button></div>
+      <p class="whom">Chọn một bao</p>
+      <p class="safe">Không có tiền thật, không cần tài khoản. Chỉ là một lời chúc.</p>
+    </div>
+    <div class="answers">
+      <p class="luck" id="luck" aria-live="polite"></p>
+      <button class="btnx" id="back" type="button">Gửi cho người khác</button>
+      <button class="btnx soft" id="other" type="button">Gửi cho người khác</button>
+      <button class="btnx soft" id="again" type="button">Bốc lại</button>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Gửi lì xì lời chúc bằng pháo hoa</h2>
+      <p class="lead">Nhập tên và xem pháo hoa viết tên đó trên phố cổ. Người nhận chọn một trong ba bao lì xì và bốc lộc đầu năm.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>Gửi đến<input name="to" maxlength="24" placeholder="Bà ngoại" enterkeyhint="next"></label>
+          <label class="wide">Lời chúc<input name="m" maxlength="60" placeholder="Chúc mừng năm mới" enterkeyhint="next"></label>
+          <label>Người gửi<input name="from" maxlength="24" placeholder="Tên của bạn" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Sao chép link</button></div>
+        </div>
+        <p class="all">Để trống tên thì một link dùng được cho cả nhóm gia đình. Mỗi người bốc một lộc riêng.</p>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/lunar-new-year/vi/open/" target="_blank" rel="noopener">Xem người nhận thấy gì</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"chat": "", "hello": "Chúc mừng năm mới", "copied": "Đã sao chép link. Dán vào Zalo, Messenger hay bất cứ đâu.", "sent": "Đã gửi. Gửi thêm một bao nữa nhé?", "send": "Gửi", "soundOn": "Bật âm thanh", "soundOff": "Tắt âm thanh", "count": "Còn {t} nữa đến giao thừa", "countDays": "Còn {d} ngày {t} nữa là Tết", "until": "đến giao thừa Tết {y}", "shareFrom": "{from} gửi bạn một bao lì xì", "shareSomeone": "Có người gửi bạn một bao lì xì", "openFrom": "{from} gửi bạn một bao lì xì", "openSomeone": "Có người gửi bạn một bao lì xì", "openFor": "Gửi {to}", "back": "Lì xì lại cho {from}", "dates": ["2027-02-06", "2028-01-26", "2029-02-13", "2030-02-02", "2031-01-23"], "luck": ["Sức khỏe", "Tài lộc", "Tình yêu", "Bình an", "Thành công", "May mắn"], "luckLine": "Lộc năm {y} của bạn: {w}", "lang": "vi", "home": "/lunar-new-year/vi/", "open": true, "theme": "lunar", "font": "Be Vietnam Pro"};</script>
+  <script src="/lunar-new-year/fireworks.js?v=8e2743ab"></script>
+  <script src="/lunar-new-year/ui.js?v=0f9c8428"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

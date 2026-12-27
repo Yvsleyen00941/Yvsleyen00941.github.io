@@ -3,6 +3,13 @@
   var now = new Date(), card = document.querySelector('.wish');
   if (!card || now.getMonth() === 11 || now.getMonth() === 0 && now.getDate() < 4) return;
   var form = card.querySelector('form'), other = card.querySelector('[data-other-wish]');
+  if (now.getMonth() === 0 && now.getFullYear() === 2027 || now.getMonth() === 1 && now.getDate() < 8 && now.getFullYear() === 2027) {
+    card.querySelector('picture source').srcset = 'assets/og/lunar-new-year/en.jpg'; card.querySelector('picture img').src = 'assets/work/lunar-new-year.jpg';
+    card.querySelector('a').href = '/lunar-new-year/'; form.setAttribute('action', '/lunar-new-year/');
+    card.querySelector('h2').textContent = 'Send a red envelope for Lunar New Year.';
+    if (other) other.parentNode.textContent = 'Type a name and send the link. They pick one of three envelopes, their name lights up over the old town, and they draw their luck for the year. Free, in six languages.';
+    return;
+  }
   card.querySelector('picture source').srcset = 'assets/og/birthday/en.jpg'; card.querySelector('picture img').src = 'assets/work/birthday.jpg';
   card.querySelector('a').href = '/birthday/'; form.setAttribute('action', '/birthday/');
   card.querySelector('h2').textContent = 'Write a birthday wish in fireworks.';

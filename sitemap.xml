@@ -1316,4 +1316,40 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/og/slider.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/vi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/vi.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/zh/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/zh.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/tw/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/tw.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/ko/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/ko.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/lunar-new-year/id/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/lunar-new-year/id.jpg</image:loc></image:image>
+  </url>
 </urlset>
