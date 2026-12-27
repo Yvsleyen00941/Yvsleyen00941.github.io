@@ -1436,4 +1436,34 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/og/trackpad/sheet-zh.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-volume-smaller-steps/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-onryo-komakaku/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-bolyum-mise-jojeol/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-yinliang-weitiao/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/volume.webp</image:loc></image:image>
+  </url>
 </urlset>

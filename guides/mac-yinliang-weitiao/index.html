@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac 音量微调方法（最小音量还是太大怎么办） — Yorben</title>
+  <meta name="description" content="按住 Option + Shift 再按音量键，每次只变四分之一格。最小音量还是太大时怎么再调低，以及怎么看到音量的具体数值。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <meta property="og:title" content="Mac 音量怎么微调：更小的步进">
+  <meta property="og:description" content="按住 Option + Shift 再按音量键，每次只变四分之一格。最小音量还是太大时怎么再调低，以及怎么看到音量的具体数值。">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac 音量怎么微调：更小的步进">
+  <meta name="twitter:description" content="按住 Option + Shift 再按音量键，每次只变四分之一格。最小音量还是太大时怎么再调低，以及怎么看到音量的具体数值。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mac 音量怎么微调：更小的步进",
+      "description": "按住 Option + Shift 再按音量键，每次只变四分之一格。最小音量还是太大时怎么再调低，以及怎么看到音量的具体数值。",
+      "inLanguage": "zh",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-yinliang-weitiao/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Mac 音量怎么微调：更小的步进",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "用 Option 和 Shift 每次调四分之一格",
+          "url": "https://yorben.me/guides/mac-yinliang-weitiao/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "在触控板上滑动，没有格子",
+          "url": "https://yorben.me/guides/mac-yinliang-weitiao/#slide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "最小音量还是太大",
+          "url": "https://yorben.me/guides/mac-yinliang-weitiao/#low"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "查看音量的数值",
+          "url": "https://yorben.me/guides/mac-yinliang-weitiao/#number"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "亮度微调",
+          "url": "https://yorben.me/guides/mac-yinliang-weitiao/#brightness"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mac 音量怎么微调：更小的步进",
+          "item": "https://yorben.me/guides/mac-yinliang-weitiao/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mac 音量怎么微调？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按住 Option + Shift 再按音量键，16 格会变成 64 格。想完全没有格子，可以用 Selkie 这样的免费应用，沿触控板边缘滑动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacBook 最小音量为什么还是太大？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按一下音量键大约变 6%，灵敏度高的耳机听起来就很响。先调低正在播放的 App 的音量，再用 Option + Shift 微调。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mac 能显示音量百分比吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "系统本身只显示音量条。可以在“终端”里查看数字，Selkie 在滑动时也会显示。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> 全部指南</a>
+    <header class="article-header">
+      <div class="article-kicker">指南</div>
+      <h1 class="article-title">Mac 音量怎么微调：更小的步进</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">按住 <strong>Option + Shift</strong> 再按音量键，每次只变四分之一格。如果最小一格还是太响，也有办法再调低。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026 年 12 月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="触控板右边缘涨起蓝色的潮水，音量是百分之 63" loading="eager" decoding="async"><figcaption>完全没有格子：触控板边缘的潮水就是音量，来自 Selkie。</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">用按键每次调四分之一格</h2>
+      <p>音量键一共 16 格，按一下大约变 6%，戴着耳机时差别很明显。按住 <strong>Option + Shift</strong> 再按同一个键，就变成 64 格，每次大约 1.6%。从 macOS 27.2 开始，屏幕上的音量条分成了小格，能看清每按一下变了多少。</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>每次变化</th><th>从静音到最大</th></tr></thead>
+<tbody>
+<tr><th>音量键</th><td>6.25%</td><td>16 格</td></tr>
+<tr><th>Option + Shift + 音量键</th><td>约 1.6%</td><td>64 格</td></tr>
+<tr><th>终端</th><td>1%</td><td>100 格</td></tr>
+<tr><th>触控板边缘（<a href="/selkie/">Selkie</a>）</th><td>手指动多少就变多少</td><td>没有格子</td></tr>
+</tbody></table></div>
+      <h2 id="slide">完全没有格子：在触控板边缘滑动</h2>
+      <p>用 <a href="/selkie/">Selkie</a>，按住右侧 ⌘ 键，用一根手指沿触控板右边缘滑动。音量跟着手指走，想停在哪里就停在哪里，屏幕上的音量条会显示准确的数字。它免费、开源，是我做的。需要 macOS 26 或更高版本，界面是英文。</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p>它没有经过 Apple 公证，第一次打开时请到“系统设置”→“隐私与安全性”，点按<strong>“仍要打开”</strong>。安装之前，也可以先<a href="/tide/zh/">在浏览器里试一试</a>。</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="手指沿触控板边缘滑动，音量随之变化"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>音量跟着手指走。11 秒，没有声音。</figcaption></figure>
+      <h2 id="low">最小音量还是太大</h2>
+      <ol>
+        <li><strong>先调低 App 自己的音量。</strong>音乐、Spotify、YouTube 和大多数播放器都有自己的音量滑块。调到三分之一左右，Mac 的音量键就又有调节空间了。这一招最管用。</li>
+        <li><strong>低于第一格。</strong>用 Option + Shift 可以调到第一格的四分之一。在“终端”里输入 <code>osascript -e "set volume output volume 1"</code>，会变成 1%，再小一点。</li>
+        <li><strong>看看耳机。</strong>如果 1% 还是很响，说明耳机灵敏度很高，或者耳机自己在放大声音。用耳机上的按键调低，或者换一根带音量调节的线。</li>
+      </ol>
+      <h2 id="number">查看音量的数值</h2>
+      <p>macOS 只显示音量条，不显示数字。在“终端”里输入 <code>osascript -e "output volume of (get volume settings)"</code>，会得到 0 到 100 之间的数字。Selkie 在滑动时会直接显示数字。</p>
+      <h2 id="brightness">亮度微调，或者比最低更暗</h2>
+      <p>Option + Shift 对亮度键同样有效。在 Selkie 里，左边缘是亮度，也没有格子。如果夜里最低亮度还是刺眼，免费开源的 <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> 可以让画面比屏幕本身的最低亮度更暗。</p>
+      <h2>常见问题</h2>
+      <h3>Mac 音量怎么微调？</h3><p>按住 Option + Shift 再按音量键，16 格会变成 64 格。想完全没有格子，可以用 Selkie 这样的免费应用，沿触控板边缘滑动。</p><h3>MacBook 最小音量为什么还是太大？</h3><p>按一下音量键大约变 6%，灵敏度高的耳机听起来就很响。先调低正在播放的 App 的音量，再用 Option + Shift 微调。</p><h3>Mac 能显示音量百分比吗？</h3><p>系统本身只显示音量条。可以在“终端”里查看数字，Selkie 在滑动时也会显示。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>在触控板边缘调节音量和亮度，没有格子。免费，需要 macOS 26 或更高版本。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">下载 Selkie</a><a class="btn btn-glass btn-sm" href="/tide/zh/">在浏览器里试一试</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">更多指南</h2>
+    <div class="more"><a href="/trackpad/zh/">MacBook 触控板手势大全，每个都会动 →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie 图标">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>安特卫普大学学生，开发 Mac、iPad 和 iPhone 应用，以及 Mac 和 Windows 上的 Hup 与 Frostline。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

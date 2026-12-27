@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac-Lautstärke feiner einstellen: kleinere Schritte (2026) — Yorben</title>
+  <meta name="description" content="Mit Option + Umschalt und den Lautstärketasten geht es in Viertelschritten. Und was hilft, wenn die leiseste Stufe am MacBook noch zu laut ist.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <meta property="og:title" content="Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten">
+  <meta property="og:description" content="Mit Option + Umschalt und den Lautstärketasten geht es in Viertelschritten. Und was hilft, wenn die leiseste Stufe am MacBook noch zu laut ist.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten">
+  <meta name="twitter:description" content="Mit Option + Umschalt und den Lautstärketasten geht es in Viertelschritten. Und was hilft, wenn die leiseste Stufe am MacBook noch zu laut ist.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten",
+      "description": "Mit Option + Umschalt und den Lautstärketasten geht es in Viertelschritten. Und was hilft, wenn die leiseste Stufe am MacBook noch zu laut ist.",
+      "inLanguage": "de",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Viertelschritte mit Option und Umschalt",
+          "url": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ohne Stufen: am Trackpad streichen",
+          "url": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/#slide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Wenn die leiseste Stufe zu laut ist",
+          "url": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/#low"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Die Lautstärke in Prozent sehen",
+          "url": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/#number"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Helligkeit feiner einstellen",
+          "url": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/#brightness"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten",
+          "item": "https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie ändere ich die Lautstärke am Mac in kleineren Schritten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Halte Option + Umschalt gedrückt, während du die Lautstärketasten drückst. Dann gibt es 64 statt 16 Stufen. Ganz ohne Stufen geht es am Rand des Trackpads, mit einer kostenlosen App wie Selkie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist die leiseste Stufe am MacBook zu laut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Tastendruck ändert gut 6 %, und das ist bei empfindlichen Kopfhörern viel. Stell zuerst die App leiser, die gerade spielt, und nimm dann Option + Umschalt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann der Mac die Lautstärke in Prozent anzeigen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Von selbst nicht, er zeigt nur einen Balken. Im Terminal kannst du die Zahl abfragen, und Selkie zeigt sie beim Streichen."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle Anleitungen</a>
+    <header class="article-header">
+      <div class="article-kicker">Anleitung</div>
+      <h1 class="article-title">Mac-Lautstärke feiner einstellen: so geht es in kleineren Schritten</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Halte <strong>Option + Umschalt</strong> gedrückt, während du eine Lautstärketaste drückst: Dann ändert sich die Lautstärke nur um einen Viertelschritt. Ist die leiseste Stufe noch zu laut, geht es noch leiser.</p>
+      <div class="article-meta"><span>Von Yorben Vander Sleyen</span><span>•</span><span>Dezember 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="Ein Trackpad mit einer blauen Flut am rechten Rand, die Lautstärke steht auf 63 Prozent" loading="eager" decoding="async"><figcaption>Ganz ohne Stufen: die Lautstärke als Flut am Rand des Trackpads, mit Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">Viertelschritte mit den Tasten</h2>
+      <p>Die Lautstärketasten haben 16 Stufen, ein Druck ändert also gut 6 %. Mit Kopfhörern ist das viel. Halte <strong>Option + Umschalt</strong> gedrückt und drück dieselbe Taste: Jetzt sind es 64 Stufen, je etwa 1,6 %. Seit macOS 27.2 ist die Anzeige in Abschnitte geteilt, da siehst du, wie weit ein Druck reicht.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Eine Bewegung</th><th>Stufen von stumm bis voll</th></tr></thead>
+<tbody>
+<tr><th>Lautstärketaste</th><td>6,25 %</td><td>16</td></tr>
+<tr><th>Option + Umschalt + Lautstärketaste</th><td>1,6 %</td><td>64</td></tr>
+<tr><th>Terminal</th><td>1 %</td><td>100</td></tr>
+<tr><th>Rand des Trackpads, mit <a href="/selkie/">Selkie</a></th><td>so klein wie deine Fingerbewegung</td><td>keine Stufen</td></tr>
+</tbody></table></div>
+      <h2 id="slide">Ganz ohne Stufen: am Trackpad streichen</h2>
+      <p>Mit <a href="/selkie/">Selkie</a> hältst du die rechte ⌘-Taste und streichst mit einem Finger am rechten Rand des Trackpads entlang. Die Lautstärke folgt dem Finger und bleibt überall stehen, und die Anzeige nennt die genaue Zahl. Die App ist kostenlos und Open Source, und sie ist von mir. Sie braucht macOS 26 oder neuer und ist auf Englisch.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p>Selkie ist nicht von Apple notarisiert. Öffne beim ersten Mal Systemeinstellungen → Datenschutz &amp; Sicherheit und klick auf <strong>Dennoch öffnen</strong>. Noch unsicher? <a href="/tide/de/">Probier das Streichen zuerst im Browser aus</a>.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Ein Finger streicht am Rand des Trackpads entlang und die Lautstärke folgt"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Die Lautstärke folgt dem Finger. Elf Sekunden, ohne Ton.</figcaption></figure>
+      <h2 id="low">Wenn die leiseste Stufe noch zu laut ist</h2>
+      <ol>
+        <li><strong>Stell die App selbst leiser.</strong> Musik, Spotify, YouTube und die meisten Videoplayer haben einen eigenen Lautstärkeregler. Stell den auf ein Drittel, dann haben die Tasten am Mac wieder Spielraum. Das hilft am meisten.</li>
+        <li><strong>Geh unter die erste Stufe.</strong> Mit Option + Umschalt kommst du auf ein Viertel der ersten Stufe. Im Terminal stellt <code>osascript -e "set volume output volume 1"</code> auf 1 %, das ist noch etwas leiser.</li>
+        <li><strong>Schau auf die Kopfhörer.</strong> Sind auch 1 % zu laut, sind sie sehr empfindlich oder verstärken selbst. Stell sie mit ihren eigenen Tasten leiser oder nimm ein Kabel mit Lautstärkeregler.</li>
+      </ol>
+      <h2 id="number">Die Lautstärke in Prozent sehen</h2>
+      <p>macOS zeigt einen Balken, keine Zahl. Im Terminal gibt dir <code>osascript -e "output volume of (get volume settings)"</code> die Zahl von 0 bis 100. Selkie zeigt sie, während du streichst.</p>
+      <h2 id="brightness">Helligkeit feiner einstellen, oder dunkler als das Minimum</h2>
+      <p>Option + Umschalt klappt auch mit den Helligkeitstasten. Der linke Rand ist bei Selkie die Helligkeit, ebenfalls ohne Stufen. Ist dir die dunkelste Stufe nachts zu hell, kann <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> das Bild weiter abdunkeln, als der Bildschirm selbst es kann. Auch diese App ist kostenlos und Open Source.</p>
+      <h2>Fragen</h2>
+      <h3>Wie ändere ich die Lautstärke am Mac in kleineren Schritten?</h3><p>Halte Option + Umschalt gedrückt, während du die Lautstärketasten drückst. Dann gibt es 64 statt 16 Stufen. Ganz ohne Stufen geht es am Rand des Trackpads, mit einer kostenlosen App wie Selkie.</p><h3>Warum ist die leiseste Stufe am MacBook zu laut?</h3><p>Ein Tastendruck ändert gut 6 %, und das ist bei empfindlichen Kopfhörern viel. Stell zuerst die App leiser, die gerade spielt, und nimm dann Option + Umschalt.</p><h3>Kann der Mac die Lautstärke in Prozent anzeigen?</h3><p>Von selbst nicht, er zeigt nur einen Balken. Im Terminal kannst du die Zahl abfragen, und Selkie zeigt sie beim Streichen.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Lautstärke und Helligkeit ohne Stufen, am Rand des Trackpads. Kostenlos, ab macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Selkie laden</a><a class="btn btn-glass btn-sm" href="/tide/de/">Im Browser ausprobieren</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Weitere Anleitungen</h2>
+    <div class="more"><a href="/trackpad/de/">Alle MacBook-Trackpad-Gesten, animiert →</a><a href="/guides/mac-lautstaerketasten-funktionieren-nicht/">Lautstärke- oder Helligkeitstasten am Mac funktionieren nicht →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie Symbol">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student an der Universität Antwerpen. Baut Apps für Mac, iPad und iPhone, und Hup und Frostline für Mac und Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

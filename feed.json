@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/mac-volume-smaller-steps/",
+      "url": "https://yorben.me/guides/mac-volume-smaller-steps/",
+      "title": "Mac volume in smaller steps, and what to do when the lowest volume is too loud",
+      "content_text": "Option + Shift for quarter steps, four ways to go lower, and how to see the number.",
+      "date_published": "2026-12-28T01:30:00+00:00"
+    },
+    {
       "id": "https://yorben.me/trackpad/",
       "url": "https://yorben.me/trackpad/",
       "title": "Every MacBook trackpad gesture, animated",

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Macの音量を細かく調整する方法（最小でも大きいときも） — Yorben</title>
+  <meta name="description" content="option＋shiftを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。最小音量でも大きすぎるときの下げ方と、音量を数字で見る方法も。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-onryo-komakaku/">
+  <meta property="og:title" content="Macの音量を細かく調整する方法">
+  <meta property="og:description" content="option＋shiftを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。最小音量でも大きすぎるときの下げ方と、音量を数字で見る方法も。">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Macの音量を細かく調整する方法">
+  <meta name="twitter:description" content="option＋shiftを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。最小音量でも大きすぎるときの下げ方と、音量を数字で見る方法も。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Macの音量を細かく調整する方法",
+      "description": "option＋shiftを押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。最小音量でも大きすぎるときの下げ方と、音量を数字で見る方法も。",
+      "inLanguage": "ja",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-onryo-komakaku/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Macの音量を細かく調整する方法",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "optionとshiftで4分の1ずつ",
+          "url": "https://yorben.me/guides/mac-onryo-komakaku/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "トラックパッドをなぞって目盛りなしで",
+          "url": "https://yorben.me/guides/mac-onryo-komakaku/#slide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "最小音量でも大きいとき",
+          "url": "https://yorben.me/guides/mac-onryo-komakaku/#low"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "音量を数字で見る",
+          "url": "https://yorben.me/guides/mac-onryo-komakaku/#number"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "明るさを細かく調整",
+          "url": "https://yorben.me/guides/mac-onryo-komakaku/#brightness"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Macの音量を細かく調整する方法",
+          "item": "https://yorben.me/guides/mac-onryo-komakaku/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Macの音量を細かく調整するには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "option＋shiftを押しながら音量キーを押します。16段階が64段階になります。段階なしにしたいときは、Selkieのような無料アプリでトラックパッドの端をなぞります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MacBookの最小音量が大きすぎるのはなぜ？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "キー1回で約6％変わるため、感度の高いヘッドホンでは大きく感じます。まず再生しているアプリの音量を下げ、それからoption＋shiftで調整してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macで音量をパーセント表示できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "標準ではバーだけです。ターミナルで数字を確認でき、Selkieはなぞっている間に数字を表示します。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> ガイド一覧</a>
+    <header class="article-header">
+      <div class="article-kicker">ガイド</div>
+      <h1 class="article-title">Macの音量を細かく調整する方法</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px"><strong>option＋shift</strong>を押しながら音量キーを押すと、1目盛りの4分の1ずつ変わります。最小にしてもまだ大きいときは、さらに下げる方法があります。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026年12月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="トラックパッドの右端に青い潮が満ち、音量が63パーセントになっている" loading="eager" decoding="async"><figcaption>目盛りなし。トラックパッドの端の「潮」が音量になる Selkie。</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">キーで4分の1ずつ変える</h2>
+      <p>音量キーは16段階なので、1回押すと約6％変わります。ヘッドホンでは大きな差です。<strong>option＋shift</strong>を押しながら同じキーを押すと64段階になり、1回で約1.6％ずつ動きます。macOS 27.2からは表示が目盛り付きになり、1回でどれだけ動くかが見えます。</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>1回の変化</th><th>無音から最大までの段階</th></tr></thead>
+<tbody>
+<tr><th>音量キー</th><td>6.25％</td><td>16</td></tr>
+<tr><th>option＋shift＋音量キー</th><td>約1.6％</td><td>64</td></tr>
+<tr><th>ターミナル</th><td>1％</td><td>100</td></tr>
+<tr><th>トラックパッドの端（<a href="/selkie/">Selkie</a>）</th><td>指の動きしだい</td><td>段階なし</td></tr>
+</tbody></table></div>
+      <h2 id="slide">目盛りなしで：トラックパッドの端をなぞる</h2>
+      <p><a href="/selkie/">Selkie</a>では、右の⌘キーを押したままトラックパッドの右端を1本指でなぞります。音量は指についてきて、好きなところで止まり、画面のバーに正確な数字が出ます。無料のオープンソースで、私が作ったアプリです。macOS 26以降が必要で、表示は英語です。</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p>Appleの公証を受けていないため、初回は「システム設定」→「プライバシーとセキュリティ」で<strong>「このまま開く」</strong>をクリックしてください。その前に<a href="/tide/ja/">ブラウザで試す</a>こともできます。</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="トラックパッドの端を指でなぞると音量がついてくる"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>音量が指についてきます。11秒、音はありません。</figcaption></figure>
+      <h2 id="low">最小音量でもまだ大きいとき</h2>
+      <ol>
+        <li><strong>アプリ側の音量を下げる。</strong>ミュージック、Spotify、YouTubeなど、多くのアプリには専用の音量スライダがあります。そこを3分の1くらいにすると、Macのキーで調整できる幅が戻ります。いちばん効果があります。</li>
+        <li><strong>最初の1目盛りより下へ。</strong>option＋shiftなら最初の目盛りの4分の1まで下げられます。ターミナルで<code>osascript -e "set volume output volume 1"</code>と入力すると1％になり、もう少し小さくなります。</li>
+        <li><strong>ヘッドホンを確認する。</strong>1％でも大きいなら、感度が高いか、ヘッドホン側で増幅しています。本体のボタンで下げるか、ボリューム付きのケーブルを使ってください。</li>
+      </ol>
+      <h2 id="number">音量を数字で見る</h2>
+      <p>macOSはバーだけで、数字は出ません。ターミナルで<code>osascript -e "output volume of (get volume settings)"</code>と入力すると、0から100の数字が返ります。Selkieでは、なぞっている間ずっと数字が見えます。</p>
+      <h2 id="brightness">明るさを細かく、または最低よりも暗く</h2>
+      <p>option＋shiftは輝度キーでも使えます。Selkieでは左端が明るさで、こちらも段階はありません。夜、いちばん暗くしてもまぶしいときは、無料でオープンソースの<a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>を使うと、画面本来の最低よりさらに暗くできます。</p>
+      <h2>よくある質問</h2>
+      <h3>Macの音量を細かく調整するには？</h3><p>option＋shiftを押しながら音量キーを押します。16段階が64段階になります。段階なしにしたいときは、Selkieのような無料アプリでトラックパッドの端をなぞります。</p><h3>MacBookの最小音量が大きすぎるのはなぜ？</h3><p>キー1回で約6％変わるため、感度の高いヘッドホンでは大きく感じます。まず再生しているアプリの音量を下げ、それからoption＋shiftで調整してください。</p><h3>Macで音量をパーセント表示できますか？</h3><p>標準ではバーだけです。ターミナルで数字を確認でき、Selkieはなぞっている間に数字を表示します。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>トラックパッドの端で、音量と明るさを段階なしに。無料、macOS 26以降。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Selkieを入手</a><a class="btn btn-glass btn-sm" href="/tide/ja/">ブラウザで試す</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">ほかのガイド</h2>
+    <div class="more"><a href="/trackpad/ja/">MacBookのトラックパッドジェスチャ一覧、動く図解 →</a><a href="/guides/mac-onryo-key-kikanai/">Macの音量キー・輝度キーが効かないとき →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie アイコン">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>アントワープ大学の学生。Mac、iPad、iPhone のアプリと、Mac と Windows 用の Hup と Frostline を作っています。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac Volume in Smaller Steps, and Lowest Volume Too Loud — Yorben</title>
+  <meta name="description" content="Hold Option + Shift with the volume keys for quarter steps. What to do when the lowest volume is still too loud, and how to see the volume as a percentage.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <meta property="og:title" content="How to change the Mac volume in smaller steps">
+  <meta property="og:description" content="Hold Option + Shift with the volume keys for quarter steps. What to do when the lowest volume is still too loud, and how to see the volume as a percentage.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to change the Mac volume in smaller steps">
+  <meta name="twitter:description" content="Hold Option + Shift with the volume keys for quarter steps. What to do when the lowest volume is still too loud, and how to see the volume as a percentage.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to change the Mac volume in smaller steps",
+      "description": "Hold Option + Shift with the volume keys for quarter steps. What to do when the lowest volume is still too loud, and how to see the volume as a percentage.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-volume-smaller-steps/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "How to change the Mac volume in smaller steps",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Quarter steps with Option and Shift",
+          "url": "https://yorben.me/guides/mac-volume-smaller-steps/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "No steps: slide on the trackpad",
+          "url": "https://yorben.me/guides/mac-volume-smaller-steps/#slide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "When the lowest volume is too loud",
+          "url": "https://yorben.me/guides/mac-volume-smaller-steps/#low"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "See the volume as a percentage",
+          "url": "https://yorben.me/guides/mac-volume-smaller-steps/#number"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Brightness in smaller steps",
+          "url": "https://yorben.me/guides/mac-volume-smaller-steps/#brightness"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to change the Mac volume in smaller steps",
+          "item": "https://yorben.me/guides/mac-volume-smaller-steps/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I change the Mac volume in smaller increments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hold Option + Shift while you press the volume keys. You then get 64 steps instead of 16. For no steps at all, slide along the edge of the trackpad with a free app like Selkie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the lowest volume on my MacBook too loud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One press of a key is about 6%, and that’s a lot with sensitive headphones. Lower the volume inside the app that plays, then use Option + Shift for quarter steps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Mac show the volume percentage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not by itself. It shows a bar. You can ask for the number in Terminal, and Selkie shows it while you slide on the trackpad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Option + Shift does nothing. Why?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your top row may be set to F1, F2 and so on. Then you also need Fn. See what to check when the volume keys don’t work."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to change the Mac volume in smaller steps</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Hold <strong>Option + Shift</strong> while you press a volume key: the volume then moves a quarter of a step. Still too loud at the lowest step? There are a few ways to go lower.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="A trackpad with a blue tide on the right edge, the volume at 63 percent" loading="eager" decoding="async"><figcaption>No steps at all: the volume as a tide on the edge of the trackpad, with Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">Quarter steps with the keys</h2>
+      <p>The volume keys have 16 steps, so one press is about 6%. That’s a lot when you wear headphones. Hold <strong>Option + Shift</strong> and press the same key: now there are 64 steps, about 1.6% each. Since macOS 27.2 the bar on the screen has segments, so you can see how far a press takes you.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>One move is</th><th>Steps from silent to full</th></tr></thead>
+<tbody>
+<tr><th>Volume key</th><td>6.25%</td><td>16</td></tr>
+<tr><th>Option + Shift + volume key</th><td>1.6%</td><td>64</td></tr>
+<tr><th>Terminal</th><td>1%</td><td>100</td></tr>
+<tr><th>Trackpad edge, with <a href="/selkie/">Selkie</a></th><td>as small as your finger moves</td><td>no steps</td></tr>
+</tbody></table></div>
+      <h2 id="slide">No steps at all: slide on the trackpad</h2>
+      <p>With <a href="/selkie/">Selkie</a> you hold the right ⌘ key and slide one finger along the right edge of the trackpad. The volume follows your finger and stops anywhere, and the bar shows the exact number. It’s free and open source, and I made it. It needs macOS 26 or later.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p>It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>. Not sure yet? <a href="/tide/">Try the slide in your browser</a> first.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="A finger slides along the edge of the trackpad and the volume follows"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>The volume follows your finger. Eleven seconds, no sound.</figcaption></figure>
+      <h2 id="low">When the lowest volume is still too loud</h2>
+      <ol>
+        <li><strong>Turn down the app itself.</strong> Music, Spotify, YouTube and most video players have their own volume slider. Put that at a third, and the Mac’s keys suddenly have room again. This helps most.</li>
+        <li><strong>Go below the first step.</strong> With Option + Shift you get to a quarter of the first step. In Terminal, <code>osascript -e "set volume output volume 1"</code> goes to 1%, a little lower still.</li>
+        <li><strong>Look at the headphones.</strong> If 1% is still loud, they’re very sensitive or make the sound louder themselves. Turn them down with their own buttons, or put a small volume control in the cable.</li>
+      </ol>
+      <h2 id="number">See the volume as a percentage</h2>
+      <p>macOS shows a bar, not a number. In Terminal, <code>osascript -e "output volume of (get volume settings)"</code> gives you the number from 0 to 100. Selkie shows it while you slide. If you’d rather keep using the keys, <a href="https://github.com/dannystewart/volumeHUD" rel="noopener">volumeHUD</a> is a free, open-source app that brings back the old bar in the middle of the screen.</p>
+      <h2 id="brightness">Brightness in smaller steps, or darker than the minimum</h2>
+      <p>Option + Shift works with the brightness keys too. And the left edge in Selkie is the brightness, again without steps. If the lowest brightness is too bright at night, <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> can dim the picture further than the screen itself goes. It’s free and open source.</p>
+      <h2>Questions</h2>
+      <h3>How do I change the Mac volume in smaller increments?</h3><p>Hold Option + Shift while you press the volume keys. You then get 64 steps instead of 16. For no steps at all, slide along the edge of the trackpad with a free app like Selkie.</p><h3>Why is the lowest volume on my MacBook too loud?</h3><p>One press of a key is about 6%, and that’s a lot with sensitive headphones. Lower the volume inside the app that plays, then use Option + Shift for quarter steps.</p><h3>Can a Mac show the volume percentage?</h3><p>Not by itself. It shows a bar. You can ask for the number in Terminal, and Selkie shows it while you slide on the trackpad.</p><h3>Option + Shift does nothing. Why?</h3><p>Your top row may be set to F1, F2 and so on. Then you also need Fn. See <a href="/guides/mac-volume-keys-not-working/">what to check when the volume keys don’t work</a>.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume and brightness without steps, on the edges of your trackpad. Free, for macOS 26 and later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="/tide/">Try it in your browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/trackpad/">Every MacBook trackpad gesture, animated →</a><a href="/guides/mac-volume-keys-not-working/">Volume or brightness keys not working on a Mac →</a><a href="/guides/change-mac-volume-with-trackpad/">Control Mac volume and brightness with the trackpad →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

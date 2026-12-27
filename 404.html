@@ -5,22 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Page Not Found — Yorben Vander Sleyen</title>
   <meta name="robots" content="noindex, follow">
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="/style.css">
 
   <script>
+    // A typo in the address, a missing piece at the end, or the language in the wrong place: go to the page that was meant.
     (function() {
-      var p = window.location.pathname.toLowerCase();
-      var apps = ['cockpit', 'tape', 'rime', 'needle', 'veil', 'frostline', 'selkie', 'waybill'];
-      for (var i = 0; i < apps.length; i++) {
-        if (p.indexOf(apps[i]) !== -1) {
-          window.location.replace('/' + apps[i] + '/');
-          return;
+      var names = ['cockpit','tape','rime','needle','veil','frostline','selkie','waybill','hup','birthday','new-year','lunar-new-year','let-it-snow','santa','snow','snowfield','tide','volume','slider','trackpad','coffee','guides','articles'];
+      var langs = ['ar','de','es','fr','hi','id','it','ja','ko','nl','pl','pt','ru','sv','tr','uk','vi','zh'];
+      var same = { newyear: 'new-year', 'happy-new-year': 'new-year', ny: 'new-year', countdown: 'new-year', lunar: 'lunar-new-year', 'chinese-new-year': 'lunar-new-year', letitsnow: 'let-it-snow', bday: 'birthday', 'happy-birthday': 'birthday', guide: 'guides', article: 'articles', 'ko-fi': 'coffee', kofi: 'coffee', trackpads: 'trackpad', christmas: 'let-it-snow' };
+      function far(a, b) { // letters that differ, a swapped pair counts once
+        var d = [], i, j;
+        for (i = 0; i <= a.length; i++) { d[i] = [i]; for (j = 1; j <= b.length; j++) d[i][j] = i ? 0 : j; }
+        for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) {
+          d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+          if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
         }
+        return d[a.length][b.length];
       }
+      function meant(s) {
+        if (names.indexOf(s) >= 0) return s;
+        if (same[s]) return same[s];
+        var best = '', least = s.length < 3 ? 0 : s.length < 7 ? 2 : 3;
+        names.forEach(function(n) { var k = far(s, n); if (k < least && k < n.length / 2) { least = k; best = n; } });
+        return best;
+      }
+      var path = location.pathname, parts;
+      try { path = decodeURIComponent(path); } catch (e) {}
+      parts = path.toLowerCase().split('/').map(function(s) { return s.replace(/[^a-z0-9-]+/g, ''); }).filter(Boolean);
+      if (langs.indexOf(parts[0]) >= 0 && parts[1]) parts = [parts[1], parts[0]].concat(parts.slice(2));
+      var name = meant(parts[0] || '');
+      if (!name) names.slice(0, 8).forEach(function(n) { if (path.toLowerCase().indexOf(n) >= 0) name = n; });
+      if (!name) return;
+      var lang = langs.indexOf(parts[1]) >= 0 ? parts[1] + '/' : '', open = parts.indexOf('open') > 0 && /^(birthday|new-year|lunar-new-year)$/.test(name) ? 'open/' : '';
+      var tries = ['/' + name + '/' + lang + open, '/' + name + '/' + lang, '/' + name + '/'], here = location.pathname.replace(/\/?$/, '/');
+      var at = tries.lastIndexOf(here), to = tries[at + 1];   // already tried that one: go a level up
+      if (to) location.replace(to + location.search + location.hash);
     })();
   </script>
 
@@ -36,7 +59,7 @@
   <div class="shell-404">
     <div class="kicker-404">404 · Page Not Found</div>
     <h1 class="title-404">Looking for one of my apps?</h1>
-    <p class="desc-404">The link you followed doesn't exist, but you can jump directly to any of my native Apple platforms software below:</p>
+    <p class="desc-404">That page doesn’t exist. These do:</p>
 
     <div class="links-404">
       <a class="btn btn-ink" href="/cockpit/">Cockpit</a>
@@ -47,10 +70,11 @@
       <a class="btn btn-ink" href="/frostline/">Frostline</a>
       <a class="btn btn-ink" href="/selkie/">Selkie</a>
       <a class="btn btn-ink" href="/waybill/">Waybill</a>
+      <a class="btn btn-ink" href="/hup/">Hup</a>
     </div>
 
     <div>
-      <a class="btn btn-glass" href="/">← Return to Homepage</a>
+      <a class="btn btn-glass" href="/">← Home</a> <a class="btn btn-glass" href="/new-year/">A wish in fireworks</a>
     </div>
   </div>
 

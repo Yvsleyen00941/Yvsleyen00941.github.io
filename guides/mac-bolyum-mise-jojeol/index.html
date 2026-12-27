@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>맥북 볼륨 미세 조절 방법 (최소 볼륨도 클 때) — Yorben</title>
+  <meta name="description" content="Option + Shift를 누른 채 볼륨 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 최소 볼륨도 클 때 더 줄이는 방법과 볼륨을 숫자로 보는 방법까지.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerke-feiner-einstellen/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-komakaku/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-weitiao/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-smaller-steps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-bolyum-mise-jojeol/">
+  <meta property="og:title" content="맥북 볼륨을 미세하게 조절하는 방법">
+  <meta property="og:description" content="Option + Shift를 누른 채 볼륨 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 최소 볼륨도 클 때 더 줄이는 방법과 볼륨을 숫자로 보는 방법까지.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="맥북 볼륨을 미세하게 조절하는 방법">
+  <meta name="twitter:description" content="Option + Shift를 누른 채 볼륨 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 최소 볼륨도 클 때 더 줄이는 방법과 볼륨을 숫자로 보는 방법까지.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "맥북 볼륨을 미세하게 조절하는 방법",
+      "description": "Option + Shift를 누른 채 볼륨 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 최소 볼륨도 클 때 더 줄이는 방법과 볼륨을 숫자로 보는 방법까지.",
+      "inLanguage": "ko",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-bolyum-mise-jojeol/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "맥북 볼륨을 미세하게 조절하는 방법",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Option과 Shift로 4분의 1칸씩",
+          "url": "https://yorben.me/guides/mac-bolyum-mise-jojeol/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "트랙패드를 밀어서 칸 없이",
+          "url": "https://yorben.me/guides/mac-bolyum-mise-jojeol/#slide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "최소 볼륨도 너무 클 때",
+          "url": "https://yorben.me/guides/mac-bolyum-mise-jojeol/#low"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "볼륨을 숫자로 보기",
+          "url": "https://yorben.me/guides/mac-bolyum-mise-jojeol/#number"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "밝기 미세 조절",
+          "url": "https://yorben.me/guides/mac-bolyum-mise-jojeol/#brightness"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "맥북 볼륨을 미세하게 조절하는 방법",
+          "item": "https://yorben.me/guides/mac-bolyum-mise-jojeol/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥북 볼륨을 미세하게 조절하려면?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Option + Shift를 누른 채 볼륨 키를 누르세요. 16단계가 64단계로 늘어납니다. 단계 없이 조절하려면 Selkie 같은 무료 앱으로 트랙패드 가장자리를 미세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "맥북 최소 볼륨이 왜 이렇게 큰가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "키를 한 번 누르면 약 6%가 바뀌는데, 감도가 높은 헤드폰에서는 크게 느껴집니다. 먼저 재생 중인 앱의 볼륨을 줄이고 Option + Shift로 맞추세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "맥에서 볼륨을 퍼센트로 볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본으로는 막대만 나옵니다. 터미널로 숫자를 확인할 수 있고, Selkie는 미는 동안 숫자를 보여 줍니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> 모든 가이드</a>
+    <header class="article-header">
+      <div class="article-kicker">가이드</div>
+      <h1 class="article-title">맥북 볼륨을 미세하게 조절하는 방법</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px"><strong>Option + Shift</strong>를 누른 채 볼륨 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 가장 낮은 칸도 너무 크다면 더 줄일 수 있습니다.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2026년 12월</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="트랙패드 오른쪽 가장자리에 파란 밀물이 차올라 볼륨이 63퍼센트인 모습" loading="eager" decoding="async"><figcaption>칸 없이 조절: 트랙패드 가장자리의 밀물이 볼륨이 되는 Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">키로 4분의 1칸씩 바꾸기</h2>
+      <p>볼륨 키는 16단계라서 한 번 누르면 약 6%가 바뀝니다. 헤드폰에서는 꽤 큰 차이예요. <strong>Option + Shift</strong>를 누른 채 같은 키를 누르면 64단계가 되어 한 번에 약 1.6%씩 움직입니다. macOS 27.2부터는 화면의 막대에 칸이 나뉘어 있어서 얼마나 움직였는지 보입니다.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>한 번에 바뀌는 양</th><th>무음부터 최대까지</th></tr></thead>
+<tbody>
+<tr><th>볼륨 키</th><td>6.25%</td><td>16단계</td></tr>
+<tr><th>Option + Shift + 볼륨 키</th><td>약 1.6%</td><td>64단계</td></tr>
+<tr><th>터미널</th><td>1%</td><td>100단계</td></tr>
+<tr><th>트랙패드 가장자리 (<a href="/selkie/">Selkie</a>)</th><td>손가락이 움직인 만큼</td><td>단계 없음</td></tr>
+</tbody></table></div>
+      <h2 id="slide">단계 없이: 트랙패드 가장자리 밀기</h2>
+      <p><a href="/selkie/">Selkie</a>를 쓰면 오른쪽 ⌘ 키를 누른 채 트랙패드 오른쪽 가장자리를 한 손가락으로 밉니다. 볼륨이 손가락을 따라오고 원하는 곳에서 멈추며, 화면의 막대에 정확한 숫자가 나옵니다. 무료 오픈 소스이고 제가 만든 앱입니다. macOS 26 이상이 필요하고 메뉴는 영어입니다.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <p>Apple의 공증을 받지 않은 앱이라 처음에는 시스템 설정 → 개인정보 보호 및 보안에서 <strong>그래도 열기</strong>를 클릭해야 합니다. 설치하기 전에 <a href="/tide/ko/">브라우저에서 먼저 체험</a>해 볼 수도 있어요.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="손가락으로 트랙패드 가장자리를 밀면 볼륨이 따라온다"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>볼륨이 손가락을 따라옵니다. 11초, 소리 없음.</figcaption></figure>
+      <h2 id="low">최소 볼륨도 너무 클 때</h2>
+      <ol>
+        <li><strong>앱의 볼륨부터 줄이세요.</strong> 음악, Spotify, YouTube처럼 대부분의 앱에는 자체 볼륨 슬라이더가 있습니다. 3분의 1 정도로 낮추면 맥의 키로 조절할 여유가 다시 생깁니다. 가장 효과가 큰 방법이에요.</li>
+        <li><strong>첫 칸보다 더 아래로.</strong> Option + Shift로 첫 칸의 4분의 1까지 내려갑니다. 터미널에서 <code>osascript -e "set volume output volume 1"</code>을 입력하면 1%가 되어 조금 더 작아집니다.</li>
+        <li><strong>헤드폰을 확인하세요.</strong> 1%도 크다면 감도가 아주 높거나 헤드폰이 소리를 키우는 것입니다. 헤드폰의 버튼으로 줄이거나 볼륨 조절기가 달린 케이블을 쓰세요.</li>
+      </ol>
+      <h2 id="number">볼륨을 숫자로 보기</h2>
+      <p>macOS는 막대만 보여 주고 숫자는 보여 주지 않습니다. 터미널에서 <code>osascript -e "output volume of (get volume settings)"</code>를 입력하면 0부터 100까지의 숫자가 나옵니다. Selkie는 미는 동안 숫자를 보여 줍니다.</p>
+      <h2 id="brightness">밝기 미세 조절, 최소보다 더 어둡게</h2>
+      <p>Option + Shift는 밝기 키에서도 됩니다. Selkie에서는 왼쪽 가장자리가 밝기이고, 역시 단계가 없습니다. 밤에 가장 어둡게 해도 눈부시다면 무료 오픈 소스 앱 <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>로 화면의 최소 밝기보다 더 어둡게 할 수 있습니다.</p>
+      <h2>자주 묻는 질문</h2>
+      <h3>맥북 볼륨을 미세하게 조절하려면?</h3><p>Option + Shift를 누른 채 볼륨 키를 누르세요. 16단계가 64단계로 늘어납니다. 단계 없이 조절하려면 Selkie 같은 무료 앱으로 트랙패드 가장자리를 미세요.</p><h3>맥북 최소 볼륨이 왜 이렇게 큰가요?</h3><p>키를 한 번 누르면 약 6%가 바뀌는데, 감도가 높은 헤드폰에서는 크게 느껴집니다. 먼저 재생 중인 앱의 볼륨을 줄이고 Option + Shift로 맞추세요.</p><h3>맥에서 볼륨을 퍼센트로 볼 수 있나요?</h3><p>기본으로는 막대만 나옵니다. 터미널로 숫자를 확인할 수 있고, Selkie는 미는 동안 숫자를 보여 줍니다.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>트랙패드 가장자리로 볼륨과 밝기를 단계 없이. 무료, macOS 26 이상.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Selkie 받기</a><a class="btn btn-glass btn-sm" href="/tide/ko/">브라우저에서 체험</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">다른 가이드</h2>
+    <div class="more"><a href="/trackpad/ko/">맥북 트랙패드 제스처 모음, 전부 움직여요 →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie 아이콘">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>안트베르펜 대학교 학생. 맥, 아이패드, 아이폰 앱과 맥·윈도우용 Hup, Frostline을 만듭니다.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
