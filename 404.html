@@ -14,7 +14,7 @@
   <script>
     (function() {
       var p = window.location.pathname.toLowerCase();
-      var apps = ['cockpit', 'tape', 'rime', 'needle', 'veil', 'frostline', 'waybill'];
+      var apps = ['cockpit', 'tape', 'rime', 'needle', 'veil', 'frostline', 'selkie', 'waybill'];
       for (var i = 0; i < apps.length; i++) {
         if (p.indexOf(apps[i]) !== -1) {
           window.location.replace('/' + apps[i] + '/');
@@ -45,6 +45,7 @@
       <a class="btn btn-ink" href="/needle/">Needle</a>
       <a class="btn btn-ink" href="/veil/">Veil</a>
       <a class="btn btn-ink" href="/frostline/">Frostline</a>
+      <a class="btn btn-ink" href="/selkie/">Selkie</a>
       <a class="btn btn-ink" href="/waybill/">Waybill</a>
     </div>
 

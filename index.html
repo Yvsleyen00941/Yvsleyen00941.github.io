@@ -122,6 +122,24 @@
       },
       {
         "@type": "SoftwareApplication",
+        "@id": "https://yorben.me/#selkie",
+        "name": "Selkie",
+        "operatingSystem": "macOS 26.0 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Turns the edges of the trackpad into sliders: hold right ⌘ and slide for volume and brightness, with four buttons along the top. No permissions to start with.",
+        "url": "https://yorben.me/selkie/",
+        "downloadUrl": "https://github.com/Yvsleyen00941/Selkie/releases/download/v0.1.0/Selkie-macOS-v0.1.0.zip",
+        "softwareVersion": "0.1.0",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "EUR"
+        },
+        "image": "https://yorben.me/assets/work/selkie/cover.webp",
+        "author": { "@id": "https://yorben.me/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
         "@id": "https://yorben.me/#veil",
         "name": "Veil",
         "operatingSystem": "macOS 26.0 or later",
@@ -263,18 +281,18 @@
           },
           {
             "@type": "Question",
-            "name": "How can I install Cockpit, Rime, Veil, Frostline, Tape and Needle via Homebrew?",
+            "name": "How can I install Cockpit, Rime, Veil, Frostline, Selkie, Tape and Needle via Homebrew?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "All seven apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/hup, brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/frostline, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
+              "text": "All eight apps can be installed via terminal using Homebrew: brew install --cask Yvsleyen00941/tap/hup, brew install --cask Yvsleyen00941/tap/cockpit, brew install --cask Yvsleyen00941/tap/rime, brew install --cask Yvsleyen00941/tap/veil, brew install --cask Yvsleyen00941/tap/frostline, brew install --cask Yvsleyen00941/tap/selkie, brew install --cask Yvsleyen00941/tap/tape and brew install --cask Yvsleyen00941/tap/needle."
             }
           },
           {
             "@type": "Question",
-            "name": "Are Cockpit, Rime, Veil, Frostline, Tape and Needle completely free and open source?",
+            "name": "Are Cockpit, Rime, Veil, Frostline, Selkie, Tape and Needle completely free and open source?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "They are all free. Rime, Veil, Frostline, Tape and Needle are MIT licensed, with their source code on GitHub. Cockpit is free to download for Mac and Windows; its source code isn’t public yet."
+              "text": "They are all free. Rime, Veil, Frostline, Selkie, Tape and Needle are MIT licensed, with their source code on GitHub. Cockpit is free to download for Mac and Windows; its source code isn’t public yet."
             }
           }
         ]
@@ -359,7 +377,7 @@
       <div class="hero-copy">
         <a class="new-pill" href="/snowfield/" data-reveal data-santa-link><b>Live</b> <span data-santa-title>One snowfield for the whole world<span class="now" data-snowfield="lead"></span></span> <span aria-hidden="true">→</span></a>
         <h1 class="display" data-reveal>I build apps for<br>the way I live.</h1>
-        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a little guy who smashes my doomscroll tabs shut, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
+        <p class="lede" data-reveal>Hi, I’m Yorben. I design and build native apps for iPhone, iPad and Mac. A portfolio tracker, a daily cockpit, a PDF reader made of ice, a frost for the rest of the screen, snow that piles up on my windows, a tide in the edge of my trackpad, a little guy who smashes my doomscroll tabs shut, a ticker beside the Dock and the record playing on the other side of it, two games and the quiet screen in our living room. Every one of them runs on my own devices, every day.</p>
         <div class="hero-actions" data-reveal>
           <a class="btn btn-ink" href="#work">See the work</a>
           <a class="btn btn-glass" href="#contact">Say hi</a>
@@ -440,7 +458,7 @@
     <section id="work" class="section shell">
       <div class="section-head" data-reveal>
         <p class="eyebrow">Work</p>
-        <h2 class="title">Eleven apps, all in daily use.</h2>
+        <h2 class="title">Twelve apps, all in daily use.</h2>
         <p class="sub">Tap one to see what it does and how it looks up close.</p>
       </div>
 
@@ -475,6 +493,23 @@
           </div>
           <div class="card-media media-mac">
             <img src="assets/work/frostline/cover.webp" width="1600" height="1000" alt="A desktop after a blizzard, with little red snowplows pushing the snow off every window" loading="lazy" decoding="async">
+          </div>
+          <span class="card-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+
+        <a href="selkie/" class="card glass c-selkie span-12 card-wide" data-project="selkie" data-reveal>
+          <div class="card-text">
+            <div class="card-title-row">
+              <img class="app-icon" src="assets/icons/selkie.webp" width="256" height="256" alt="">
+              <div>
+                <h3>Selkie</h3>
+                <p class="platform">macOS · trackpad · new</p>
+              </div>
+            </div>
+            <p class="card-line">The edges of my trackpad are sliders now. The tide is the volume, and the sun is the brightness.</p>
+          </div>
+          <div class="card-media media-mac">
+            <img src="assets/work/selkie/cover.webp" width="1600" height="1000" alt="A finger on the right edge of a trackpad, with the tide at 63 percent" loading="lazy" decoding="async">
           </div>
           <span class="card-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
         </a>
@@ -876,6 +911,51 @@
 
         <div class="detail-foot">
           <p class="built">Built with Electron and WebGL2, with a small native layer that reads where the windows are (CoreGraphics on the Mac, Win32 and DWM on Windows). It runs at the display’s full refresh rate, needs no Screen Recording or Accessibility permission and never goes online. The desktop in these pictures is made up; the snow, the plows and the folder icons are Frostline’s own.</p>
+          <a class="next" href="#selkie">Next: Selkie <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <!-- Selkie -->
+      <article class="detail c-selkie" id="detail-selkie" data-detail="selkie" hidden>
+        <header class="detail-head">
+          <img class="app-icon lg" src="assets/icons/selkie.webp" width="256" height="256" alt="Selkie app icon">
+          <div>
+            <h2 class="detail-title">Selkie</h2>
+            <p class="detail-tag">Hold a key, and the edges of the trackpad come alive.</p>
+          </div>
+        </header>
+        <div class="detail-meta">
+          <span class="chip">macOS 26</span><span class="chip">AppKit · SwiftUI</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Selkie/releases/download/v0.1.0/Selkie-macOS-v0.1.0.zip">Download for Mac (.zip)</a>
+          <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">★ Star on GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/selkie/">Share link</button>
+        </div>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="assets/work/selkie/volume.webp" width="1600" height="1000" alt="A finger on the right edge of a trackpad, with the tide at 63 percent">
+          <figcaption>Hold right ⌘ and slide. The right edge is the volume.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Two edges, two sliders.</strong> I hold right ⌘ and slide. The right edge is the volume, the left edge the brightness, and they can swap.</li>
+          <li><strong>Four buttons along the top.</strong> Tap for play/pause, the next track, all my windows or a screenshot. Mute, copy, paste and undo can go there too.</li>
+          <li><strong>Out of the way.</strong> Only a touch that starts on an edge while I hold the key counts. Shortcuts with the right ⌘ keep working.</li>
+          <li><strong>No permissions to start with.</strong> Only copy, paste and undo ask for one, and then just for the apps you pick (macOS 27.3 and later).</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.258"><img loading="lazy" decoding="async" src="assets/work/selkie/welcome.webp" width="1560" height="1240" alt="The welcome window: a trackpad above a calm sea, and the name Selkie"><figcaption>The first time, you learn it with your fingers.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="assets/work/selkie/brightness.webp" width="1600" height="1000" alt="A finger on the left edge of the trackpad, with the sun at 40 percent"><figcaption>Brightness is the sun. Lower it and the sky goes to dusk.</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="detail-foot">
+          <p class="built">Built with AppKit, SwiftUI and Core Animation. No permissions to start with, and no network. The trackpad, the sea and the sun in these pictures are drawn by Selkie itself.</p>
           <a class="next" href="#veil">Next: Veil <span aria-hidden="true">→</span></a>
         </div>
       </article>

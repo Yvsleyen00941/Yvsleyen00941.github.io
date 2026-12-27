@@ -248,6 +248,7 @@ ul { padding: 0; list-style: none; }
 .c-hup { --tint: 234 86 60; }
 .alt-links { margin: -10px 0 22px; font-size: 13.5px; color: var(--muted); }
 .alt-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.c-selkie { --tint: 92 140 235; }
 .c-veil { --tint: 244 198 174; }
 .c-rime { --tint: 140 185 240; }
 .c-cockpit { --tint: 255 110 60; }
@@ -477,3 +478,7 @@ ul { padding: 0; list-style: none; }
 .app-nav { flex-wrap: wrap; gap: 10px 20px; }
 .app-nav > a { white-space: nowrap; }
 .app-nav > div { flex-wrap: wrap; row-gap: 6px !important; }
+
+/* the row of apps on top of every app page wraps on a phone */
+.app-nav { gap: 16px; }
+.app-nav > div { flex-wrap: wrap; justify-content: flex-end; }

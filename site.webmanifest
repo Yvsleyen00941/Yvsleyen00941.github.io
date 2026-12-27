@@ -49,6 +49,13 @@
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     },
     {
+      "name": "Selkie",
+      "short_name": "Selkie",
+      "description": "Trackpad Edges as Volume & Brightness Sliders",
+      "url": "/selkie/",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    },
+    {
       "name": "Veil",
       "short_name": "Veil",
       "description": "Freezes Everything but Two Apps",

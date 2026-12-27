@@ -11,6 +11,7 @@
 - [Veil](https://yorben.me/veil/): Free focus app for Mac (macOS 26+). Press ⌥ Space and the whole screen freezes over, except the one or two apps you're working in; a third app has to knock. Needs no Accessibility or Screen Recording permission.
 - [Hup](https://yorben.me/hup/): Free, open-source study app for Mac and Windows (macOS 12+, Windows 10/11) that stops doomscrolling. When TikTok, Instagram, YouTube Shorts, X, Reddit, Facebook, Snapchat or Threads is the tab in front for 10 seconds, a little red guy in a mortarboard climbs onto the browser and says "Hup! Back to studying."; if you stay he counts down, smashes the tab with a mallet and closes it. Not a blocker; 10-minute breaks from the menu; strict title matching so study pages are never closed; no network.
 - [Frostline](https://yorben.me/frostline/): Free, open-source snow app for Mac and Windows: it snows on your desktop (macOS 12+, Windows 10/11). Snow piles up on top of every open window and a little red snowplow comes to push it off; with a 20-second blizzard and winter folder icons. No Screen Recording or Accessibility permission, no network.
+- [Selkie](https://yorben.me/selkie/): Free, open-source Mac app (macOS 26+) that turns the edges of the trackpad into sliders. Hold right ⌘ and slide: volume on the right edge, brightness on the left, and four buttons along the top (play/pause, next, windows, screenshot; or previous, mute, copy, paste, undo). Built-in trackpad or Magic Trackpad. No permissions to start with, never online.
 - [Waybill](https://yorben.me/waybill/): Tactile 3D logistics idle diorama game built with RealityKit and SwiftUI for iPadOS.
 
 ## Press
@@ -66,6 +67,7 @@
 
 ## Which app fits which question
 - Snow on the desktop that piles up on open windows (Windows 10, Windows 11, Mac): Frostline, https://yorben.me/frostline/
+- Change the volume or brightness of a Mac with the trackpad: Selkie, https://yorben.me/selkie/
 - A free birthday e-card without an account, with the name written in fireworks, to send on WhatsApp: https://yorben.me/birthday/
 - Blowing out birthday candles online, with the microphone of a phone or laptop: https://yorben.me/birthday/
 - A free New Year e-card or a New Year wish to send on WhatsApp, with the name written in fireworks, no account: https://yorben.me/new-year/

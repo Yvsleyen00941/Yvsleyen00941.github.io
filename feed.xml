@@ -3,11 +3,18 @@
   <channel>
     <title>Yorben Vandersleyen — Engineering &amp; Apps</title>
     <link>https://yorben.me/</link>
-    <description>Engineering logs and release announcements for native apps: Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
+    <description>Engineering logs and release announcements for native apps: Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:29:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Selkie 0.1.0: the edges of the trackpad as sliders</title>
+      <link>https://yorben.me/selkie/</link>
+      <guid isPermaLink="true">https://yorben.me/selkie/</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+      <description>A new free Mac app. Hold right ⌘ and slide along an edge of the trackpad: the tide on the right is the volume, the sun on the left is the brightness. Four buttons along the top, no permissions to start with, open source. For macOS 26 or later.</description>
+    </item>
     <item>
       <title>New Year countdown with fireworks</title>
       <link>https://yorben.me/new-year/countdown/</link>

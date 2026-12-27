@@ -3,12 +3,19 @@
   "title": "Yorben Vandersleyen — Engineering & Apps",
   "home_page_url": "https://yorben.me/",
   "feed_url": "https://yorben.me/feed.json",
-  "description": "Engineering logs and releases for native apps: Hup, Frostline, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
+  "description": "Engineering logs and releases for native apps: Hup, Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
   "author": {
     "name": "Yorben Vander Sleyen",
     "url": "https://yorben.me"
   },
   "items": [
+    {
+      "id": "https://yorben.me/selkie/",
+      "url": "https://yorben.me/selkie/",
+      "title": "Selkie 0.1.0: the edges of the trackpad as sliders",
+      "content_text": "A new free Mac app. Hold right ⌘ and slide along an edge of the trackpad: the tide on the right is the volume, the sun on the left is the brightness. Four buttons along the top, no permissions to start with, open source. For macOS 26 or later.",
+      "date_published": "2026-12-27T18:00:00+00:00"
+    },
     {
       "id": "https://yorben.me/new-year/countdown/",
       "url": "https://yorben.me/new-year/countdown/",

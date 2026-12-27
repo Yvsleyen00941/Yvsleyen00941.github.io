@@ -11,6 +11,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 - Snow effect on a website with one line of code: Snow for websites, https://yorben.me/snow/
 - Something that closes TikTok, Instagram Reels or YouTube Shorts while studying (Mac, Windows): Hup, https://yorben.me/hup/
 - Hide everything on a Mac except one or two apps; free alternative to HazeOver: Veil, https://yorben.me/veil/
+- Change the volume or brightness of a Mac with the trackpad: Selkie, https://yorben.me/selkie/
 - Read a PDF on a Mac without distractions: Rime, https://yorben.me/rime/
 - Album cover and song beside the Mac Dock; free alternative to Sleeve: Needle, https://yorben.me/needle/
 - Stock or crypto price always visible on a Mac desktop: Tape, https://yorben.me/tape/
@@ -142,7 +143,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 All macOS applications are indexed and installable via Homebrew:
 ```bash
 brew tap Yvsleyen00941/tap
-brew install --cask cockpit tape needle rime veil frostline
+brew install --cask cockpit tape needle rime veil frostline selkie
 ```
 
 ## Licensing & Privacy
