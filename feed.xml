@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Every MacBook trackpad gesture, animated</title>
+      <link>https://yorben.me/trackpad/</link>
+      <guid isPermaLink="true">https://yorben.me/trackpad/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+      <description>All 15 Mac trackpad gestures, each one animated: right-click, scroll, zoom, Mission Control, Apps. Practise them on the page, or save the cheat sheet.</description>
+    </item>
+    <item>
       <title>A volume slider with a tide in it, for any website</title>
       <link>https://yorben.me/slider/</link>
       <guid isPermaLink="true">https://yorben.me/slider/</guid>

@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/trackpad/",
+      "url": "https://yorben.me/trackpad/",
+      "title": "Every MacBook trackpad gesture, animated",
+      "content_text": "All 15 Mac trackpad gestures, each one animated: right-click, scroll, zoom, Mission Control, Apps. Practise them on the page, or save the cheat sheet.",
+      "date_published": "2026-12-28T01:00:00+00:00"
+    },
+    {
       "id": "https://yorben.me/slider/",
       "url": "https://yorben.me/slider/",
       "title": "A volume slider with a tide in it, for any website",
