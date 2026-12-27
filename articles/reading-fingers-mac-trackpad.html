@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reading fingers on a Mac trackpad in Swift, without permission — Yorben</title>
+  <meta name="description" content="How a Mac app reads single fingers on the trackpad in the background, tells the right ⌘ from the left and holds the pointer still, with no Accessibility prompt. With the Swift code.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/articles/reading-fingers-mac-trackpad.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="alternate" type="text/markdown" title="Markdown" href="https://yorben.me/articles/reading-fingers-mac-trackpad.md">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — Engineering Feed" href="https://yorben.me/feed.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/articles/reading-fingers-mac-trackpad.html">
+  <meta property="og:title" content="Reading every finger on a Mac’s trackpad, without asking for permission">
+  <meta property="og:description" content="How a Mac app reads single fingers on the trackpad in the background, tells the right ⌘ from the left and holds the pointer still, with no Accessibility prompt. With the Swift code.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta property="article:published_time" content="2026-12-27T18:55:00Z">
+  <meta property="article:author" content="Yorben Vander Sleyen">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reading every finger on a Mac’s trackpad, without asking for permission">
+  <meta name="twitter:description" content="How a Mac app reads single fingers on the trackpad in the background, tells the right ⌘ from the left and holds the pointer still, with no Accessibility prompt. With the Swift code.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .code-box pre { margin: 0; } .code-box i { font-style: normal; } .code-box .c { color: #8E8E93; } .code-box .s { color: #F7C8A8; } .code-box .n { color: #C4D2F1; } .code-box .k { color: #8FB2F6; }
+    .article-body p code, .article-body li code, .article-body td code, .article-body h3 code { font-family: var(--mono); font-size: 0.86em; background: rgba(0,0,0,0.05); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; } .article-body table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--hairline); vertical-align: top; } .article-body th { color: var(--ink); font-weight: 600; } .article-body td code { white-space: nowrap; overflow-wrap: normal; } .article-body td:first-child { font-family: var(--mono); font-size: 14px; }
+    .film { margin: 32px 0; } .film video { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: var(--shadow-shot); background: var(--silver-hi); } .film figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
+    @media (max-width: 600px) { .article-body { font-size: 16.5px; } .code-box { font-size: 12.5px; padding: 16px; } }
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Reading every finger on a Mac’s trackpad, without asking for permission",
+  "description": "How a Mac app reads single fingers on the trackpad in the background, tells the right ⌘ from the left and holds the pointer still, with no Accessibility prompt. With the Swift code.",
+  "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://yorben.me"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen"
+  },
+  "datePublished": "2026-12-27T18:55:00Z",
+  "dateModified": "2026-12-27T18:55:00Z",
+  "image": "https://yorben.me/assets/og/selkie.jpg",
+  "mainEntityOfPage": "https://yorben.me/articles/reading-fingers-mac-trackpad.html",
+  "proficiencyLevel": "Expert",
+  "dependencies": "Swift, macOS",
+  "about": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Selkie",
+      "operatingSystem": "macOS 26 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://yorben.me/selkie/"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "SelkieSliders",
+      "programmingLanguage": "Swift",
+      "codeRepository": "https://github.com/Yvsleyen00941/SelkieSliders"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/selkie/" class="back-nav"><span aria-hidden="true">←</span> Selkie</a>
+
+    <header class="article-header">
+      <div class="article-kicker">macOS · Swift</div>
+      <h1 class="article-title">Reading every finger on a Mac’s trackpad, without asking for permission</h1>
+      <div class="article-meta">
+        <span>By Yorben Vander Sleyen</span>
+        <span>•</span>
+        <span>December 2026</span>
+        <span>•</span>
+        <span>7 min read</span>
+      </div>
+    </header>
+
+    <main class="article-body">
+      <p>macOS tells an app about the fingers on the trackpad only inside that app’s own views. For a slider that has to work everywhere, that isn’t enough. The usual way around it is an event tap, and that starts with a prompt for Accessibility: the right to watch and control the whole Mac, for an app that only wants to know where one finger is.</p>
+      <p><a href="/selkie/">Selkie</a> turns the edges of the trackpad into sliders: hold right ⌘ and slide, volume on the right, brightness on the left. It starts without asking for anything. This is how. The code below comes from the app, shortened here and there, and all of it is <a href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">on GitHub</a> under the MIT license.</p>
+      <figure class="film"><video width="1280" height="800" poster="../assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="A finger slides the tide on the right edge of the trackpad, then the sun on the left edge"><source src="../assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>What it’s for: Selkie in eleven seconds, no sound.</figcaption></figure>
+      <p><strong>Two warnings first.</strong> Part of this uses a framework Apple doesn’t document. That rules out the Mac App Store, and any macOS update can break it. And it has been tested on Apple silicon only, on macOS 27.</p>
+      <h2>1. The fingers</h2>
+      <p>The framework is called <code>MultitouchSupport</code>. It’s private, but no secret: people were <a href="https://alf.nu/old/code/multitouch/" target="_blank" rel="noopener">writing about it in 2009</a>. Rather than linking against it, Selkie looks up every name while it runs:</p>
+      <div class="code-box"><pre><code><i class="k">static</i> <i class="k">let</i> library = dlopen(<i class="s">"/System/Library/PrivateFrameworks/MultitouchSupport.framework/MultitouchSupport"</i>, RTLD_NOW)
+
+<i class="k">static</i> <i class="k">func</i> symbol&lt;T&gt;(_ name: String, <i class="k">as</i> type: T.Type) -&gt; T? {
+    <i class="k">guard</i> <i class="k">let</i> library, <i class="k">let</i> pointer = dlsym(library, name) <i class="k">else</i> { <i class="k">return</i> <i class="k">nil</i> }
+    <i class="k">return</i> unsafeBitCast(pointer, to: type)
+}</code></pre></div>
+      <p>Everything comes back optional. If a name disappears one day, the app can say so instead of crashing at launch.</p>
+      <p>Four calls are enough to get started: list the devices, ask how big each one is, register a callback and start.</p>
+      <div class="code-box"><pre><code><i class="k">private</i> <i class="k">let</i> create = symbol(<i class="s">"MTDeviceCreateList"</i>, <i class="k">as</i>: CreateList.self)
+<i class="k">private</i> <i class="k">let</i> size = symbol(<i class="s">"MTDeviceGetSensorSurfaceDimensions"</i>, <i class="k">as</i>: Size.self)
+<i class="k">private</i> <i class="k">let</i> register = symbol(<i class="s">"MTRegisterContactFrameCallback"</i>, <i class="k">as</i>: Register.self)
+<i class="k">private</i> <i class="k">let</i> start = symbol(<i class="s">"MTDeviceStart"</i>, <i class="k">as</i>: Start.self)</code></pre></div>
+      <p>The callback is a plain C function. It gets the device, a pointer to the touches, how many there are, a time and a frame number. It can’t capture anything, so the one listener lives in a static property behind a lock.</p>
+      <h3>A touch is 96 bytes</h3>
+      <p>There is no public header, so Swift doesn’t know the shape of a touch. Others have <a href="https://github.com/Kyome22/OpenMultitouchSupport/blob/main/Framework/OpenMultitouchSupportXCF/OpenMTInternal.h" target="_blank" rel="noopener">worked it out field by field</a>. Selkie needs only four of those fields, and reads them where they sit:</p>
+      <div class="table-wrap"><table><thead><tr><th>Offset</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td>16</td><td><code>Int32</code></td><td>Which touch this is. It stays the same until the finger lifts</td></tr><tr><td>20</td><td><code>Int32</code></td><td>What the finger is doing. 3 and 4 mean it’s touching the glass</td></tr><tr><td>32</td><td><code>Float</code></td><td>How far from the left, 0 to 1</td></tr><tr><td>36</td><td><code>Float</code></td><td>How far from the bottom, 0 to 1</td></tr></tbody></table></div>
+      <div class="code-box"><pre><code><i class="k">for</i> index <i class="k">in</i> <i class="n">0</i>..&lt;min(Int(count), <i class="n">16</i>) {
+    <i class="k">let</i> touch = touches + index * <i class="n">96</i>
+    <i class="c">// 3 and 4: touching the glass. The others are hovering or on their way out.</i>
+    <i class="k">let</i> state = touch.load(fromByteOffset: <i class="n">20</i>, <i class="k">as</i>: Int32.self)
+    <i class="k">guard</i> state == <i class="n">3</i> || state == <i class="n">4</i> <i class="k">else</i> { <i class="k">continue</i> }
+    <i class="k">let</i> x = Double(touch.load(fromByteOffset: <i class="n">32</i>, <i class="k">as</i>: Float.self))
+    <i class="k">let</i> y = Double(touch.load(fromByteOffset: <i class="n">36</i>, <i class="k">as</i>: Float.self))
+    <i class="k">guard</i> x.isFinite, y.isFinite <i class="k">else</i> { <i class="k">continue</i> }
+    fingers.append(.init(id: Int(touch.load(fromByteOffset: <i class="n">16</i>, <i class="k">as</i>: Int32.self)), x: x, y: y))
+}</code></pre></div>
+      <p>Two things to know. The trackpad reports fingers that hover just above it, so without the check on the state you get touches that never happened. And y counts from the bottom, the other way around from most of what you’ll draw it with.</p>
+      <h3>Not everything with touches is a trackpad</h3>
+      <p>A Magic Mouse is in that list of devices too, and so is a Touch Bar. The size tells them apart. It comes in hundredths of a millimetre: the trackpad of a 14-inch MacBook Pro says 12480 by 7680, which is 124.8 by 76.8 mm.</p>
+      <div class="code-box"><pre><code><i class="c">// A trackpad is wide and at least 5 cm tall.</i>
+<i class="k">guard</i> width &gt;= <i class="n">8000</i>, height &gt;= <i class="n">5000</i>, width &gt; height <i class="k">else</i> { <i class="k">continue</i> }</code></pre></div>
+      <p>The same number makes the zones finger-sized. An edge is 15 mm wide on a small trackpad and on a large one, not 12 percent of whatever is there.</p>
+      <p>Trackpads also come and go. Selkie listens for <code>AppleMultitouchDevice</code> through IOKit, waits 0.8 seconds for things to calm down and builds the list again. It does the same after the Mac wakes up.</p>
+      <h2>2. The key</h2>
+      <p>"Is right ⌘ down?" is a question any app may ask, with no permission:</p>
+      <div class="code-box"><pre><code><i class="k">let</i> flags = CGEventSource.flagsState(.combinedSessionState)
+<i class="k">let</i> isRightCommand = flags.rawValue &amp; <i class="n">0x10</i> != <i class="n">0</i></code></pre></div>
+      <p><code>.maskCommand</code> only says that <em>a</em> ⌘ is down. The lowest bits say which one: <code>0x08</code> for the left and <code>0x10</code> for the right. They’re in a public header, <code>IOLLEvent.h</code>, as <code>NX_DEVICELCMDKEYMASK</code> and <code>NX_DEVICERCMDKEYMASK</code>.</p>
+      <p>But a held right ⌘ can also be the start of ⌘C, and Selkie can’t see which keys you press. That’s the point. It can ask how long ago the last key went down:</p>
+      <div class="code-box"><pre><code><i class="k">let</i> lastKey = now - CGEventSource.secondsSinceLastEventType(.combinedSessionState, eventType: .keyDown)
+<i class="k">let</i> typed = lastKey &gt; heldSince + <i class="n">0.03</i></code></pre></div>
+      <p>If that was after right ⌘ went down, this is a shortcut, and Selkie stays out of it until the key is up. It learns <em>when</em> a key was pressed, never <em>which</em>.</p>
+      <p>Every frame from the trackpad asks once, and with no finger on it there are no frames. So there are two timers as well. One looks about eight times a second, so the map can appear before you touch anything. It stops while the screen sleeps, and turning the map off in Settings removes it. The other runs only while the key is held, every 30 ms, to notice you letting go.</p>
+      <h2>3. The pointer</h2>
+      <p>A finger on the edge still moves the pointer. One call cuts the two loose, and the same call with a 1 ties them back together:</p>
+      <div class="code-box"><pre><code>CGAssociateMouseAndMouseCursorPosition(<i class="n">0</i>)</code></pre></div>
+      <p>Taps are harder. Selkie has four buttons along the top of the trackpad, and with tap to click on, a tap there is also a click on whatever happens to be under the pointer. An event tap could swallow that click, but that needs permission. So Selkie does something sillier: it puts a small window of its own under the pointer, and the click lands there.</p>
+      <div class="code-box"><pre><code>level = .screenSaver
+<i class="c">// Just enough to be there: a fully clear window lets clicks through.</i>
+backgroundColor = NSColor(white: <i class="n">0.5</i>, alpha: <i class="n">0.004</i>)
+isOpaque = <i class="k">false</i></code></pre></div>
+      <p>It’s 80 by 80 points, you can’t see it, and it goes away 0.35 seconds after the finger does. It has to wait that long because the click of a tap arrives a moment after the tap is over.</p>
+      <h2>4. The ticks</h2>
+      <p><code>NSHapticFeedbackManager</code> taps back only for the app in front. The same private framework can ask the trackpad directly, with the device’s own number:</p>
+      <div class="code-box"><pre><code><i class="k">let</i> actuator = create(deviceID)?.takeRetainedValue()   <i class="c">// MTActuatorCreateFromDeviceID</i>
+open(actuator)                                         <i class="c">// MTActuatorOpen</i>
+actuate(actuator, <i class="n">3</i>, <i class="n">0</i>, <i class="n">0</i>, <i class="n">0</i>)                          <i class="c">// MTActuatorActuate: 3 light, 4 medium, 6 firm</i></code></pre></div>
+      <p>One light tick at every step does more for a slider than any animation. You stop looking at it.</p>
+      <h2>5. What a finger means</h2>
+      <p>Everything so far is plumbing, and hard to test. So it does as little as possible. What a finger <em>means</em> is decided in one struct that makes no system calls and doesn’t know what time it is. It gets everything handed to it:</p>
+      <div class="code-box"><pre><code><i class="k">mutating</i> <i class="k">func</i> step(touches: [Touch], held: Bool, typed: Bool, now: TimeInterval) -&gt; [Event]</code></pre></div>
+      <p>One rule keeps it calm: a touch belongs to Selkie only if it <em>lands</em> on an edge. A finger that wanders onto the edge from the middle was moving the pointer, and keeps moving the pointer. That’s a sentence you can test:</p>
+      <div class="code-box"><pre><code><i class="k">func</i> testTouchFromTheMiddleStaysANormalTouch() {
+    step(); step([at(<i class="n">0.5</i>, <i class="n">0.5</i>)])
+    XCTAssertEqual(step([at(<i class="n">0.97</i>, <i class="n">0.5</i>)]), [], <i class="s">"wandering onto an edge must not grab it"</i>)
+    XCTAssertFalse(machine.isClaiming)
+}</code></pre></div>
+      <p>The other rules are just as small. A slide may leave the edge once it has started. A resting finger wobbles, so nothing moves until it has really moved. And the first step counts from there, so it never jumps. The <a href="https://github.com/Yvsleyen00941/Selkie/blob/main/Selkie/Pad/PadMachine.swift" target="_blank" rel="noopener">whole thing</a> is about 160 lines.</p>
+      <h2>Where it still has to ask</h2>
+      <p>Copy, paste and undo work inside another app, so there Selkie does ask, and only if you put one of them on a button. Everything else in this article runs without a single prompt.</p>
+      <h2>Take it</h2>
+      <ul><li><a href="/selkie/">Selkie</a> is free, for macOS 26 and later: <code>brew install --cask Yvsleyen00941/tap/selkie</code>. It isn’t notarized, so the first time go to System Settings → Privacy &amp; Security and click Open Anyway.</li><li><a href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">The source</a> is MIT. <code>Multitouch.swift</code> and <code>PadMachine.swift</code> can be lifted out on their own.</li><li>The two sliders, the tide and the sun, are a <a href="https://github.com/Yvsleyen00941/SelkieSliders" target="_blank" rel="noopener">Swift package</a> for macOS, iOS and visionOS.</li></ul>
+      <figure class="film"><video width="960" height="600" poster="../assets/work/selkie/sliders-poster.jpg" muted loop playsinline controls preload="none" aria-label="The tide slider and the sun slider moving"><source src="../assets/work/selkie/sliders.mp4" type="video/mp4"></video><figcaption>The two sliders from the Swift package.</figcaption></figure>
+      <p>If something here is wrong on your Mac, <a href="https://github.com/Yvsleyen00941/Selkie/issues" target="_blank" rel="noopener">open an issue</a>. Intel Macs and older trackpads are the parts I can’t try.</p>
+      <p><em>Selkie and this article were made with the help of AI (Claude).</em></p>
+    </main>
+
+    <div class="cta-box" style="margin-top: 48px;">
+      <div>
+        <strong>Selkie, free for Mac</strong>
+        <p style="margin: 4px 0 0; font-size: 14px; color: var(--muted);">Hold right ⌘ and slide along the edge of the trackpad. macOS 26 or later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a>
+        <a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie" target="_blank" rel="noopener">★ Star on GitHub</a>
+      </div>
+    </div>
+
+    <footer class="author-card">
+      <img class="app-icon" src="../assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info">
+        <h4>Yorben Vander Sleyen</h4>
+        <p>Student at the University of Antwerp. Makes free apps for Mac, Windows and iPad.</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const seen = new IntersectionObserver((entries) => entries.forEach((e) => { e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: 0.5 });
+      document.querySelectorAll('.film video').forEach((v) => seen.observe(v));
+    }
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

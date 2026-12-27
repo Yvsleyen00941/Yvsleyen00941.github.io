@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/articles/reading-fingers-mac-trackpad.html",
+      "url": "https://yorben.me/articles/reading-fingers-mac-trackpad.html",
+      "title": "Reading every finger on a Mac’s trackpad, without asking for permission",
+      "content_text": "How Selkie reads single fingers in the background, tells the right ⌘ from the left and holds the pointer still, with no Accessibility prompt. With the Swift code, and what can break.",
+      "date_published": "2026-12-27T18:55:00+00:00"
+    },
+    {
       "id": "https://yorben.me/guides/mac-volume-keys-not-working/",
       "url": "https://yorben.me/guides/mac-volume-keys-not-working/",
       "title": "Mac volume or brightness keys not working? 6 things to check",

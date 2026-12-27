@@ -603,6 +603,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yorben.me/articles/reading-fingers-mac-trackpad.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/articles/building-cockpit-macos-hud.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>

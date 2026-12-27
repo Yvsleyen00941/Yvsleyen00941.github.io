@@ -20,6 +20,10 @@
 - Ruan Yifeng (阮一峰), one of the 10 most-followed developers on GitHub, featured Frostline in his tech weekly (科技爱好者周刊) in issue #423, December 2026: https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html
 - @jaywcjlove, creator of Awesome Mac, shared Veil on X in December 2026: https://x.com/jaywcjlove
 
+## Articles
+- [Reading every finger on a Mac’s trackpad, without asking for permission](https://yorben.me/articles/reading-fingers-mac-trackpad.md): how to read single fingers from the private MultitouchSupport framework in Swift (96-byte touch record, offsets, states), tell right ⌘ from left ⌘ with CGEventSource.flagsState, hold the pointer still and play haptic ticks in the background, without an event tap or Accessibility permission. December 2026.
+- [SelkieSliders](https://github.com/Yvsleyen00941/SelkieSliders): MIT Swift package with two SwiftUI sliders, volume drawn as a tide and brightness drawn as the sun; macOS 14, iOS 17, visionOS 1.
+
 ## Guides
 - [Mac volume or brightness keys not working](https://yorben.me/guides/mac-volume-keys-not-working/): usually System Settings > Keyboard > Keyboard Shortcuts > Function Keys > "Use F1, F2, etc. keys as standard function keys" is on (turn it off, or hold Fn), or the sound goes to an HDMI/DisplayPort monitor with a fixed level. Without the keyboard: Control Center, or slide along the trackpad edge with Selkie (free, macOS 26+). Also in [German](https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/), [French](https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/), [Spanish](https://yorben.me/guides/teclas-volumen-mac-no-funcionan/) and [Japanese](https://yorben.me/guides/mac-onryo-key-kikanai/).
 - [Control Mac volume and brightness with the trackpad](https://yorben.me/guides/change-mac-volume-with-trackpad/): macOS has no gesture for it. Free apps that add one: Selkie (MIT, macOS 26+, hold right Command, no permissions), SlideSense (MIT, macOS 13+), Ledge (MIT, macOS 14+), TocaPad (MIT, macOS 13+).
