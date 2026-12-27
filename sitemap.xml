@@ -1172,4 +1172,52 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://yorben.me/assets/og/tide.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/guides/free-new-year-ecard/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/gratis-nieuwjaarskaart/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/nl.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/neujahrskarte-kostenlos/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/de.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/carte-de-voeux-gratuite/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/fr.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/tarjeta-ano-nuevo-gratis/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/es.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/biglietto-auguri-capodanno-gratis/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/it.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/cartao-de-ano-novo-gratis/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/pt.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/dejitaru-nengajo-muryo/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/og/new-year/ja.jpg</image:loc></image:image>
+  </url>
 </urlset>
