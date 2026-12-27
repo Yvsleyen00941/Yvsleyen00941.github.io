@@ -111,7 +111,7 @@
   }); });
 
   // ---------- the link ----------
-  function link() { var w = word(); return 'https://yorben.me' + T.page + (w && w !== hello ? '#m=' + encodeURIComponent(w) : ''); }
+  function link() { var w = word(); return (T.base || 'https://yorben.me' + T.page) + (w && w !== hello ? '#m=' + encodeURIComponent(w) : ''); }
   function copy() { var u = link(); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { out.textContent = T.copied; }, function () { out.textContent = u; }); }
   var text = function () { return T.share.replace('{y}', Y) + ' 🎆'; };
   form.addEventListener('submit', function (e) {
