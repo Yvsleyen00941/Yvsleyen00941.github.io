@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>One volume slider for the whole world</title>
+		<meta
+			name="description"
+			content="There is one volume slider, and everybody on earth shares it, live. Drag it: the sea rises and gets louder for everyone. Let go, and see how long your volume survives."
+		/>
+		<meta name="author" content="Yorben Vander Sleyen" />
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<link rel="canonical" href="https://yorben.me/volume/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://yorben.me/volume/" />
+		<meta property="og:title" content="One volume slider for the whole world" />
+		<meta
+			property="og:description"
+			content="Everybody on earth shares this one, live. Set it, let go, and see how long your volume survives."
+		/>
+		<meta property="og:image" content="https://yorben.me/assets/og/volume.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="https://yorben.me/assets/og/volume.jpg" />
+		<meta name="theme-color" content="#a9c4f5" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+		/>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "WebApplication",
+				"name": "The world’s volume",
+				"alternateName": "One volume slider for the whole world",
+				"url": "https://yorben.me/volume/",
+				"applicationCategory": "EntertainmentApplication",
+				"operatingSystem": "Any",
+				"isAccessibleForFree": true,
+				"offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+				"image": "https://yorben.me/assets/og/volume.jpg",
+				"description": "One volume slider, shared live by everybody on earth. Drag it and the sea rises and gets louder for everyone.",
+				"author": { "@type": "Person", "name": "Yorben Vander Sleyen", "url": "https://yorben.me" }
+			}
+		</script>
+		<script type="module" crossorigin src="/volume/assets/index-DQSP6NXH.js"></script>
+		<link rel="stylesheet" crossorigin href="/volume/assets/index-UrHmDeMu.css">
+	</head>
+	<body>
+		<main id="stage">
+			<canvas id="sea" aria-hidden="true"></canvas>
+			<div class="words dry">
+				<p class="caption" data-say="caption">The world’s volume</p>
+				<p class="big" data-t="big">50</p>
+				<p class="by" data-t="by"></p>
+			</div>
+			<div class="words wet" aria-hidden="true">
+				<p class="caption" data-say="caption">The world’s volume</p>
+				<p class="big" data-t="big">50</p>
+				<p class="by" data-t="by"></p>
+			</div>
+			<div id="light" class="zone" role="slider" tabindex="0" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"></div>
+			<div id="volume" class="zone" role="slider" tabindex="0" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+			<header class="bar">
+				<a class="pill" href="https://yorben.me/">yorben.me</a>
+				<span class="pill"><i></i><span data-t="people"></span></span>
+			</header>
+			<div class="acts">
+				<button id="hear" type="button" aria-pressed="false"><span data-t="hear" data-say="hear">Hear the sea</span></button>
+				<button id="dare" type="button"><span data-say="dare">Dare someone to change it</span></button>
+			</div>
+			<div class="foot">
+				<a href="https://yorben.me/selkie/?from=volume"><img src="/volume/selkie.webp" width="48" height="48" alt="" /><span data-t="selkie"></span></a>
+			</div>
+			<p id="note" role="status"></p>
+		</main>
+
+		<section id="more">
+			<h1 data-say="title">One volume slider for the whole world</h1>
+			<p data-say="intro">
+				There is one slider, and everybody on earth has it. Drag the buoy: the sea rises and gets louder, for
+				everyone, right now. Let go, and see how long your volume survives.
+			</p>
+
+			<h2 data-say="more">The last 24 hours</h2>
+			<div class="day">
+				<svg viewBox="0 0 720 160" role="img" aria-label="The volume of the world over the last 24 hours">
+					<defs>
+						<linearGradient id="deep" x1="0" y1="0" x2="0" y2="1">
+							<stop offset="0" stop-color="#8fb2f6" />
+							<stop offset="1" stop-color="#4470cf" />
+						</linearGradient>
+					</defs>
+					<path id="tide" fill="url(#deep)" />
+					<path id="line" fill="none" stroke="#e6efff" stroke-width="2" />
+				</svg>
+			</div>
+			<dl>
+				<div><dt>Longest today</dt><dd id="f-longest">–</dd></div>
+				<div><dt>Longest ever</dt><dd id="f-ever">–</dd></div>
+				<div><dt>Loudest today</dt><dd id="f-high">–</dd></div>
+				<div><dt>Quietest today</dt><dd id="f-low">–</dd></div>
+				<div><dt>Changes today</dt><dd id="f-sets">–</dd></div>
+				<div><dt>People today · countries</dt><dd id="f-came">–</dd></div>
+			</dl>
+
+			<h2>How it works</h2>
+			<p>
+				If two people pull at the same time, the water goes to the middle and the last one to let go decides. After
+				fifteen seconds your arm gets tired, so nobody can hold on forever. Every little boat is a real person who is
+				here right now. If there’s only one boat, you’re alone with the volume of the world, and it stays the way you
+				leave it until somebody else comes by.
+			</p>
+			<p>
+				The page shows the country you’re in, never who or where you are. There’s no account and nothing to install. The
+				sea is made by your own browser, and only starts when you touch the slider or press the button.
+			</p>
+
+			<h2>Selkie: the same thing, on your own Mac</h2>
+			<a class="card" href="https://yorben.me/selkie/?from=volume">
+				<img src="/volume/selkie.webp" width="256" height="256" alt="" />
+				<span>
+					<strong>Selkie</strong>
+					<p>
+						Hold right ⌘ and slide along the edge of the trackpad: the volume is a tide, the brightness is the sun. And
+						nobody else can touch it. Free and open source, for macOS 26 and later.
+					</p>
+				</span>
+			</a>
+
+			<h2>Let the world control your Mac</h2>
+			<p>
+				A bad idea, but it works. Paste this in Terminal and your Mac follows the volume of the world, up to at most 60%.
+				Press Ctrl+C to get your volume back. Not with headphones on, please.
+			</p>
+			<pre id="script">while v=$(curl -s https://world-volume.yorben.workers.dev/volume); do
+  case $v in ''|*[!0-9]*) ;; *) osascript -e "set volume output volume $((v*6/10))" ;; esac
+  sleep 5
+done</pre>
+			<button class="small" type="button" data-copy="script">Copy</button>
+
+			<h2>Put the world’s volume on your own page</h2>
+			<p>This picture is live. It works in a README on GitHub and on any website.</p>
+			<img id="badge" src="https://world-volume.yorben.workers.dev/badge.svg" width="480" height="96" alt="The world’s volume, live" loading="lazy" />
+			<pre id="embed">[![The world’s volume](https://world-volume.yorben.workers.dev/badge.svg)](https://yorben.me/volume/)</pre>
+			<button class="small" type="button" data-copy="embed">Copy</button>
+			<p>
+				Building a real knob for it? <code>/now</code> on the same address gives the numbers as JSON. The code is
+				<a href="https://github.com/Yvsleyen00941/world-volume">open source</a>.
+			</p>
+		</section>
+		<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+	</body>
+</html>

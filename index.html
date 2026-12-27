@@ -317,6 +317,17 @@
       .snowfield img { height: 240px; object-position: 72% 50%; }
       .snowfield-text { position: static; translate: none; width: auto; border-radius: 0; background: #fff; }
     }
+    .volume-card { --v: 50; position: relative; display: block; overflow: hidden; height: 250px; margin: 0 0 22px; border-radius: 24px; color: #1d1f27; text-decoration: none; background: linear-gradient(200deg, #c4d2f1, #f7d3bf); box-shadow: 0 18px 50px rgba(40, 60, 110, 0.16); }
+    .volume-sea { position: absolute; inset: auto 0 0; height: calc(var(--v) * 0.86%); background: linear-gradient(#8fb2f6, #6d97ec 45%, #4470cf); transition: height 1.6s cubic-bezier(0.3, 0.8, 0.3, 1); }
+    .volume-sea svg { position: absolute; left: 0; bottom: calc(100% - 1px); width: 200%; height: 14px; fill: #8fb2f6; animation: volume-roll 16s linear infinite; }
+    @keyframes volume-roll { to { transform: translateX(-50%); } }
+    .volume-in { position: absolute; inset: 0; display: flex; align-items: center; gap: 34px; padding: 0 36px; }
+    .volume-in.wet { color: #fff; clip-path: inset(calc(100% - var(--v) * 0.86%) 0 0 0); transition: clip-path 1.6s cubic-bezier(0.3, 0.8, 0.3, 1); }
+    .volume-n { min-width: 1.75ch; font-size: 150px; font-weight: 600; line-height: 1; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; }
+    .volume-in h2 { font-size: clamp(24px, 2.4vw, 34px); font-weight: 500; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+    .volume-in p { margin-top: 8px; font-size: 16.5px; line-height: 1.45; }
+    @media (max-width: 760px) { .volume-card { height: 230px; } .volume-in { gap: 16px; padding: 0 20px; } .volume-n { font-size: 84px; } .volume-in p { font-size: 15px; } }
+    @media (prefers-reduced-motion: reduce) { .volume-sea svg { animation: none; } .volume-sea, .volume-in.wet { transition: none; } }
     .wish { position: relative; margin: 0 0 22px; overflow: hidden; border-radius: 24px; background: #0b1226; color: #fff; box-shadow: 0 18px 50px rgba(20, 30, 70, 0.22); }
     .wish img { display: block; width: 100%; height: auto; }
     .wish-bar { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 22px 28px 24px; }
@@ -428,6 +439,41 @@
         </div>
       </div>
     </section>
+
+    <!-- The world's volume -->
+    <section class="shell" aria-labelledby="volume-title" data-reveal>
+      <a class="volume-card" href="/volume/">
+        <div class="volume-sea" aria-hidden="true"><svg viewBox="0 0 2400 14" preserveAspectRatio="none"><path d="M0 8 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 q60 -13 120 0 t120 0 V14 H0 Z"/></svg></div>
+        <div class="volume-in">
+          <span class="volume-n" data-volume="n">50</span>
+          <div>
+            <h2 id="volume-title">One volume slider for the whole world.</h2>
+            <p data-volume="by">Everybody on Earth shares it. Drag it, and it changes for everyone.</p>
+          </div>
+        </div>
+      </a>
+    </section>
+    <script>
+      // The sea in this card is as high as the volume of the world is right now.
+      (function () {
+        var card = document.querySelector('.volume-card'), dry = card.querySelector('.volume-in'), wet = dry.cloneNode(true);
+        wet.classList.add('wet'); wet.setAttribute('aria-hidden', 'true'); wet.querySelector('h2').removeAttribute('id'); card.append(wet);
+        function look() {
+          fetch('https://world-volume.yorben.workers.dev/now').then(function (r) { return r.json(); }).then(function (now) {
+            card.style.setProperty('--v', now.volume);
+            var by = 'Everybody on Earth shares it. Drag it, and it changes for everyone.';
+            if (now.since) {
+              var min = Math.floor((now.time - now.since) / 60000), where = '';
+              try { if (now.country && !/^(XX|T1)$/.test(now.country)) where = ' in ' + new Intl.DisplayNames(['en'], { type: 'region' }).of(now.country).replace(/^(United|Netherlands|Philippines|Czech Rep|Dominican)/, 'the $1'); } catch (e) {}
+              by = 'Someone' + where + ' set it ' + (min < 1 ? 'just now' : min < 60 ? min + ' min ago' : min < 2880 ? Math.floor(min / 60) + ' h ago' : Math.floor(min / 1440) + ' days ago') + '. Go on, change it.';
+            }
+            card.querySelectorAll('[data-volume="n"]').forEach(function (e) { e.textContent = now.volume; });
+            card.querySelectorAll('[data-volume="by"]').forEach(function (e) { e.textContent = by; });
+          }).catch(function () {});
+        }
+        new IntersectionObserver(function (seen) { if (seen[0].isIntersecting) look(); }).observe(card);
+      })();
+    </script>
 
     <!-- As seen on -->
     <section class="press glass shell" aria-labelledby="press-title" data-reveal>
