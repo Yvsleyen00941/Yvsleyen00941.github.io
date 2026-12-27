@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Windows shortcuts on a Mac: press the one you know</title>
+      <link>https://yorben.me/windows-to-mac/</link>
+      <guid isPermaLink="true">https://yorben.me/windows-to-mac/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:00 +0000</pubDate>
+      <description>Press a Windows shortcut and a Mac keyboard lights up with the right keys. 46 shortcuts, a cheat sheet to save and a short test. Free, no sign-up.</description>
+    </item>
+    <item>
       <title>Mac volume in smaller steps, and what to do when the lowest volume is too loud</title>
       <link>https://yorben.me/guides/mac-volume-smaller-steps/</link>
       <guid isPermaLink="true">https://yorben.me/guides/mac-volume-smaller-steps/</guid>

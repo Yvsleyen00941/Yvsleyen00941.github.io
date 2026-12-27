@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/windows-to-mac/",
+      "url": "https://yorben.me/windows-to-mac/",
+      "title": "Windows shortcuts on a Mac: press the one you know",
+      "content_text": "Press a Windows shortcut and a Mac keyboard lights up with the right keys. 46 shortcuts, a cheat sheet to save and a short test. Free, no sign-up.",
+      "date_published": "2026-12-28T02:00:00+00:00"
+    },
+    {
       "id": "https://yorben.me/guides/mac-volume-smaller-steps/",
       "url": "https://yorben.me/guides/mac-volume-smaller-steps/",
       "title": "Mac volume in smaller steps, and what to do when the lowest volume is too loud",
