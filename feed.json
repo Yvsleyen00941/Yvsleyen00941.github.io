@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/right-click/",
+      "url": "https://yorben.me/right-click/",
+      "title": "How to right-click on a MacBook: try it on the page",
+      "content_text": "Tap or press with two fingers. Try it right on this page: it tells you whether your right-click works, and what to turn on if it doesn’t.",
+      "date_published": "2026-12-28T01:00:00+00:00"
+    },
+    {
       "id": "https://yorben.me/windows-to-mac/",
       "url": "https://yorben.me/windows-to-mac/",
       "title": "Windows shortcuts on a Mac: press the one you know",

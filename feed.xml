@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>How to right-click on a MacBook: try it on the page</title>
+      <link>https://yorben.me/right-click/</link>
+      <guid isPermaLink="true">https://yorben.me/right-click/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+      <description>Tap or press with two fingers. Try it right on this page: it tells you whether your right-click works, and what to turn on if it doesn’t.</description>
+    </item>
+    <item>
       <title>Windows shortcuts on a Mac: press the one you know</title>
       <link>https://yorben.me/windows-to-mac/</link>
       <guid isPermaLink="true">https://yorben.me/windows-to-mac/</guid>
