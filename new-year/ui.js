@@ -19,8 +19,9 @@
     var list = [], last = function () { if (end) { var f = end; end = null; f(); } };
     if (v.to) list.push({ words: v.to, c: C.GOLD, hold: 1.8 });
     list.push({ words: v.m || hello, c: [C.WHITE, C.GOLD], hold: 2.6 });
-    if (!party && (!v.m || v.m === hello)) list.push({ words: year, c: C.RED, hold: 1.7 });
+    // The answer buttons come as soon as the wish has been read; the year and the finale go on behind them.
     list.push({ call: last });
+    if (!party && (!v.m || v.m === hello)) list.push({ words: year, c: C.RED, hold: 1.7 });
     if (v.from) { list.push({ words: v.from, c: C.PINK, hold: 2 }); }
     list.push({ salvo: 7, wait: 2.6 });
     F.play(list.filter(function (s) { return s.words !== ''; }), last);
