@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aftelklok voor nieuwjaar in OBS en Streamlabs (gratis overlay, transparant) — Yorben</title>
+  <meta name="description" content="Een gratis, transparante aftelklok naar nieuwjaar voor je stream. Plak één link in een browserbron: de klok telt af naar middernacht, vuurwerk schrijft de laatste tien seconden, en daarna je eigen woorden.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/aftelklok-nieuwjaar-obs/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/aftelklok-nieuwjaar-obs/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/silvester-countdown-obs/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/cuenta-atras-ano-nuevo-obs/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/contagem-regressiva-ano-novo-obs/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/aftelklok-nieuwjaar-obs/">
+  <meta property="og:title" content="Een aftelklok naar nieuwjaar voor OBS en Streamlabs, met vuurwerk">
+  <meta property="og:description" content="Een gratis, transparante aftelklok naar nieuwjaar voor je stream. Plak één link in een browserbron: de klok telt af naar middernacht, vuurwerk schrijft de laatste tien seconden, en daarna je eigen woorden.">
+  <meta property="og:image" content="https://yorben.me/assets/work/new-year/countdown-obs.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Een aftelklok naar nieuwjaar voor OBS en Streamlabs, met vuurwerk",
+   "description": "Een gratis, transparante aftelklok naar nieuwjaar voor je stream. Plak één link in een browserbron: de klok telt af naar middernacht, vuurwerk schrijft de laatste tien seconden, en daarna je eigen woorden.",
+   "inLanguage": "nl",
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "image": "https://yorben.me/assets/work/new-year/countdown-obs.jpg",
+   "mainEntityOfPage": "https://yorben.me/guides/aftelklok-nieuwjaar-obs/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Zo voeg je hem toe in OBS Studio",
+   "inLanguage": "nl",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Klik in het vak Bronnen op + en kies Browser. Noem de bron Aftelklok en klik op OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Plak de link in het veld URL."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Zet Breedte en Hoogte op de grootte van je canvas, meestal 1920 en 1080. Klik op OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "Sleep de bron helemaal bovenaan de bronnenlijst, zodat hij over al de rest ligt."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is het gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Geen account, geen download, geen watermerk en geen logo op je stream."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Werkt het op Twitch, YouTube, Kick en TikTok Live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. De aftelklok zit in je scène in OBS of Streamlabs, dus hij verschijnt overal waar je van daaruit streamt of opneemt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Welke middernacht gebruikt hij?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Die van de computer waarop OBS draait. Kijkers in andere tijdzones zien jouw aftelklok, niet die van henzelf."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Maakt hij geluid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nee. De overlay is stil, dus je muziek en je stem blijven zoals ze zijn."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan ik hem gebruiken voor een verticale stream (9:16)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Zet de browserbron op 1080 breed en 1920 hoog, of op de grootte van je verticale canvas."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Guides",
+     "item": "https://yorben.me/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Een aftelklok naar nieuwjaar voor OBS en Streamlabs, met vuurwerk",
+     "item": "https://yorben.me/guides/aftelklok-nieuwjaar-obs/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Een aftelklok naar nieuwjaar voor OBS en Streamlabs, met vuurwerk</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Plak één link in een browserbron en de aftelklok naar 2027 zweeft over je stream. Vuurwerk schrijft de laatste tien seconden, en om middernacht je eigen woorden. Gratis, geen download, geen account, geen watermerk.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs.jpg" width="1600" height="900" alt="Een nieuwjaarsstream met een camera en een chat, met daarover 2027 in gouden vuurwerk" loading="eager" decoding="async"><figcaption>De overlay op een voorbeeldstream, net na middernacht. Alleen het vuurwerk komt van de link.</figcaption></figure>
+    <main class="article-body">
+<h2>De link</h2>
+<p>De achtergrond is transparant, dus alleen de klok en het vuurwerk liggen over je game, je camera of je scherm:</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/nl/countdown/?overlay">https://yorben.me/new-year/nl/countdown/?overlay</button></p>
+<h2>Zo voeg je hem toe in OBS Studio</h2>
+<ol>
+<li><strong>Klik in het vak Bronnen op +</strong> en kies <strong>Browser</strong>. Noem de bron Aftelklok en klik op OK.</li>
+<li><strong>Plak de link</strong> in het veld URL.</li>
+<li><strong>Zet Breedte en Hoogte</strong> op de grootte van je canvas, meestal 1920 en 1080. Klik op OK.</li>
+<li><strong>Sleep de bron helemaal bovenaan de bronnenlijst</strong>, zodat hij over al de rest ligt.</li>
+</ol>
+<h2>In Streamlabs Desktop</h2>
+<ol>
+<li><strong>Klik op + naast Sources</strong> en kies <strong>Browser Source</strong>.</li>
+<li><strong>Plak de link</strong> als URL en zet de breedte en hoogte op de grootte van je canvas.</li>
+<li><strong>Zet de bron helemaal bovenaan</strong> in de lijst.</li>
+</ol>
+<h2>Je eigen woorden om middernacht</h2>
+<p>Zet ze achteraan in de link, met %20 voor elke spatie. Om middernacht schrijft het vuurwerk ze, vlak na 2027:</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/nl/countdown/?overlay#m=Gelukkig%20nieuwjaar%20chat">https://yorben.me/new-year/nl/countdown/?overlay#m=Gelukkig%20nieuwjaar%20chat</button></p>
+<h2>Test het voor de grote avond</h2>
+<p>Deze link start de klok 20 seconden voor middernacht, uitgerekend voor je eigen tijdzone. Plak hem in dezelfde bron, bekijk de finale, en zet daarna de gewone link terug:</p>
+<p><button class="brew" type="button" data-test data-copy="https://yorben.me/new-year/nl/countdown/?overlay&amp;now=2026-12-31T22:59:40Z">https://yorben.me/new-year/nl/countdown/?overlay&amp;now=2026-12-31T22:59:40Z</button></p>
+<p>Vergeet die laatste stap niet: de testlink begint altijd op 20 seconden.</p>
+<h2>Wat je kijkers zien</h2>
+<ul>
+<li>Een grote klok die aftelt naar middernacht op je eigen computer.</li>
+<li>Welk land als volgende in 2027 is. Is het zover, dan verschijnt de naam in vuurwerk.</li>
+<li>De laatste tien seconden, één voor één, in vonken.</li>
+<li>2027, je eigen woorden en vuurwerk. Daarna telt hij verder naar de volgende tijdzone.</li>
+<li>Geen logo en geen watermerk.</li>
+</ul>
+<figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs-clock.jpg" width="1600" height="900" alt="Dezelfde stream met een klok op 00:00:24 erboven" loading="lazy" decoding="async"><figcaption>Dezelfde stream, 24 seconden voor middernacht.</figcaption></figure>
+<h2>Sneeuw op je stream en op je bureaublad</h2>
+<p>Na nieuwjaar is het nog winter. Er is ook een <a href="/guides/sneeuw-overlay-obs/">gratis sneeuw-overlay voor OBS</a> die net zo werkt. En <a href="/frostline/">Frostline</a> is een gratis app die ik maakte voor Windows 10, 11 en Mac, die het laat sneeuwen over je echte bureaublad, met sneeuw die op elk open venster blijft liggen. Met een schermopname in OBS zien je kijkers dat ook.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Microsoft Store"></a></p>
+<h2>Vragen</h2>
+<h3>Is het gratis?</h3><p>Ja. Geen account, geen download, geen watermerk en geen logo op je stream.</p><h3>Werkt het op Twitch, YouTube, Kick en TikTok Live?</h3><p>Ja. De aftelklok zit in je scène in OBS of Streamlabs, dus hij verschijnt overal waar je van daaruit streamt of opneemt.</p><h3>Welke middernacht gebruikt hij?</h3><p>Die van de computer waarop OBS draait. Kijkers in andere tijdzones zien jouw aftelklok, niet die van henzelf.</p><h3>Maakt hij geluid?</h3><p>Nee. De overlay is stil, dus je muziek en je stem blijven zoals ze zijn.</p><h3>Kan ik hem gebruiken voor een verticale stream (9:16)?</h3><p>Ja. Zet de browserbron op 1080 breed en 1920 hoog, of op de grootte van je verticale canvas.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Bekijk hem eerst op volledig scherm</strong>
+        <p>Dezelfde aftelklok, met een dorp in de sneeuw eronder. Ook leuk op tv.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/new-year/nl/countdown/">Open de aftelklok</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Neem Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/sneeuw-overlay-obs/">Gratis sneeuw-overlay voor OBS en Streamlabs →</a><a href="/new-year/nl/">Stuur iemand vuurwerk met een naam erin →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Frostline en Hup voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    // the test link: 20 seconds before midnight on the reader's own clock
+    document.querySelectorAll('[data-test]').forEach(b => { const y = new Date().getFullYear() + 1, d = new Date(y, 0, 1, 0, 0, 0); b.dataset.copy = b.textContent = b.dataset.copy.replace(/now=.*/, 'now=' + new Date(d - 20000).toISOString().replace('.000', '')); });
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => { btn.textContent = 'Gekopieerd'; setTimeout(() => { btn.textContent = label; }, 1600); });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

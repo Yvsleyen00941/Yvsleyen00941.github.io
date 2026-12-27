@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Compte à rebours du Nouvel An pour OBS et Streamlabs (overlay gratuit, transparent) — Yorben</title>
+  <meta name="description" content="Un overlay gratuit et transparent pour ton stream du Nouvel An. Colle un lien dans une source navigateur : l’horloge compte jusqu’à minuit, le feu d’artifice écrit les dix dernières secondes, puis tes propres mots.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/aftelklok-nieuwjaar-obs/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/silvester-countdown-obs/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/cuenta-atras-ano-nuevo-obs/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/contagem-regressiva-ano-novo-obs/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/">
+  <meta property="og:title" content="Un compte à rebours du Nouvel An pour OBS et Streamlabs, avec feu d’artifice">
+  <meta property="og:description" content="Un overlay gratuit et transparent pour ton stream du Nouvel An. Colle un lien dans une source navigateur : l’horloge compte jusqu’à minuit, le feu d’artifice écrit les dix dernières secondes, puis tes propres mots.">
+  <meta property="og:image" content="https://yorben.me/assets/work/new-year/countdown-obs.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Un compte à rebours du Nouvel An pour OBS et Streamlabs, avec feu d’artifice",
+   "description": "Un overlay gratuit et transparent pour ton stream du Nouvel An. Colle un lien dans une source navigateur : l’horloge compte jusqu’à minuit, le feu d’artifice écrit les dix dernières secondes, puis tes propres mots.",
+   "inLanguage": "fr",
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "image": "https://yorben.me/assets/work/new-year/countdown-obs.jpg",
+   "mainEntityOfPage": "https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "L’ajouter dans OBS Studio",
+   "inLanguage": "fr",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "Dans le panneau Sources, clique sur + et choisis Navigateur. Appelle la source Compte à rebours et clique sur OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Colle le lien dans le champ URL."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Règle la Largeur et la Hauteur sur la taille de ton canevas, en général 1920 et 1080. Clique sur OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "Fais glisser la source tout en haut de la liste, pour qu’elle passe par-dessus tout le reste."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "C’est gratuit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Pas de compte, pas de téléchargement, pas de filigrane et pas de logo sur ton stream."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ça marche sur Twitch, YouTube, Kick et TikTok Live ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Le compte à rebours fait partie de ta scène dans OBS ou Streamlabs, donc il apparaît partout où tu streames ou enregistres depuis là."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quel minuit est utilisé ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Celui de l’ordinateur sur lequel tourne OBS. Les viewers d’autres fuseaux horaires voient ton compte à rebours, pas le leur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce qu’il fait du bruit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. L’overlay est muet, donc ta musique et ta voix restent comme elles sont."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ça marche pour un stream vertical (9:16) ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Règle la source navigateur sur 1080 de large et 1920 de haut, ou sur la taille de ton canevas vertical."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Guides",
+     "item": "https://yorben.me/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Un compte à rebours du Nouvel An pour OBS et Streamlabs, avec feu d’artifice",
+     "item": "https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tous les guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Un compte à rebours du Nouvel An pour OBS et Streamlabs, avec feu d’artifice</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Colle un lien dans une source navigateur, et le compte à rebours jusqu’à 2027 flotte sur ton stream. Le feu d’artifice écrit les dix dernières secondes et, à minuit, tes propres mots. Gratuit, sans téléchargement, sans compte, sans filigrane.</p>
+      <div class="article-meta"><span>Par Yorben Vander Sleyen</span><span>•</span><span>Décembre 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs.jpg" width="1600" height="900" alt="Un stream du Nouvel An avec une caméra et un chat, et par-dessus 2027 écrit en feu d’artifice doré" loading="eager" decoding="async"><figcaption>L’overlay sur un stream d’exemple, juste après minuit. Seul le feu d’artifice vient du lien.</figcaption></figure>
+    <main class="article-body">
+<h2>Le lien</h2>
+<p>Le fond est transparent : seuls l’horloge et le feu d’artifice s’affichent par-dessus ton jeu, ta caméra ou ton écran.</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/fr/countdown/?overlay">https://yorben.me/new-year/fr/countdown/?overlay</button></p>
+<h2>L’ajouter dans OBS Studio</h2>
+<ol>
+<li><strong>Dans le panneau Sources, clique sur +</strong> et choisis <strong>Navigateur</strong>. Appelle la source Compte à rebours et clique sur OK.</li>
+<li><strong>Colle le lien</strong> dans le champ URL.</li>
+<li><strong>Règle la Largeur et la Hauteur</strong> sur la taille de ton canevas, en général 1920 et 1080. Clique sur OK.</li>
+<li><strong>Fais glisser la source tout en haut de la liste</strong>, pour qu’elle passe par-dessus tout le reste.</li>
+</ol>
+<h2>Dans Streamlabs Desktop</h2>
+<ol>
+<li><strong>Clique sur + à côté de Sources</strong> et choisis <strong>Browser Source</strong>.</li>
+<li><strong>Colle le lien</strong> comme URL et règle la largeur et la hauteur sur la taille de ton canevas.</li>
+<li><strong>Monte-la tout en haut</strong> de la liste des sources.</li>
+</ol>
+<h2>Tes propres mots à minuit</h2>
+<p>Mets-les à la fin du lien, avec %20 à la place de chaque espace. À minuit, le feu d’artifice les écrit juste après 2027 :</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/fr/countdown/?overlay#m=Bonne%20année%20le%20chat">https://yorben.me/new-year/fr/countdown/?overlay#m=Bonne%20année%20le%20chat</button></p>
+<h2>Teste avant le grand soir</h2>
+<p>Ce lien démarre l’horloge 20 secondes avant minuit, calculé pour ton propre fuseau horaire. Colle-le dans la même source, regarde le final, puis remets le lien normal :</p>
+<p><button class="brew" type="button" data-test data-copy="https://yorben.me/new-year/fr/countdown/?overlay&amp;now=2026-12-31T22:59:40Z">https://yorben.me/new-year/fr/countdown/?overlay&amp;now=2026-12-31T22:59:40Z</button></p>
+<p>N’oublie pas cette dernière étape : le lien de test commence toujours à 20 secondes.</p>
+<h2>Ce que voient tes viewers</h2>
+<ul>
+<li>Une grande horloge qui compte jusqu’à minuit sur ton propre ordinateur.</li>
+<li>Le prochain pays à passer en 2027. Quand il y arrive, son nom s’écrit en feu d’artifice.</li>
+<li>Les dix dernières secondes, une par une, en étincelles.</li>
+<li>2027, tes propres mots et le feu d’artifice. Ensuite, l’horloge continue vers le fuseau suivant.</li>
+<li>Pas de logo, pas de filigrane.</li>
+</ul>
+<figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs-clock.jpg" width="1600" height="900" alt="Le même stream avec une horloge à 00:00:24 au-dessus" loading="lazy" decoding="async"><figcaption>Le même stream, 24 secondes avant minuit.</figcaption></figure>
+<h2>De la neige sur ton stream et sur ton bureau</h2>
+<p>Après le Nouvel An, c’est encore l’hiver. Il y a aussi un <a href="/guides/overlay-neige-obs/">overlay de neige gratuit pour OBS</a> qui marche de la même façon. Et <a href="/frostline/">Frostline</a> est une app gratuite que j’ai faite pour Windows 10, 11 et Mac, qui fait neiger sur ton vrai bureau, avec de la neige qui s’accumule sur chaque fenêtre ouverte. Avec une capture d’écran dans OBS, tes viewers la voient aussi.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Microsoft Store"></a></p>
+<h2>Questions</h2>
+<h3>C’est gratuit ?</h3><p>Oui. Pas de compte, pas de téléchargement, pas de filigrane et pas de logo sur ton stream.</p><h3>Ça marche sur Twitch, YouTube, Kick et TikTok Live ?</h3><p>Oui. Le compte à rebours fait partie de ta scène dans OBS ou Streamlabs, donc il apparaît partout où tu streames ou enregistres depuis là.</p><h3>Quel minuit est utilisé ?</h3><p>Celui de l’ordinateur sur lequel tourne OBS. Les viewers d’autres fuseaux horaires voient ton compte à rebours, pas le leur.</p><h3>Est-ce qu’il fait du bruit ?</h3><p>Non. L’overlay est muet, donc ta musique et ta voix restent comme elles sont.</p><h3>Ça marche pour un stream vertical (9:16) ?</h3><p>Oui. Règle la source navigateur sur 1080 de large et 1920 de haut, ou sur la taille de ton canevas vertical.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Regarde-le d’abord en plein écran</strong>
+        <p>Le même compte à rebours, avec un village sous la neige. Joli aussi sur une télé.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/new-year/fr/countdown/">Ouvrir le compte à rebours</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Obtenir Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Autres guides</h2>
+    <div class="more"><a href="/guides/overlay-neige-obs/">Overlay de neige gratuit pour OBS et Streamlabs →</a><a href="/new-year/fr/">Envoie un feu d’artifice avec un prénom dedans →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Étudiant à l’Université d’Anvers. Crée des apps pour Mac, iPad et iPhone, et Frostline et Hup pour Mac et Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    // the test link: 20 seconds before midnight on the reader's own clock
+    document.querySelectorAll('[data-test]').forEach(b => { const y = new Date().getFullYear() + 1, d = new Date(y, 0, 1, 0, 0, 0); b.dataset.copy = b.textContent = b.dataset.copy.replace(/now=.*/, 'now=' + new Date(d - 20000).toISOString().replace('.000', '')); });
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => { btn.textContent = 'Copié'; setTimeout(() => { btn.textContent = label; }, 1600); });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1063,4 +1063,40 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/og/new-year/countdown-ko.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/guides/new-year-countdown-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/aftelklok-nieuwjaar-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/silvester-countdown-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/cuenta-atras-ano-nuevo-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/contagem-regressiva-ano-novo-obs/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/new-year/countdown-obs.jpg</image:loc></image:image>
+  </url>
 </urlset>

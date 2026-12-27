@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>New Year Countdown for OBS and Streamlabs (Free Overlay, Transparent) — Yorben</title>
+  <meta name="description" content="A free, transparent New Year countdown overlay for your stream. Paste one link into a Browser Source: the clock counts to your midnight, the last ten seconds are written in fireworks, and then the sky writes your own words.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/aftelklok-nieuwjaar-obs/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/silvester-countdown-obs/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/compte-a-rebours-nouvel-an-obs/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/cuenta-atras-ano-nuevo-obs/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/contagem-regressiva-ano-novo-obs/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/new-year-countdown-obs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/new-year-countdown-obs/">
+  <meta property="og:title" content="A New Year countdown for OBS and Streamlabs, with fireworks">
+  <meta property="og:description" content="A free, transparent New Year countdown overlay for your stream. Paste one link into a Browser Source: the clock counts to your midnight, the last ten seconds are written in fireworks, and then the sky writes your own words.">
+  <meta property="og:image" content="https://yorben.me/assets/work/new-year/countdown-obs.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "A New Year countdown for OBS and Streamlabs, with fireworks",
+   "description": "A free, transparent New Year countdown overlay for your stream. Paste one link into a Browser Source: the clock counts to your midnight, the last ten seconds are written in fireworks, and then the sky writes your own words.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://github.com/Yvsleyen00941"
+   },
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "image": "https://yorben.me/assets/work/new-year/countdown-obs.jpg",
+   "mainEntityOfPage": "https://yorben.me/guides/new-year-countdown-obs/"
+  },
+  {
+   "@type": "HowTo",
+   "name": "Add it in OBS Studio",
+   "inLanguage": "en",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "text": "In the Sources box, click + and choose Browser. Name it Countdown and click OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "text": "Paste the link in the URL field."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "text": "Set Width and Height to the size of your canvas, usually 1920 and 1080. Click OK."
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "text": "Drag it to the top of the Sources list, so it sits over everything else."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. No account, no download, no watermark and no logo on your stream."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on Twitch, YouTube, Kick and TikTok Live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The countdown is part of your OBS or Streamlabs scene, so it shows up wherever you stream or record from there."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which midnight does it use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The midnight of the computer that runs OBS. Viewers in other time zones see your countdown, not their own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it make sound?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The overlay is silent, so your music and your voice stay as they are."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it for a vertical (9:16) stream?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Set the Browser Source to 1080 wide and 1920 high, or whatever your vertical canvas is."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Guides",
+     "item": "https://yorben.me/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "A New Year countdown for OBS and Streamlabs, with fireworks",
+     "item": "https://yorben.me/guides/new-year-countdown-obs/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">A New Year countdown for OBS and Streamlabs, with fireworks</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Paste one link into a Browser Source and the countdown to 2027 floats over your stream. The last ten seconds are written in fireworks, and at midnight they write your own words. Free, no download, no account, no watermark.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs.jpg" width="1600" height="900" alt="A New Year stream with a camera and a chat, and over it 2027 written in golden fireworks" loading="eager" decoding="async"><figcaption>The overlay on an example stream, just after midnight. Only the fireworks come from the link.</figcaption></figure>
+    <main class="article-body">
+<h2>The link</h2>
+<p>The background is transparent, so only the clock and the fireworks show on top of your game, camera or screen:</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/countdown/?overlay">https://yorben.me/new-year/countdown/?overlay</button></p>
+<h2>Add it in OBS Studio</h2>
+<ol>
+<li><strong>In the Sources box, click +</strong> and choose <strong>Browser</strong>. Name it Countdown and click OK.</li>
+<li><strong>Paste the link</strong> in the URL field.</li>
+<li><strong>Set Width and Height</strong> to the size of your canvas, usually 1920 and 1080. Click OK.</li>
+<li><strong>Drag it to the top of the Sources list</strong>, so it sits over everything else.</li>
+</ol>
+<h2>Add it in Streamlabs Desktop</h2>
+<ol>
+<li><strong>Click + next to Sources</strong> and pick <strong>Browser Source</strong>.</li>
+<li><strong>Paste the link</strong> as the URL and set the width and height to your canvas size.</li>
+<li><strong>Move it to the top</strong> of the source list.</li>
+</ol>
+<h2>Your own words at midnight</h2>
+<p>Put them at the end of the link, with %20 for every space. At midnight the fireworks write them, right after 2027:</p>
+<p><button class="brew" type="button" data-copy="https://yorben.me/new-year/countdown/?overlay#m=Happy%20New%20Year%20chat">https://yorben.me/new-year/countdown/?overlay#m=Happy%20New%20Year%20chat</button></p>
+<h2>Test it before the big night</h2>
+<p>This link starts the clock 20 seconds before midnight, worked out for your own time zone. Paste it in the same source, watch the finale, and then put the normal link back:</p>
+<p><button class="brew" type="button" data-test data-copy="https://yorben.me/new-year/countdown/?overlay&amp;now=2026-12-31T22:59:40Z">https://yorben.me/new-year/countdown/?overlay&amp;now=2026-12-31T22:59:40Z</button></p>
+<p>Don’t forget that last step: the test link always starts at 20 seconds.</p>
+<h2>What your viewers see</h2>
+<ul>
+<li>A big clock that counts to midnight on your own computer.</li>
+<li>Which country gets to 2027 next. When it does, its name goes up in fireworks.</li>
+<li>The last ten seconds, one by one, in sparks.</li>
+<li>2027, your own words, and fireworks. Then it counts on to the next time zone.</li>
+<li>No logo and no watermark.</li>
+</ul>
+<figure class="guide-shot"><img src="/assets/work/new-year/countdown-obs-clock.jpg" width="1600" height="900" alt="The same stream with a clock at 00:00:24 above it" loading="lazy" decoding="async"><figcaption>The same stream, 24 seconds before midnight.</figcaption></figure>
+<h2>Snow on your stream and on your desktop</h2>
+<p>After New Year it’s still winter. There is a <a href="/guides/snow-overlay-obs/">free snow overlay for OBS</a> that works the same way. And <a href="/frostline/">Frostline</a> is a free app I made for Windows 10, 11 and Mac that lets it snow over your real desktop, with snow that piles up on every open window. With a Display Capture in OBS, your viewers see it too.</p>
+<p><a href="/frostline/store/" style="display: inline-block; line-height: 0;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Microsoft Store"></a></p>
+<h2>Questions</h2>
+<h3>Is it free?</h3><p>Yes. No account, no download, no watermark and no logo on your stream.</p><h3>Does it work on Twitch, YouTube, Kick and TikTok Live?</h3><p>Yes. The countdown is part of your OBS or Streamlabs scene, so it shows up wherever you stream or record from there.</p><h3>Which midnight does it use?</h3><p>The midnight of the computer that runs OBS. Viewers in other time zones see your countdown, not their own.</p><h3>Does it make sound?</h3><p>No. The overlay is silent, so your music and your voice stay as they are.</p><h3>Can I use it for a vertical (9:16) stream?</h3><p>Yes. Set the Browser Source to 1080 wide and 1920 high, or whatever your vertical canvas is.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Watch it full screen first</strong>
+        <p>The same countdown, with a snowy village under it. Also nice on a TV.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/new-year/countdown/">Open the countdown</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/">Get Frostline</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/snow-overlay-obs/">A free falling snow overlay for OBS and Streamlabs →</a><a href="/new-year/">Send somebody fireworks with their name in them →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    // the test link: 20 seconds before midnight on the reader's own clock
+    document.querySelectorAll('[data-test]').forEach(b => { const y = new Date().getFullYear() + 1, d = new Date(y, 0, 1, 0, 0, 0); b.dataset.copy = b.textContent = b.dataset.copy.replace(/now=.*/, 'now=' + new Date(d - 20000).toISOString().replace('.000', '')); });
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => { btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = label; }, 1600); });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
