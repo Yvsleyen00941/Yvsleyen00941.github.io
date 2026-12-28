@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🎆 Pháo hoa tặng bạn</title>
+  <meta name="description" content="Mở liên kết và châm ngòi. Hay nhất khi bật tiếng.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/new-year/vi/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/new-year/vi/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🎆 Pháo hoa tặng bạn">
+  <meta property="og:description" content="Mở liên kết và châm ngòi. Hay nhất khi bật tiếng.">
+  <meta property="og:image" content="https://yorben.me/assets/og/new-year/vi-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pháo hoa tặng bạn">
+  <meta name="twitter:description" content="Mở liên kết và châm ngòi. Hay nhất khi bật tiếng.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/new-year/vi-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/new-year/style.css?v=8ccaf55a">
+  <style>body, button, input, .btnx, .btn { font-family: "Be Vietnam Pro", Geist, system-ui, sans-serif; }</style>
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/new-year/vi/">yorben.me/new-year</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Bật tiếng</span></button>
+      
+      <button class="chip" id="leave" type="button">Đóng</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Có người đã bắn pháo hoa tặng bạn</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">Châm ngòi</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">Bắn pháo hoa tặng người khác</button>
+      <button class="btnx soft" id="other" type="button">Bắn pháo hoa tặng người khác</button>
+      <button class="btnx soft" id="again" type="button">Xem lại</button>
+      <a class="btnx soft" id="tovideo" href="/new-year/video/">Tạo thành video</a>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Viết lời chúc năm mới bằng pháo hoa</h2>
+      <p class="lead">Nhập một cái tên và xem nó nổ tung trên bầu trời. Rồi gửi liên kết.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>Gửi đến<input name="to" maxlength="24" placeholder="Mẹ" enterkeyhint="next"></label>
+          <label class="wide">Lời chúc<input name="m" maxlength="60" placeholder="Chúc mừng năm mới" enterkeyhint="next"></label>
+          <label>Người gửi<input name="from" maxlength="24" placeholder="Tên của bạn" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Sao chép liên kết</button></div>
+        </div>
+        <p class="all">Để trống tên thì một liên kết dùng được cho mọi người: story, trạng thái hoặc nhóm chat.</p>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/new-year/vi/open/" target="_blank" rel="noopener">Xem người nhận sẽ thấy gì</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"font": "Be Vietnam Pro", "chat": "", "hello": "Chúc mừng năm mới", "copied": "Đã sao chép liên kết. Hãy dán vào cuộc trò chuyện.", "sent": "Đã gửi. Bắn thêm một quả nữa nhé?", "send": "Gửi", "soundOn": "Bật tiếng", "soundOff": "Tắt tiếng", "count": "còn {t} đến năm mới", "countDays": "còn {d} ngày {t} đến năm mới", "until": "đến {y}", "shareFrom": "{from} đã bắn pháo hoa tặng bạn", "shareSomeone": "Có người đã bắn pháo hoa tặng bạn", "openFrom": "{from} đã bắn pháo hoa tặng bạn", "openSomeone": "Có người đã bắn pháo hoa tặng bạn", "openFor": "Tặng {to}", "back": "Gửi lại cho {from}", "lang": "vi", "home": "/new-year/vi/", "open": true};</script>
+  <script src="/new-year/fireworks.js?v=690a3cf6"></script>
+  <script src="/new-year/ui.js?v=0f9c8428"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
