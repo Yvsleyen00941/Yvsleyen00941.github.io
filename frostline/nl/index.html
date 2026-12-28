@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frostline: sneeuw op je bureaublad, gratis voor Windows en Mac</title>
+  <meta name="description" content="Gratis app voor Windows en Mac: het sneeuwt op je bureaublad, de sneeuw blijft op je vensters liggen en een klein rood sneeuwploegje ruimt alles op. Open source, zonder account.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/frostline/nl/">
+  <!-- langs -->
+  <link rel="alternate" hreflang="en" href="https://yorben.me/frostline/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/frostline/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/frostline/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/frostline/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/frostline/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/frostline/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/frostline/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/frostline/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/frostline/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/frostline/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/frostline/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/frostline/ru/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/frostline/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/frostline/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/frostline/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/frostline/">
+  <!-- /langs -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/xml" title="Frostline PAD XML" href="https://yorben.me/frostline-pad.xml">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/frostline/nl/">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:title" content="Frostline: sneeuw op je bureaublad, gratis voor Windows en Mac">
+  <meta property="og:description" content="Gratis app voor Windows en Mac: het sneeuwt op je bureaublad, de sneeuw blijft op je vensters liggen en een klein rood sneeuwploegje ruimt alles op. Open source, zonder account.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frostline: sneeuw op je bureaublad, gratis voor Windows en Mac">
+  <meta name="twitter:description" content="Gratis app voor Windows en Mac: het sneeuwt op je bureaublad, de sneeuw blijft op je vensters liggen en een klein rood sneeuwploegje ruimt alles op. Open source, zonder account.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+  <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
+    @media (min-width: 768px) { .app-shell { width: min(840px, 100% - 64px); padding: 48px 0 120px; } }
+    .app-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); font-size: 14px; font-weight: 500; }
+    .app-nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .app-nav a:hover { color: var(--ink); }
+    .detail { display: block !important; padding: 0 !important; max-width: 100% !important; }
+    .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
+    .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; text-align: left; margin-bottom: 18px; }
+    .dl-col { padding: 16px; border-radius: 12px; border: 1px solid var(--hairline); background: rgba(255, 255, 255, 0.55); display: flex; flex-direction: column; gap: 8px; }
+    .dl-col h4 { font-size: 15px; font-weight: 600; color: var(--ink); margin: 0 0 2px; }
+    .dl-col .btn { justify-content: center; }
+    .dl-col small { font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 560px) { .dl-grid { grid-template-columns: 1fr; } }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 8px 0 44px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .faq .faq-langs { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+  </style>
+  <!-- Schema.org SoftwareApplication -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://yorben.me/frostline/#app",
+   "name": "Frostline",
+   "alternateName": [
+    "Frostline snow app",
+    "Frostline desktop snow"
+   ],
+   "url": "https://yorben.me/frostline/nl/",
+   "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+   "applicationCategory": "DesktopEnhancementApplication",
+   "applicationSubCategory": "Desktop snow effect",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD"
+   },
+   "isAccessibleForFree": true,
+   "license": "https://opensource.org/licenses/MIT",
+   "downloadUrl": [
+    "https://apps.microsoft.com/detail/9NZHKQNK4CG5",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe"
+   ],
+   "softwareVersion": "0.1.2",
+   "datePublished": "2026-12-04",
+   "description": "Gratis app voor Windows en Mac: het sneeuwt op je bureaublad, de sneeuw blijft op je vensters liggen en een klein rood sneeuwploegje ruimt alles op. Open source, zonder account.",
+   "featureList": [
+    "Sneeuw waar hij zou landen. Vlokken blijven liggen op de bovenrand van elk open venster en worden zachte hopen die over de voorkant hangen.",
+    "Een ploegje dat echt duwt. Elk uur, of wanneer je het vraagt, rijdt een klein rood ploegje over elke rand. De sneeuw hoopt zich op voor de schuif en valt over de kant.",
+    "Bury my desktop. Twintig seconden sneeuwstorm: onderaan groeien hopen, in de hoeken komt ijs. Daarna rijden de ploegjes binnen.",
+    "Sneeuw die je kan aanraken. Veeg met je muis door een hoop en hij stuift weg. Slinger een venster en de sneeuw vliegt eraf."
+   ],
+   "screenshot": "https://yorben.me/assets/work/frostline/plows.webp",
+   "image": "https://yorben.me/assets/og/frostline.jpg",
+   "sameAs": [
+    "https://github.com/Yvsleyen00941/Frostline"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://yorben.me",
+    "sameAs": [
+     "https://github.com/Yvsleyen00941",
+     "https://x.com/SleyenVander"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Frostline: Sneeuw stapelt zich op je vensters op. Een klein rood ploegje komt ruimen.",
+   "description": "Frostline in dertien seconden, zonder geluid. De sneeuwstorm loopt drie keer zo snel.",
+   "thumbnailUrl": "https://yorben.me/assets/work/frostline/video-poster.jpg",
+   "contentUrl": "https://yorben.me/assets/work/frostline/frostline.mp4",
+   "uploadDate": "2026-12-04T12:00:00Z",
+   "duration": "PT13S",
+   "inLanguage": "nl"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Hoe laat ik het sneeuwen op mijn Windows-bureaublad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Haal Frostline gratis uit de Microsoft Store (Windows 10 of 11, 64-bit). Zo krijg je geen SmartScreen-waarschuwing en blijft de app vanzelf up-to-date. Het sneeuwvlokje staat daarna naast de klok."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "En op een Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Download Frostline (Apple silicon of Intel), sleep het naar Programma’s en open het. De app is niet genotariseerd door Apple: ga de eerste keer naar Systeeminstellingen → Privacy en beveiliging en klik op ‘Open toch’. Vanaf macOS 12."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Frostline echt gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Gratis en open source onder de MIT-licentie, zonder account en zonder aankopen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Zit de sneeuw in de weg als ik klik?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nee. De sneeuw ligt in een doorzichtige laag en je klikken gaan er gewoon doorheen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wordt mijn computer trager?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Frostline slaapt als er niets te tekenen valt. Op een oudere computer kies je Balanced of Battery onder Settings → Quality."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hoe stop ik de sneeuw?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Klik op het sneeuwvlokje: Clear snow now smelt alles weg, Snooze pauzeert, Quit Frostline sluit de app af."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan ik de sneeuw proberen zonder iets te installeren?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja, gewoon in je browser, ook op volledig scherm."
+     }
+    }
+   ],
+   "inLanguage": "nl"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://yorben.me/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Frostline",
+     "item": "https://yorben.me/frostline/nl/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="app-nav">
+      <a href="https://yorben.me">← yorben.me</a>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://yorben.me/cockpit/">Cockpit</a>
+        <a href="https://yorben.me/tape/">Tape</a>
+        <a href="https://yorben.me/rime/">Rime</a>
+        <a href="https://yorben.me/veil/">Veil</a>
+        <a href="https://yorben.me/frostline/">Frostline</a>
+        <a href="https://yorben.me/selkie/">Selkie</a>
+        <a href="https://yorben.me/hup/">Hup</a>
+        <a href="https://yorben.me/needle/">Needle</a>
+        <a href="https://yorben.me/waybill/">Waybill</a>
+      </div>
+    </nav>
+
+    <article class="detail c-frostline" id="detail-frostline" data-detail="frostline">
+        <header class="detail-head">
+          <img class="app-icon lg" src="/assets/icons/frostline.webp" width="256" height="256" alt="Frostline app icon">
+          <div>
+            <h1 class="detail-title">Frostline</h1>
+            <p class="detail-tag">Sneeuw stapelt zich op je vensters op. Een klein rood ploegje komt ruimen.</p>
+          </div>
+        </header>
+        <p class="detail-intro">Frostline is een gratis app die het laat sneeuwen op je Windows- of Mac-bureaublad terwijl je werkt. De vlokken landen boven op elk open venster en stapelen zich op, en elk uur duwt een klein rood sneeuwploegje ze eraf. Frostline is open source, vraagt geen speciale rechten en gaat nooit online.</p>
+        <p class="press-line">Gezien op <a href="https://www.appletips.nl/frostline-sneeuw-mac/" target="_blank" rel="noopener">appletips.nl</a>.</p>
+        <p class="snowfield-note" style="margin:18px 0 22px;padding:13px 18px;border-radius:14px;background:#dfe7f6;color:#26334f;font-size:16px;line-height:1.5"><strong>Nieuw:</strong> <a href="/snowfield/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Eén sneeuwveld voor de hele wereld</a>, een kaart onder de sneeuw waar iedereen samen in tekent, live. <span data-tot="2026-12-25T18:00Z">Op 24 december vliegt de Kerstman erover: <a href="/santa/nl/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Waar is de Kerstman nu?</a></span> <span data-tot="2027-01-03T00:00Z">Voor nieuwjaar: <a href="/new-year/nl/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">schrijf een naam in vuurwerk en stuur de link</a>, of zet de <a href="/new-year/nl/countdown/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">aftelklok naar middernacht</a> op je grote scherm. <a href="/new-year/nl/video/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Een nieuwjaarsfilmpje met je naam in vuurwerk</a>.</span></p>
+        <div class="detail-meta">
+          <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">WebGL2 · Electron</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Download voor Mac (.dmg)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="/frostline/store/">Download voor Windows (Microsoft Store)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">★ Ster op GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/frostline/nl/">Link kopiëren</button>
+        </div>
+        <script>(function(){if(!/Windows/.test(navigator.userAgent))return;var m=document.currentScript.previousElementSibling,a=m&&m.querySelectorAll('a.btn');if(!a||a.length<2)return;var mac=a[0],win=a[1];if(!/Mac/.test(mac.textContent)||!/Windows/.test(win.textContent))return;win.style.marginLeft='';mac.style.marginLeft='0';m.insertBefore(win,mac);})();</script>
+        <p class="alt-links">Mac met Intel-chip? <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Neem de Intel-versie</a>. Windows zonder Store? Neem het <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">installatiebestand (.exe)</a> of de <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">portable .exe</a>.</p>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline 📋</button>
+        </p>
+        <p style="margin: -14px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Scoop:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline">scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Na de sneeuwstorm rukken de ploegjes uit: één op elk venster, en een grote voor de grond.">
+          <figcaption>Na de sneeuwstorm rukken de ploegjes uit: één op elk venster, en een grote voor de grond.</figcaption>
+        </figure>
+
+        <figure class="shot shot-hero">
+          <video id="frostline-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1280" height="800" poster="/assets/work/frostline/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Sneeuw stapelt zich op je vensters op. Een klein rood ploegje komt ruimen.">
+            <source src="/assets/work/frostline/frostline.mp4" type="video/mp4">
+          </video>
+          <figcaption>Frostline in dertien seconden, zonder geluid. De sneeuwstorm loopt drie keer zo snel.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Sneeuw waar hij zou landen.</strong> Vlokken blijven liggen op de bovenrand van elk open venster en worden zachte hopen die over de voorkant hangen.</li>
+          <li><strong>Een ploegje dat echt duwt.</strong> Elk uur, of wanneer je het vraagt, rijdt een klein rood ploegje over elke rand. De sneeuw hoopt zich op voor de schuif en valt over de kant.</li>
+          <li><strong>Bury my desktop.</strong> Twintig seconden sneeuwstorm: onderaan groeien hopen, in de hoeken komt ijs. Daarna rijden de ploegjes binnen.</li>
+          <li><strong>Sneeuw die je kan aanraken.</strong> Veeg met je muis door een hoop en hij stuift weg. Slinger een venster en de sneeuw vliegt eraf.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Na een kwartier: sneeuw op elk venster."><figcaption>Na een kwartier: sneeuw op elk venster.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/blizzard.webp" width="1800" height="1125" alt="Bury my desktop: twintig seconden sneeuwstorm."><figcaption>Bury my desktop: twintig seconden sneeuwstorm.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.349"><img loading="lazy" decoding="async" src="/assets/work/frostline/folders.webp" width="1160" height="860" alt="Acht winterse mapsymbolen. Eén klik zet het origineel terug."><figcaption>Acht winterse mapsymbolen. Eén klik zet het origineel terug.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.625"><img loading="lazy" decoding="async" src="/assets/work/frostline/panel.webp" width="2000" height="1231" alt="Het venster van Frostline, via het sneeuwvlokje in de menubalk."><figcaption>Het venster van Frostline, via het sneeuwvlokje in de menubalk.</figcaption></figure>
+          </div>
+        </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Vragen</h2>
+          <h3>Hoe laat ik het sneeuwen op mijn Windows-bureaublad?</h3>
+          <p>Haal Frostline gratis uit de <a href="/frostline/store/">Microsoft Store</a> (Windows 10 of 11, 64-bit). Zo krijg je geen SmartScreen-waarschuwing en blijft de app vanzelf up-to-date. Het sneeuwvlokje staat daarna naast de klok.</p>
+          <h3>En op een Mac?</h3>
+          <p>Download Frostline (Apple silicon of Intel), sleep het naar Programma’s en open het. De app is niet genotariseerd door Apple: ga de eerste keer naar Systeeminstellingen → Privacy en beveiliging en klik op ‘Open toch’. Vanaf macOS 12.</p>
+          <h3>Is Frostline echt gratis?</h3>
+          <p>Ja. Gratis en open source onder de MIT-licentie, zonder account en zonder aankopen.</p>
+          <h3>Zit de sneeuw in de weg als ik klik?</h3>
+          <p>Nee. De sneeuw ligt in een doorzichtige laag en je klikken gaan er gewoon doorheen.</p>
+          <h3>Wordt mijn computer trager?</h3>
+          <p>Frostline slaapt als er niets te tekenen valt. Op een oudere computer kies je Balanced of Battery onder Settings → Quality.</p>
+          <h3>Hoe stop ik de sneeuw?</h3>
+          <p>Klik op het sneeuwvlokje: Clear snow now smelt alles weg, Snooze pauzeert, Quit Frostline sluit de app af.</p>
+          <h3>Kan ik de sneeuw proberen zonder iets te installeren?</h3>
+          <p>Ja, <a href="/let-it-snow/">gewoon in je browser</a>, ook op volledig scherm.</p>
+          <p class="faq-langs">Gidsen: <a href="/guides/sneeuw-op-je-bureaublad/">Zo laat je het sneeuwen op je bureaublad (Mac en Windows, gratis)</a></p>
+        </section>
+      </article>
+
+    <div class="download-card">
+      <h3>Frostline downloaden</h3>
+      <p>Gratis en open source, voor Windows en Mac.</p>
+      <div class="dl-grid">
+        <div class="dl-col">
+          <h4>Mac</h4>
+          <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Apple silicon (.dmg)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Intel (.dmg)</a>
+          <small>Vanaf macOS 12. Niet genotariseerd: de eerste keer Systeeminstellingen → Privacy en beveiliging → ‘Open toch’.</small>
+        </div>
+        <div class="dl-col">
+          <h4>Windows</h4>
+          <a href="/frostline/store/" style="align-self: center; line-height: 0; border-radius: 6px;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">Installatie (.exe)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">Portable (.exe)</a>
+          <small>Windows 10 of 11, 64-bit. De Store-versie installeert zonder waarschuwing en blijft up-to-date. Bij de .exe-bestanden: Meer info → Toch uitvoeren.</small>
+        </div>
+      </div>
+      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">Code op GitHub ★</a>
+      </div>
+      <div style="margin-top: 16px;">
+        <code style="display: inline-block; padding: 7px 14px; background: rgba(0,0,0,0.05); border-radius: 8px; font-family: 'Geist Mono', monospace; font-size: 13px; color: var(--ink); border: 1px solid var(--hairline); cursor: pointer;" onclick="navigator.clipboard.writeText('brew install --cask yvsleyen00941/tap/frostline'); this.innerText = 'Gekopieerd'; setTimeout(() => this.innerText = 'brew install --cask yvsleyen00941/tap/frostline', 2000);">brew install --cask yvsleyen00941/tap/frostline</code>
+      </div>
+    </div>
+    <!-- lang-row --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/frostline/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/frostline/de/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/frostline/fr/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/frostline/es/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/frostline/pt/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/frostline/it/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/frostline/pl/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/frostline/tr/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/frostline/id/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/frostline/hi/" hreflang="hi" lang="hi" style="color:var(--muted)">हिन्दी</a> · <a href="/frostline/ru/" hreflang="ru" lang="ru" style="color:var(--muted)">Русский</a> · <a href="/frostline/ja/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/frostline/ko/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/frostline/zh/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /lang-row -->
+  </div>
+
+  <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('frostline-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = "Gekopieerd";
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+
+  <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-try="/let-it-snow/" data-try-label="Probeer de sneeuw hier" data-text="Je zit op je telefoon. Frostline is een app voor Windows en Mac: stuur deze pagina naar je computer en download hem daar." data-send="Stuur naar mijn computer" data-sent="Link gekopieerd. Stuur hem naar jezelf"></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+  <script defer src="/assets/kofi.js"></script>
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frostline: neve sul desktop, gratis per Windows e Mac</title>
+  <meta name="description" content="App gratis per Windows e Mac: nevica sul tuo desktop, la neve si accumula sulle finestre e un piccolo spazzaneve rosso la porta via. Open source, senza account.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/frostline/it/">
+  <!-- langs -->
+  <link rel="alternate" hreflang="en" href="https://yorben.me/frostline/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/frostline/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/frostline/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/frostline/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/frostline/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/frostline/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/frostline/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/frostline/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/frostline/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/frostline/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/frostline/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/frostline/ru/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/frostline/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/frostline/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/frostline/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/frostline/">
+  <!-- /langs -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/xml" title="Frostline PAD XML" href="https://yorben.me/frostline-pad.xml">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/frostline/it/">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Frostline: neve sul desktop, gratis per Windows e Mac">
+  <meta property="og:description" content="App gratis per Windows e Mac: nevica sul tuo desktop, la neve si accumula sulle finestre e un piccolo spazzaneve rosso la porta via. Open source, senza account.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frostline: neve sul desktop, gratis per Windows e Mac">
+  <meta name="twitter:description" content="App gratis per Windows e Mac: nevica sul tuo desktop, la neve si accumula sulle finestre e un piccolo spazzaneve rosso la porta via. Open source, senza account.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+  <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
+    @media (min-width: 768px) { .app-shell { width: min(840px, 100% - 64px); padding: 48px 0 120px; } }
+    .app-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); font-size: 14px; font-weight: 500; }
+    .app-nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .app-nav a:hover { color: var(--ink); }
+    .detail { display: block !important; padding: 0 !important; max-width: 100% !important; }
+    .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
+    .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; text-align: left; margin-bottom: 18px; }
+    .dl-col { padding: 16px; border-radius: 12px; border: 1px solid var(--hairline); background: rgba(255, 255, 255, 0.55); display: flex; flex-direction: column; gap: 8px; }
+    .dl-col h4 { font-size: 15px; font-weight: 600; color: var(--ink); margin: 0 0 2px; }
+    .dl-col .btn { justify-content: center; }
+    .dl-col small { font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 560px) { .dl-grid { grid-template-columns: 1fr; } }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 8px 0 44px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .faq .faq-langs { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+  </style>
+  <!-- Schema.org SoftwareApplication -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://yorben.me/frostline/#app",
+   "name": "Frostline",
+   "alternateName": [
+    "Frostline snow app",
+    "Frostline desktop snow"
+   ],
+   "url": "https://yorben.me/frostline/it/",
+   "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+   "applicationCategory": "DesktopEnhancementApplication",
+   "applicationSubCategory": "Desktop snow effect",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD"
+   },
+   "isAccessibleForFree": true,
+   "license": "https://opensource.org/licenses/MIT",
+   "downloadUrl": [
+    "https://apps.microsoft.com/detail/9NZHKQNK4CG5",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe"
+   ],
+   "softwareVersion": "0.1.2",
+   "datePublished": "2026-12-04",
+   "description": "App gratis per Windows e Mac: nevica sul tuo desktop, la neve si accumula sulle finestre e un piccolo spazzaneve rosso la porta via. Open source, senza account.",
+   "featureList": [
+    "Neve dove cadrebbe davvero. I fiocchi si posano sul bordo superiore di ogni finestra e formano cumuli morbidi che sporgono davanti.",
+    "Uno spazzaneve che spinge sul serio. Ogni ora, o quando vuoi, un piccolo mezzo rosso percorre ogni bordo. La neve si ammucchia davanti alla lama e cade di lato.",
+    "Bury my desktop. Venti secondi di bufera: i cumuli salgono dal basso e il ghiaccio cresce negli angoli. Poi entrano gli spazzaneve.",
+    "Neve da toccare. Passa il puntatore in un cumulo e vola via. Lancia una finestra e la sua neve schizza."
+   ],
+   "screenshot": "https://yorben.me/assets/work/frostline/plows.webp",
+   "image": "https://yorben.me/assets/og/frostline.jpg",
+   "sameAs": [
+    "https://github.com/Yvsleyen00941/Frostline"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://yorben.me",
+    "sameAs": [
+     "https://github.com/Yvsleyen00941",
+     "https://x.com/SleyenVander"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Frostline: La neve si accumula sulle finestre. Un piccolo spazzaneve rosso passa a pulire.",
+   "description": "Frostline in tredici secondi, senza audio. La bufera va al triplo della velocità.",
+   "thumbnailUrl": "https://yorben.me/assets/work/frostline/video-poster.jpg",
+   "contentUrl": "https://yorben.me/assets/work/frostline/frostline.mp4",
+   "uploadDate": "2026-12-04T12:00:00Z",
+   "duration": "PT13S",
+   "inLanguage": "it"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Come faccio nevicare sul desktop di Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Installa Frostline gratis dal Microsoft Store (Windows 10 o 11, 64 bit): nessun avviso SmartScreen e aggiornamenti automatici. Il fiocco compare vicino all’orologio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "E sul Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Scarica Frostline (Apple silicon o Intel), trascinalo in Applicazioni e aprilo. L’app non è autenticata da Apple: la prima volta vai in Impostazioni di Sistema → Privacy e sicurezza e fai clic su “Apri comunque”. Da macOS 12."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "È davvero gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. Gratis e open source con licenza MIT, senza account e senza acquisti."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La neve dà fastidio quando faccio clic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. È disegnata in un livello trasparente e i clic ci passano attraverso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Il computer rallenta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Frostline dorme quando non c’è niente da disegnare. Su un computer vecchio scegli Balanced o Battery in Settings → Quality."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Come fermo la neve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fai clic sul fiocco: Clear snow now scioglie tutto, Snooze mette in pausa, Quit Frostline chiude l’app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso provarla senza installare niente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, nel browser, anche a schermo intero."
+     }
+    }
+   ],
+   "inLanguage": "it"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://yorben.me/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Frostline",
+     "item": "https://yorben.me/frostline/it/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="app-nav">
+      <a href="https://yorben.me">← yorben.me</a>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://yorben.me/cockpit/">Cockpit</a>
+        <a href="https://yorben.me/tape/">Tape</a>
+        <a href="https://yorben.me/rime/">Rime</a>
+        <a href="https://yorben.me/veil/">Veil</a>
+        <a href="https://yorben.me/frostline/">Frostline</a>
+        <a href="https://yorben.me/selkie/">Selkie</a>
+        <a href="https://yorben.me/hup/">Hup</a>
+        <a href="https://yorben.me/needle/">Needle</a>
+        <a href="https://yorben.me/waybill/">Waybill</a>
+      </div>
+    </nav>
+
+    <article class="detail c-frostline" id="detail-frostline" data-detail="frostline">
+        <header class="detail-head">
+          <img class="app-icon lg" src="/assets/icons/frostline.webp" width="256" height="256" alt="Frostline app icon">
+          <div>
+            <h1 class="detail-title">Frostline</h1>
+            <p class="detail-tag">La neve si accumula sulle finestre. Un piccolo spazzaneve rosso passa a pulire.</p>
+          </div>
+        </header>
+        <p class="detail-intro">Frostline è un’app gratis che fa nevicare sul desktop di Windows o del Mac mentre lavori. I fiocchi si posano sopra ogni finestra aperta e si accumulano, e ogni ora un piccolo spazzaneve rosso li spinge via. Frostline è open source, non chiede permessi speciali e non va mai online.</p>
+        <p class="snowfield-note" style="margin:18px 0 22px;padding:13px 18px;border-radius:14px;background:#dfe7f6;color:#26334f;font-size:16px;line-height:1.5"><strong>Novità:</strong> <a href="/snowfield/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Un campo di neve per tutto il mondo</a>, una mappa innevata in cui tutti disegnano insieme, dal vivo. <span data-tot="2026-12-25T18:00Z">Il 24 dicembre ci vola sopra Babbo Natale: <a href="/santa/it/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Dov'è Babbo Natale adesso?</a></span> <span data-tot="2027-01-03T00:00Z">Per Capodanno: <a href="/new-year/it/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">scrivi un nome con i fuochi d’artificio e manda il link</a>, oppure metti il <a href="/new-year/it/countdown/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">conto alla rovescia per mezzanotte</a> sullo schermo grande. <a href="/new-year/it/video/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">Un video di buon anno con il tuo nome nei fuochi d’artificio</a>.</span></p>
+        <div class="detail-meta">
+          <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">WebGL2 · Electron</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Scarica per Mac (.dmg)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="/frostline/store/">Scarica per Windows (Microsoft Store)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">★ Stella su GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/frostline/it/">Copia il link</button>
+        </div>
+        <script>(function(){if(!/Windows/.test(navigator.userAgent))return;var m=document.currentScript.previousElementSibling,a=m&&m.querySelectorAll('a.btn');if(!a||a.length<2)return;var mac=a[0],win=a[1];if(!/Mac/.test(mac.textContent)||!/Windows/.test(win.textContent))return;win.style.marginLeft='';mac.style.marginLeft='0';m.insertBefore(win,mac);})();</script>
+        <p class="alt-links">Mac con chip Intel? <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Prendi la versione Intel</a>. Windows senza Store? Usa l’<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">installer (.exe)</a> o l’<a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">.exe portatile</a>.</p>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline 📋</button>
+        </p>
+        <p style="margin: -14px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Scoop:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline">scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="Dopo la bufera arrivano gli spazzaneve: uno su ogni finestra e uno grande per terra.">
+          <figcaption>Dopo la bufera arrivano gli spazzaneve: uno su ogni finestra e uno grande per terra.</figcaption>
+        </figure>
+
+        <figure class="shot shot-hero">
+          <video id="frostline-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1280" height="800" poster="/assets/work/frostline/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="La neve si accumula sulle finestre. Un piccolo spazzaneve rosso passa a pulire.">
+            <source src="/assets/work/frostline/frostline.mp4" type="video/mp4">
+          </video>
+          <figcaption>Frostline in tredici secondi, senza audio. La bufera va al triplo della velocità.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Neve dove cadrebbe davvero.</strong> I fiocchi si posano sul bordo superiore di ogni finestra e formano cumuli morbidi che sporgono davanti.</li>
+          <li><strong>Uno spazzaneve che spinge sul serio.</strong> Ogni ora, o quando vuoi, un piccolo mezzo rosso percorre ogni bordo. La neve si ammucchia davanti alla lama e cade di lato.</li>
+          <li><strong>Bury my desktop.</strong> Venti secondi di bufera: i cumuli salgono dal basso e il ghiaccio cresce negli angoli. Poi entrano gli spazzaneve.</li>
+          <li><strong>Neve da toccare.</strong> Passa il puntatore in un cumulo e vola via. Lancia una finestra e la sua neve schizza.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Dopo un quarto d’ora: neve su ogni finestra."><figcaption>Dopo un quarto d’ora: neve su ogni finestra.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/blizzard.webp" width="1800" height="1125" alt="Bury my desktop: venti secondi di bufera."><figcaption>Bury my desktop: venti secondi di bufera.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.349"><img loading="lazy" decoding="async" src="/assets/work/frostline/folders.webp" width="1160" height="860" alt="Otto icone invernali per le cartelle. Un clic rimette l’originale."><figcaption>Otto icone invernali per le cartelle. Un clic rimette l’originale.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.625"><img loading="lazy" decoding="async" src="/assets/work/frostline/panel.webp" width="2000" height="1231" alt="Il pannello di Frostline, dal fiocco nella barra dei menu."><figcaption>Il pannello di Frostline, dal fiocco nella barra dei menu.</figcaption></figure>
+          </div>
+        </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Domande</h2>
+          <h3>Come faccio nevicare sul desktop di Windows?</h3>
+          <p>Installa Frostline gratis dal <a href="/frostline/store/">Microsoft Store</a> (Windows 10 o 11, 64 bit): nessun avviso SmartScreen e aggiornamenti automatici. Il fiocco compare vicino all’orologio.</p>
+          <h3>E sul Mac?</h3>
+          <p>Scarica Frostline (Apple silicon o Intel), trascinalo in Applicazioni e aprilo. L’app non è autenticata da Apple: la prima volta vai in Impostazioni di Sistema → Privacy e sicurezza e fai clic su “Apri comunque”. Da macOS 12.</p>
+          <h3>È davvero gratis?</h3>
+          <p>Sì. Gratis e open source con licenza MIT, senza account e senza acquisti.</p>
+          <h3>La neve dà fastidio quando faccio clic?</h3>
+          <p>No. È disegnata in un livello trasparente e i clic ci passano attraverso.</p>
+          <h3>Il computer rallenta?</h3>
+          <p>Frostline dorme quando non c’è niente da disegnare. Su un computer vecchio scegli Balanced o Battery in Settings → Quality.</p>
+          <h3>Come fermo la neve?</h3>
+          <p>Fai clic sul fiocco: Clear snow now scioglie tutto, Snooze mette in pausa, Quit Frostline chiude l’app.</p>
+          <h3>Posso provarla senza installare niente?</h3>
+          <p>Sì, <a href="/let-it-snow/">nel browser</a>, anche a schermo intero.</p>
+          <p class="faq-langs">Guide: <a href="/guides/neve-sul-desktop/">Come far nevicare sul desktop (Mac e Windows, gratis)</a></p>
+        </section>
+      </article>
+
+    <div class="download-card">
+      <h3>Scarica Frostline</h3>
+      <p>Gratis e open source, per Windows e Mac.</p>
+      <div class="dl-grid">
+        <div class="dl-col">
+          <h4>Mac</h4>
+          <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Apple silicon (.dmg)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Intel (.dmg)</a>
+          <small>Da macOS 12. Non autenticata da Apple: la prima volta Impostazioni di Sistema → Privacy e sicurezza → “Apri comunque”.</small>
+        </div>
+        <div class="dl-col">
+          <h4>Windows</h4>
+          <a href="/frostline/store/" style="align-self: center; line-height: 0; border-radius: 6px;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">Installer (.exe)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">Portatile (.exe)</a>
+          <small>Windows 10 o 11, 64 bit. La versione dello Store si installa senza avvisi e si aggiorna da sola. Per i file .exe: Ulteriori informazioni → Esegui comunque.</small>
+        </div>
+      </div>
+      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">Codice su GitHub ★</a>
+      </div>
+      <div style="margin-top: 16px;">
+        <code style="display: inline-block; padding: 7px 14px; background: rgba(0,0,0,0.05); border-radius: 8px; font-family: 'Geist Mono', monospace; font-size: 13px; color: var(--ink); border: 1px solid var(--hairline); cursor: pointer;" onclick="navigator.clipboard.writeText('brew install --cask yvsleyen00941/tap/frostline'); this.innerText = 'Copiato'; setTimeout(() => this.innerText = 'brew install --cask yvsleyen00941/tap/frostline', 2000);">brew install --cask yvsleyen00941/tap/frostline</code>
+      </div>
+    </div>
+    <!-- lang-row --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/frostline/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/frostline/de/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/frostline/fr/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/frostline/es/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/frostline/pt/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/frostline/nl/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/frostline/pl/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/frostline/tr/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/frostline/id/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/frostline/hi/" hreflang="hi" lang="hi" style="color:var(--muted)">हिन्दी</a> · <a href="/frostline/ru/" hreflang="ru" lang="ru" style="color:var(--muted)">Русский</a> · <a href="/frostline/ja/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/frostline/ko/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/frostline/zh/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /lang-row -->
+  </div>
+
+  <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('frostline-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = "Copiato";
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+
+  <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-try="/let-it-snow/" data-try-label="Prova la neve qui" data-text="Sei al telefono. Frostline è un’app per Windows e Mac: manda questa pagina al tuo computer e scaricala lì." data-send="Manda al mio computer" data-sent="Link copiato. Mandalo a te"></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+  <script defer src="/assets/kofi.js"></script>
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

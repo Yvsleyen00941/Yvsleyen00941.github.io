@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Frostline: 바탕화면에 눈이 쌓이는 무료 앱 (Windows, 맥)</title>
+  <meta name="description" content="Windows와 맥용 무료 앱. 바탕화면에 눈이 내려 열린 창 위에 쌓이고, 작은 빨간 제설차가 와서 치워요. 오픈 소스, 계정 필요 없음.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/frostline/ko/">
+  <!-- langs -->
+  <link rel="alternate" hreflang="en" href="https://yorben.me/frostline/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/frostline/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/frostline/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/frostline/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/frostline/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/frostline/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/frostline/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/frostline/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/frostline/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/frostline/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/frostline/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/frostline/ru/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/frostline/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/frostline/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/frostline/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/frostline/">
+  <!-- /langs -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/xml" title="Frostline PAD XML" href="https://yorben.me/frostline-pad.xml">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/frostline/ko/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="Frostline: 바탕화면에 눈이 쌓이는 무료 앱 (Windows, 맥)">
+  <meta property="og:description" content="Windows와 맥용 무료 앱. 바탕화면에 눈이 내려 열린 창 위에 쌓이고, 작은 빨간 제설차가 와서 치워요. 오픈 소스, 계정 필요 없음.">
+  <meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frostline: 바탕화면에 눈이 쌓이는 무료 앱 (Windows, 맥)">
+  <meta name="twitter:description" content="Windows와 맥용 무료 앱. 바탕화면에 눈이 내려 열린 창 위에 쌓이고, 작은 빨간 제설차가 와서 치워요. 오픈 소스, 계정 필요 없음.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+  <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    body, .btn, .detail-title, .chip { font-family: Geist, "Noto Sans KR", system-ui, sans-serif; }
+    .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
+    @media (min-width: 768px) { .app-shell { width: min(840px, 100% - 64px); padding: 48px 0 120px; } }
+    .app-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); font-size: 14px; font-weight: 500; }
+    .app-nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .app-nav a:hover { color: var(--ink); }
+    .detail { display: block !important; padding: 0 !important; max-width: 100% !important; }
+    .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
+    .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; text-align: left; margin-bottom: 18px; }
+    .dl-col { padding: 16px; border-radius: 12px; border: 1px solid var(--hairline); background: rgba(255, 255, 255, 0.55); display: flex; flex-direction: column; gap: 8px; }
+    .dl-col h4 { font-size: 15px; font-weight: 600; color: var(--ink); margin: 0 0 2px; }
+    .dl-col .btn { justify-content: center; }
+    .dl-col small { font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 560px) { .dl-grid { grid-template-columns: 1fr; } }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 8px 0 44px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .faq .faq-langs { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+  </style>
+  <!-- Schema.org SoftwareApplication -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://yorben.me/frostline/#app",
+   "name": "Frostline",
+   "alternateName": [
+    "Frostline snow app",
+    "Frostline desktop snow"
+   ],
+   "url": "https://yorben.me/frostline/ko/",
+   "operatingSystem": "macOS 12.0 or later, Windows 10/11 (x64)",
+   "applicationCategory": "DesktopEnhancementApplication",
+   "applicationSubCategory": "Desktop snow effect",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD"
+   },
+   "isAccessibleForFree": true,
+   "license": "https://opensource.org/licenses/MIT",
+   "downloadUrl": [
+    "https://apps.microsoft.com/detail/9NZHKQNK4CG5",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe",
+    "https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe"
+   ],
+   "softwareVersion": "0.1.2",
+   "datePublished": "2026-12-04",
+   "description": "Windows와 맥용 무료 앱. 바탕화면에 눈이 내려 열린 창 위에 쌓이고, 작은 빨간 제설차가 와서 치워요. 오픈 소스, 계정 필요 없음.",
+   "featureList": [
+    "눈이 떨어질 자리에. 눈송이는 열린 창의 위쪽 가장자리에 내려앉아 앞으로 늘어지는 부드러운 눈 더미가 돼요.",
+    "정말로 미는 제설차. 한 시간마다, 또는 부를 때 작은 빨간 제설차가 모든 가장자리를 달려요. 눈은 삽 앞에 쌓였다가 옆으로 떨어져요.",
+    "Bury my desktop. 20초 동안의 눈보라. 아래에는 눈이 쌓이고 모서리에는 성에가 자라요. 그다음 제설차가 들어와요.",
+    "만질 수 있는 눈. 포인터로 눈 더미를 쓸면 흩날려요. 창을 휙 던지면 눈이 날아가요."
+   ],
+   "screenshot": "https://yorben.me/assets/work/frostline/plows.webp",
+   "image": "https://yorben.me/assets/og/frostline.jpg",
+   "sameAs": [
+    "https://github.com/Yvsleyen00941/Frostline"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://yorben.me",
+    "sameAs": [
+     "https://github.com/Yvsleyen00941",
+     "https://x.com/SleyenVander"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Frostline: 창 위에 눈이 쌓이면, 작은 빨간 제설차가 와서 치워요.",
+   "description": "13초로 보는 Frostline, 소리 없음. 눈보라는 3배속이에요.",
+   "thumbnailUrl": "https://yorben.me/assets/work/frostline/video-poster.jpg",
+   "contentUrl": "https://yorben.me/assets/work/frostline/frostline.mp4",
+   "uploadDate": "2026-12-04T12:00:00Z",
+   "duration": "PT13S",
+   "inLanguage": "ko"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Windows 바탕화면에 눈을 내리려면?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Microsoft Store에서 Frostline을 무료로 설치하세요(Windows 10 또는 11, 64비트). SmartScreen 경고가 없고 자동으로 업데이트돼요. 눈송이는 시계 옆에 나타나요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "맥에서는요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Frostline(Apple Silicon 또는 인텔)을 받아 응용 프로그램으로 옮기고 여세요. Apple 공증을 받지 않은 앱이라 처음에는 시스템 설정 → 개인정보 보호 및 보안에서 ‘확인 없이 열기’를 클릭해야 해요. macOS 12 이상."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "정말 무료인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. MIT 라이선스의 무료 오픈 소스이고, 계정도 결제도 없어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "클릭할 때 방해되지 않나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 눈은 투명한 층에 그려지고 클릭은 그대로 통과해요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "컴퓨터가 느려지나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "그릴 것이 없으면 Frostline은 쉬어요. 오래된 컴퓨터라면 Settings → Quality에서 Balanced나 Battery를 고르세요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "눈을 멈추려면?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "눈송이를 클릭하세요. Clear snow now는 모두 녹이고, Snooze는 잠시 멈추고, Quit Frostline은 앱을 끝내요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "설치하지 않고 볼 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네, 브라우저에서 전체 화면으로도 볼 수 있어요."
+     }
+    }
+   ],
+   "inLanguage": "ko"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://yorben.me/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Frostline",
+     "item": "https://yorben.me/frostline/ko/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="app-nav">
+      <a href="https://yorben.me">← yorben.me</a>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://yorben.me/cockpit/">Cockpit</a>
+        <a href="https://yorben.me/tape/">Tape</a>
+        <a href="https://yorben.me/rime/">Rime</a>
+        <a href="https://yorben.me/veil/">Veil</a>
+        <a href="https://yorben.me/frostline/">Frostline</a>
+        <a href="https://yorben.me/selkie/">Selkie</a>
+        <a href="https://yorben.me/hup/">Hup</a>
+        <a href="https://yorben.me/needle/">Needle</a>
+        <a href="https://yorben.me/waybill/">Waybill</a>
+      </div>
+    </nav>
+
+    <article class="detail c-frostline" id="detail-frostline" data-detail="frostline">
+        <header class="detail-head">
+          <img class="app-icon lg" src="/assets/icons/frostline.webp" width="256" height="256" alt="Frostline app icon">
+          <div>
+            <h1 class="detail-title">Frostline</h1>
+            <p class="detail-tag">창 위에 눈이 쌓이면, 작은 빨간 제설차가 와서 치워요.</p>
+          </div>
+        </header>
+        <p class="detail-intro">Frostline은 일하는 동안 Windows나 맥 바탕화면에 눈을 내리는 무료 앱이에요. 눈송이는 열린 창 위에 내려앉아 쌓이고, 한 시간마다 작은 빨간 제설차가 밀어내요. 오픈 소스이고, 특별한 권한이 필요 없으며, 인터넷에 연결하지 않아요.</p>
+        <p class="snowfield-note" style="margin:18px 0 22px;padding:13px 18px;border-radius:14px;background:#dfe7f6;color:#26334f;font-size:16px;line-height:1.5"><strong>새 소식:</strong> <a href="/snowfield/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">온 세상이 함께 쓰는 하나의 눈밭</a>, 눈 덮인 세계 지도에 모두가 실시간으로 함께 그림을 그려요. <span data-tot="2026-12-25T18:00Z">12월 24일에는 산타가 그 위를 날아가요: <a href="/santa/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">산타는 지금 어디에 있을까요?</a></span> <span data-tot="2027-01-03T00:00Z">새해에는: <a href="/new-year/ko/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">불꽃놀이로 이름을 쓰고 링크를 보내세요</a>, 또는 <a href="/new-year/ko/countdown/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">자정 카운트다운</a>을 큰 화면에 띄우세요. <a href="/new-year/ko/video/" style="color:#26334f;font-weight:600;text-decoration:underline;text-underline-offset:3px">불꽃놀이로 내 이름을 쓰는 새해 영상</a>.</span></p>
+        <div class="detail-meta">
+          <span class="chip">macOS 12+ · Windows 10/11</span><span class="chip">WebGL2 · Electron</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">맥(Mac)용 다운로드 (.dmg)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="/frostline/store/">Windows용 다운로드 (Microsoft Store)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">★ GitHub에서 별 주기</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/frostline/ko/">링크 복사</button>
+        </div>
+        <script>(function(){if(!/Windows/.test(navigator.userAgent))return;var m=document.currentScript.previousElementSibling,a=m&&m.querySelectorAll('a.btn');if(!a||a.length<2)return;var mac=a[0],win=a[1];if(!/Mac/.test(mac.textContent)||!/Windows/.test(win.textContent))return;win.style.marginLeft='';mac.style.marginLeft='0';m.insertBefore(win,mac);})();</script>
+        <p class="alt-links">인텔 맥인가요? <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">인텔 버전 받기</a>. 스토어 없이 Windows에 설치하려면 <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">설치 파일(.exe)</a> 또는 <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">포터블 .exe</a>.</p>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/frostline">brew install --cask Yvsleyen00941/tap/frostline 📋</button>
+        </p>
+        <p style="margin: -14px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Scoop:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline">scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket; scoop install yorben/frostline 📋</button>
+        </p>
+
+        <figure class="shot shot-hero media-mac">
+          <img loading="lazy" decoding="async" src="/assets/work/frostline/plows.webp" width="2000" height="1250" alt="눈보라가 지나면 제설차가 나와요. 창마다 한 대, 바닥에는 큰 것 한 대.">
+          <figcaption>눈보라가 지나면 제설차가 나와요. 창마다 한 대, 바닥에는 큰 것 한 대.</figcaption>
+        </figure>
+
+        <figure class="shot shot-hero">
+          <video id="frostline-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1280" height="800" poster="/assets/work/frostline/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="창 위에 눈이 쌓이면, 작은 빨간 제설차가 와서 치워요.">
+            <source src="/assets/work/frostline/frostline.mp4" type="video/mp4">
+          </video>
+          <figcaption>13초로 보는 Frostline, 소리 없음. 눈보라는 3배속이에요.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>눈이 떨어질 자리에.</strong> 눈송이는 열린 창의 위쪽 가장자리에 내려앉아 앞으로 늘어지는 부드러운 눈 더미가 돼요.</li>
+          <li><strong>정말로 미는 제설차.</strong> 한 시간마다, 또는 부를 때 작은 빨간 제설차가 모든 가장자리를 달려요. 눈은 삽 앞에 쌓였다가 옆으로 떨어져요.</li>
+          <li><strong>Bury my desktop.</strong> 20초 동안의 눈보라. 아래에는 눈이 쌓이고 모서리에는 성에가 자라요. 그다음 제설차가 들어와요.</li>
+          <li><strong>만질 수 있는 눈.</strong> 포인터로 눈 더미를 쓸면 흩날려요. 창을 휙 던지면 눈이 날아가요.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="15분 뒤, 모든 창에 눈."><figcaption>15분 뒤, 모든 창에 눈.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.600"><img loading="lazy" decoding="async" src="/assets/work/frostline/blizzard.webp" width="1800" height="1125" alt="Bury my desktop: 20초 눈보라."><figcaption>Bury my desktop: 20초 눈보라.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.349"><img loading="lazy" decoding="async" src="/assets/work/frostline/folders.webp" width="1160" height="860" alt="겨울 폴더 아이콘 8가지. 클릭 한 번이면 원래대로."><figcaption>겨울 폴더 아이콘 8가지. 클릭 한 번이면 원래대로.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.625"><img loading="lazy" decoding="async" src="/assets/work/frostline/panel.webp" width="2000" height="1231" alt="메뉴 막대의 눈송이로 여는 Frostline 패널."><figcaption>메뉴 막대의 눈송이로 여는 Frostline 패널.</figcaption></figure>
+          </div>
+        </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">자주 묻는 질문</h2>
+          <h3>Windows 바탕화면에 눈을 내리려면?</h3>
+          <p><a href="/frostline/store/">Microsoft Store</a>에서 Frostline을 무료로 설치하세요(Windows 10 또는 11, 64비트). SmartScreen 경고가 없고 자동으로 업데이트돼요. 눈송이는 시계 옆에 나타나요.</p>
+          <h3>맥에서는요?</h3>
+          <p>Frostline(Apple Silicon 또는 인텔)을 받아 응용 프로그램으로 옮기고 여세요. Apple 공증을 받지 않은 앱이라 처음에는 시스템 설정 → 개인정보 보호 및 보안에서 ‘확인 없이 열기’를 클릭해야 해요. macOS 12 이상.</p>
+          <h3>정말 무료인가요?</h3>
+          <p>네. MIT 라이선스의 무료 오픈 소스이고, 계정도 결제도 없어요.</p>
+          <h3>클릭할 때 방해되지 않나요?</h3>
+          <p>아니요. 눈은 투명한 층에 그려지고 클릭은 그대로 통과해요.</p>
+          <h3>컴퓨터가 느려지나요?</h3>
+          <p>그릴 것이 없으면 Frostline은 쉬어요. 오래된 컴퓨터라면 Settings → Quality에서 Balanced나 Battery를 고르세요.</p>
+          <h3>눈을 멈추려면?</h3>
+          <p>눈송이를 클릭하세요. Clear snow now는 모두 녹이고, Snooze는 잠시 멈추고, Quit Frostline은 앱을 끝내요.</p>
+          <h3>설치하지 않고 볼 수 있나요?</h3>
+          <p>네, <a href="/let-it-snow/">브라우저에서</a> 전체 화면으로도 볼 수 있어요.</p>
+          <p class="faq-langs">가이드: <a href="/guides/desktop-nun/">바탕화면에 눈이 내리게 하는 방법 (Mac·Windows, 무료)</a></p>
+        </section>
+      </article>
+
+    <div class="download-card">
+      <h3>Frostline 다운로드</h3>
+      <p>Windows와 맥을 위한 무료 오픈 소스.</p>
+      <div class="dl-grid">
+        <div class="dl-col">
+          <h4>Mac</h4>
+          <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Apple silicon (.dmg)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Intel (.dmg)</a>
+          <small>macOS 12 이상. 공증 없음: 처음에는 시스템 설정 → 개인정보 보호 및 보안 → ‘확인 없이 열기’.</small>
+        </div>
+        <div class="dl-col">
+          <h4>Windows</h4>
+          <a href="/frostline/store/" style="align-self: center; line-height: 0; border-radius: 6px;"><img src="/assets/badges/microsoft-store-dark.svg" width="161" height="44" alt="Download from the Microsoft Store"></a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">설치 파일 (.exe)</a>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">포터블 (.exe)</a>
+          <small>Windows 10 또는 11, 64비트. 스토어 버전은 경고 없이 설치되고 알아서 업데이트돼요. .exe 파일은 추가 정보 → 실행.</small>
+        </div>
+      </div>
+      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Frostline" target="_blank" rel="noopener">GitHub 소스 코드 ★</a>
+      </div>
+      <div style="margin-top: 16px;">
+        <code style="display: inline-block; padding: 7px 14px; background: rgba(0,0,0,0.05); border-radius: 8px; font-family: 'Geist Mono', monospace; font-size: 13px; color: var(--ink); border: 1px solid var(--hairline); cursor: pointer;" onclick="navigator.clipboard.writeText('brew install --cask yvsleyen00941/tap/frostline'); this.innerText = '복사됨'; setTimeout(() => this.innerText = 'brew install --cask yvsleyen00941/tap/frostline', 2000);">brew install --cask yvsleyen00941/tap/frostline</code>
+      </div>
+    </div>
+    <!-- lang-row --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/frostline/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/frostline/de/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/frostline/fr/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/frostline/es/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/frostline/pt/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/frostline/it/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/frostline/nl/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/frostline/pl/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/frostline/tr/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/frostline/id/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/frostline/hi/" hreflang="hi" lang="hi" style="color:var(--muted)">हिन्दी</a> · <a href="/frostline/ru/" hreflang="ru" lang="ru" style="color:var(--muted)">Русский</a> · <a href="/frostline/ja/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/frostline/zh/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /lang-row -->
+  </div>
+
+  <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('frostline-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = "복사됨";
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+
+  <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-try="/let-it-snow/" data-try-label="여기서 눈 체험하기" data-text="지금 휴대폰이네요. Frostline은 Windows와 맥용 앱이에요. 이 페이지를 컴퓨터로 보내서 거기서 다운로드하세요." data-send="내 컴퓨터로 보내기" data-sent="링크를 복사했어요. 나에게 보내세요"></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+  <script defer src="/assets/kofi.js"></script>
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
