@@ -1,19 +1,28 @@
-/* A New Year video with your own words, made on your own device: the fireworks are drawn frame by frame, encoded with WebCodecs and packed as an mp4 here on the page.
-   By Yorben Vander Sleyen, yorben.me/new-year/video */
+/* A New Year or birthday video with your own words, made on your own device: the fireworks are drawn frame by frame, encoded with WebCodecs and packed as an mp4 here on the page.
+   By Yorben Vander Sleyen, yorben.me/new-year/video and yorben.me/birthday/video */
 (function () {
   'use strict';
   var T = window.WISH, F = window.Fireworks, doc = document, C = F.colors, $ = function (id) { return doc.getElementById(id); };
   var W = T.size[0], H = T.size[1], FPS = 30, form = $('form'), out = $('out'), make = $('make'), pic = $('pic'), box = $('phone'), bar = $('bar'), film = $('film'), done = $('done'), share = $('share'), save = $('save');
-  var now = new Date(), year = String(now.getMonth() >= 6 ? now.getFullYear() + 1 : now.getFullYear()), busy = false, file = null, url = '';
-  function values() { var f = form.elements; return { m: F.clean(f.m.value, 60) || T.hello, from: F.clean(f.from.value, 24) }; }
+  var now = new Date(), year = String(now.getMonth() >= 6 ? now.getFullYear() + 1 : now.getFullYear()), busy = false, file = null, url = '', party = T.theme === 'birthday', NAME = party ? 'to' : 'from', AT = 0.4;
+  function values() { var f = form.elements; return { m: F.clean(f.m.value, 60) || T.hello, from: F.clean(f[NAME].value, 24) }; }
   function tell(t) { out.textContent = t || ''; }
 
   // ---------- the show ----------
   function show(v) {
+    if (party) {
+      // The wish and the name stand in the sky together at first; then the name once more, on its own and as large as it fits.
+      return [{ call: function () { both(v, 2.7); } }, { wait: 3.1 }, { words: v.from || v.m, c: v.from ? C.GOLD : [C.WHITE, C.GOLD], hold: 2.5 },
+        { call: function () { [[70, 150, C.PINK], [180, 105, C.RED], [290, 150, C.PINK]].forEach(function (q, i) { F.launch(q[0], q[1], 'heart', q[2], i * 0.14); }); } }, { wait: 1.2 }, { salvo: 5, wait: 1.1 }, { salvo: 4, wait: 3 }];
+    }
     var list = [{ call: function () { F.write(v.m, [C.WHITE, C.GOLD], 2.2, 0, true); } }, { wait: 2.7 }, { words: year, c: C.RED, hold: 1.5 }];
     if (v.from) list.push({ words: v.from, c: C.PINK, hold: 2 });
     list.push({ salvo: 5, wait: 0.7 }, { salvo: 4, wait: 2.3 });
     return list;
+  }
+  function both(v, hold) {
+    if (!v.from) return F.write(v.m, [C.WHITE, C.PINK], hold, 0, true);
+    F.area([66, 300]); F.write(v.m, [C.WHITE, C.PINK], hold, 0, true); F.area([312, 440]); F.write(v.from, C.GOLD, hold, 0, true); F.area();
   }
   function preview() { F.wipe(); F.loop(true); F.lively(1); F.play(show(values())); for (var i = 0; i < 18; i++) F.step(1 / FPS); }
   var past = 0;
@@ -28,6 +37,8 @@
   }
   // The first frame is also the thumbnail in a chat, so the words already stand in the sky.
   function begin(v) { F.wipe(); F.loop(false); F.lively(1.3); F.play([]); for (var i = 0; i < 50; i++) F.step(1 / FPS); }
+
+  var LENGTH = party ? [12.8, 12.8] : [12.5, 9.2]; // about how long the show takes, for the bar
 
   // ---------- sound: the same bangs, worked out in advance ----------
   var bangs = [], clock = 0, real = { lift: F.sound.lift, boom: F.sound.boom, crackle: F.sound.crackle };
@@ -45,15 +56,21 @@
       f.frequency.setValueAtTime(f0, at); f.frequency.exponentialRampToValueAtTime(f1, at + dur); g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(vol, at + Math.min(0.03, dur * 0.2)); g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
       s.connect(f); f.connect(g); g.connect(chain(pan, 1)); s.start(at, Math.random()); s.stop(at + dur + 0.05);
     }
-    var last = -1;
+    // Happy Birthday on a music box (the song has been in the public domain since 2016/2017).
+    function bell(m, at, long) {
+      var f = 440 * Math.pow(2, (m - 69) / 12), to = chain(0.5, 1);
+      [[1, 0.13, 0.9], [2, 0.2, 1.5], [4.02, 0.06, 0.6], [6.1, 0.02, 0.3]].forEach(function (q) { var o = ac.createOscillator(), g = ac.createGain(), d = q[2] * (long ? 1.7 : 1); o.frequency.value = f * q[0]; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(q[1], at + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, at + d); o.connect(g); g.connect(to); o.start(at); o.stop(at + d + 0.05); });
+    }
+    if (party) { var at = AT; '67.75 67.25 69 67 72 71:2 67.75 67.25 69 67 74 72:2 67.75 67.25 79 76 72 71 69:2 77.75 77.25 76 72 74 72:3'.split(' ').forEach(function (q) { var m = parseInt(q, 10), n = /:/.test(q) ? +q.split(':')[1] : /\./.test(q) ? +('0.' + q.split('.')[1]) : 1; bell(m, at, n > 1); if (n > 1) bell(m - 12, at, true); at += n * 0.47; }); }
+    var last = -1, soft = party ? 0.5 : 1;
     bangs.forEach(function (q) {
       if (q[0] < -0.6) return; var t = Math.max(0, q[0]), pan = q[1] === 'boom' ? q[3] : q[2]; if (pan === undefined) pan = 0.5;
       if (q[1] === 'lift') hiss(t, 0.75, 'bandpass', 700, 2600, 0.05, pan);
       else if (q[1] === 'crackle') { for (var n = 0; n < 26; n++) hiss(t + 0.9 + Math.random() * 1.2, 0.035, 'highpass', 2600, 4200, 0.05 + Math.random() * 0.12, pan); }
       else {
         t += 0.1; if (t - last < 0.05 || t + 0.8 > length) return; last = t; var o = ac.createOscillator(), g = ac.createGain();
-        o.frequency.setValueAtTime(110, t); o.frequency.exponentialRampToValueAtTime(34, t + 0.35); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.75 * q[2], t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
-        o.connect(g); g.connect(chain(pan, 0.8)); o.start(t); o.stop(t + 0.75); hiss(t, 0.5, 'lowpass', 2400, 160, 0.5 * q[2], pan);
+        o.frequency.setValueAtTime(110, t); o.frequency.exponentialRampToValueAtTime(34, t + 0.35); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.75 * q[2] * soft, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
+        o.connect(g); g.connect(chain(pan, 0.8)); o.start(t); o.stop(t + 0.75); hiss(t, 0.5, 'lowpass', 2400, 160, 0.5 * q[2] * soft, pan);
       }
     });
     return ac.startRendering();
@@ -130,7 +147,7 @@
     return null;
   }
   async function encode(v, conf) {
-    var samples = [], keys = [], shift = [], extra = null, bad = null, n = 0, over = false, guess = FPS * (v.from ? 13.1 : 9.6);
+    var samples = [], keys = [], shift = [], extra = null, bad = null, n = 0, over = false, guess = FPS * LENGTH[v.from ? 0 : 1];
     var enc = new VideoEncoder({
       output: function (c, m) { var b = new Uint8Array(c.byteLength); c.copyTo(b); shift.push(Math.round(c.timestamp * FPS / 1e6) - samples.length); samples.push(b); if (c.type === 'key') keys.push(samples.length); if (m && m.decoderConfig && m.decoderConfig.description) extra = bytes(m.decoderConfig.description); },
       error: function (e) { bad = e; }
@@ -157,10 +174,10 @@
       begin(v); F.play(show(v), function () { over = true; }); for (var i = 0; i < 17; i++) F.step(1 / FPS); compose();
       var over = false, type = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'].filter(function (t) { return MediaRecorder.isTypeSupported(t); })[0], parts = [], m = new MediaRecorder(rec.captureStream(FPS), { mimeType: type, videoBitsPerSecond: 6e6 }), t0 = performance.now(), was = t0;
       m.ondataavailable = function (e) { if (e.data.size) parts.push(e.data); }; m.onstop = function () { ok(new Blob(parts, { type: type.split(';')[0] })); }; m.onerror = no; m.start(500);
-      (function tick(t) { var dt = Math.min(0.08, Math.max(0, (t - was) / 1000)); was = t; F.step(dt || 1 / 60); compose(); pace((t - t0) / 1000 / (v.from ? 13.1 : 9.6)); if (over || t - t0 > 2e4) m.stop(); else requestAnimationFrame(tick); })(t0);
+      (function tick(t) { var dt = Math.min(0.08, Math.max(0, (t - was) / 1000)); was = t; F.step(dt || 1 / 60); compose(); pace((t - t0) / 1000 / LENGTH[v.from ? 0 : 1]); if (over || t - t0 > 2e4) m.stop(); else requestAnimationFrame(tick); })(t0);
     });
   }
-  function name(ext) { return (T.file + '-' + year) + '.' + ext; }
+  function name(ext) { return T.file + (party ? '' : '-' + year) + '.' + ext; }
   function lock(on) { busy = on; make.disabled = pic.disabled = on; box.classList.toggle('busy', on); Array.from(form.elements).forEach(function (x) { if (x.tagName === 'INPUT') x.readOnly = on; }); if (!on) make.textContent = T.make; }
   function ready(blob, ext) {
     file = new File([blob], name(ext), { type: blob.type }); if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(file); save.href = url; save.download = file.name;
@@ -180,8 +197,8 @@
   // ---------- one picture, for a wallpaper or a card ----------
   function still(v, D) {
     var keep = T.size[2]; T.size[2] = D; F.resize(); begin(v); F.lively(0); F.play([]);
-    var dated = /\d{4}/.test(v.m), low = 446, i; if (v.from) { F.area([370, low]); F.write(v.from, C.PINK, 4, 0, true); low = 356; } if (!dated) { F.area([low - 84, low]); F.write(year, C.RED, 4, 0, true); low -= 92; } F.area([66, low]); F.write(v.m, [C.WHITE, C.GOLD], 4, 0, true); F.area();
-    for (i = 0; i < 14; i++) F.step(1 / FPS); F.launch(62, 96, 'peony', C.GOLD, 0); F.launch(306, 82, 'willow', C.AMBER, 0.1); F.launch(318, 300, 'snowflake', C.BLUE, 0.15); F.launch(52, 330, 'peony', C.MINT, 0.05); for (i = 0; i < 38; i++) F.step(1 / FPS); compose();
+    var dated = /\d{4}/.test(v.m), low = 446, i; if (party) both(v, 4); else { if (v.from) { F.area([370, low]); F.write(v.from, C.PINK, 4, 0, true); low = 356; } if (!dated) { F.area([low - 84, low]); F.write(year, C.RED, 4, 0, true); low -= 92; } F.area([66, low]); F.write(v.m, [C.WHITE, C.GOLD], 4, 0, true); F.area(); }
+    for (i = 0; i < 14; i++) F.step(1 / FPS); F.launch(62, 96, 'peony', C.GOLD, 0); F.launch(306, 82, party ? 'heart' : 'willow', party ? C.PINK : C.AMBER, 0.1); F.launch(318, 300, 'snowflake', C.BLUE, 0.15); F.launch(52, 330, 'peony', C.MINT, 0.05); for (i = 0; i < 38; i++) F.step(1 / FPS); compose();
     return new Promise(function (ok) { rec.toBlob(function (b) { T.size[2] = keep; F.resize(); ok(b); }, 'image/jpeg', 0.93); });
   }
   pic.addEventListener('click', async function () {
@@ -192,7 +209,7 @@
   save.addEventListener('click', function () { tell(T.saved); });
   $('again').addEventListener('click', function () { film.pause(); film.hidden = true; film.removeAttribute('src'); done.hidden = true; form.hidden = false; tell(''); preview(); form.elements.m.focus({ preventScroll: true }); });
   // Words that were already typed on the page before this one.
-  var h = new URLSearchParams(location.hash.slice(1)); ['m', 'from'].forEach(function (k) { if (h.get(k)) form.elements[k].value = F.clean(h.get(k), k === 'm' ? 60 : 24); });
+  var h = new URLSearchParams(location.hash.slice(1)); ['m', NAME].forEach(function (k) { if (h.get(k)) form.elements[k].value = F.clean(h.get(k), k === 'm' ? 60 : 24); });
   var wait; form.addEventListener('input', function () { tell(''); clearTimeout(wait); wait = setTimeout(preview, 600); });
   doc.querySelectorAll('[data-use]').forEach(function (b) { b.addEventListener('click', function () { if (busy) return; if (!film.hidden) $('again').click(); form.elements.m.value = b.textContent; scrollTo({ top: 0, behavior: 'smooth' }); preview(); }); });
   window.Film = { encode: encode, config: config, still: still, values: values }; // for the scripts that make the ready-made files

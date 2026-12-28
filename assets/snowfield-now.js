@@ -13,7 +13,7 @@
   card.querySelector('picture source').srcset = 'assets/og/birthday/en.jpg'; card.querySelector('picture img').src = 'assets/work/birthday.jpg';
   card.querySelector('a').href = '/birthday/'; form.setAttribute('action', '/birthday/');
   card.querySelector('h2').textContent = 'Write a birthday wish in fireworks.';
-  if (other) { other.parentNode.textContent = 'Type a name and send the link. They blow out the candles first, then their name explodes in the sky. Free, in 15 languages.'; }
+  if (other) { other.parentNode.textContent = 'Type a name and send the link. They blow out the candles first, then their name explodes in the sky. Free, in 15 languages.'; form.insertAdjacentHTML('beforebegin', '<p>Or <a href="/birthday/video/">make it a video</a>, with the song on a music box.</p>'); }
 })();
 // Fills [data-snowfield] with how the day goes on yorben.me/snowfield/. Without an answer the page keeps its own words.
 (function () {

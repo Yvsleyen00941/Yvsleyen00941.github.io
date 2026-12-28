@@ -2011,4 +2011,244 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://yorben.me/birthday/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/happy-birthday.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/happy-birthday.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/happy-birthday.jpg</video:thumbnail_loc>
+      <video:title>A birthday video with their name</video:title>
+      <video:description>A Happy Birthday GIF and video without a name, free to download and to send to anyone.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/happy-birthday.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/nl/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/gelukkige-verjaardag.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/gelukkige-verjaardag.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/gelukkige-verjaardag.jpg</video:thumbnail_loc>
+      <video:title>Een verjaardagsfilmpje met de naam erin</video:title>
+      <video:description>Een GIF en een filmpje met Gelukkige verjaardag, zonder naam. Gratis te downloaden en naar iedereen te sturen.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/gelukkige-verjaardag.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/de/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/alles-gute-zum-geburtstag.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/alles-gute-zum-geburtstag.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/alles-gute-zum-geburtstag.jpg</video:thumbnail_loc>
+      <video:title>Ein Geburtstagsvideo mit Namen</video:title>
+      <video:description>Ein GIF und ein Video mit Alles Gute zum Geburtstag, ohne Namen. Kostenlos zum Herunterladen und Verschicken.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/alles-gute-zum-geburtstag.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/fr/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/joyeux-anniversaire.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/joyeux-anniversaire.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/joyeux-anniversaire.jpg</video:thumbnail_loc>
+      <video:title>Une vidéo d’anniversaire avec le prénom</video:title>
+      <video:description>Un GIF animé et une vidéo Joyeux anniversaire, sans prénom. Gratuits à télécharger et à envoyer à tout le monde.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/joyeux-anniversaire.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/es/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/feliz-cumpleanos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/feliz-cumpleanos.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/feliz-cumpleanos.jpg</video:thumbnail_loc>
+      <video:title>Un video de cumpleaños con su nombre</video:title>
+      <video:description>Un GIF y un video de Feliz cumpleaños sin nombre, gratis para descargar y mandar a quien quieras.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/feliz-cumpleanos.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/pt/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/feliz-aniversario.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/feliz-aniversario.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/feliz-aniversario.jpg</video:thumbnail_loc>
+      <video:title>Um vídeo de aniversário com o nome</video:title>
+      <video:description>Um GIF e um vídeo de Feliz aniversário sem nome, grátis para baixar e mandar para quem quiser.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/feliz-aniversario.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/it/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/buon-compleanno.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/buon-compleanno.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/buon-compleanno.jpg</video:thumbnail_loc>
+      <video:title>Un video di compleanno con il nome</video:title>
+      <video:description>Una GIF e un video di Buon compleanno senza nome, gratis da scaricare e da mandare a chi vuoi.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/buon-compleanno.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/pl/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/wszystkiego-najlepszego.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/wszystkiego-najlepszego.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/wszystkiego-najlepszego.jpg</video:thumbnail_loc>
+      <video:title>Filmik urodzinowy z imieniem</video:title>
+      <video:description>GIF i filmik Wszystkiego najlepszego bez imienia, za darmo do pobrania i wysłania każdemu.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/wszystkiego-najlepszego.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/tr/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/iyi-ki-dogdun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/iyi-ki-dogdun.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/iyi-ki-dogdun.jpg</video:thumbnail_loc>
+      <video:title>İsimli bir doğum günü videosu</video:title>
+      <video:description>İsimsiz bir İyi ki doğdun GIF’i ve videosu. Ücretsiz indir, istediğine gönder.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/iyi-ki-dogdun.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/id/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/selamat-ulang-tahun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/selamat-ulang-tahun.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/selamat-ulang-tahun.jpg</video:thumbnail_loc>
+      <video:title>Video ulang tahun dengan namanya</video:title>
+      <video:description>GIF dan video Selamat ulang tahun tanpa nama, gratis diunduh dan dikirim ke siapa saja.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/selamat-ulang-tahun.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/hi/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/janamdin-mubarak.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/janamdin-mubarak.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/janamdin-mubarak.jpg</video:thumbnail_loc>
+      <video:title>नाम के साथ जन्मदिन का वीडियो</video:title>
+      <video:description>बिना नाम का जन्मदिन मुबारक GIF और वीडियो, मुफ़्त डाउनलोड करें और किसी को भी भेजें।</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/janamdin-mubarak.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/ru/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/s-dnem-rozhdeniya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/s-dnem-rozhdeniya.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/s-dnem-rozhdeniya.jpg</video:thumbnail_loc>
+      <video:title>Видео ко дню рождения с именем</video:title>
+      <video:description>Гифка и видео «С днём рождения» без имени. Скачайте бесплатно и отправьте кому угодно.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/s-dnem-rozhdeniya.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/zh/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/shengri-kuaile.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/shengri-kuaile.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/shengri-kuaile.jpg</video:thumbnail_loc>
+      <video:title>写着名字的生日视频</video:title>
+      <video:description>不带名字的“生日快乐”动图和视频，免费下载，发给谁都行。</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/shengri-kuaile.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/ja/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/otanjoubi-omedetou.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/otanjoubi-omedetou.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/otanjoubi-omedetou.jpg</video:thumbnail_loc>
+      <video:title>名前入りの誕生日動画</video:title>
+      <video:description>名前なしの「お誕生日おめでとう」のGIFと動画です。無料でダウンロードして、だれにでも送れます。</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/otanjoubi-omedetou.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/birthday/ko/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/birthday/saengil-chukha.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/birthday/saengil-chukha.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/birthday/saengil-chukha.jpg</video:thumbnail_loc>
+      <video:title>이름이 나오는 생일 축하 영상</video:title>
+      <video:description>이름이 없는 생일 축하 GIF와 영상이에요. 무료로 받아서 누구에게나 보내세요.</video:description>
+      <video:content_loc>https://yorben.me/assets/birthday/saengil-chukha.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-28T10:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
