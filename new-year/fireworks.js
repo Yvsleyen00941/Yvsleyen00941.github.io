@@ -1,11 +1,11 @@
-/* Fireworks that write your words: a snowy village for New Year, a summer night for birthdays.
-   By Yorben Vander Sleyen, yorben.me/new-year and yorben.me/birthday */
+/* Fireworks that write your words: a snowy village for New Year, a summer night for birthdays, an old town with lanterns for Lunar New Year.
+   By Yorben Vander Sleyen, yorben.me/new-year, yorben.me/birthday and yorben.me/lunar-new-year */
 (function () {
   'use strict';
   var T = window.WISH || {}, doc = document, root = doc.documentElement;
   var sceneC = doc.getElementById('scene'), fxC = doc.getElementById('fx');
   var sctx = sceneC.getContext('2d'), ctx = fxC.getContext('2d');
-  var party = T.theme === 'birthday';
+  var party = T.theme === 'birthday', lunar = T.theme === 'lunar';
   var params = new URLSearchParams(location.search), manual = params.has('manual'), bare = params.has('overlay'); // bare: only the fireworks, for a stream
   var calm = !manual && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -19,7 +19,7 @@
   function clean(v, n) { return Array.from((v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim()).slice(0, n).join(''); }
 
   var COLORS = [[255, 205, 120], [226, 238, 255], [255, 104, 92], [120, 200, 255], [255, 158, 196], [124, 232, 196], [190, 160, 255], [255, 170, 84]];
-  var GOLD = 0, WHITE = 1, RED = 2, BLUE = 3, PINK = 4, MINT = 5, VIOLET = 6, AMBER = 7;
+  var GOLD = 0, WHITE = 1, RED = 2, BLUE = 3, PINK = 4, MINT = 5, VIOLET = 6, AMBER = 7, FESTIVE = [0, 0, 2, 2, 7, 4];
 
   // ---------- size ----------
   var thrift = 1, slow = 0, W = 0, H = 0, D = 1, ground = 0, lakeTop = 0, lakeBottom = 0;
@@ -29,9 +29,9 @@
   var bloomA = chain[1].c, BA = 4;
 
   function resize() {
-    var box = sceneC.parentNode.getBoundingClientRect(), w = Math.round(box.width), h = Math.round(box.height);
+    var box = sceneC.parentNode.getBoundingClientRect(), w = T.size ? T.size[0] : Math.round(box.width), h = T.size ? T.size[1] : Math.round(box.height); // T.size: a fixed picture, for the video maker
     if (!w || !h) return;
-    W = w; H = h; D = manual ? (window.devicePixelRatio || 1) : Math.min(window.devicePixelRatio || 1, 2) * thrift;
+    W = w; H = h; D = T.size ? T.size[2] : manual ? (window.devicePixelRatio || 1) : Math.min(window.devicePixelRatio || 1, 2) * thrift;
     [sceneC, fxC].forEach(function (c) { c.width = W * D; c.height = H * D; });
     chain.forEach(function (k) { k.c.width = Math.ceil(W / k.q); k.c.height = Math.ceil(H / k.q); k.x.imageSmoothingQuality = 'high'; });
     light.width = mask.width = Math.ceil(W / LQ); light.height = mask.height = Math.ceil(H / LQ);
@@ -82,6 +82,7 @@
     }
   }
   function paintScene() {
+    if (lunar) return paintTown();
     var c = sctx, m = mx, keep = seed; seed = 77; windows = [];
     c.setTransform(D, 0, 0, D, 0, 0); m.setTransform(1 / LQ, 0, 0, 1 / LQ, 0, 0); m.clearRect(0, 0, W, H);
     var g = c.createLinearGradient(0, 0, 0, ground);
@@ -158,6 +159,84 @@
       }
     }
   }
+  // An old town on the water, with tiled roofs and red lanterns, for Lunar New Year. There is no moon: it is always a new moon that night.
+  function lantern(c, x, y, s, lit) {
+    var R = s * 5.4, g = c.createRadialGradient(x, y, 0, x, y, R); g.addColorStop(0, 'rgba(255,96,52,' + (0.5 * lit) + ')'); g.addColorStop(0.4, 'rgba(255,70,40,' + (0.16 * lit) + ')'); g.addColorStop(1, 'rgba(255,60,40,0)'); c.fillStyle = g; c.fillRect(x - R, y - R, R * 2, R * 2);
+    g = c.createRadialGradient(x, y + s * 0.15, 0, x, y, s * 1.15); g.addColorStop(0, '#ffcf86'); g.addColorStop(0.42, '#ff6a3c'); g.addColorStop(1, '#b81f1c'); c.fillStyle = g; c.beginPath(); c.ellipse(x, y, s, s * 0.82, 0, 0, 6.2832); c.fill();
+    c.fillStyle = '#f2b04c'; c.fillRect(x - s * 0.42, y - s * 0.98, s * 0.84, s * 0.22); c.fillRect(x - s * 0.42, y + s * 0.74, s * 0.84, s * 0.22);
+    if (s > 2.6) { c.strokeStyle = 'rgba(120,14,16,.55)'; c.lineWidth = 0.7; [0.36, 0.74].forEach(function (q) { c.beginPath(); c.ellipse(x, y, s * q, s * 0.82, 0, 0, 6.2832); c.stroke(); }); c.strokeStyle = '#e59a3a'; c.beginPath(); c.moveTo(x, y + s * 0.95); c.lineTo(x, y + s * 1.8); c.stroke(); }
+  }
+  function tiles(c, m, x, y, w, h, over) { // a roof with its corners turned up
+    [c, m].forEach(function (k, j) {
+      k.fillStyle = j ? 'rgba(255,255,255,.34)' : '#4a2230'; k.beginPath(); k.moveTo(x - over, y - h * 0.34); k.quadraticCurveTo(x + w * 0.1, y - h * 0.3, x + w * 0.2, y - h); k.lineTo(x + w * 0.8, y - h); k.quadraticCurveTo(x + w * 0.9, y - h * 0.3, x + w + over, y - h * 0.34); k.quadraticCurveTo(x + w * 0.94, y + h * 0.08, x + w * 0.84, y); k.lineTo(x + w * 0.16, y); k.quadraticCurveTo(x + w * 0.06, y + h * 0.08, x - over, y - h * 0.34); k.closePath(); k.fill();
+    });
+    c.fillStyle = '#7a3a3c'; c.fillRect(x + w * 0.18, y - h - 1.1, w * 0.64, 1.8);
+  }
+  function hall(c, m, x, y, w, h, u, lamps) {
+    c.fillStyle = '#23101c'; c.fillRect(x, y - h, w, h);
+    var n = Math.max(2, Math.round(w / (9 * u))), gap = w / n;
+    for (var i = 0; i < n; i++) {
+      if (srand() < 0.24) continue; var wx = x + gap * i + gap * 0.18, ww = gap * 0.64, wy = y - h * 0.8, wh = h * 0.66, g = c.createLinearGradient(0, wy, 0, wy + wh); g.addColorStop(0, '#ffc776'); g.addColorStop(1, '#d8702e'); c.fillStyle = g; c.fillRect(wx, wy, ww, wh);
+      c.fillStyle = 'rgba(60,18,14,.75)'; c.fillRect(wx + ww / 2 - 0.4, wy, 0.8, wh); c.fillRect(wx, wy + wh * 0.4, ww, 0.8);
+    }
+    tiles(c, m, x, y - h, w, h * 0.72, 4 * u);
+    for (i = 0; i < lamps; i++) { var lx2 = x + w * (lamps === 1 ? 0.5 : 0.08 + 0.84 * i / (lamps - 1)); lantern(c, lx2, y - h + 4.4 * u, 2.5 * u + 0.5, 0.8); windows.push([lx2, RED]); }
+    windows.push([x + w / 2, GOLD]);
+  }
+  function treeAt(c, m, x, y, s, bloom) {
+    c.strokeStyle = '#1a0c14'; c.lineWidth = s * 0.09; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + s * 0.06, y - s * 0.3, x - s * 0.02, y - s * 0.55); c.stroke();
+    for (var i = 0; i < (bloom ? 58 : 9); i++) { var a = srand() * 6.2832, d = Math.sqrt(srand()) * s * 0.42, px = x + Math.cos(a) * d * 1.15, py = y - s * 0.72 + Math.sin(a) * d * 0.72;
+      if (bloom) { c.fillStyle = ['#e77a9a', '#f6a9bd', '#c65379', '#ffd0da'][Math.floor(srand() * 4)]; c.globalAlpha = 0.85; c.beginPath(); c.arc(px, py, s * 0.035 + srand() * s * 0.035, 0, 7); c.fill(); c.globalAlpha = 1; }
+      else { c.fillStyle = '#1c0e18'; c.beginPath(); c.arc(px, py, s * 0.24, 0, 7); c.fill(); }
+      if (i % 6 === 0) { m.fillStyle = 'rgba(255,255,255,' + (bloom ? 0.4 : 0.12) + ')'; m.beginPath(); m.arc(px, py, s * 0.2, 0, 7); m.fill(); } }
+  }
+  function branch(c, x, y, a, len, w, dir) { // peach blossom in the corner of the picture
+    var ex = x + Math.cos(a) * len, ey = y + Math.sin(a) * len; c.strokeStyle = '#2a1118'; c.lineCap = 'round'; c.lineWidth = w; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo((x + ex) / 2 + dir * len * 0.1, (y + ey) / 2 - len * 0.12, ex, ey); c.stroke();
+    if (len > 26) { branch(c, x + (ex - x) * 0.55, y + (ey - y) * 0.55, a + 0.62 * dir, len * 0.56, w * 0.6, dir); branch(c, ex, ey, a - 0.34 * dir, len * 0.62, w * 0.62, dir); }
+    for (var i = 0; i < 3; i++) { var t = 0.3 + srand() * 0.7, bx = x + (ex - x) * t + (srand() - 0.5) * 9, by = y + (ey - y) * t + (srand() - 0.5) * 9, q = 2.2 + srand() * 2.3; c.fillStyle = srand() < 0.5 ? '#f08fab' : '#f9bccb'; for (var k = 0; k < 5; k++) { c.beginPath(); c.arc(bx + Math.cos(k * 1.2566) * q * 0.8, by + Math.sin(k * 1.2566) * q * 0.8, q * 0.66, 0, 7); c.fill(); } c.fillStyle = '#ffe08a'; c.beginPath(); c.arc(bx, by, q * 0.34, 0, 7); c.fill(); }
+  }
+  function paintTown() {
+    var c = sctx, m = mx, keep = seed, i, x; seed = 88; windows = [];
+    c.setTransform(D, 0, 0, D, 0, 0); m.setTransform(1 / LQ, 0, 0, 1 / LQ, 0, 0); m.clearRect(0, 0, W, H);
+    function r2(a, b) { return a + (b - a) * srand(); }
+    var g = c.createLinearGradient(0, 0, 0, ground); ['#07040f', '#160a20', '#34122c', '#6d2a34'].forEach(function (q, k) { g.addColorStop([0, 0.45, 0.8, 1][k], q); }); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (i = 0; i < W * ground / 3000; i++) { var sy = Math.pow(srand(), 1.35) * ground * 0.95, sx = srand() * W, a = 0.14 + srand() * 0.6; c.fillStyle = 'rgba(255,232,214,' + (a * (1 - sy / ground * 0.85)).toFixed(3) + ')'; var ss = srand() < 0.08 ? 1.7 : 0.95; c.fillRect(sx, sy, ss, ss); }
+    var u = clamp(W / 1000, 0.52, 1.25);
+    // steep round hills, far away
+    [[0.9, 62, '#3f1a34', 0.12], [0.35, 38, '#2a1026', 0.18]].forEach(function (q, z) {
+      [c, m].forEach(function (k, j) { k.fillStyle = j ? 'rgba(255,255,255,' + q[3] + ')' : q[2]; k.beginPath(); k.moveTo(-20, H); var s0 = seed; for (var hx = -60 * u; hx < W + 90 * u;) { var hw = (46 + srand() * 90) * u, hh = q[1] * u * (0.45 + srand() * 0.85); k.lineTo(hx, ground + 4); k.bezierCurveTo(hx + hw * 0.16, ground - hh * 0.9, hx + hw * 0.34, ground - hh, hx + hw * 0.52, ground - hh); k.bezierCurveTo(hx + hw * 0.76, ground - hh, hx + hw * 0.86, ground - hh * 0.5, hx + hw, ground + 4); hx += hw * (z ? 0.8 : 0.72); } k.lineTo(W + 20, H); k.closePath(); k.fill(); if (!j) seed = s0; });
+    });
+    var shore = ground + 12 * u;
+    [c, m].forEach(function (k, j) { if (j) k.fillStyle = 'rgba(255,255,255,.3)'; else { var gg = c.createLinearGradient(0, shore - 8 * u, 0, shore + 12 * u); gg.addColorStop(0, '#5b3036'); gg.addColorStop(1, '#2a141e'); k.fillStyle = gg; } k.fillRect(0, shore - 5 * u, W, H); });
+    // the houses along the quay, with a tower between them
+    var mid = W / 2 + 62 * u, span = Math.min(W * 1.02, 760 * u + 120), hx = W / 2 - span / 2;
+    while (hx < W / 2 + span / 2) {
+      var hw = r2(30, 54) * u, hh = r2(13, 20) * u;
+      if (hx + hw > mid - 24 * u && hx < mid + 24 * u) { hx = mid + 25 * u; continue; }
+      if (srand() < 0.42) { treeAt(c, m, hx + 5 * u, shore - 3 * u, r2(26, 38) * u, srand() < 0.62); hx += 13 * u; }
+      hall(c, m, hx, shore - 4 * u, hw, hh, u, hw > 42 * u ? 3 : 2); hx += hw + r2(7, 15) * u;
+    }
+    var ty = shore - 4 * u; [[40, 19], [31, 15], [22, 13]].forEach(function (q) { hall(c, m, mid - q[0] * u / 2, ty, q[0] * u, q[1] * u, u, 2); ty -= q[1] * 1.62 * u; });
+    c.fillStyle = '#f2b04c'; c.fillRect(mid - 0.8 * u, ty - 7 * u, 1.6 * u, 9 * u); c.beginPath(); c.arc(mid, ty - 7 * u, 2 * u, 0, 7); c.fill();
+    // the river
+    lakeTop = shore + 9 * u; lakeBottom = Math.min(H, lakeTop + Math.max(70, (H - lakeTop) * 0.62));
+    c.fillStyle = '#1c0c15'; c.fillRect(0, lakeTop - 5 * u, W, 5 * u);
+    var lg = c.createLinearGradient(0, lakeTop, 0, lakeBottom); lg.addColorStop(0, '#3c1728'); lg.addColorStop(0.5, '#1f0d1d'); lg.addColorStop(1, '#120812'); c.fillStyle = lg; c.fillRect(0, lakeTop, W, H - lakeTop); m.clearRect(0, lakeTop, W, H - lakeTop);
+    for (i = 0; i < 46; i++) { var ly = lakeTop + Math.pow(srand(), 1.6) * (lakeBottom - lakeTop), lw = r2(18, 150) * u * (0.4 + (ly - lakeTop) / 90); c.fillStyle = 'rgba(255,190,160,' + (0.015 + srand() * 0.045).toFixed(3) + ')'; c.fillRect(srand() * W - lw / 2, ly, lw, 1); }
+    windows.forEach(function (q) { for (var k = 0; k < 10; k++) { var ww = (4 + srand() * 11) * u * (1 - k * 0.05); c.fillStyle = 'rgba(' + (q[1] === RED ? '255,92,56' : '255,186,104') + ',' + (0.2 * Math.pow(1 - k / 10, 1.4)).toFixed(3) + ')'; c.fillRect(q[0] - ww / 2 + (srand() - 0.5) * 6 * u, lakeTop + 2 + k * 4.6 * u + srand() * 2, ww, 1.2 * u); } });
+    // the near bank
+    var bank = lakeBottom - 26 * u; plowY = bank + 9 * u;
+    [c, m].forEach(function (k, j) { k.beginPath(); k.moveTo(-10, H + 10); k.lineTo(-10, bank); for (var q = -10; q <= W + 10; q += 14) k.lineTo(q, bankY(q, bank, u)); k.lineTo(W + 10, H + 10); k.closePath(); if (j) k.fillStyle = 'rgba(255,255,255,.3)'; else { var bg = c.createLinearGradient(0, bank - 16 * u, 0, H); ['#6b3a3c', '#43232c', '#24121c', '#140a12'].forEach(function (q2, z) { bg.addColorStop([0, 0.12, 0.55, 1][z], q2); }); k.fillStyle = bg; } k.fill(); });
+    bankAt = bank; unit = u;
+    var gap = clamp(210 * u, 120, 240), tall = 50 * u;
+    for (x = (W % gap) / 2 - gap; x < W + gap; x += gap) {
+      var ya = bankY(x, bank, u) + 4 * u, yb = bankY(x + gap, bank, u) + 4 * u, sag = (ya + yb) / 2 - tall + 30 * u;
+      c.strokeStyle = '#12080d'; c.lineWidth = 2.4 * u; c.beginPath(); c.moveTo(x, ya); c.lineTo(x, ya - tall); c.stroke(); c.lineWidth = 1; c.beginPath(); c.moveTo(x, ya - tall); c.quadraticCurveTo(x + gap / 2, sag, x + gap, yb - tall); c.stroke();
+      for (var k = 1; k < 5; k++) { var t = k / 5, py = (1 - t) * (1 - t) * (ya - tall) + 2 * t * (1 - t) * sag + t * t * (yb - tall); lantern(c, x + gap * t, py + 7.5 * u, 5.4 * u + 0.6, 1); }
+    }
+    var bl = clamp(W * 0.085, 40, 92); branch(c, -6, ground * 0.2, 0.32, bl, 5 * u, 1); branch(c, W + 6, ground * 0.34, 2.86, bl * 0.86, 4.4 * u, -1);
+    seed = keep;
+  }
   var bankAt = 0, unit = 1;
   function bankY(x, b, u) { return b - Math.sin(x * 0.006 + 1.1) * 9 * u - Math.sin(x * 0.017 + 2) * 3.4 * u; }
 
@@ -173,6 +252,11 @@
 
   var size = function () { return clamp(Math.min(W * 1.5, (ground - 40) * 1.7) / 720, 0.62, 1.9); };
   var KINDS = {
+    blossom: function (x, y, s, c) {
+      var a0 = r(0, 1.2), yellow = c === GOLD || c === AMBER; for (var k = 0; k < 5; k++) { var a = a0 + k * 1.2566, ca = Math.cos(a), sa = Math.sin(a);
+        for (var j = 0; j < 22; j++) { var t = j / 22 * 6.2832, px = 150 + Math.cos(t) * 82, py = Math.sin(t) * 74; spark(x, y, (ca * px - sa * py) * s, (sa * px + ca * py) * s, r(2, 2.4), yellow ? GOLD : PINK, { g: 24, tw: 0.4 }); } }
+      ball(x, y, 26, 58 * s, 1.5, yellow ? RED : GOLD, { tw: 0.4 });
+    },
     peony: function (x, y, s, c) { var c2 = rnd() < 0.3 ? (c === GOLD ? RED : GOLD) : undefined; ball(x, y, 130, 225 * s, 1.9, c, { c2: c2, w: 1.9 }); ball(x, y, 36, 90 * s, 1.2, WHITE, {}); },
     twin: function (x, y, s, c) { ball(x, y, 110, 235 * s, 1.9, c, { w: 1.9 }); ball(x, y, 56, 120 * s, 1.7, c === WHITE ? RED : WHITE, { tw: 1 }); },
     willow: function (x, y, s) { ball(x, y, 120, 185 * s, 3.3, GOLD, { drag: 1.15, g: 58, lag: 2.6, w: 1.5, tw: 0.5 }); },
@@ -203,7 +287,7 @@
   }
   function burst(s) {
     var k = size();
-    if (party && s.kind === 'snowflake') s.kind = 'star';
+    if (party && s.kind === 'snowflake') s.kind = 'star'; if (lunar && s.kind === 'snowflake') s.kind = 'blossom';
     if (s.then) { s.then(s.x, s.y); flash(s.x, s.y, s.c, 0.95); puff(s.x, s.y, 3, 70 * k); sound.boom(0.85, s.x / W); return; }
     KINDS[s.kind](s.x, s.y, k * s.scale * r(0.8, 1.12), s.c);
     flash(s.x, s.y, s.kind === 'willow' || s.kind === 'crackle' ? GOLD : s.kind === 'snowflake' ? BLUE : s.kind === 'heart' ? RED : s.c, 1);
@@ -211,7 +295,7 @@
   }
 
   // ---------- words ----------
-  var FONT = "'Geist', 'Helvetica Neue', 'Noto Sans', system-ui, sans-serif";
+  var FONT = (T.font ? "'" + T.font + "', " : '') + "'Geist', 'Helvetica Neue', 'Noto Sans', system-ui, sans-serif";
   var tc = doc.createElement('canvas'), tx2 = tc.getContext('2d', { willReadFrequently: true });
   function pieces(text) {
     if (/\s/.test(text)) return { list: text.split(' '), glue: ' ' };
@@ -254,7 +338,9 @@
     return { p: out, step: step };
   }
   function measure(line, f) { tx2.font = '600 ' + f + 'px ' + FONT; return tx2.measureText(line).width; }
+  var area = null;
   function zone() {
+    if (area) return { top: area[0], bottom: area[1], w: W * 0.9 };
     var top = 74, bottom = ground - 54 * unit, el = doc.getElementById('panel');
     if (el && el.offsetParent && !root.classList.contains('tv')) { var b = el.getBoundingClientRect(), p = fxC.getBoundingClientRect(); if (b.height) bottom = Math.min(bottom, b.top - p.top - 30); }
     if (root.classList.contains('tv')) top = H * 0.08;
@@ -378,12 +464,12 @@
     c.save(); c.beginPath(); c.moveTo(0, lakeTop); c.lineTo(W, lakeTop); for (var bx = W; bx >= 0; bx -= 40) c.lineTo(bx, bankY(bx, bankAt, unit) - 1); c.lineTo(0, bankY(0, bankAt, unit) - 1); c.closePath(); c.clip();
     var srcH = lakeTop / BA;
     for (i = 0; i < strips; i++) {
-      var y0 = i / strips, y1 = (i + 1) / strips, sy0 = srcH * (1 - y1), sh = srcH / strips, wob = Math.sin(time * 1.6 + i * 1.7) * (1.2 + i * 0.35) * (party ? 2.2 : 1);
+      var y0 = i / strips, y1 = (i + 1) / strips, sy0 = srcH * (1 - y1), sh = srcH / strips, wob = Math.sin(time * 1.6 + i * 1.7) * (1.2 + i * 0.35) * (party || lunar ? 2.2 : 1);
       c.globalAlpha = 0.62 * (1 - y0 * 0.72);
-      c.save(); c.translate(wob, lakeTop + lh * y1); c.scale(1, -1); c.drawImage(bloomA, 0, sy0, bloomA.width, sh, 0, 0, W, lh / strips + 0.6); c.restore();
+      var a0 = Math.round((lakeTop + lh * y0) * D) / D, a1 = Math.round((lakeTop + lh * y1) * D) / D; c.save(); c.translate(wob, a1); c.scale(1, -1); c.drawImage(bloomA, 0, sy0, bloomA.width, sh, 0, 0, W, a1 - a0); c.restore();
     }
     c.restore(); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
-    if (party) drawBalloons(dt); else drawPlow(dt);
+    if (lunar) drawRiver(dt); else if (party) drawBalloons(dt); else drawPlow(dt);
   }
 
   // ---------- balloons, for a birthday ----------
@@ -400,6 +486,20 @@
       var g = c.createRadialGradient(-w * 0.35, -h * 0.4, 0, 0, 0, h * 1.15); g.addColorStop(0, 'rgba(255,255,255,.55)'); g.addColorStop(0.28, 'rgba(255,255,255,.08)'); g.addColorStop(1, 'rgba(8,6,26,.55)'); c.fillStyle = g; c.beginPath(); c.ellipse(0, 0, w, h, 0, 0, 6.2832); c.fill();
       c.restore();
     });
+  }
+
+  // ---------- a small boat and falling petals, for Lunar New Year ----------
+  var boat = { x: -0.12, dir: 1 }, petals = [];
+  function drawRiver(dt) {
+    var c = ctx, i, s = 0.95 * Math.max(0.72, unit), y = lakeTop + (bankAt - lakeTop) * 0.5 + Math.sin(time * 0.9) * 0.9; boat.x += boat.dir * 0.0105 * dt * (900 / Math.max(W, 380)); if (boat.x > 1.12) boat.x = -0.12;
+    c.save(); c.translate(boat.x * W, y); c.rotate(Math.sin(time * 0.7) * 0.018); c.scale(s, s);
+    c.fillStyle = 'rgba(8,3,8,.4)'; c.beginPath(); c.ellipse(0, 6, 34, 3.4, 0, 0, 6.2832); c.fill();
+    c.fillStyle = '#1b0b10'; c.beginPath(); c.moveTo(-38, -5); c.quadraticCurveTo(-26, 7, 0, 7); c.quadraticCurveTo(26, 7, 38, -6); c.quadraticCurveTo(20, 0, 0, 0); c.quadraticCurveTo(-20, 0, -38, -5); c.fill();
+    c.fillStyle = '#ffbf6a'; c.fillRect(-11, -9, 21, 9); c.fillStyle = '#4a2119'; c.beginPath(); c.moveTo(-16, -1); c.quadraticCurveTo(-14, -16, 0, -16); c.quadraticCurveTo(14, -16, 15, -1); c.lineTo(10, -1); c.quadraticCurveTo(9, -10, 0, -10); c.quadraticCurveTo(-10, -10, -11, -1); c.closePath(); c.fill();
+    c.strokeStyle = '#1b0b10'; c.lineWidth = 1.4; c.beginPath(); c.moveTo(27, -2); c.quadraticCurveTo(29, -20, 34, -21); c.stroke(); lantern(c, 34, -15, 4.6, 0.95); c.restore();
+    for (i = 0; i < 5; i++) { c.fillStyle = 'rgba(255,110,64,' + (0.22 - i * 0.04) + ')'; var ww = (12 - i) * s; c.fillRect(boat.x * W + 34 * s - ww / 2 + Math.sin(time * 2 + i * 1.6) * 2.4, y + (9 + i * 4) * s, ww, 1.2 * s); }
+    if (calm) return; while (petals.length < (W < 700 ? 16 : 28)) petals.push({ x: rnd() * W, y: rnd() * H, v: r(13, 27), s: r(2, 4), ph: r(0, 6), c: pick(['#f08fab', '#f9bccb', '#ffd9e0']) });
+    petals.forEach(function (p) { p.y += p.v * dt; p.x += (Math.sin(time * 0.8 + p.ph) * 11 + 9) * dt; if (p.y > bankAt + 30 * unit || p.x > W + 12) { p.y = -8; p.x = rnd() * W * 1.05 - 12; } c.save(); c.translate(p.x, p.y); c.rotate(time * 0.7 + p.ph); c.scale(1, 0.45 + 0.4 * Math.abs(Math.sin(time * 1.3 + p.ph))); c.globalAlpha = 0.72; c.fillStyle = p.c; c.beginPath(); c.moveTo(0, -p.s); c.quadraticCurveTo(p.s * 1.1, -p.s * 0.4, 0, p.s); c.quadraticCurveTo(-p.s * 1.1, -p.s * 0.4, 0, -p.s); c.fill(); c.restore(); });
   }
 
   // ---------- the little red plow ----------
@@ -450,6 +550,8 @@
           var m = parseInt(q, 10), len = /:/.test(q) ? +q.split(':')[1] : /\./.test(q) ? +('0.' + q.split('.')[1]) : 1; bell(m, at, len > 1); if (len > 1) bell(m - 12, at, true); at += len * 0.5;
         });
       },
+      // Opening a red envelope: a few rising notes and a short string of firecrackers.
+      gift: function () { if (!on || !ac) return; var at = ac.currentTime + 0.05; [74, 76, 79, 81, 86].forEach(function (m, i) { bell(m, at + i * 0.11, i === 4); }); for (var i = 0; i < 16; i++) hiss(at + 0.5 + i * 0.045 + Math.random() * 0.03, 0.05, 'bandpass', 1500, 900, 0.1 + Math.random() * 0.14, 0.3 + Math.random() * 0.4); },
       puff: function () { if (on && ac) hiss(ac.currentTime, 0.4, 'lowpass', 1800, 300, 0.3, 0.5); },
       get on() { return on; },
       set: function (v) { on = v; if (v) { start(); if (ac && ac.state === 'suspended') ac.resume(); } else if (ac) ac.suspend(); },
@@ -480,10 +582,10 @@
       // While words hang in the sky, the other fireworks stay at the sides.
       var words = letters.length > 0, x = words ? (rnd() < 0.5 ? r(0.05, 0.17) : r(0.83, 0.95)) * W : r(0.12, 0.88) * W, y = ground * r(words ? 0.3 : 0.16, words ? 0.62 : 0.5), small = 1;
       if (words && W < 700) { var z = wordBox; small = 0.5; x = r(0.12, 0.88) * W; y = z && rnd() < 0.55 && z[0] > 150 ? r(74, z[0] - 62) : Math.min(ground - 40, (z ? z[1] : ground * 0.6) + r(48, 90)); }
-      launch(x, Math.max(56, y), pick(['peony', 'peony', 'twin', 'willow', 'ring', 'snowflake', 'crackle']), pick([GOLD, WHITE, RED, BLUE, PINK, MINT, VIOLET]), 0, null, small);
+      launch(x, Math.max(56, y), pick(['peony', 'peony', 'twin', 'willow', 'ring', 'snowflake', 'crackle']), pick(lunar ? FESTIVE : [GOLD, WHITE, RED, BLUE, PINK, MINT, VIOLET]), 0, null, small);
     }
   }
-  function salvo(n) { for (var i = 0; i < n; i++) launch((n === 1 ? 0.5 : 0.12 + 0.76 * i / (n - 1)) * W, Math.max(60, ground * (0.24 + 0.16 * ((i + 1) % 2))), pick(['peony', 'twin', 'willow', 'ring', 'snowflake']), pick([GOLD, RED, BLUE, MINT, PINK, VIOLET]), i * 0.13); }
+  function salvo(n) { for (var i = 0; i < n; i++) launch((n === 1 ? 0.5 : 0.12 + 0.76 * i / (n - 1)) * W, Math.max(60, ground * (0.24 + 0.16 * ((i + 1) % 2))), pick(['peony', 'twin', 'willow', 'ring', 'snowflake']), pick(lunar ? FESTIVE : [GOLD, RED, BLUE, MINT, PINK, VIOLET]), i * 0.13); }
   var looping = true;
 
   var past = 0, running = false, hidden = false;
@@ -494,17 +596,17 @@
     // A device that cannot keep up gets a coarser picture instead of a slower show.
     slow = dt > 0.045 ? slow + 1 : Math.max(0, slow - 1); if (slow > 70 && thrift > 0.5 && time > 2) { thrift *= 0.72; slow = 0; resize(); }
   }
-  function start() { if (running || manual) return; running = true; past = performance.now(); requestAnimationFrame(frame); }
+  function start() { if (running || manual || T.size) return; running = true; past = performance.now(); requestAnimationFrame(frame); }
 
   var api = window.Fireworks = {
     play: play, write: write, launch: launch, salvo: salvo, sound: sound, step: step, clean: clean, resize: resize,
     colors: { GOLD: GOLD, WHITE: WHITE, RED: RED, BLUE: BLUE, PINK: PINK, MINT: MINT, VIOLET: VIOLET, AMBER: AMBER },
-    loop: function (v) { looping = v; }, lively: function (v) { lively = v; }, clear: function () { letters.forEach(function (l) { l.hold = 0; }); shells = shells.filter(function (q) { return !q.then; }); }, get time() { return time; }, get size() { return [W, H, ground]; }
+    loop: function (v) { looping = v; }, lively: function (v) { lively = v; }, area: function (v) { area = v || null; }, wipe: function () { shells = []; sparks.length = letters.length = smoke.length = flashes.length = 0; nextShell = time; }, clear: function () { letters.forEach(function (l) { l.hold = 0; }); shells = shells.filter(function (q) { return !q.then; }); }, get time() { return time; }, get size() { return [W, H, ground]; }
   };
   resize();
-  if (window.ResizeObserver) { var tmo; new ResizeObserver(function () { clearTimeout(tmo); tmo = setTimeout(function () { var b = sceneC.parentNode.getBoundingClientRect(); if (Math.round(b.width) !== W || Math.abs(Math.round(b.height) - H) > 90) resize(); }, 120); }).observe(sceneC.parentNode); }
+  if (window.ResizeObserver && !T.size) { var tmo; new ResizeObserver(function () { clearTimeout(tmo); tmo = setTimeout(function () { var b = sceneC.parentNode.getBoundingClientRect(); if (Math.round(b.width) !== W || Math.abs(Math.round(b.height) - H) > 90) resize(); }, 120); }).observe(sceneC.parentNode); }
   // The show rests when nobody can see it.
   if (window.IntersectionObserver) new IntersectionObserver(function (e) { hidden = !e[0].isIntersecting; }).observe(sceneC.parentNode);
-  fxC.addEventListener('pointerdown', function (e) { var b = fxC.getBoundingClientRect(), y = e.clientY - b.top; if (y > ground) y = ground * r(0.2, 0.5); launch(e.clientX - b.left, Math.max(50, y), pick(['peony', 'twin', 'willow', 'ring', 'snowflake', 'heart', 'crackle']), pick([GOLD, RED, BLUE, MINT, PINK, VIOLET]), 0); });
+  fxC.addEventListener('pointerdown', function (e) { var b = fxC.getBoundingClientRect(), y = e.clientY - b.top; var k = T.size ? W / b.width : 1; y *= k; if (y > ground) y = ground * r(0.2, 0.5); launch((e.clientX - b.left) * k, Math.max(50, y), pick(['peony', 'twin', 'willow', 'ring', 'snowflake', 'heart', 'crackle']), pick(lunar ? FESTIVE : [GOLD, RED, BLUE, MINT, PINK, VIOLET]), 0); });
   start();
 })();

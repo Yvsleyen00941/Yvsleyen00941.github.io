@@ -1771,4 +1771,244 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/work/selkie/cover.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/new-year/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/happy-new-year-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/happy-new-year-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/happy-new-year-2027.jpg</video:thumbnail_loc>
+      <video:title>Your name in fireworks, as a video</video:title>
+      <video:description>A Happy New Year 2027 GIF and video without a name, free to download and to send to everyone.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/happy-new-year-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/nl/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/gelukkig-nieuwjaar-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/gelukkig-nieuwjaar-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/gelukkig-nieuwjaar-2027.jpg</video:thumbnail_loc>
+      <video:title>Je naam in vuurwerk, als filmpje</video:title>
+      <video:description>Een GIF en een filmpje met Gelukkig nieuwjaar 2027, zonder naam. Gratis te downloaden en naar iedereen te sturen.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/gelukkig-nieuwjaar-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/de/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/frohes-neues-jahr-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/frohes-neues-jahr-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/frohes-neues-jahr-2027.jpg</video:thumbnail_loc>
+      <video:title>Dein Name im Feuerwerk, als Video</video:title>
+      <video:description>Ein GIF und ein Video mit Frohes neues Jahr 2027, ohne Namen. Kostenlos zum Herunterladen und Verschicken.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/frohes-neues-jahr-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/fr/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/bonne-annee-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/bonne-annee-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/bonne-annee-2027.jpg</video:thumbnail_loc>
+      <video:title>Ton prénom en feu d’artifice, en vidéo</video:title>
+      <video:description>Un GIF animé et une vidéo Bonne année 2027, sans prénom. Gratuits à télécharger et à envoyer à tout le monde.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/bonne-annee-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/es/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/feliz-ano-nuevo-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/feliz-ano-nuevo-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/feliz-ano-nuevo-2027.jpg</video:thumbnail_loc>
+      <video:title>Tu nombre en fuegos artificiales, en video</video:title>
+      <video:description>Un GIF y un video de Feliz Año Nuevo 2027 sin nombre, gratis para descargar y mandar a todos.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/feliz-ano-nuevo-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/pt/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/feliz-ano-novo-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/feliz-ano-novo-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/feliz-ano-novo-2027.jpg</video:thumbnail_loc>
+      <video:title>Seu nome em fogos de artifício, em vídeo</video:title>
+      <video:description>Um GIF e um vídeo de Feliz Ano Novo 2027 sem nome, grátis para baixar e mandar para todo mundo.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/feliz-ano-novo-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/it/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/buon-anno-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/buon-anno-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/buon-anno-2027.jpg</video:thumbnail_loc>
+      <video:title>Il tuo nome nei fuochi d’artificio, in video</video:title>
+      <video:description>Una GIF e un video di Buon anno 2027 senza nome, gratis da scaricare e da mandare a tutti.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/buon-anno-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/pl/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/szczesliwego-nowego-roku-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/szczesliwego-nowego-roku-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/szczesliwego-nowego-roku-2027.jpg</video:thumbnail_loc>
+      <video:title>Twoje imię w fajerwerkach, jako filmik</video:title>
+      <video:description>GIF i filmik Szczęśliwego Nowego Roku 2027 bez imienia, za darmo do pobrania i wysłania każdemu.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/szczesliwego-nowego-roku-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/tr/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/mutlu-yillar-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/mutlu-yillar-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/mutlu-yillar-2027.jpg</video:thumbnail_loc>
+      <video:title>Adın havai fişeklerle, video olarak</video:title>
+      <video:description>İsimsiz bir Mutlu Yıllar 2027 GIF’i ve videosu. Ücretsiz indir, herkese gönder.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/mutlu-yillar-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/id/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/selamat-tahun-baru-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/selamat-tahun-baru-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/selamat-tahun-baru-2027.jpg</video:thumbnail_loc>
+      <video:title>Namamu dari kembang api, jadi video</video:title>
+      <video:description>GIF dan video Selamat Tahun Baru 2027 tanpa nama, gratis diunduh dan dikirim ke semua orang.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/selamat-tahun-baru-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/hi/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/naya-saal-mubarak-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/naya-saal-mubarak-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/naya-saal-mubarak-2027.jpg</video:thumbnail_loc>
+      <video:title>आतिशबाज़ी में आपका नाम, वीडियो में</video:title>
+      <video:description>बिना नाम का नया साल मुबारक 2027 GIF और वीडियो, मुफ़्त डाउनलोड करें और सबको भेजें।</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/naya-saal-mubarak-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/ru/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/s-novym-godom-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/s-novym-godom-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/s-novym-godom-2027.jpg</video:thumbnail_loc>
+      <video:title>Ваше имя в салюте, на видео</video:title>
+      <video:description>Гифка и видео «С Новым годом 2027» без имени. Скачайте бесплатно и отправьте всем.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/s-novym-godom-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/zh/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/xinnian-kuaile-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/xinnian-kuaile-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/xinnian-kuaile-2027.jpg</video:thumbnail_loc>
+      <video:title>你的名字，写进烟花视频里</video:title>
+      <video:description>不带名字的“新年快乐 2027”动图和视频，免费下载，发给谁都行。</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/xinnian-kuaile-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/ja/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/akemashite-omedetou-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/akemashite-omedetou-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/akemashite-omedetou-2027.jpg</video:thumbnail_loc>
+      <video:title>花火に浮かぶあなたの名前を動画に</video:title>
+      <video:description>名前なしの「あけましておめでとう 2027」のGIFと動画です。無料でダウンロードして、だれにでも送れます。</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/akemashite-omedetou-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/new-year/ko/video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/new-year/saehae-insa-2027.jpg</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/new-year/saehae-insa-2027.gif</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/new-year/saehae-insa-2027.jpg</video:thumbnail_loc>
+      <video:title>불꽃놀이로 쓴 내 이름, 영상으로</video:title>
+      <video:description>이름이 없는 2027 새해 인사 GIF와 영상이에요. 무료로 받아서 누구에게나 보내세요.</video:description>
+      <video:content_loc>https://yorben.me/assets/new-year/saehae-insa-2027.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-28T09:00:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
