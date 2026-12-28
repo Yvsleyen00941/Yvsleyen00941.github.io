@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Let it snow di Google: neve sullo schermo, gratis</title>
+  <meta name="description" content="Fai nevicare sul tuo schermo, direttamente nel browser. Schermo intero, tre intensità, la neve si accumula e un piccolo spazzaneve la toglie. Gratis, niente da installare.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d1220">
+  <link rel="canonical" href="https://yorben.me/let-it-snow/it/">
+  <!-- langs -->
+  <link rel="alternate" hreflang="en" href="https://yorben.me/let-it-snow/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/let-it-snow/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/let-it-snow/fr/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/let-it-snow/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/let-it-snow/pt/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/let-it-snow/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/let-it-snow/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/let-it-snow/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/let-it-snow/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/let-it-snow/id/">
+  <link rel="alternate" hreflang="hi" href="https://yorben.me/let-it-snow/hi/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/let-it-snow/ru/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/let-it-snow/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/let-it-snow/ko/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://yorben.me/let-it-snow/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://yorben.me/let-it-snow/zh-Hant/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/let-it-snow/">
+  <!-- /langs -->
+  <script>(function(){var q=new URLSearchParams(location.search),c=document.documentElement.classList;if(q.has('wallpaper')||q.has('overlay'))c.add('wall');if(q.has('overlay'))c.add('overlay');})();</script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/let-it-snow/it/">
+  <meta property="og:title" content="Let it snow di Google: neve sullo schermo, gratis">
+  <meta property="og:description" content="Neve sul tuo schermo, direttamente nel browser. Si accumula, e un piccolo spazzaneve rosso la porta via. Gratis.">
+  <meta property="og:image" content="https://yorben.me/assets/og/let-it-snow/it.jpg">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Let it snow di Google: neve sullo schermo, gratis">
+  <meta name="twitter:description" content="Neve sul tuo schermo, direttamente nel browser. Si accumula, e un piccolo spazzaneve rosso la porta via. Gratis.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/let-it-snow/it.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .sky { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 20px 120px; background: radial-gradient(120% 80% at 50% 0%, #22304d 0%, #131b2e 55%, #0b101c 100%); color: #e9eef7; text-align: center; overflow: hidden; }
+    .sky .back { position: absolute; top: 22px; left: 24px; font-size: 14px; font-weight: 500; color: rgba(233,238,247,.62); text-decoration: none; }
+    .sky .back:hover { color: #fff; }
+    .sky h1 { font-size: clamp(56px, 11vw, 132px); font-weight: 300; letter-spacing: -0.045em; line-height: .86; margin: 0 0 30px; padding: 0 12px; }
+    .sky .sub { font-size: clamp(17px, 2.1vw, 20px); line-height: 1.55; color: rgba(233,238,247,.74); max-width: 560px; margin: 0 auto 34px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .pill { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07); color: #e9eef7; font: 500 15px var(--font, 'Geist', system-ui, sans-serif); text-decoration: none; cursor: pointer; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background .2s, border-color .2s; }
+    .pill:hover { background: rgba(255,255,255,.13); border-color: rgba(255,255,255,.28); }
+    .pill.primary { background: #f4f6fb; color: #0d1220; border-color: #f4f6fb; font-weight: 600; }
+    .pill.primary:hover { background: #fff; }
+    .levels { display: inline-flex; padding: 4px; gap: 2px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); }
+    .levels a { height: 36px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; color: rgba(233,238,247,.72); font-size: 14px; font-weight: 500; text-decoration: none; }
+    .levels a:hover { color: #fff; }
+    .levels a[aria-current="true"] { background: rgba(255,255,255,.16); color: #fff; }
+    .sky h1.line, .sky h2.line { font-size: clamp(56px, 11vw, 132px); font-weight: 300; letter-spacing: -0.045em; line-height: .9; margin: 0; padding: 0 12px; white-space: nowrap; color: #e9eef7; }
+    .sky .lines { display: flex; flex-direction: column; align-items: center; gap: .14em; margin: 0 0 30px; max-width: 100%; }
+    .card-form { display: grid; gap: 10px; width: min(420px, 100%); margin: 22px auto 0; padding: 18px; border-radius: 20px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); text-align: left; }
+    .card-form[hidden], .pill[hidden] { display: none; }
+    .is-card #card { order: -2; }
+    .is-card #another { order: -1; }
+    @media (hover: none) { .is-card .levels, .is-card #fs { display: none; } }
+    .card-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 500; color: rgba(233,238,247,.6); }
+    .card-form input { height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(8,12,22,.45); color: #fff; font: 400 16px var(--font, 'Geist', system-ui, sans-serif); outline: none; }
+    .card-form input:focus { border-color: rgba(255,255,255,.4); }
+    .card-form .pill { justify-content: center; margin-top: 4px; }
+    .card-form .link { margin: 2px 0 0; font: 13px/1.45 var(--mono, monospace); color: rgba(233,238,247,.6); word-break: break-all; min-height: 1em; }
+    .sky .note { margin: 18px 0 0; font-size: 12px; color: rgba(233,238,247,.38); }
+    .hint { margin-top: 22px; font-size: 13px; color: rgba(233,238,247,.45); font-family: var(--mono, monospace); }
+    .together { display: grid; gap: 3px; margin-top: 26px; padding: 13px 24px; border-radius: 20px; background: #dfe7f6; color: #17213a; font-size: 15px; text-decoration: none; }
+    .together b { font-weight: 600; }
+    .together span { font-size: 14px; color: #41506f; }
+    .together:hover { background: #fff; }
+    .ground { position: absolute; left: 0; right: 0; bottom: 0; height: 28px; }
+    .down { position: absolute; bottom: 44px; left: 50%; transform: translateX(-50%); font-size: 14px; font-weight: 500; color: rgba(233,238,247,.7); text-decoration: none; white-space: nowrap; }
+    .down:hover { color: #fff; }
+    :fullscreen .sky .back, :fullscreen .controls, :fullscreen .sub, :fullscreen .hint, :fullscreen .down, :fullscreen .together, :fullscreen .card-form, :fullscreen .note { opacity: 0; pointer-events: none; transition: opacity .6s; }
+    :fullscreen body { cursor: none; }
+    .wall .back, .wall h1, .wall .lines, .wall .card-form, .wall .note, .wall .controls, .wall .sub, .wall .hint, .wall .down, .wall .together, .wall #desktop { display: none !important; }
+    .wall, .wall body { overflow: hidden; }
+    .overlay, .overlay body, .overlay .sky { background: transparent !important; }
+    .overlay .ground { bottom: -6px; height: 18px; }
+    @media (hover: none) { .hint { display: none; } }
+    .article-shell { width: min(880px, 100% - 32px); margin: 0 auto; padding: 72px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(880px, 100% - 64px); padding: 96px 0 120px; } }
+    .article-shell h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 14px; color: var(--ink); }
+    .article-shell h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; color: var(--ink); }
+    .article-shell p { font-size: 17px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 18px; }
+    .article-shell p a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    .block { margin-bottom: 64px; }
+    .shot { margin: 8px 0 14px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-shot); }
+    .shot img { display: block; width: 100%; height: auto; }
+    .cap { font-size: 14px; color: var(--muted); margin: 0 0 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+    .together[hidden] { display: none; } 
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Let it snow di Google: neve sullo schermo, gratis","url":"https://yorben.me/let-it-snow/it/","description":"Fai nevicare sul tuo schermo, direttamente nel browser. Schermo intero, tre intensità, la neve si accumula e un piccolo spazzaneve la toglie. Gratis, niente da installare.","inLanguage":"it","dateModified":"2026-12-28","primaryImageOfPage":"https://yorben.me/assets/og/let-it-snow/it.jpg","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"},"about":{"@id":"https://yorben.me/frostline/#app"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Si può mettere sulla TV?","acceptedAnswer":{"@type":"Answer","text":"Sì. Apri questa pagina nel browser della TV, o su un portatile collegato, e premi Schermo intero. Testo e pulsanti spariscono, resta solo la neve."}},{"@type":"Question","name":"E sul telefono?","acceptedAnswer":{"@type":"Answer","text":"Sì, in qualsiasi browser recente. Lo schermo intero funziona su computer e sulla maggior parte degli Android; su iPhone nevica senza."}},{"@type":"Question","name":"Va bene come overlay di neve in OBS?","acceptedAnswer":{"@type":"Answer","text":"Sì. Aggiungi yorben.me/let-it-snow/?overlay come sorgente browser. Lo sfondo è trasparente."}},{"@type":"Question","name":"Costa qualcosa?","acceptedAnswer":{"@type":"Answer","text":"No. Nessuna registrazione, nessuna pubblicità, niente da installare."}}]}]}</script>
+</head>
+<body>
+  <main class="sky" id="sky">
+    <a class="back" href="/frostline/it/">← Frostline</a>
+    <h1 data-snow id="title">Che nevichi.</h1>
+    <p class="sub">Neve sul tuo schermo, direttamente nel browser. Si accumula, e un piccolo spazzaneve rosso la porta via. Gratis.</p>
+    <div class="controls">
+      <button class="pill primary" id="fs" type="button">Schermo intero</button>
+      <nav class="levels" aria-label="Neve">
+        <a href="?snow=light" data-level="light">Leggera</a>
+        <a href="?snow=snowy" data-level="snowy">Neve</a>
+        <a href="?snow=blizzard" data-level="blizzard">Bufera</a>
+      </nav>
+      <button class="pill" id="plow" type="button">Chiama lo spazzaneve</button>
+      <button class="pill" id="card" type="button" aria-expanded="false" aria-controls="cardForm">Manda come biglietto</button>
+      <button class="pill" id="another" type="button" aria-controls="cardForm" hidden>Creane una per qualcun altro</button>
+    </div>
+    <form class="card-form" id="cardForm" hidden>
+      <label>Messaggio <input name="m" maxlength="40" autocomplete="off" placeholder="Buon anno"></label>
+      <label>Per <input name="to" maxlength="24" autocomplete="off"></label>
+      <label>Da <input name="from" maxlength="24" autocomplete="off" placeholder="Il tuo nome"></label>
+      <button class="pill primary" type="submit" id="share">Condividi il link</button>
+      <p class="link" id="cardLink" aria-live="polite"></p>
+    </form>
+    <a class="together" href="/new-year/it/" data-tot="2027-01-03T23:00Z"><b>Scrivi un nome con i fuochi d’artificio</b><span>I tuoi auguri di Capodanno in un link</span></a>
+    <p class="hint">F per lo schermo intero · Esc per uscire</p>
+    <a class="down" href="#desktop">La neve sul tuo vero desktop ↓</a>
+    <div class="ground" data-snow aria-hidden="true"></div>
+  </main>
+
+  <div class="article-shell" id="desktop">
+    <section class="block">
+      <h2>Neve sul tuo vero desktop</h2>
+      <p>Con <a href="/frostline/it/">Frostline</a> nevica su tutto il desktop di Windows o Mac mentre lavori. La neve si ammucchia sulle finestre e il piccolo spazzaneve la spinge giù. Gratis e open source.</p>
+      <figure class="shot"><a href="/frostline/it/"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Neve sul tuo vero desktop" loading="lazy" decoding="async"></a></figure>
+      <div class="actions cta" data-snow>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Mac (Apple silicon)</a>
+        <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Mac (Intel)</a>
+        <a class="btn btn-ink btn-sm" href="/frostline/store/">Windows (Microsoft Store)</a>
+        <a class="btn btn-glass btn-sm" href="/frostline/it/">Frostline</a>
+      </div>
+    </section>
+    <section class="block">
+      <h2>Il «let it snow» di Google non c’è più. Qui nevica ancora.</h2>
+      <p>Nel dicembre 2011, scrivendo «let it snow» su Google nevicava sui risultati. Google non mostra più quel trucco. Qui la neve è tornata, e resta persino appoggiata sulle parole.</p>
+    </section>
+    <section class="block">
+      <h2>Domande</h2>
+      <h3>Si può mettere sulla TV?</h3><p>Sì. Apri questa pagina nel browser della TV, o su un portatile collegato, e premi Schermo intero. Testo e pulsanti spariscono, resta solo la neve.</p><h3>E sul telefono?</h3><p>Sì, in qualsiasi browser recente. Lo schermo intero funziona su computer e sulla maggior parte degli Android; su iPhone nevica senza.</p><h3>Va bene come overlay di neve in OBS?</h3><p>Sì. Aggiungi <code>yorben.me/let-it-snow/?overlay</code> come sorgente browser. Lo sfondo è trasparente.</p><h3>Costa qualcosa?</h3><p>No. Nessuna registrazione, nessuna pubblicità, niente da installare.</p>
+    </section>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p><a href="/">yorben.me</a></p></div>
+    </footer>
+    <!-- lang-row --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/let-it-snow/" hreflang="en" lang="en" style="color:var(--muted);text-decoration:none">English</a> · <a href="/let-it-snow/de/" hreflang="de" lang="de" style="color:var(--muted);text-decoration:none">Deutsch</a> · <a href="/let-it-snow/fr/" hreflang="fr" lang="fr" style="color:var(--muted);text-decoration:none">Français</a> · <a href="/let-it-snow/es/" hreflang="es" lang="es" style="color:var(--muted);text-decoration:none">Español</a> · <a href="/let-it-snow/pt/" hreflang="pt" lang="pt" style="color:var(--muted);text-decoration:none">Português</a> · <a href="/let-it-snow/nl/" hreflang="nl" lang="nl" style="color:var(--muted);text-decoration:none">Nederlands</a> · <a href="/let-it-snow/pl/" hreflang="pl" lang="pl" style="color:var(--muted);text-decoration:none">Polski</a> · <a href="/let-it-snow/tr/" hreflang="tr" lang="tr" style="color:var(--muted);text-decoration:none">Türkçe</a> · <a href="/let-it-snow/id/" hreflang="id" lang="id" style="color:var(--muted);text-decoration:none">Indonesia</a> · <a href="/let-it-snow/hi/" hreflang="hi" lang="hi" style="color:var(--muted);text-decoration:none">हिन्दी</a> · <a href="/let-it-snow/ru/" hreflang="ru" lang="ru" style="color:var(--muted);text-decoration:none">Русский</a> · <a href="/let-it-snow/ja/" hreflang="ja" lang="ja" style="color:var(--muted);text-decoration:none">日本語</a> · <a href="/let-it-snow/ko/" hreflang="ko" lang="ko" style="color:var(--muted);text-decoration:none">한국어</a> · <a href="/let-it-snow/zh/" hreflang="zh-Hans" lang="zh-Hans" style="color:var(--muted);text-decoration:none">简体中文</a> · <a href="/let-it-snow/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" style="color:var(--muted);text-decoration:none">繁體中文</a></p><!-- /lang-row -->
+  </div>
+
+  <script>
+    (function () {
+      var levels = { light: 45, snowy: 120, blizzard: 280 };
+      var params = new URLSearchParams(location.search);
+      var q = params.get('snow');
+
+      // A snow card: ?m=Merry%20Christmas&to=Anna&from=Sam puts the words in the sky, one line each, and the snow piles up on every line.
+      function clean(v, n) { return (v || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
+      var sky = document.getElementById('sky'), title = document.getElementById('title'), sub = sky.querySelector('.sub');
+      var LT = { someone: 'Someone', sent: ' sent you a little snow. Watch it pile up on the words, then send the plow.', shareText: ' sent you a little snow ❄️', copied: 'Link copied: ', back: 'Send one back', other: 'Make one for someone else', hello: 'Merry Christmas', newYear: 'Happy New Year', note: 'A snow card from yorben.me/let-it-snow. The words are the sender’s.' };
+      var LANGS = {
+        own: { someone: 'Qualcuno', sent: ' ti manda un po’ di neve. Guarda come si posa sulle parole, poi chiama lo spazzaneve.', shareText: ' ti manda un po’ di neve ❄️', copied: 'Link copiato: ', back: 'Mandane una indietro', other: 'Creane una per qualcun altro', hello: 'Buon Natale', newYear: 'Buon anno', note: 'Una cartolina di neve da yorben.me/let-it-snow. Le parole sono di chi l’ha mandata.',
+          fs: 'Schermo intero', light: 'Leggera', snowy: 'Neve', blizzard: 'Bufera', plow: 'Chiama lo spazzaneve', m: 'Messaggio', to: 'Per', from: 'Da', name: 'Il tuo nome', share: 'Condividi il link', hint: 'F per lo schermo intero · Esc per uscire', down: 'La neve sul tuo vero desktop ↓', downHref: '#desktop' }
+      };
+      var cardLang = LANGS.own;
+      if (cardLang) LT = cardLang;
+      // From the day after Christmas until the end of January a card without words wishes a happy new year.
+      var today = new Date(), wish = (today.getMonth() === 11 && today.getDate() > 26) || today.getMonth() === 0 ? LT.newYear : LT.hello;
+      var defaultSub = sub.textContent, linesBox = null;
+      function fit() {
+        if (!linesBox) return;
+        var maxW = Math.min(sky.clientWidth - 40, 1100);
+        linesBox.querySelectorAll('.line').forEach(function (el) {
+          el.style.fontSize = '';
+          var w = el.scrollWidth;
+          if (w > maxW) el.style.fontSize = Math.max(28, parseFloat(getComputedStyle(el).fontSize) * maxW / w) + 'px';
+        });
+      }
+      function showCard(m, to, from, live) {
+        if (!m && !to) {
+          if (linesBox) { linesBox.remove(); linesBox = null; }
+          title.hidden = false; title.setAttribute('data-snow', ''); sub.textContent = defaultSub; return;
+        }
+        if (!linesBox) {
+          linesBox = document.createElement('div'); linesBox.className = 'lines';
+          title.after(linesBox); title.hidden = true; title.removeAttribute('data-snow');
+        }
+        var words = [];
+        if (to) words.push(to.replace(/[,.!]+$/, '') + ',');
+        if (m) words.push(to && !/[.!?…]$/.test(m) ? m + '!' : m);
+        linesBox.textContent = '';
+        words.forEach(function (w, i) {
+          var el = document.createElement(i === 0 ? 'h1' : 'h2');
+          el.className = 'line'; el.setAttribute('data-snow', ''); el.textContent = w;
+          linesBox.appendChild(el);
+        });
+        if (!live) sub.textContent = (from ? from : LT.someone) + LT.sent;
+        fit();
+      }
+      var cm = clean(params.get('m'), 40), cto = clean(params.get('to'), 24), cfrom = clean(params.get('from'), 24);
+      if (cto && !cm) cm = wish;
+      var isCard = !!(cm || cto);
+      if (isCard) {
+        showCard(cm, cto, cfrom, false);
+        document.title = (cto ? cto + ', ' : '') + (cm || 'Let it snow') + ' ❄️';
+        var note = document.createElement('p'); note.className = 'note';
+        note.textContent = LT.note;
+        sky.querySelector('.hint').after(note);
+        var mr = document.createElement('meta'); mr.name = 'robots'; mr.content = 'noindex'; document.head.appendChild(mr);
+      }
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      addEventListener('resize', fit);
+
+      var cardBtn = document.getElementById('card'), form = document.getElementById('cardForm'), linkOut = document.getElementById('cardLink');
+      var another = document.getElementById('another');
+      form.elements.m.placeholder = wish;
+      if (isCard) {
+        // Whoever gets a card: answering is the big button, and one for the next person sits beside it.
+        document.documentElement.classList.add('is-card');
+        cardBtn.textContent = cfrom ? LT.back : LT.other;
+        cardBtn.classList.add('primary'); document.getElementById('fs').classList.remove('primary');
+        another.textContent = LT.other; another.hidden = !cfrom;
+      }
+      if (cardLang) {
+        var setT = function (sel, t) { var e = document.querySelector(sel); if (e) e.textContent = t; };
+        setT('#fs', cardLang.fs); setT('#plow', cardLang.plow); setT('#share', cardLang.share); setT('.hint', cardLang.hint);
+        ['light', 'snowy', 'blizzard'].forEach(function (k) { setT('.levels [data-level="' + k + '"]', cardLang[k]); });
+        ['m', 'to', 'from'].forEach(function (k) { var i = form.elements[k]; if (i && i.parentNode.firstChild.nodeType === 3) i.parentNode.firstChild.nodeValue = cardLang[k] + ' '; });
+        form.elements.from.placeholder = cardLang.name;
+        var dn = document.querySelector('.down'); if (dn) { dn.textContent = cardLang.down; dn.href = cardLang.downHref; }
+        document.documentElement.lang = 'it';
+      }
+      function cardURL() {
+        var u = new URL(location.origin + location.pathname), f = form.elements;
+        var m = clean(f.m.value, 40) || wish, to = clean(f.to.value, 24), from = clean(f.from.value, 24);
+        u.searchParams.set('m', m);
+        if (to) u.searchParams.set('to', to);
+        if (from) u.searchParams.set('from', from);
+        if (q && levels[q] && q !== 'snowy') u.searchParams.set('snow', q);
+        return { url: u.href, m: m, to: to, from: from };
+      }
+      function openForm(to) {
+        form.hidden = false; cardBtn.setAttribute('aria-expanded', 'true'); linkOut.textContent = '';
+        if (isCard) { form.elements.to.value = to; form.elements.from.value = form.elements.from.value || cto; }
+        var c = cardURL(); showCard(c.m, c.to, c.from, true);
+        (isCard && !to ? form.elements.to : form.elements.m).focus();
+      }
+      cardBtn.addEventListener('click', function () {
+        if (form.hidden || (isCard && cfrom && form.elements.to.value !== cfrom)) return openForm(cfrom);
+        form.hidden = true; cardBtn.setAttribute('aria-expanded', 'false');
+      });
+      another.addEventListener('click', function () { openForm(''); });
+      form.addEventListener('input', function () { var c = cardURL(); showCard(c.m, c.to, c.from, true); linkOut.textContent = ''; });
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var c = cardURL();
+        if (navigator.share && matchMedia('(hover: none)').matches) {
+          try { await navigator.share({ title: 'Let it snow', text: (c.from || LT.someone) + LT.shareText, url: c.url }); linkOut.textContent = c.url; return; }
+          catch (err) { if (err && err.name === 'AbortError') return; }
+        }
+        try { await navigator.clipboard.writeText(c.url); linkOut.textContent = LT.copied + c.url; }
+        catch (err) { linkOut.textContent = c.url; }
+      });
+      var level = levels[q] ? q : 'snowy';
+      document.querySelectorAll('.levels a').forEach(function (a) {
+        if (a.getAttribute('data-level') === level) a.setAttribute('aria-current', 'true');
+      });
+      if (document.documentElement.classList.contains('wall')) document.querySelectorAll('h1[data-snow], .line[data-snow]').forEach(function (h) { h.removeAttribute('data-snow'); });
+      var s = document.createElement('script');
+      s.src = '/snow/snow.js';
+      s.setAttribute('data-amount', String(levels[level]));
+      s.setAttribute('data-selector', '[data-snow]');
+      s.setAttribute('data-plow', '35');
+      s.setAttribute('data-credit', 'off');
+      s.setAttribute('data-motion', 'always');
+      document.body.appendChild(s);
+
+      var canFs = !!(document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen);
+      var fsBtn = document.getElementById('fs');
+      if (!canFs) fsBtn.style.display = 'none';
+      function toggleFs() {
+        var d = document, el = d.documentElement;
+        if (d.fullscreenElement || d.webkitFullscreenElement) { (d.exitFullscreen || d.webkitExitFullscreen).call(d); return; }
+        window.scrollTo(0, 0);
+        (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+      }
+      fsBtn.addEventListener('click', toggleFs);
+      document.addEventListener('keydown', function (e) {
+        if ((e.key === 'f' || e.key === 'F') && !e.metaKey && !e.ctrlKey && !e.altKey && canFs) toggleFs();
+      });
+      document.getElementById('plow').addEventListener('click', function () { if (window.FrostlineSnow) FrostlineSnow.plow(); });
+    })();
+  </script>
+  <script defer src="/assets/handoff.js" data-app="Frostline" data-os="Mac and Windows" data-target="#desktop .cta" data-url="/frostline/it/" data-text="Sei al telefono. Frostline è un’app per Windows e Mac: manda questa pagina al tuo computer e scaricala lì." data-send="Manda al mio computer" data-sent="Link copiato. Mandalo a te"></script>
+  <!-- Cloudflare Web Analytics --><script>
+    // The card previews in the guides show this page in a frame. Those are not visits, so they are not counted.
+    if (window.self === window.top) {
+      var beacon = document.createElement('script');
+      beacon.defer = true;
+      beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      beacon.setAttribute('data-cf-beacon', '{"token": "6a0b22985e364760aff75a8e9f5f2784"}');
+      document.body.appendChild(beacon);
+    }
+  </script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
