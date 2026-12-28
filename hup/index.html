@@ -31,6 +31,7 @@
   <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="/desktop-pet/pet.css?v=1">
 
   <style>
     .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
@@ -254,6 +255,9 @@
           <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/hup">brew install --cask Yvsleyen00941/tap/hup 📋</button>
         </p>
 
+        <p style="margin:30px 0 0;font-size:17px;color:var(--ink-soft)"><strong style="color:var(--ink);font-weight:600">Try him right here.</strong> Open the feed and don’t touch anything. <a href="/desktop-pet/" style="color:var(--ink);text-underline-offset:3px">Hup as a desktop pet, in 15 languages</a></p>
+        <div style="margin:-14px 0 34px"><div class="pet" data-pet="{&quot;doc&quot;: &quot;Biology summary&quot;, &quot;feed&quot;: &quot;For you&quot;, &quot;new&quot;: &quot;Open the feed&quot;, &quot;say0&quot;: &quot;Open the feed. See what happens.&quot;, &quot;say1&quot;: &quot;Keep scrolling. He’ll be here in a second.&quot;, &quot;say2&quot;: &quot;Or go back to your summary, quick.&quot;, &quot;say3&quot;: &quot;Tab smashed. Again?&quot;, &quot;say4&quot;: &quot;You left in time. He’s proud of you.&quot;, &quot;n&quot;: &quot;Tabs smashed: {n}&quot;, &quot;snd&quot;: &quot;Sound&quot;, &quot;scold&quot;: &quot;Hup! Back to studying.&quot;, &quot;cd&quot;: &quot;Closing it in {n}…&quot;, &quot;cheer&quot;: &quot;Nice. Keep going!&quot;, &quot;brag&quot;: &quot;There. Back to work!&quot;}"></div></div>
+
         <figure class="shot shot-hero">
           <video id="hup-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1600" height="1000" poster="../assets/work/hup/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Hup in thirteen seconds: he peeks over the browser, scolds, counts down and smashes the feed tab">
             <source src="../assets/work/hup/hup.mp4" type="video/mp4">
@@ -350,6 +354,7 @@
 
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+  <script type="module" src="/desktop-pet/pet.js?v=1"></script>
   <script defer src="/assets/kofi.js"></script>
 </body>
 </html>
