@@ -82,7 +82,7 @@
       for (var i = shown; i < GOAL; i++) if (slots[i].x > W * .2 && slots[i].x < W * .8) { s = slots[i]; break; }
       el.style.left = s.x + 'px'; el.style.top = s.y + 'px'; el.style.setProperty('--d', Math.max(9, s.r * 2 + 5) + 'px'); el.hidden = false;
     }
-    var lastT = 0;
+    var lastT = 0, counted = true;
     function frame(t) {
       if (!began) { began = t; lastT = t; }
       var dt = Math.min(.05, (t - lastT) / 1000), age = t - began, n = Math.min(GOAL, total()); lastT = t;
@@ -92,7 +92,9 @@
           var k = (age - i / n * (IN - 900)) / 900; if (k <= 0) break;
           k = Math.min(1, k); dot(g, slots[i], -8 + (slots[i].y + 8) * k * k);
         }
+        $('#n').textContent = fmt(Math.max(0, Math.round(n * Math.min(1, (age - 700) / (IN - 900))))); counted = false;
       } else {
+        if (!counted) { counted = true; paint(); }
         if (shown !== n && !falling.length) { settle(n); label(); }
         g.drawImage(base, 0, 0, W, H);
         falling = falling.filter(function (f) {
