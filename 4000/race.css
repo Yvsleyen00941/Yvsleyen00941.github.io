@@ -33,3 +33,6 @@
   .apps li { grid-template-columns: 48px 1fr auto; } .apps img { width: 48px; height: 48px; } .apps .cnt { grid-column: 2; grid-row: 2; justify-self: start; } .apps .btn { grid-column: 3; grid-row: 1 / span 2; }
   .pile { height: 600px; border-radius: var(--r-lg); } .race-lead { font-size: 18px; }
 }
+
+.apps .intel { display: inline-block; margin: 4px 0 0 10px; font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.apps .first { margin: 10px 0 0; padding: 10px 14px; border-radius: 12px; background: #dff5ea; color: #12382a; font-size: 14px; line-height: 1.45; } .apps .first a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }

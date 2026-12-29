@@ -118,7 +118,20 @@
   // Windows people first see what runs on Windows. On a phone the button sends the page to a computer.
   var ua = navigator.userAgent, phone = /iPhone|iPad|Android/.test(ua) || /Mac/.test(ua) && navigator.maxTouchPoints > 1;
   document.documentElement.classList.add(phone ? 'phone' : /Windows/.test(ua) ? 'win' : 'mac');
-  if (/Windows/.test(ua) && !phone) { var f = document.querySelector('[data-app="Frostline"] a.btn'); f.href = '/frostline/store/'; f.textContent = T.store; }
+  // One click is one download. The page of the app stays behind its name; what to do the first time shows after the click.
+  var os = phone ? '' : /Windows/.test(ua) ? 'win' : /Macintosh/.test(ua) ? 'mac' : '';
+  if (os) document.querySelectorAll('.apps [data-app]').forEach(function (li) {
+    var a = li.dataset.app, f = window.RACE.files[a], b = li.querySelector('a.btn'), box = li.querySelector('div'), shop = os === 'win' && a === 'Frostline';
+    if (!f[os]) return;
+    b.href = f[os]; b.textContent = shop ? T.store : T.dl; b.setAttribute('aria-label', b.textContent + ': ' + a);
+    if (os === 'mac' && f.intel) { var x = document.createElement('a'); x.className = 'intel'; x.href = f.intel; x.textContent = T.intel; box.appendChild(x); x.addEventListener('click', help); }
+    if (!shop) b.addEventListener('click', help);
+    function help() {
+      if (li.querySelector('.first')) return;
+      var p = document.createElement('p'); p.className = 'first'; p.setAttribute('role', 'status'); p.textContent = (os === 'win' ? T.openwin : T.openmac) + ' ';
+      var m = document.createElement('a'); m.href = '/' + a.toLowerCase() + '/'; m.target = '_blank'; m.textContent = T.more.replace('{a}', a); p.appendChild(m); box.appendChild(p);
+    }
+  });
   document.querySelectorAll('[data-share]').forEach(function (el) {
     el.addEventListener('click', function () {
       var url = 'https://yorben.me' + T.path;
