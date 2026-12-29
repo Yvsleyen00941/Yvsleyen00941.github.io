@@ -23,11 +23,16 @@ jobs:
           python3 - <<'PY'
           import json, os, subprocess, datetime
           start = json.load(open('4000/start.json'))
+          now = datetime.datetime.now(datetime.timezone.utc)
+          over = now >= datetime.datetime(2026, 12, 31, 23, tzinfo=datetime.timezone.utc)
+          old = json.loads(subprocess.run(['gh', 'api', '-H', 'Accept: application/vnd.github.raw', f'repos/{os.environ["GITHUB_REPOSITORY"]}/contents/count.json?ref=count'], capture_output=True, text=True).stdout or '{}')
           apps = {}
           for a in start['apps']:
               r = subprocess.run(['gh', 'api', '--paginate', f'repos/Yvsleyen00941/{a}/releases?per_page=100', '--jq', '.[].assets[].download_count'], capture_output=True, text=True, check=True)
               apps[a] = max(start['apps'][a], sum(map(int, r.stdout.split())))
-          out = {'apps': apps, 'store': start['store'], 'at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+          out = {'apps': apps, 'store': start['store'], 'at': now.strftime('%Y-%m-%dT%H:%M:%SZ')}
+          # After midnight in Brussels the result is the last count from before it.
+          if over: out['final'] = old.get('final') or (sum(old['apps'].values()) + old['store'] if old.get('apps') else sum(apps.values()) + start['store'])
           os.makedirs('/tmp/c', exist_ok=True)
           json.dump(out, open('/tmp/c/count.json', 'w'))
           print(sum(apps.values()) + start['store'], out)

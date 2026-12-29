@@ -7,7 +7,7 @@
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches, shot = /[?&]shot/.test(location.search);
   var fmt = function (n) { return n.toLocaleString(T.lang === 'nl' ? 'nl-BE' : 'en-US'); };
   var $ = function (s) { return document.querySelector(s); };
-  var state = { apps: T.start.apps, store: T.start.store };
+  var final = 0, state = { apps: T.start.apps, store: T.start.store };
   var total = function () { return APPS.reduce(function (t, a) { return t + (state.apps[a] || 0); }, 0) + state.store; };
 
   // Numbers only go up: an older answer never replaces a newer one.
@@ -18,7 +18,7 @@
     if (total() !== before) { paint(); snow.grow(total()); }
   }
   function load() {
-    fetch(RAW, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d) merge(d.apps, d.store); }).catch(function () {});
+    fetch(RAW, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (!d) return; if (d.final) { final = d.final; paint(); } merge(d.apps, d.store); }).catch(function () {});
     // GitHub allows 60 questions an hour per address, so ask at most once every ten minutes.
     var last = 0; try { last = +localStorage.getItem('race-asked') || 0; } catch (e) {}
     if (Date.now() - last < 6e5) return;
@@ -33,10 +33,9 @@
   }
 
   function paint() {
-    var n = total(), left = Math.max(0, GOAL - n);
+    var ms = END - Date.now(), over = ms <= 0, n = over && final ? final : total(), left = Math.max(0, GOAL - n);
     $('#n').textContent = fmt(n);
     APPS.forEach(function (a) { var el = document.querySelector('[data-count="' + a + '"]'); if (el) el.textContent = fmt((state.apps[a] || 0) + (a === 'Frostline' ? state.store : 0)); });
-    var ms = END - Date.now(), over = ms <= 0;
     if (n >= GOAL) { $('#left').textContent = T.made; $('#clock').textContent = over ? '' : T.early; }
     else if (over) { $('#left').textContent = T.over; $('#clock').textContent = ''; }
     else {
