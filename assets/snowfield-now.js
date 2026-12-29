@@ -1,3 +1,15 @@
+// Until New Year's Eve, midnight in Brussels, the pill on the homepage is the race to 4,000 downloads.
+(function () {
+  var pill = document.querySelector('.new-pill[data-santa-link]'), end = Date.UTC(2026, 11, 31, 23);
+  if (!pill || Date.now() > end) return;
+  var title = pill.querySelector('[data-santa-title]'), badge = pill.querySelector('b:not([data-santa-title])');
+  function show(n) { title.textContent = n >= 4000 ? '4,000 downloads before 2027. Made it!' : n ? n.toLocaleString('en-US') + ' of 4,000 downloads before 2027' : 'Racing to 4,000 downloads before 2027'; }
+  pill.href = '/4000/'; if (badge) badge.textContent = 'Live';
+  pill.removeAttribute('data-santa-link'); show(0);
+  fetch('https://raw.githubusercontent.com/Yvsleyen00941/Yvsleyen00941.github.io/count/count.json').then(function (r) { return r.json(); }).then(function (d) {
+    show(Object.keys(d.apps).reduce(function (t, a) { return t + d.apps[a]; }, d.store));
+  }).catch(function () {});
+})();
 // The card with the name in fireworks: New Year until 3 January, birthdays the rest of the year until December.
 (function () {
   var now = new Date(), card = document.querySelector('.wish');

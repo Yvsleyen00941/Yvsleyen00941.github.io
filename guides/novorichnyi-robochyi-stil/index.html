@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Новорічний робочий стіл: сніг, теки й відлік (Windows, Mac) — Yorben</title>
+  <meta name="description" content="Живий сніг на вікнах, новорічні значки для тек, шпалери зі снігопадом і зворотний відлік до 2027 року. Безкоштовно, для Windows 11, 10 і Mac, і все легко повернути як було.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/novorichnyi-robochyi-stil/">
+  <link rel="alternate" hreflang="ru" href="https://yorben.me/guides/novogodniy-rabochiy-stol/"><link rel="alternate" hreflang="uk" href="https://yorben.me/guides/novorichnyi-robochyi-stil/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article"><meta property="og:locale" content="uk_UA"><meta property="og:url" content="https://yorben.me/guides/novorichnyi-robochyi-stil/"><meta property="og:title" content="Новорічний робочий стіл: сніг, теки й відлік (Windows, Mac)"><meta property="og:description" content="Живий сніг на вікнах, новорічні значки для тек, шпалери зі снігопадом і зворотний відлік до 2027 року. Безкоштовно, для Windows 11, 10 і Mac, і все легко повернути як було."><meta property="og:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Новорічний робочий стіл: сніг, теки й відлік (Windows, Mac)"><meta name="twitter:description" content="Живий сніг на вікнах, новорічні значки для тек, шпалери зі снігопадом і зворотний відлік до 2027 року. Безкоштовно, для Windows 11, 10 і Mac, і все легко повернути як було."><meta name="twitter:image" content="https://yorben.me/assets/og/frostline.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Новорічний робочий стіл за п’ять хвилин", "description": "Живий сніг на вікнах, новорічні значки для тек, шпалери зі снігопадом і зворотний відлік до 2027 року. Безкоштовно, для Windows 11, 10 і Mac, і все легко повернути як було.", "inLanguage": "uk", "author": {"@type": "Person", "name": "Yorben Vander Sleyen", "url": "https://yorben.me/"}, "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://yorben.me/assets/og/frostline.jpg", "mainEntityOfPage": "https://yorben.me/guides/novorichnyi-robochyi-stil/", "about": {"@id": "https://yorben.me/frostline/#app"}}, {"@type": "FAQPage", "inLanguage": "uk", "mainEntity": [{"@type": "Question", "name": "Це безкоштовно?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Frostline має відкритий код (ліцензія MIT), у програмі немає реклами й не потрібен обліковий запис."}}, {"@type": "Question", "name": "Програма українською?", "acceptedAnswer": {"@type": "Answer", "text": "Ні, меню англійською. Там лише кілька кнопок, і всі потрібні названо вище."}}, {"@type": "Question", "name": "Чи не гальмуватиме комп’ютер?", "acceptedAnswer": {"@type": "Answer", "text": "На старому комп’ютері або ноутбуці виберіть Settings → Quality → Battery: сніг малюється рідше й менше навантажує комп’ютер."}}, {"@type": "Question", "name": "Чи працює це на телефоні?", "acceptedAnswer": {"@type": "Answer", "text": "Ні, Frostline лише для комп’ютера. На телефоні сніг іде на сторінці Let it snow."}}]}]}</script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Усі посібники</a>
+    <header class="article-header">
+      <div class="article-kicker">Посібник</div>
+      <h1 class="article-title">Новорічний робочий стіл за п’ять хвилин</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Сніг, що лягає на ваші вікна, теки з ялинкою та гірляндою, шпалери зі снігопадом і годинник до півночі. Усе безкоштовно, а після свят прибирається за кілька клацань.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>Грудень 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/frostline/cozy.webp" width="1800" height="1125" alt="Сніг лежить на верхньому краї трьох вікон на робочому столі, падають сніжинки" decoding="async"></figure>
+    <div class="cta-box">
+      <div><strong>Frostline</strong><p>Безкоштовно. Windows 10 і 11, macOS 12 і новіші.</p></div>
+      <div class="cta-box-actions"><a class="btn btn-ink btn-sm" href="/frostline/store/">Windows · Microsoft Store</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Mac · Apple silicon</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Mac · Intel</a></div>
+    </div>
+    <main class="article-body">
+<h2>1. Сніг на робочому столі</h2>
+<p><a href="/frostline/">Frostline</a> малює сніг поверх усього екрана. Він накопичується на верхньому краї відкритих вікон, а раз на годину маленький червоний снігоочисник зсуває його вниз. Клацання проходять крізь сніг, тож працювати можна як завжди.</p>
+<ul>
+<li><strong>Windows 10 і 11:</strong> <a href="/frostline/store/">установіть із Microsoft Store</a>. Або завантажте <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Setup-v0.1.2.exe">інсталятор</a> чи <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-Windows-x64-Portable-v0.1.2.exe">версію без встановлення</a>. Ці два файли не мають цифрового підпису, тому SmartScreen може показати попередження: «Докладніше», потім «Усе одно запустити».</li>
+<li><strong>Mac:</strong> <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-arm64-v0.1.2.dmg">Apple silicon</a> (M1 і новіші) або <a href="https://github.com/Yvsleyen00941/Frostline/releases/download/v0.1.2/Frostline-macOS-x64-v0.1.2.dmg">Intel</a>. Під час першого запуску дозвольте програму в системних параметрах, розділ «Приватність і безпека».</li>
+</ul>
+<p>Хочете одразу багато снігу? Натисніть на сніжинку біля годинника й виберіть <em>Bury my desktop</em>: хуртовина за 20 секунд засипле весь екран.</p>
+<h2>2. Теки з ялинкою та гірляндою</h2>
+<figure class="guide-shot"><img src="/assets/work/frostline/folders.webp" width="1160" height="860" alt="Вісім зимових значків для тек: червона шапка снігу, подарунковий папір, пряник, хатинка, гірлянда, ялинка, іній і льодяник" loading="lazy" decoding="async"></figure>
+<p>У тій самій програмі є вісім зимових значків для тек: ялинка, гірлянда, подарунковий папір, пряник, хатинка, іній, льодяник і снігова шапка. Виберіть теку, виберіть значок, готово. Вміст теки не змінюється, а попередній значок повертається одним клацанням.</p>
+<h2>3. Шпалери, на яких іде сніг</h2>
+<p>Якщо хочеться снігу лише на тлі, позаду вікон, підійде сторінка <a href="/let-it-snow/">Let it snow</a>. Додайте адресу <code>https://yorben.me/let-it-snow/?wallpaper</code> як вебшпалери в Lively Wallpaper (Windows) або Plash (Mac). Обидві програми безкоштовні.</p>
+<h2>4. Привітання та відлік до півночі</h2>
+<figure class="guide-shot"><a href="/new-year/uk/"><img src="/assets/og/new-year/uk.jpg" width="1200" height="630" alt="Зворотний відлік до Нового року з феєрверком над засніженим селом" loading="lazy" decoding="async"></a></figure>
+<p>На сторінці <a href="/new-year/uk/">новорічних побажань</a> можна написати ім’я феєрверком і надіслати посилання. Там же йде зворотний відлік до 2027 року. Це звичайна вебсторінка, встановлювати нічого не треба.</p>
+<h2>А ялинка й гірлянда просто на екрані?</h2>
+<p>Цього Frostline не вміє: ялинка та гірлянда є лише на значках тек. Програми з ялинкою для робочого стола існують, але беріть їх тільки в автора або в Microsoft Store, а не на сайтах-збірниках.</p>
+<h2>Як прибрати все після свят</h2>
+<p>Натисніть на сніжинку: <em>Clear snow now</em> розтоплює сніг, <em>Quit Frostline</em> закриває програму. Текам поверніть попередні значки там само.</p>
+<h2>Запитання</h2>
+<h3>Це безкоштовно?</h3><p>Так. Frostline має відкритий код (ліцензія MIT), у програмі немає реклами й не потрібен обліковий запис.</p><h3>Програма українською?</h3><p>Ні, меню англійською. Там лише кілька кнопок, і всі потрібні названо вище.</p><h3>Чи не гальмуватиме комп’ютер?</h3><p>На старому комп’ютері або ноутбуці виберіть Settings → Quality → Battery: сніг малюється рідше й менше навантажує комп’ютер.</p><h3>Чи працює це на телефоні?</h3><p>Ні, Frostline лише для комп’ютера. На телефоні сніг іде на сторінці Let it snow.</p>
+<p>Frostline — мій власний проєкт, тож це не незалежний огляд.</p>
+    </main>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Інші сторінки</h2>
+    <div class="more"><a href="/new-year/uk/">Напишіть ім’я феєрверком і надішліть посилання →</a><a href="/guides/snow-on-windows-desktop/">Snow on your Windows desktop (English) →</a><a href="/guides/snow-on-mac-desktop/">Snow on your Mac desktop (English) →</a></div>
+    <footer class="author-card"><img class="app-icon" src="/assets/icons/frostline.webp" width="56" height="56" alt="Frostline"><div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Навчання в Антверпенському університеті, а у вільний час застосунки для Mac і Windows.</p></div></footer>
+  </div>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

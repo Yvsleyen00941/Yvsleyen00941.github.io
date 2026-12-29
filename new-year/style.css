@@ -86,3 +86,4 @@
 .ny .acts { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
 .ny .langs { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; } .ny .langs a { color: var(--muted); text-decoration: none; } .ny .langs a:hover { color: var(--ink); text-decoration: underline; }
 .ny .pic { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shadow-shot); margin: 6px 0 20px; }
+@media (hover: none), (max-width: 900px) { .answers .desk { display: none; } }

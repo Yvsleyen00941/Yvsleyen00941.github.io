@@ -1,0 +1,39 @@
+# Counts the downloads for yorben.me/4000/ and keeps one small file on the branch "count".
+# One commit that is replaced every time, so main and the site build stay quiet.
+name: Count downloads
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: count
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 4000
+      - name: Count
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, datetime
+          start = json.load(open('4000/start.json'))
+          apps = {}
+          for a in start['apps']:
+              r = subprocess.run(['gh', 'api', '--paginate', f'repos/Yvsleyen00941/{a}/releases?per_page=100', '--jq', '.[].assets[].download_count'], capture_output=True, text=True, check=True)
+              apps[a] = max(start['apps'][a], sum(map(int, r.stdout.split())))
+          out = {'apps': apps, 'store': start['store'], 'at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+          os.makedirs('/tmp/c', exist_ok=True)
+          json.dump(out, open('/tmp/c/count.json', 'w'))
+          print(sum(apps.values()) + start['store'], out)
+          PY
+      - name: Save
+        run: |
+          cd /tmp/c && git init -q -b count && git add count.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Count"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" count
