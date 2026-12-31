@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Which App Is Making My Laptop Hot? How to Find It on Windows — Yorben</title>
+  <meta name="description" content="Press Ctrl + Shift + Esc and sort by CPU. What the names in Task Manager mean, how to calm an app down, and how to see it without looking.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/which-app-is-making-my-laptop-hot-windows/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/which-app-is-making-my-laptop-hot-windows/">
+  <meta property="og:title" content="Which app is making my Windows laptop hot?">
+  <meta property="og:description" content="Press Ctrl + Shift + Esc and sort by CPU. What the names in Task Manager mean, how to calm an app down, and how to see it without looking.">
+  <meta property="og:image" content="https://yorben.me/assets/og/ember.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Which app is making my Windows laptop hot?">
+  <meta name="twitter:description" content="Press Ctrl + Shift + Esc and sort by CPU. What the names in Task Manager mean, how to calm an app down, and how to see it without looking.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/ember.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Which app is making my Windows laptop hot?",
+      "description": "Press Ctrl + Shift + Esc and sort by CPU. What the names in Task Manager mean, how to calm an app down, and how to see it without looking.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "image": "https://yorben.me/assets/og/ember.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/which-app-is-making-my-laptop-hot-windows/",
+      "about": {
+        "@id": "https://yorben.me/ember/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Which app is making my Windows laptop hot?",
+          "item": "https://yorben.me/guides/which-app-is-making-my-laptop-hot-windows/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I end any process in Task Manager?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "End the apps you know. Leave names you don’t know and everything under Windows processes alone. An app you end this way can’t save first, so closing it normally is better."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my laptop hot when I do nothing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually Windows is busy for you: an update, a scan or the search index. Plug it in and give it half an hour. If one app stays on top after that, it’s stuck."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hot laptop dangerous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not quickly. The processor slows itself down before it gets too hot. It does make the laptop slower and louder, and it wears the battery."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Which app is making my Windows laptop hot?</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Press <strong>Ctrl + Shift + Esc</strong> to open Task Manager and click the <strong>CPU</strong> column. The app that stays at the top is what your fan is working for.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/ember/windows.webp" width="1600" height="1000" alt="A Windows desktop with violet light and the Ember card on a browser window" loading="eager" decoding="async"><figcaption>Ember on Windows: the light and the card on the app itself.</figcaption></figure>
+    <main class="article-body">
+      <h2 id="taskmanager">Look in Task Manager</h2>
+      <ol><li>Press <strong>Ctrl + Shift + Esc</strong>. On Windows 10, click <strong>More details</strong> if the window is small.</li><li>Under <strong>Processes</strong>, click <strong>CPU</strong> so the highest number is on top. Click <strong>Memory</strong> to see what fills your memory.</li><li>Watch it for half a minute. Short peaks are normal; something that stays high makes heat.</li></ol>
+      <p>Is there a column <strong>Power usage</strong>? It says in words, from very low to very high, how much an app asks of your processor, graphics chip and disk together. You can switch it on by right-clicking the top of a column. Games and video can make a laptop hot through the graphics chip, so look at <strong>GPU</strong> too.</p>
+      <h2 id="names">What the names mean</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>In the list</th><th>What it is</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><th>Antimalware Service Executable</th><td>Windows Security, scanning your files</td><td>let it finish, plugged in</td></tr>
+<tr><th>Windows Modules Installer Worker</th><td>Windows Update</td><td>let it finish, then restart</td></tr>
+<tr><th>Microsoft Windows Search Indexer</th><td>makes your files searchable</td><td>ends by itself</td></tr>
+<tr><th>Google Chrome, Microsoft Edge</th><td>often one tab or extension</td><td>press Shift + Esc in the browser to see which</td></tr>
+<tr><th>System interrupts</th><td>your hardware asking for attention</td><td>unplug USB devices one by one; update drivers</td></tr>
+</tbody></table></div>
+      <h2 id="calm">Calm it down</h2>
+      <ul><li>Close the app and open it again.</li><li>On Windows 11, right-click a process and choose <strong>Efficiency mode</strong>. It keeps running, with less priority.</li><li>Look at <strong>Startup apps</strong> in Task Manager and switch off what you don’t need every day.</li><li>Is it hot while the list is quiet? Then it’s the cooling: dust in the fan, or a laptop on a bed.</li></ul>
+      <h2 id="ember">See it without looking</h2>
+      <p>With <a href="/ember/">Ember</a> you don’t have to open anything. When an app works your processor hard for a while, a short swell of light rises in that app’s own window, with a label that says who it is. Violet means your PC is short of memory. It’s one small file for Windows 10 and 11, without installing, and it asks for no rights. I made it, so I’m not neutral; it’s free and open source. It isn’t signed, so SmartScreen may ask once: click More info → Run anyway.</p>
+      <p><a href="https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-Windows-v0.1.0.exe">Download Ember for Windows (.exe)</a></p>
+      <p>Do you want real temperatures? Ember doesn’t show those. <a href="https://github.com/LibreHardwareMonitor/LibreHardwareMonitor" rel="noopener">LibreHardwareMonitor</a> does, and it’s free and open source.</p>
+      <h2>Questions</h2>
+      <h3>Can I end any process in Task Manager?</h3><p>End the apps you know. Leave names you don’t know and everything under Windows processes alone. An app you end this way can’t save first, so closing it normally is better.</p><h3>Why is my laptop hot when I do nothing?</h3><p>Usually Windows is busy for you: an update, a scan or the search index. Plug it in and give it half an hour. If one app stays on top after that, it’s stuck.</p><h3>Is a hot laptop dangerous?</h3><p>Not quickly. The processor slows itself down before it gets too hot. It does make the laptop slower and louder, and it wears the battery.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Ember</strong>
+        <p>Shows which app makes your PC hot or fills its memory, on that app’s own window. Free, for Windows 10 and 11, and for Mac.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/ember/">Get Ember</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Ember">Source on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/which-app-is-making-my-mac-hot/">Which app is making my Mac hot? →</a><a href="/guides/mac-out-of-application-memory/">“Your system has run out of application memory” →</a><a href="/guides/windows-daily-dashboard/">A free daily dashboard for Windows →</a><a href="/guides/best-website-blockers-students/">The best free website blockers for students →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/ember.webp" width="56" height="56" alt="Ember icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Ember, Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

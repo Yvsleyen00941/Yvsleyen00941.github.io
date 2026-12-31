@@ -2,6 +2,7 @@
 
 Personal site of Yorben Vander Sleyen: native apps for iPhone, iPad and Mac.
 
+- **Ember** (macOS, Windows): a short light on the app that makes the computer hot or fills its memory.
 - **Frostline** (macOS, Windows): snow piles up on your windows, and a little red plow comes to clear it.
 - **Selkie** (macOS): the edges of the trackpad are sliders for volume and brightness.
 - **Veil** (macOS): everything freezes over except the one or two apps you're working in.

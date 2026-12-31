@@ -249,6 +249,7 @@ ul { padding: 0; list-style: none; }
 .c-hup { --tint: 234 86 60; }
 .alt-links { margin: -10px 0 22px; font-size: 13.5px; color: var(--muted); }
 .alt-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.c-ember { --tint: 244 120 78; }
 .c-selkie { --tint: 92 140 235; }
 .c-veil { --tint: 244 198 174; }
 .c-rime { --tint: 140 185 240; }

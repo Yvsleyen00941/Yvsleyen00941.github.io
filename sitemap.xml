@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://yorben.me/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -280,6 +280,49 @@
     </video:video>
   </url>
   <url>
+    <loc>https://yorben.me/ember/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/ember/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/ember/heat.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/ember/memory.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/ember/card.webp</image:loc></image:image>
+    <image:image><image:loc>https://yorben.me/assets/work/ember/windows.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://yorben.me/assets/work/ember/video-poster.jpg</video:thumbnail_loc>
+      <video:title>Ember: a light on the app that fills your memory</video:title>
+      <video:description>Thirteen seconds of Ember, a free app for Mac and Windows: violet light rises along the bottom of a browser window, the label opens into a card, and Quit makes room again.</video:description>
+      <video:content_loc>https://yorben.me/assets/work/ember/ember.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-31T14:00:00+00:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/which-app-is-making-my-mac-hot/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/mac-out-of-application-memory/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/guides/which-app-is-making-my-laptop-hot-windows/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yorben.me/ember-pad.xml</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yorben.me/selkie/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -324,7 +367,7 @@
   </url>
   <url>
     <loc>https://yorben.me/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

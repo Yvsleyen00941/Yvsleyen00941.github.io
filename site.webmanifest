@@ -49,6 +49,13 @@
       "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
     },
     {
+      "name": "Ember",
+      "short_name": "Ember",
+      "description": "See Which App Makes Your Computer Hot",
+      "url": "/ember/",
+      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+    },
+    {
       "name": "Selkie",
       "short_name": "Selkie",
       "description": "Trackpad Edges as Volume & Brightness Sliders",

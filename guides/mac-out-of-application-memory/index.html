@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>“Your System Has Run Out of Application Memory” on a Mac: What to Do — Yorben</title>
+  <meta name="description" content="What the message means, which app to quit first, and how to see it coming. With what the memory pressure graph in Activity Monitor tells you.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-out-of-application-memory/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-out-of-application-memory/">
+  <meta property="og:title" content="“Your system has run out of application memory”">
+  <meta property="og:description" content="What the message means, which app to quit first, and how to see it coming. With what the memory pressure graph in Activity Monitor tells you.">
+  <meta property="og:image" content="https://yorben.me/assets/og/ember.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="“Your system has run out of application memory”">
+  <meta name="twitter:description" content="What the message means, which app to quit first, and how to see it coming. With what the memory pressure graph in Activity Monitor tells you.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/ember.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "“Your system has run out of application memory”",
+      "description": "What the message means, which app to quit first, and how to see it coming. With what the memory pressure graph in Activity Monitor tells you.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "image": "https://yorben.me/assets/og/ember.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-out-of-application-memory/",
+      "about": {
+        "@id": "https://yorben.me/ember/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "“Your system has run out of application memory”",
+          "item": "https://yorben.me/guides/mac-out-of-application-memory/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need an app that cleans my memory?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. macOS does that itself, and emptying memory by force mostly makes your Mac slower for a while. Quitting the app that holds too much does help."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a virus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never. It’s a normal message of macOS. Be careful with websites or pop-ups that say something like it in your browser and ask you to call or download."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 8 GB enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For browsing, writing and video, yes. With many tabs and a few heavy apps at once you’ll see yellow more often. Memory can’t be added later, so the biggest app is what you can change."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">“Your system has run out of application memory”</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Quit the app with the biggest number in the window that appeared, and your Mac works again. Save your work in the others first. Then find out <strong>which app</strong> it was, because it will happen again.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>December 2026</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/ember/memory.webp" width="1600" height="1000" alt="Violet light along the bottom of a browser window, with the label Browser 6.2 GB" loading="eager" decoding="async"><figcaption>Before it comes to that: Ember points at the app that holds the most.</figcaption></figure>
+    <main class="article-body">
+      <h2 id="now">Right now</h2>
+      <ol><li>Look at the numbers in the message. The app at the top holds the most.</li><li>Save your work in the other apps.</li><li>Select that top app and click <strong>Force Quit</strong>. If you can still reach the app itself, quit it with ⌘Q instead, so it can save.</li><li>Still slow? Restart the Mac. That empties everything.</li></ol>
+      <h2 id="why">Why it happens</h2>
+      <p>When memory runs full, macOS first compresses it, and then moves parts to the disk (swap). You notice little of that. The message comes when that doesn’t help anymore: often because one app keeps growing, and sometimes because the <strong>disk is nearly full</strong> and there’s no room left to swap. So check your free disk space too, in System Settings → General → Storage.</p>
+      <h2 id="pressure">Full isn’t the same as short</h2>
+      <p>A Mac likes to use all its memory, so “14 of 16 GB used” says little. Open Activity Monitor, click <strong>Memory</strong> and look at the <strong>Memory Pressure</strong> graph at the bottom instead.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Graph</th><th>What it means</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><th>Green</th><td>enough room, whatever the numbers say</td><td>nothing</td></tr>
+<tr><th>Yellow</th><td>macOS is compressing and swapping</td><td>close what you don’t need</td></tr>
+<tr><th>Red</th><td>short: everything gets slow</td><td>quit the biggest app</td></tr>
+</tbody></table></div>
+      <p>Click the <strong>Memory</strong> column to sort. A browser shows up as many small helpers, so add them up, or look in Chrome under ⋮ → More Tools → Task Manager to find the heavy tab.</p>
+      <h2 id="ember">See it coming</h2>
+      <p><a href="/ember/">Ember</a> waits for macOS to report that memory pressure and then lets violet light rise in the window of the app that holds the most, helpers included. One click shows how much, and quits it if you want. As long as there’s room, it says nothing. I made it, so I’m not neutral; it’s free and open source.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/ember">brew install --cask Yvsleyen00941/tap/ember</button></p>
+      <h2 id="less">Use less from now on</h2>
+      <ul><li>In Chrome, turn on <strong>Memory Saver</strong> under Settings → Performance. Tabs you don’t use go to sleep.</li><li>Quit apps you’re done with. Closing the window often leaves them open.</li><li>Does one app grow all day, until you restart it? That’s probably a leak. Update it, and tell its maker.</li></ul>
+      <h2>Questions</h2>
+      <h3>Do I need an app that cleans my memory?</h3><p>No. macOS does that itself, and emptying memory by force mostly makes your Mac slower for a while. Quitting the app that holds too much does help.</p><h3>Is it a virus?</h3><p>Almost never. It’s a normal message of macOS. Be careful with websites or pop-ups that say something like it in your browser and ask you to call or download.</p><h3>Is 8 GB enough?</h3><p>For browsing, writing and video, yes. With many tabs and a few heavy apps at once you’ll see yellow more often. Memory can’t be added later, so the biggest app is what you can change.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Ember</strong>
+        <p>Violet light on the app that holds the most memory, only when your computer runs short. Free, for Mac and Windows.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/ember/">Get Ember</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Ember">Source on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/which-app-is-making-my-mac-hot/">Which app is making my Mac hot? →</a><a href="/guides/which-app-is-making-my-laptop-hot-windows/">Which app is making my Windows laptop hot? →</a><a href="/guides/best-free-apps-macbook-neo/">The best free apps for a MacBook Neo →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/ember.webp" width="56" height="56" alt="Ember icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Ember, Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

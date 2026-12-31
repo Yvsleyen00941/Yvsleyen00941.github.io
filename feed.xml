@@ -3,11 +3,18 @@
   <channel>
     <title>Yorben Vandersleyen — Engineering &amp; Apps</title>
     <link>https://yorben.me/</link>
-    <description>Engineering logs and release announcements for native apps: Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
+    <description>Engineering logs and release announcements for native apps: Ember, Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 +0000</lastBuildDate>
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>Ember 0.1.0: which app is making your computer hot?</title>
+      <link>https://yorben.me/ember/</link>
+      <guid isPermaLink="true">https://yorben.me/ember/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <description>A new free app for Mac and Windows. When an app makes your computer hot or fills its memory, a short swell of light rises on that app’s own window, with a label that says who it is. No permissions, never online, open source.</description>
+    </item>
     <item>
       <title>A desktop pet that keeps you studying</title>
       <link>https://yorben.me/desktop-pet/</link>

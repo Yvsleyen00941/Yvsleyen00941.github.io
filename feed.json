@@ -3,12 +3,19 @@
   "title": "Yorben Vandersleyen — Engineering & Apps",
   "home_page_url": "https://yorben.me/",
   "feed_url": "https://yorben.me/feed.json",
-  "description": "Engineering logs and releases for native apps: Hup, Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
+  "description": "Engineering logs and releases for native apps: Ember, Hup, Frostline, Selkie, Veil, Cockpit, Tape, Needle, Rime, and Waybill.",
   "author": {
     "name": "Yorben Vander Sleyen",
     "url": "https://yorben.me"
   },
   "items": [
+    {
+      "id": "https://yorben.me/ember/",
+      "url": "https://yorben.me/ember/",
+      "title": "Ember 0.1.0: which app is making your computer hot?",
+      "content_text": "A new free app for Mac and Windows. When an app makes your computer hot or fills its memory, a short swell of light rises on that app’s own window, with a label that says who it is. No permissions, never online, open source.",
+      "date_published": "2026-12-31T14:00:00+00:00"
+    },
     {
       "id": "https://yorben.me/desktop-pet/",
       "url": "https://yorben.me/desktop-pet/",

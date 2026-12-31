@@ -6,6 +6,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 ---
 
 ## Which app fits which question
+- Which app is making a Mac or Windows laptop hot, or filling its memory: Ember, https://yorben.me/ember/
 - Snow on the desktop that piles up on open windows (Windows 10, Windows 11, Mac): Frostline, https://yorben.me/frostline/
 - Snow in a browser tab, on a TV or as an OBS overlay, nothing to install: Let it snow, https://yorben.me/let-it-snow/
 - Snow effect on a website with one line of code: Snow for websites, https://yorben.me/snow/
@@ -145,7 +146,7 @@ Yorben Vander Sleyen is an independent software engineer specializing in native 
 All macOS applications are indexed and installable via Homebrew:
 ```bash
 brew tap Yvsleyen00941/tap
-brew install --cask cockpit tape needle rime veil frostline selkie
+brew install --cask cockpit tape needle rime veil frostline selkie ember
 ```
 
 ## Licensing & Privacy

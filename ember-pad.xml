@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <PAD_VERSION>4.0</PAD_VERSION>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Yorben Vander Sleyen</Company_Name>
+    <Company_WebSite_URL>https://yorben.me</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Yorben</Author_First_Name>
+      <Author_Last_Name>Vander Sleyen</Author_Last_Name>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Ember</Program_Name>
+    <Program_Version>0.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>31</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>EUR</Program_Cost_Other_Code>
+    <Program_Cost_Other>0.00</Program_Cost_Other>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>macOS 14.0 or later, Windows 10, Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>First release of Ember.</Program_Change_Info>
+    <Program_Categories>Utilities, System Utilities, Performance</Program_Categories>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>macOS, Windows, CPU usage, memory pressure, hot laptop, system monitor, activity monitor, menu bar, open source</Keywords>
+      <Char_Desc_45>See which app makes your computer hot</Char_Desc_45>
+      <Char_Desc_80>Shows which app is making your Mac or PC hot, or filling its memory.</Char_Desc_80>
+      <Char_Desc_250>When an app makes your computer hot or fills its memory, a short swell of light rises on that app’s own window, with a label that says who it is. For Mac and Windows. No permissions, no network access, no tracking.</Char_Desc_250>
+      <Char_Desc_2000>Ember is a free app for Mac and Windows that shows which app is making your computer hot, or filling its memory. A short swell of light rises along the bottom of that app’s own window, warm for heat and violet for memory, with a small label that says who it is. Click the label for the whole story, and to quit the app or leave it alone for an hour. Ember waits until you are not typing and stays away from films, games and presentations. No permissions, no network access, no tracking. Free and open source under MIT.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://yorben.me/ember/</Application_Info_URL>
+      <Application_Screenshot_URL>https://yorben.me/assets/work/ember/cover.webp</Application_Screenshot_URL>
+      <Application_Icon_URL>https://yorben.me/favicon.svg</Application_Icon_URL>
+      <Application_XML_File_URL>https://yorben.me/ember-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-macOS-v0.1.0.zip</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-Windows-v0.1.0.exe</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
