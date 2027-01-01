@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>What is this process? kernel_task, svchost.exe and 18 more</title>
+      <link>https://yorben.me/what-is-this-process/</link>
+      <guid isPermaLink="true">https://yorben.me/what-is-this-process/</guid>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 +0000</pubDate>
+      <description>Type the name you see in Activity Monitor or Task Manager. You get what it is, whether it’s normal and what to do. For Mac and Windows.</description>
+    </item>
+    <item>
       <title>Ember 0.1.0: which app is making your computer hot?</title>
       <link>https://yorben.me/ember/</link>
       <guid isPermaLink="true">https://yorben.me/ember/</guid>

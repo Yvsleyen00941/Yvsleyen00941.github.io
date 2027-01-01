@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ember: Welche App macht den Computer heiß? Gratis für Mac &amp; Windows</title>
+  <meta name="description" content="Ein kurzes Licht im Fenster der App, die deinen Mac oder PC heiß macht oder den Speicher füllt. Kostenlos, Open Source, ohne Berechtigungen, nie online.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/ember/de/">
+  <!-- langs -->
+  <link rel="alternate" hreflang="en" href="https://yorben.me/ember/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/ember/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/ember/pt/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/ember/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/ember/fr/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/ember/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/ember/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/ember/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/ember/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/ember/id/">
+  <link rel="alternate" hreflang="th" href="https://yorben.me/ember/th/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/ember/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/ember/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/ember/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/ember/">
+  <!-- /langs -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/xml" title="Ember PAD XML" href="https://yorben.me/ember-pad.xml">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/ember/de/">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Ember: Welche App macht den Computer heiß? Gratis für Mac &amp; Windows">
+  <meta property="og:description" content="Ein kurzes Licht im Fenster der App, die deinen Mac oder PC heiß macht oder den Speicher füllt. Kostenlos, Open Source, ohne Berechtigungen, nie online.">
+  <meta property="og:image" content="https://yorben.me/assets/og/ember.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ember: Welche App macht den Computer heiß? Gratis für Mac &amp; Windows">
+  <meta name="twitter:description" content="Ein kurzes Licht im Fenster der App, die deinen Mac oder PC heiß macht oder den Speicher füllt. Kostenlos, Open Source, ohne Berechtigungen, nie online.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/ember.jpg">
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://github.com">
+  <link rel="dns-prefetch" href="https://objects.githubusercontent.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+
+  <style>
+    .app-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 36px 0 96px; }
+    @media (min-width: 768px) { .app-shell { width: min(840px, 100% - 64px); padding: 48px 0 120px; } }
+    .app-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); font-size: 14px; font-weight: 500; }
+    .app-nav a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .app-nav a:hover { color: var(--ink); }
+    .detail { display: block !important; padding: 0 !important; max-width: 100% !important; }
+    .download-card { margin-top: 48px; padding: 28px; border-radius: 16px; border: 1px solid var(--hairline); background: var(--glass); text-align: center; }
+    .download-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+    .download-card p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .detail-intro { margin: 22px 0 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: var(--ink-soft); }
+    .faq { margin: 44px 0 8px; }
+    .faq h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 4px; }
+    .faq h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 24px 0 6px; }
+    .faq p { font-size: 16px; line-height: 1.65; color: var(--ink-soft); max-width: 700px; }
+    .faq .faq-guide { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: 15px; color: var(--muted); }
+    .faq a, .detail-intro a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+  <!-- Schema.org SoftwareApplication -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Ember",
+   "operatingSystem": "macOS 14.0 or later (Apple silicon), Windows 10, Windows 11",
+   "applicationCategory": "UtilitiesApplication",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD"
+   },
+   "downloadUrl": [
+    "https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-macOS-v0.1.0.zip",
+    "https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-Windows-v0.1.0.exe"
+   ],
+   "softwareVersion": "0.1.0",
+   "description": "Ein kurzes Licht im Fenster der App, die deinen Mac oder PC heiß macht oder den Speicher füllt. Kostenlos, Open Source, ohne Berechtigungen, nie online.",
+   "author": {
+    "@type": "Person",
+    "name": "Yorben Vander Sleyen",
+    "url": "https://yorben.me"
+   },
+   "@id": "https://yorben.me/ember/#app",
+   "url": "https://yorben.me/ember/de/",
+   "alternateName": [
+    "Ember for Mac",
+    "Ember for Windows"
+   ],
+   "applicationSubCategory": "System monitor",
+   "isAccessibleForFree": true,
+   "image": "https://yorben.me/assets/og/ember.jpg",
+   "sameAs": [
+    "https://github.com/Yvsleyen00941/Ember"
+   ],
+   "license": "https://opensource.org/licenses/MIT",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Ember: Welche App war das? Ember zeigt es dir an der App selbst.",
+   "description": "Ein kurzes Licht im Fenster der App, die deinen Mac oder PC heiß macht oder den Speicher füllt. Kostenlos, Open Source, ohne Berechtigungen, nie online.",
+   "thumbnailUrl": "https://yorben.me/assets/work/ember/video-poster.jpg",
+   "contentUrl": "https://yorben.me/assets/work/ember/ember.mp4",
+   "uploadDate": "2026-12-31T14:00:00Z",
+   "duration": "PT13S",
+   "inLanguage": "de"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://yorben.me/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Ember",
+     "item": "https://yorben.me/ember/de/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Wie sehe ich, welche App meinen Computer heiß macht?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Installier Ember und arbeite weiter. Beschäftigt eine App den Prozessor länger stark, steigt in ihrem Fenster Licht auf und ein Schild sagt, welche es ist. Von Hand geht es auch: mit der Aktivitätsanzeige (Mac) oder dem Task-Manager (Windows)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wann meldet sich Ember wegen des Speichers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nur wenn er wirklich knapp ist. Auf dem Mac, wenn macOS Speicherdruck meldet; unter Windows, wenn eine Weile mindestens 90 % belegt sind. Voller Speicher allein ist normal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Stört es beim Arbeiten?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "So wenig wie möglich. Das Licht dauert etwa vier Sekunden, das Schild etwa elf. Bei Filmen, Spielen und Präsentationen bleibt es weg, und „Not now“ gibt einer App eine Stunde Ruhe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Zeigt Ember die Temperatur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Es zeigt, welche App die Arbeit macht, die Wärme erzeugt: auf dem Mac in Watt, unter Windows als Anteil des Prozessors."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Auf welchen Computern läuft es?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Auf Macs mit Apple-Chip und macOS 14 oder neuer und auf PCs mit Windows 10 oder 11. Die App ist auf Englisch. Die Windows-Version ist weniger erprobt, weil ich am Mac arbeite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ist Ember kostenlos, und warum warnt mein Computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es ist kostenlos und Open Source (MIT-Lizenz). Die Warnung kommt, weil es nicht von Apple notarisiert und nicht für Windows signiert ist; das kostet jedes Jahr Geld. Mac: Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“. Windows: Weitere Informationen → Trotzdem ausführen."
+     }
+    }
+   ],
+   "inLanguage": "de"
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="app-nav">
+      <a href="https://yorben.me">← yorben.me</a>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://yorben.me/cockpit/">Cockpit</a>
+        <a href="https://yorben.me/tape/">Tape</a>
+        <a href="https://yorben.me/rime/">Rime</a>
+        <a href="https://yorben.me/veil/">Veil</a>
+        <a href="https://yorben.me/ember/">Ember</a>
+        <a href="https://yorben.me/frostline/">Frostline</a>
+        <a href="https://yorben.me/selkie/">Selkie</a>
+        <a href="https://yorben.me/hup/">Hup</a>
+        <a href="https://yorben.me/needle/">Needle</a>
+        <a href="https://yorben.me/waybill/">Waybill</a>
+      </div>
+    </nav>
+
+    <article class="detail c-ember" id="detail-ember" data-detail="ember">
+        <header class="detail-head">
+          <img class="app-icon lg" src="/assets/icons/ember.webp" width="256" height="256" alt="Ember app icon">
+          <div>
+            <h1 class="detail-title">Ember</h1>
+            <p class="detail-tag">Welche App war das? Ember zeigt es dir an der App selbst.</p>
+          </div>
+        </header>
+        <p class="detail-intro">Ember ist eine kostenlose App für Mac und Windows. Sie zeigt, welche App deinen Computer heiß macht oder den Speicher füllt: Am unteren Rand des Fensters dieser App steigt kurz Licht auf, mit einem kleinen Schild, das sagt, wer es ist. Dann ist es wieder weg. Open Source, ohne Berechtigungen und nie online.</p>
+        <div class="detail-meta">
+          <span class="chip">macOS 14+ · Windows 10/11</span><span class="chip">Swift · C#</span><span class="chip">Version 0.1</span>
+          <a class="btn btn-ink btn-sm" href="https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-macOS-v0.1.0.zip">Für Mac laden (.zip)</a>
+          <a class="btn btn-ink btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-Windows-v0.1.0.exe">Für Windows laden (.exe)</a>
+          <a class="btn btn-glass btn-sm" style="margin-left: 0" href="https://github.com/Yvsleyen00941/Ember" target="_blank" rel="noopener">★ Stern auf GitHub</a>
+          <button class="btn btn-glass btn-sm" type="button" data-copy="https://yorben.me/ember/de/">Link kopieren</button>
+        </div>
+        <script>(function(){if(!/Windows/.test(navigator.userAgent))return;var m=document.currentScript.previousElementSibling,a=m&&m.querySelectorAll('a.btn');if(!a||a.length<2)return;var mac=a[0],win=a[1];if(!/macOS/.test(mac.href)||!/Windows/.test(win.href))return;win.style.marginLeft='';mac.style.marginLeft='0';m.insertBefore(win,mac);})();</script>
+        <p style="margin: 12px 0 22px; font-size: 13px; font-family: var(--mono); color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span>Homebrew:</span>
+          <button type="button" style="cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 4px 10px; border-radius: 6px; font-family: inherit; font-size: inherit; color: var(--ink);" data-copy="brew install --cask Yvsleyen00941/tap/ember">brew install --cask Yvsleyen00941/tap/ember 📋</button>
+        </p>
+
+        <figure class="shot shot-hero">
+          <video id="ember-video" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot);background:var(--silver-hi)" width="1280" height="800" poster="/assets/work/ember/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Welche App war das? Ember zeigt es dir an der App selbst.">
+            <source src="/assets/work/ember/ember.mp4" type="video/mp4">
+          </video>
+          <figcaption>Ember in dreizehn Sekunden, ohne Ton.</figcaption>
+        </figure>
+
+        <ul class="facts">
+          <li><strong>Hitze.</strong> Wenn eine App den Prozessor länger stark beschäftigt, steigt in ihrem Fenster warmes Licht auf. Kurze Spitzen zählen nicht.</li>
+          <li><strong>Speicher.</strong> Wird der Speicher knapp, passiert dasselbe in Violett, bei der App, die am meisten belegt.</li>
+          <li><strong>Klick auf das Schild.</strong> Es sagt in einfachen Worten, was los ist. Du kannst die App beenden oder ihr eine Stunde Ruhe geben.</li>
+          <li><strong>Dann ist es weg.</strong> Es wartet, bis du nicht mehr tippst, bleibt ein paar Sekunden und hält sich aus Filmen und Spielen heraus.</li>
+        </ul>
+
+        <div class="shots">
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/heat.webp" width="1600" height="1000" alt="Warm: Diese App beschäftigt den Prozessor stark."><figcaption>Warm: Diese App beschäftigt den Prozessor stark.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/memory.webp" width="1600" height="1000" alt="Violett: Dem Computer fehlt Speicher."><figcaption>Violett: Dem Computer fehlt Speicher.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/card.webp" width="1600" height="1000" alt="Klick auf das Schild, um mehr zu erfahren."><figcaption>Klick auf das Schild, um mehr zu erfahren.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/cooling.webp" width="1600" height="1000" alt="Beendet, und es kühlt ab."><figcaption>Beendet, und es kühlt ab.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/windows.webp" width="1600" height="1000" alt="Dasselbe unter Windows, als eigene native App."><figcaption>Dasselbe unter Windows, als eigene native App.</figcaption></figure>
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/dark.webp" width="1600" height="1000" alt="Im Dunkeln glüht es."><figcaption>Im Dunkeln glüht es.</figcaption></figure>
+          </div>
+          <div class="shot-row">
+            <figure class="shot media-mac" style="--ar: 1.6"><img loading="lazy" decoding="async" src="/assets/work/ember/welcome.webp" width="1600" height="1000" alt="Beim ersten Mal stellt es sich im eigenen Fenster vor."><figcaption>Beim ersten Mal stellt es sich im eigenen Fenster vor.</figcaption></figure>
+          </div>
+        </div>
+
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Fragen</h2>
+          <h3>Wie sehe ich, welche App meinen Computer heiß macht?</h3>
+          <p>Installier Ember und arbeite weiter. Beschäftigt eine App den Prozessor länger stark, steigt in ihrem Fenster Licht auf und ein Schild sagt, welche es ist. Von Hand geht es auch: mit der Aktivitätsanzeige (Mac) oder dem Task-Manager (Windows).</p>
+          <h3>Wann meldet sich Ember wegen des Speichers?</h3>
+          <p>Nur wenn er wirklich knapp ist. Auf dem Mac, wenn macOS Speicherdruck meldet; unter Windows, wenn eine Weile mindestens 90 % belegt sind. Voller Speicher allein ist normal.</p>
+          <h3>Stört es beim Arbeiten?</h3>
+          <p>So wenig wie möglich. Das Licht dauert etwa vier Sekunden, das Schild etwa elf. Bei Filmen, Spielen und Präsentationen bleibt es weg, und „Not now“ gibt einer App eine Stunde Ruhe.</p>
+          <h3>Zeigt Ember die Temperatur?</h3>
+          <p>Nein. Es zeigt, welche App die Arbeit macht, die Wärme erzeugt: auf dem Mac in Watt, unter Windows als Anteil des Prozessors.</p>
+          <h3>Auf welchen Computern läuft es?</h3>
+          <p>Auf Macs mit Apple-Chip und macOS 14 oder neuer und auf PCs mit Windows 10 oder 11. Die App ist auf Englisch. Die Windows-Version ist weniger erprobt, weil ich am Mac arbeite.</p>
+          <h3>Ist Ember kostenlos, und warum warnt mein Computer?</h3>
+          <p>Es ist kostenlos und Open Source (MIT-Lizenz). Die Warnung kommt, weil es nicht von Apple notarisiert und nicht für Windows signiert ist; das kostet jedes Jahr Geld. Mac: Systemeinstellungen → Datenschutz &amp; Sicherheit → „Dennoch öffnen“. Windows: Weitere Informationen → Trotzdem ausführen.</p>
+          <p class="faq-guide">Ein unbekannter Name in der Liste? <a href="/what-is-this-process/de/">Was ist das für ein Prozess?</a></p>
+        </section>
+      </article>
+
+    <div class="download-card">
+      <h3>Ember laden</h3>
+      <p>Kostenlos, nativ und Open Source. Beim ersten Mal hält dein Computer es vielleicht auf, weil es nicht signiert ist. Mac: Systemeinstellungen → Datenschutz &amp; Sicherheit → „Dennoch öffnen“. Windows: Weitere Informationen → Trotzdem ausführen.</p>
+      <div style="display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center;">
+        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-macOS-v0.1.0.zip">Mac (.zip)</a>
+        <a class="btn btn-ink" href="https://github.com/Yvsleyen00941/Ember/releases/download/v0.1.0/Ember-Windows-v0.1.0.exe">Windows (.exe)</a>
+        <a class="btn btn-glass" href="https://github.com/Yvsleyen00941/Ember" target="_blank" rel="noopener">Quellcode auf GitHub ★</a>
+      </div>
+      <p style="margin: 16px 0 0; font-size: 13px;">Scoop: <code>scoop bucket add yorben https://github.com/Yvsleyen00941/scoop-bucket</code> · <code>scoop install yorben/ember</code></p>
+    </div>
+    <!-- lang-row --><p style="margin:28px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/ember/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/ember/es/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/ember/pt/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/ember/fr/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/ember/it/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/ember/nl/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/ember/pl/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/ember/tr/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/ember/id/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/ember/th/" hreflang="th" lang="th" style="color:var(--muted)">ไทย</a> · <a href="/ember/ja/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/ember/ko/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/ember/zh/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /lang-row -->
+  </div>
+
+  <script>
+    // Play the clip only while it's on screen, and leave it still for people who prefer less motion.
+    const clip = document.getElementById('ember-video');
+    if (clip && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e]) => { e.isIntersecting ? clip.play().catch(() => {}) : clip.pause(); }, { threshold: 0.5 }).observe(clip);
+    }
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = "Kopiert";
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+
+  <script defer src="/assets/handoff.js" data-app="Ember" data-os="Mac and Windows" data-text="Du bist am Handy. Ember ist eine App für Mac und Windows. Schick dir diese Seite auf deinen Computer und lade sie dort." data-send="An meinen Computer schicken" data-sent="Link kopiert. Schick ihn dir selbst"></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+  <script defer src="/assets/kofi.js"></script>
+</body>
+</html>
