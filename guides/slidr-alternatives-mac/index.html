@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free Slidr Alternatives for Mac: 5 Compared (2027) — Yorben</title>
+  <meta name="description" content="Five free apps that put volume and brightness on the edges of your MacBook trackpad: Selkie, SlideSense, Slidge, Ledge and EdgePad next to Slidr.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/slidr-alternatives-mac/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/slidr-alternatives-mac/">
+  <meta property="og:title" content="Free Slidr alternatives for Mac (2027)">
+  <meta property="og:description" content="Five free apps that put volume and brightness on the edges of your MacBook trackpad: Selkie, SlideSense, Slidge, Ledge and EdgePad next to Slidr.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Slidr alternatives for Mac (2027)">
+  <meta name="twitter:description" content="Five free apps that put volume and brightness on the edges of your MacBook trackpad: Selkie, SlideSense, Slidge, Ledge and EdgePad next to Slidr.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Free Slidr alternatives for Mac (2027)",
+      "description": "Five free apps that put volume and brightness on the edges of your MacBook trackpad: Selkie, SlideSense, Slidge, Ledge and EdgePad next to Slidr.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/slidr-alternatives-mac/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Free alternatives to Slidr for Mac",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Selkie",
+          "url": "https://yorben.me/selkie/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SlideSense",
+          "url": "https://github.com/shashvat1965/slidesense"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Slidge",
+          "url": "https://github.com/KayXDev/Slidge"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ledge",
+          "url": "https://github.com/CTAGRAM/ledge"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "EdgePad",
+          "url": "https://github.com/forkiron/EdgePad"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free Slidr alternatives for Mac (2027)",
+          "item": "https://yorben.me/guides/slidr-alternatives-mac/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a free version of Slidr?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There’s a free trial. After that it costs $4.99. Selkie, SlideSense, Slidge, Ledge and EdgePad are free without a trial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a MacBook do this without an app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. macOS has no gesture for volume or brightness. You can drag the sliders in Control Center with the trackpad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with a Magic Trackpad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selkie and Slidr say they do. For the others, look on their page first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use two of these apps at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Better not. They read the same edges, so one slide would move the volume twice. Quit one before you try the next."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">Free Slidr alternatives for Mac (2027)</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Slidr turns the edges of your trackpad into sliders: volume on the right, brightness on the left. It costs $4.99. These five do the same for free, and you can read their code on GitHub.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>January 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/cover.webp" width="1600" height="1000" alt="A trackpad with four buttons along the top, a brightness slider on the left edge and a volume slider on the right edge" loading="eager" decoding="async"><figcaption>Selkie: volume as a tide on the right, brightness as a sun on the left.</figcaption></figure>
+    <main class="article-body">
+<h2>The short answer</h2>
+      <p><strong>macOS 26 or later:</strong> <a href="#selkie">Selkie</a>. You hold a key while you slide, so your palm never changes the volume, and it asks for no permission. That one is mine. <strong>An older macOS:</strong> <a href="#slidesense">SlideSense</a> from macOS 13, or <a href="#slidge">Slidge</a> from macOS 14 on Apple silicon. <strong>An external monitor that should follow along:</strong> Slidge, or Slidr itself.</p>
+      <p>I made Selkie, so I’m not neutral. What I say about the other apps comes from their own pages, as of 1 January 2027. I haven’t tested them all.</p>
+      <h2>Side by side</h2>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Price</th><th>Needs</th><th>Edges</th><th>Permission</th></tr></thead>
+<tbody>
+<tr><th><a href="https://slidr.xyz/" rel="noopener">Slidr</a></th><td>$4.99, free trial</td><td>macOS 12</td><td>Volume, brightness, top and bottom for apps, video or media</td><td>Accessibility</td></tr>
+<tr><th><a href="/selkie/">Selkie</a></th><td>Free, MIT</td><td>macOS 26</td><td>Volume, brightness, four buttons along the top</td><td>None to start with</td></tr>
+<tr><th><a href="https://github.com/shashvat1965/slidesense" rel="noopener">SlideSense</a></th><td>Free, MIT</td><td>macOS 13</td><td>Volume, brightness, skip tracks at the bottom</td><td>Accessibility for some parts</td></tr>
+<tr><th><a href="https://github.com/KayXDev/Slidge" rel="noopener">Slidge</a></th><td>Free, no license given</td><td>macOS 14, Apple silicon</td><td>Brightness, volume, five optional buttons at the top</td><td>None for sliding</td></tr>
+<tr><th><a href="https://github.com/CTAGRAM/ledge" rel="noopener">Ledge</a></th><td>Free, MIT</td><td>macOS 14</td><td>Volume and brightness, or both on the top edge</td><td>Accessibility</td></tr>
+<tr><th><a href="https://github.com/forkiron/EdgePad" rel="noopener">EdgePad</a></th><td>Free, MIT</td><td>macOS 13</td><td>Volume, brightness or scrolling, video at the top</td><td>Accessibility</td></tr>
+</tbody></table></div>
+      <h2 id="selkie">1. Selkie: nothing happens by accident</h2>
+      <p>Hold the right ⌘ key and slide one finger along an edge. On the right a tide comes in with your volume, on the left a sun rises with your brightness. Along the top are play/pause, the next track, all your windows and a screenshot. Let go of the key and it’s a normal trackpad again.</p>
+      <p>It never goes online. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>. It doesn’t change the brightness of most external monitors.</p>
+      <p><button type="button" class="brew" data-copy="brew install --cask Yvsleyen00941/tap/selkie">brew install --cask Yvsleyen00941/tap/selkie</button></p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Selkie in eleven seconds: volume on the right edge, brightness on the left edge, a button along the top"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Selkie in eleven seconds, no sound.</figcaption></figure>
+      <p>Want to feel it before you install anything? <a href="/tide/">Try the slide in your browser</a>.</p>
+      <h2 id="slidesense">2. SlideSense: the simple one</h2>
+      <p>Volume on the right, brightness on the left, and the bottom edge skips a track or pauses. The pointer stays still while you slide. Do the edges react too often? You can ask for Fn, Option or Control first.</p>
+      <h2 id="slidge">3. Slidge: out of the notch</h2>
+      <p>The level flows out of the notch while you slide. You choose what each edge does, how wide it is and which colour it has. It also moves the brightness of monitors that support DDC/CI. It looks on GitHub once a day for a new version.</p>
+      <h2 id="ledge">4. Ledge: very fine steps</h2>
+      <p>Ledge moves in steps of 1% and waits a moment after you type. It can put both sliders side by side on the top edge, like the old Touch Bar.</p>
+      <h2 id="edgepad">5. EdgePad: for video</h2>
+      <p>Slide along the top to go through a video. The right edge changes along: brightness while you watch, scrolling while you read. You install it with a command in Terminal.</p>
+      <h2>When Slidr is worth $4.99</h2>
+      <p>Slidr runs on macOS 12, so also on older Macs that stop there. It can dim external monitors that support DDC, adds a middle click with three fingers, and can pause itself in the apps you choose. There’s a free trial, so you can compare them side by side.</p>
+      <h2>Questions</h2>
+      <h3>Is there a free version of Slidr?</h3><p>There’s a free trial. After that it costs $4.99. Selkie, SlideSense, Slidge, Ledge and EdgePad are free without a trial.</p><h3>Can a MacBook do this without an app?</h3><p>No. macOS has no gesture for volume or brightness. You can drag the sliders in Control Center with the trackpad.</p><h3>Does it work with a Magic Trackpad?</h3><p>Selkie and Slidr say they do. For the others, look on their page first.</p><h3>Can I use two of these apps at once?</h3><p>Better not. They read the same edges, so one slide would move the volume twice. Quit one before you try the next.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume and brightness on the edges of your trackpad, only while you hold a key. Free, for macOS 26 and later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="https://github.com/Yvsleyen00941/Selkie">View on GitHub</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/change-mac-volume-with-trackpad/">Control Mac volume and brightness with the trackpad →</a><a href="/guides/free-bettertouchtool-alternatives/">Free BetterTouchTool alternatives for the trackpad →</a><a href="/guides/mac-volume-smaller-steps/">How to change the Mac volume in smaller steps →</a><a href="/trackpad/">Every MacBook trackpad gesture, animated →</a></div>
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -2949,4 +2949,10 @@
     <priority>0.8</priority>
     <image:image><image:loc>https://yorben.me/assets/og/laptop-hot/zh.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://yorben.me/guides/slidr-alternatives-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://yorben.me/assets/work/selkie/cover.webp</image:loc></image:image>
+  </url>
 </urlset>
