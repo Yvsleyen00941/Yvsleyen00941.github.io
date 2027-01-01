@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MacでWindowsキーボードを使うときの音量調整、4つの方法 — Yorben</title>
+  <meta name="description" content="Windowsキーボードに音量キーがなくても、Macの音量は変えられます。4つの方法と、画面の明るさの変え方、WindowsキーとAltキーの入れ替え方を紹介します。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <meta property="og:title" content="Windowsキーボードで Mac の音量を変える方法">
+  <meta property="og:description" content="Windowsキーボードに音量キーがなくても、Macの音量は変えられます。4つの方法と、画面の明るさの変え方、WindowsキーとAltキーの入れ替え方を紹介します。">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Windowsキーボードで Mac の音量を変える方法">
+  <meta name="twitter:description" content="Windowsキーボードに音量キーがなくても、Macの音量は変えられます。4つの方法と、画面の明るさの変え方、WindowsキーとAltキーの入れ替え方を紹介します。">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Windowsキーボードで Mac の音量を変える方法",
+      "description": "Windowsキーボードに音量キーがなくても、Macの音量は変えられます。4つの方法と、画面の明るさの変え方、WindowsキーとAltキーの入れ替え方を紹介します。",
+      "inLanguage": "ja",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-windows-keyboard-onryo/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Windowsキーボードで Mac の音量を変える方法",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "キーボードの音量キーを探す",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "音量キーがないときはメニューバーから",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "「ショートカット」で自分用の音量キーを作る",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "トラックパッドがあれば、端をなぞる",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Windowsキーボードで明るさを変える",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "CommandとOptionを正しい位置にする",
+          "url": "https://yorben.me/guides/mac-windows-keyboard-onryo/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Windowsキーボードで Mac の音量を変える方法",
+          "item": "https://yorben.me/guides/mac-windows-keyboard-onryo/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "WindowsキーボードでMacの音量を上げるには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "音量キーがあればそれを押します。必要ならキーボードのFnキーと一緒に押してください。ない場合は、コントロールセンターのスライダを動かすか、「ショートカット」アプリの「音量を設定」に自分のキーの組み合わせを割り当てます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "F11やF12を押してもMacの音量が変わらないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple製ではないキーボードでは、ふつうのファンクションキーとして扱われるためです。F11はデスクトップを表示します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "WindowsキーボードでCommandキーはどれですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windowsキーです。AltはOption、CtrlはControlになります。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> ガイド一覧</a>
+    <header class="article-header">
+      <div class="article-kicker">ガイド</div>
+      <h1 class="article-title">Windowsキーボードで Mac の音量を変える方法</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">WindowsキーボードはMacでも問題なく使えますが、F11やF12を押しても音量は変わりません。音量キーがないPC用キーボードも多くあります。それでも音量を変える方法を、手軽な順に紹介します。</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2027年1月</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="右端に青い潮が満ちているトラックパッド。音量は63パーセント" loading="eager" decoding="async"><figcaption>キーボードの横にトラックパッドがあれば、端で音量を調整できます（Selkie）。</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. キーボードの音量キーを探す</h2>
+      <p>スピーカーの絵が付いたキーやつまみは、ふつうドライバなしでMacでもすぐに使えます。F1〜F12と同じキーにある場合は、キーボード自体のFnキーを押しながら押してください。WindowsとMacを切り替えるスイッチやキー操作があるキーボードでは、Mac側にします。細かく調整したいときは、Alt + Shift を押しながら音量キーを押します。</p>
+      <p>MacではF11だけを押すとデスクトップが表示されます。ウインドウが全部飛んでいっても故障ではありません。もう一度F11を押せば戻ります。</p>
+      <h2 id="menubar">2. 音量キーがないときはメニューバーから</h2>
+      <p>メニューバーのコントロールセンターをクリックして、サウンドのスライダを動かします。よく使うなら、サウンドをメニューバーに常に表示することもできます。「システム設定」で選べます。</p>
+      <h2 id="shortcuts">3. 「ショートカット」で自分用の音量キーを作る</h2>
+      <p>「ショートカット」アプリは最初からMacに入っていて、好きなキーの組み合わせに音量を割り当てられます。</p>
+      <ol>
+        <li>「ショートカット」を開き、新しいショートカットを作って、アクション<strong>「音量を設定」</strong>を追加します。たとえば30%にします。</li>
+        <li>ショートカットの詳細（ⓘ）を開き、<strong>「キーボードショートカットを追加」</strong>をクリックして、たとえば Ctrl + Alt + 3 を押します。</li>
+        <li>大きめの音量でもう1つ作ります。たとえば60%を Ctrl + Alt + 6 にします。</li>
+      </ol>
+      <p>決まった音量ではなく、上げ下げしたい場合は、アクション<strong>「AppleScriptを実行」</strong>に下の行を入れ、もう1つは + を <code>-</code> に変えて作ります。先に「ショートカット」の設定の「詳細」で<strong>「スクリプトの実行を許可」</strong>をオンにしてください。</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>F11やF12そのものを使いたいときは、無料でオープンソースの <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a> を使うと、どのキーでも音量キーにできます。システムの深い部分で動くため、いくつかの許可を求められます。</p>
+      <h2 id="trackpad">4. トラックパッドがあれば、端をなぞる</h2>
+      <p>キーボードをMacBookにつないでいますか？ またはMagic Trackpadがありますか？ <a href="/selkie/ja/">Selkie</a> なら、キーを押しながらトラックパッドの端を1本指でなぞるだけで、右端で音量、左端で明るさを変えられます。無料のオープンソースアプリで、私が作りました。使うキーは右の⌘キー、つまりWindowsキーボードの右のWindowsキーです。ない場合は、設定で右Altか右Ctrlを選べます。</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="トラックパッドの端を指でなぞって音量と明るさを変えているところ"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Fキーを使わずに音量と明るさを変更（Selkie、音声なし）。</figcaption></figure>
+      <p>Selkieはバージョン0.1で、表示は英語です。macOS 26以降が必要で、Appleシリコン搭載のMacでしか試していません。Appleの公証を受けていないため、最初だけ「システム設定」→「プライバシーとセキュリティ」で<strong>「このまま開く」</strong>をクリックしてください。マウスしかない場合、Selkieは使えません。「ショートカット」のほうが向いています。<a href="/tide/ja/">先にブラウザで動きを試せます</a>。</p>
+      <h2 id="brightness">5. Windowsキーボードで明るさを変える</h2>
+      <p><strong>Scroll Lock</strong> で暗く、<strong>Pause</strong> で明るくなります。Macはふつうこれらのキーを F14 と F15 として受け取り、macOSはそれを明るさの調整に使うためです。「システム設定」→「キーボード」→「キーボードショートカット」→「ディスプレイ」で確認できます。</p>
+      <p>これは内蔵ディスプレイとApple製のディスプレイで使えます。ほかのモニタの多くでは、モニタのボタンか、<a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> のような無料アプリが必要です。</p>
+      <h2 id="swap">6. CommandとOptionを正しい位置にする</h2>
+      <p>MacではWindowsキーが Command（⌘）、Altキーが Option（⌥）になります。Apple製キーボードとは並びが逆です。入れ替えるには、「システム設定」→「キーボード」→「キーボードショートカット」→<strong>「修飾キー」</strong>を開き、上でWindowsキーボードを選んでから、OptionをCommandに、CommandをOptionにします。</p>
+      <p>ほかのキーが気になるときは、<a href="/windows-to-mac/ja/">知っているWindowsのショートカットを押してみてください</a>。Macでのキーが光ります。</p>
+      <h2>よくある質問</h2>
+      <h3>WindowsキーボードでMacの音量を上げるには？</h3><p>音量キーがあればそれを押します。必要ならキーボードのFnキーと一緒に押してください。ない場合は、コントロールセンターのスライダを動かすか、「ショートカット」アプリの「音量を設定」に自分のキーの組み合わせを割り当てます。</p><h3>F11やF12を押してもMacの音量が変わらないのはなぜですか？</h3><p>Apple製ではないキーボードでは、ふつうのファンクションキーとして扱われるためです。F11はデスクトップを表示します。</p><h3>WindowsキーボードでCommandキーはどれですか？</h3><p>Windowsキーです。AltはOption、CtrlはControlになります。</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>トラックパッドの端で音量と明るさを調整。無料、macOS 26以降。</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/ja/">Selkieを見る</a><a class="btn btn-glass btn-sm" href="/tide/ja/">ブラウザで試す</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">ほかのガイド</h2>
+    <div class="more"><a href="/guides/mac-onryo-key-kikanai/">Macの音量キーや輝度キーが効かないときに確認すること →</a><a href="/guides/mac-onryo-komakaku/">Macの音量を細かく調整する方法 →</a><a href="/trackpad/ja/">MacBookのトラックパッドジェスチャ一覧、動く図解 →</a><a href="/windows-to-mac/ja/">Windowsのショートカット、Macではどれ？ 押せばわかります。 →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-keyboard-on-mac-volume/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclado-windows-mac-volume/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/windows-toetsenbord-mac-volume/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/keyboard-windows-mac-volume/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-windows-kibodeu-bolyum/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie アイコン">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>アントワープ大学の学生。Mac、iPad、iPhone のアプリと、Mac と Windows 用の Hup と Frostline を作っています。</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

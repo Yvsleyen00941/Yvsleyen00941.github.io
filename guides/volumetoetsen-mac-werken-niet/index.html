@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MacBook-geluid kan niet harder of zachter? 6 oplossingen — Yorben</title>
+  <meta name="description" content="Doen de volumetoetsen of helderheidstoetsen van je Mac niets? Kijk naar de Fn-instelling, de geluidsuitvoer en je scherm. En zo zet je het geluid harder zonder toetsen.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <meta property="og:title" content="Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken">
+  <meta property="og:description" content="Doen de volumetoetsen of helderheidstoetsen van je Mac niets? Kijk naar de Fn-instelling, de geluidsuitvoer en je scherm. En zo zet je het geluid harder zonder toetsen.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken">
+  <meta name="twitter:description" content="Doen de volumetoetsen of helderheidstoetsen van je Mac niets? Kijk naar de Fn-instelling, de geluidsuitvoer en je scherm. En zo zet je het geluid harder zonder toetsen.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken",
+      "description": "Doen de volumetoetsen of helderheidstoetsen van je Mac niets? Kijk naar de Fn-instelling, de geluidsuitvoer en je scherm. En zo zet je het geluid harder zonder toetsen.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "De toetsen staan op F1, F2 enzovoort",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Het geluid komt uit een ander apparaat",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Het geluid komt uit een scherm via HDMI of DisplayPort",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "De helderheidstoetsen en een extern scherm",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Het toetsenbord is niet van Apple",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Herstart en test de toets zelf",
+          "url": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken",
+          "item": "https://yorben.me/guides/volumetoetsen-mac-werken-niet/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Waarom werken de volumetoetsen van mijn Mac alleen met Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Omdat de bovenste rij op standaardfunctietoetsen staat. Zet ‘Gebruik de toetsen F1, F2, enzovoort, als standaardfunctietoetsen’ uit bij Systeeminstellingen → Toetsenbord → Toetscombinaties → Functietoetsen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Waarom is de volumeregelaar van mijn Mac grijs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Het geluid gaat naar een apparaat dat zijn eigen volume regelt, meestal een scherm of tv via HDMI of DisplayPort. Verander het daar, of kies een andere uitvoer bij Systeeminstellingen → Geluid."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan het volume ook in kleinere stapjes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Houd Option en Shift ingedrukt terwijl je op de volumetoetsen drukt. Het volume verandert dan met een kwart stapje. Dat werkt ook voor de helderheid."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Meestal is het een instelling of je scherm, geen kapot toetsenbord. Dit kun je nakijken, het meest waarschijnlijke eerst. En zo zet je het geluid intussen harder of zachter zonder die toetsen.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>januari 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Een trackpad met een zon aan de linkerrand die de helderheid van het scherm op 40 procent zet" loading="eager" decoding="async"><figcaption>Zonder toetsen: de helderheid aan de linkerrand van het trackpad, met Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>De snelle test</h2>
+      <p>Houd <strong>Fn</strong> (of 🌐) ingedrukt en druk nog eens op de volumetoets. Werkt het nu wel, dan is het <a href="#fn">de instelling voor de functietoetsen</a>. Beweegt de balk maar hoor je geen verschil, of is de schuifregelaar grijs, dan is het <a href="#output">de geluidsuitvoer</a> of <a href="#monitor">je scherm</a>.</p>
+      <h2 id="fn">1. De toetsen staan op F1, F2 enzovoort</h2>
+      <p>macOS kan de bovenste rij als gewone functietoetsen gebruiken. Dan veranderen ze het volume alleen samen met Fn. Zo zet je dat om:</p>
+      <ol>
+        <li>Open Systeeminstellingen in het Apple-menu en klik op Toetsenbord.</li>
+        <li>Klik op <strong>Toetscombinaties</strong> en dan op <strong>Functietoetsen</strong>.</li>
+        <li>Zet <strong>‘Gebruik de toetsen F1, F2, enzovoort, als standaardfunctietoetsen’</strong> uit.</li>
+      </ol>
+      <h2 id="output">2. Het geluid komt uit een ander apparaat</h2>
+      <p>De toetsen veranderen het volume van het apparaat dat nu geluid maakt. Is je Mac nog verbonden met een koptelefoon in een andere kamer of met een tv, dan zet je die harder en zachter. Open Systeeminstellingen → Geluid → Uitvoer en kies het juiste apparaat. Kijk ook of het geluid niet uit staat.</p>
+      <h2 id="monitor">3. Het geluid komt uit een scherm via HDMI of DisplayPort</h2>
+      <p>Bij veel schermen en tv’s stuurt macOS het geluid op een vast niveau door, en bepaalt het scherm hoe hard het klinkt. De schuifregelaar bij Geluid is dan grijs en de toetsen doen niets. Dat is geen defect. Gebruik de knoppen of de afstandsbediening van het scherm, of kies de luidsprekers van je Mac of een koptelefoon als uitvoer.</p>
+      <h2 id="brightness">4. De helderheidstoetsen en een extern scherm</h2>
+      <p>Deze toetsen werken voor het ingebouwde scherm en voor schermen van Apple. De meeste andere schermen reageren er niet op. Gebruik de knoppen op het scherm, of een gratis app zoals <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, die veel schermen via DDC bedient.</p>
+      <h2 id="keyboard">5. Het toetsenbord is niet van Apple</h2>
+      <p>Toetsenborden van andere merken hebben vaak een eigen Fn-toets of een schakelaar voor Windows en Mac. Gebruik je een pc-toetsenbord, lees dan <a href="/guides/windows-toetsenbord-mac-volume/">hoe je het volume van je Mac regelt met een Windows-toetsenbord</a>.</p>
+      <h2 id="restart">6. Herstart en test de toets zelf</h2>
+      <p>Zijn de toetsen plots gestopt, herstart dan je Mac. Het deel van macOS dat het geluid regelt, start dan ook opnieuw. Nog altijd niets? Probeer een ander toetsenbord. Werkt dat wel, dan is een toets van het jouwe stuk.</p>
+      <h2>Geluid harder of zachter zonder toetsenbord</h2>
+      <ul>
+        <li><strong>Bedieningspaneel.</strong> Klik erop in de menubalk en versleep de schuifregelaar voor geluid of scherm.</li>
+        <li><strong>Systeeminstellingen → Geluid.</strong> Daar staat de schuifregelaar ‘Uitvoervolume’.</li>
+        <li><strong>Het trackpad.</strong> Met <a href="/selkie/nl/">Selkie</a> houd je de rechter-⌘-toets ingedrukt en veeg je langs de rand van het trackpad: rechts volume, links helderheid. De app is gratis en open source, en ik heb hem zelf gemaakt. Hij is in het Engels en heeft macOS 26 of nieuwer nodig, en een trackpad: met alleen een muis werkt het niet. Meer dan macOS kan hij niet: een scherm met een vast volume blijft vast. <a href="/tide/nl/">Probeer het eerst in je browser</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> zet het volume op 40 procent.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Een vinger veegt langs de randen van het trackpad en verandert volume en helderheid"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume en helderheid zonder toetsen, met Selkie. Zonder geluid.</figcaption></figure>
+      <h2>Vragen</h2>
+      <h3>Waarom werken de volumetoetsen van mijn Mac alleen met Fn?</h3><p>Omdat de bovenste rij op standaardfunctietoetsen staat. Zet ‘Gebruik de toetsen F1, F2, enzovoort, als standaardfunctietoetsen’ uit bij Systeeminstellingen → Toetsenbord → Toetscombinaties → Functietoetsen.</p><h3>Waarom is de volumeregelaar van mijn Mac grijs?</h3><p>Het geluid gaat naar een apparaat dat zijn eigen volume regelt, meestal een scherm of tv via HDMI of DisplayPort. Verander het daar, of kies een andere uitvoer bij Systeeminstellingen → Geluid.</p><h3>Kan het volume ook in kleinere stapjes?</h3><p>Houd Option en Shift ingedrukt terwijl je op de volumetoetsen drukt. Het volume verandert dan met een kwart stapje. Dat werkt ook voor de helderheid.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume en helderheid aan de rand van je trackpad. Gratis, vanaf macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/nl/">Selkie downloaden</a><a class="btn btn-glass btn-sm" href="/tide/nl/">Probeer het in je browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/windows-toetsenbord-mac-volume/">Het volume van je Mac regelen met een Windows-toetsenbord →</a><a href="/trackpad/nl/">Alle trackpadgebaren van je MacBook, bewegend →</a><a href="/windows-to-mac/nl/">Windows-sneltoetsen op een Mac. Druk wat je al kent. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icoon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

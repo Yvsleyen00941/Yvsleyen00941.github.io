@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tombol Volume MacBook Tidak Berfungsi? 6 Hal yang Perlu Dicek — Yorben</title>
+  <meta name="description" content="Tombol volume atau kecerahan MacBook tidak bereaksi? Cek pengaturan Fn, output suara, dan monitor. Plus cara membesarkan volume tanpa keyboard.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <meta property="og:title" content="Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek">
+  <meta property="og:description" content="Tombol volume atau kecerahan MacBook tidak bereaksi? Cek pengaturan Fn, output suara, dan monitor. Plus cara membesarkan volume tanpa keyboard.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek">
+  <meta name="twitter:description" content="Tombol volume atau kecerahan MacBook tidak bereaksi? Cek pengaturan Fn, output suara, dan monitor. Plus cara membesarkan volume tanpa keyboard.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek",
+      "description": "Tombol volume atau kecerahan MacBook tidak bereaksi? Cek pengaturan Fn, output suara, dan monitor. Plus cara membesarkan volume tanpa keyboard.",
+      "inLanguage": "id",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tombol diatur sebagai F1, F2, dan seterusnya",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Suara keluar dari perangkat lain",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Suara keluar dari monitor HDMI atau DisplayPort",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Tombol kecerahan dan monitor eksternal",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Keyboard bukan buatan Apple",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Mulai ulang dan tes tombolnya",
+          "url": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek",
+          "item": "https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kenapa tombol volume Mac hanya berfungsi bersama Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Karena baris atas diatur sebagai tombol function standar. Matikan “Gunakan tombol F1, F2, dll. sebagai tombol function standar” di Pengaturan Sistem → Papan Ketik → Pintasan Papan Ketik → Tombol Function."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kenapa penggeser volume Mac berwarna abu-abu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suara dikirim ke perangkat yang mengatur volumenya sendiri, biasanya monitor atau TV lewat HDMI atau DisplayPort. Ubah di perangkat itu, atau pilih output lain di Pengaturan Sistem → Bunyi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bisakah volume diubah sedikit demi sedikit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tahan Option dan Shift saat menekan tombol volume. Volume berubah seperempat langkah setiap kali. Ini juga berlaku untuk kecerahan."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Semua panduan</a>
+    <header class="article-header">
+      <div class="article-kicker">Panduan</div>
+      <h1 class="article-title">Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Biasanya penyebabnya pengaturan atau monitor, bukan keyboard yang rusak. Ini yang perlu dicek, mulai dari yang paling mungkin, dan cara mengubah volume tanpa tombol itu untuk sementara.</p>
+      <div class="article-meta"><span>Oleh Yorben Vander Sleyen</span><span>•</span><span>Januari 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Trackpad dengan matahari di tepi kiri yang mengatur kecerahan layar ke 40 persen" loading="eager" decoding="async"><figcaption>Tanpa tombol: kecerahan di tepi kiri trackpad, dengan Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>Tes cepat</h2>
+      <p>Tahan tombol <strong>Fn</strong> (atau 🌐) lalu tekan lagi tombol volume. Kalau sekarang berfungsi, penyebabnya <a href="#fn">pengaturan tombol function</a>. Kalau indikatornya bergerak tetapi suaranya tetap sama, atau penggesernya abu-abu, cek <a href="#output">output suara</a> atau <a href="#monitor">monitor</a>.</p>
+      <h2 id="fn">1. Tombol diatur sebagai F1, F2, dan seterusnya</h2>
+      <p>macOS bisa memakai baris paling atas sebagai tombol function biasa. Volume lalu hanya berubah kalau ditekan bersama Fn. Cara mengubahnya:</p>
+      <ol>
+        <li>Dari menu Apple, buka Pengaturan Sistem lalu klik Papan Ketik.</li>
+        <li>Klik <strong>Pintasan Papan Ketik</strong>, lalu <strong>Tombol Function</strong>.</li>
+        <li>Matikan <strong>“Gunakan tombol F1, F2, dll. sebagai tombol function standar”</strong>.</li>
+      </ol>
+      <h2 id="output">2. Suara keluar dari perangkat lain</h2>
+      <p>Tombol mengubah volume perangkat yang sedang berbunyi. Kalau Mac masih terhubung ke headphone di kamar lain atau ke TV, volume itulah yang berubah. Buka Pengaturan Sistem → Bunyi → Output dan pilih perangkat yang benar. Cek juga apakah suaranya tidak dibisukan.</p>
+      <h2 id="monitor">3. Suara keluar dari monitor HDMI atau DisplayPort</h2>
+      <p>Pada banyak monitor dan TV, macOS mengirim suara dengan tingkat tetap dan monitorlah yang menentukan volumenya. Penggeser di pengaturan Bunyi menjadi abu-abu dan tombolnya tidak bereaksi. Ini bukan kerusakan. Pakai tombol atau remote monitor, atau pilih speaker Mac atau headphone sebagai output.</p>
+      <h2 id="brightness">4. Tombol kecerahan dan monitor eksternal</h2>
+      <p>Tombol ini bekerja untuk layar bawaan dan monitor Apple. Kebanyakan monitor lain tidak bereaksi. Pakai tombol di monitor, atau app gratis seperti <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> yang mengatur banyak monitor lewat DDC.</p>
+      <h2 id="keyboard">5. Keyboard bukan buatan Apple</h2>
+      <p>Keyboard merek lain sering punya tombol Fn sendiri atau sakelar Windows/Mac. Kalau kamu memakai keyboard PC, baca <a href="/guides/keyboard-windows-mac-volume/">cara mengatur volume Mac dengan keyboard Windows</a>.</p>
+      <h2 id="restart">6. Mulai ulang dan tes tombolnya</h2>
+      <p>Kalau tombolnya tiba-tiba berhenti bekerja, mulai ulang Mac. Bagian macOS yang mengurus suara juga ikut dimulai ulang. Masih tidak bisa? Coba keyboard lain. Kalau yang itu berfungsi, berarti tombol di keyboard kamu rusak.</p>
+      <h2>Membesarkan dan mengecilkan volume tanpa keyboard</h2>
+      <ul>
+        <li><strong>Pusat Kontrol.</strong> Buka dari bar menu lalu geser penggeser suara atau layar.</li>
+        <li><strong>Pengaturan Sistem → Bunyi.</strong> Di sana ada penggeser “Volume output”.</li>
+        <li><strong>Trackpad.</strong> Dengan <a href="/selkie/id/">Selkie</a> kamu menahan tombol ⌘ kanan lalu menggeser jari di tepi trackpad: volume di kanan, kecerahan di kiri. App ini gratis dan open source, buatan saya sendiri. Tampilannya berbahasa Inggris, perlu macOS 26 atau lebih baru dan trackpad: dengan mouse saja tidak bisa. Kemampuannya tidak melebihi macOS, jadi monitor dengan volume tetap ya tetap. <a href="/tide/id/">Coba dulu di browser</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> mengatur volume ke 40 persen.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Satu jari menggeser di tepi trackpad dan mengubah volume serta kecerahan"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume dan kecerahan tanpa tombol, dengan Selkie. Tanpa suara.</figcaption></figure>
+      <h2>Pertanyaan</h2>
+      <h3>Kenapa tombol volume Mac hanya berfungsi bersama Fn?</h3><p>Karena baris atas diatur sebagai tombol function standar. Matikan “Gunakan tombol F1, F2, dll. sebagai tombol function standar” di Pengaturan Sistem → Papan Ketik → Pintasan Papan Ketik → Tombol Function.</p><h3>Kenapa penggeser volume Mac berwarna abu-abu?</h3><p>Suara dikirim ke perangkat yang mengatur volumenya sendiri, biasanya monitor atau TV lewat HDMI atau DisplayPort. Ubah di perangkat itu, atau pilih output lain di Pengaturan Sistem → Bunyi.</p><h3>Bisakah volume diubah sedikit demi sedikit?</h3><p>Tahan Option dan Shift saat menekan tombol volume. Volume berubah seperempat langkah setiap kali. Ini juga berlaku untuk kecerahan.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume dan kecerahan di tepi trackpad. Gratis, untuk macOS 26 ke atas.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/id/">Unduh Selkie</a><a class="btn btn-glass btn-sm" href="/tide/id/">Coba di browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Panduan lainnya</h2>
+    <div class="more"><a href="/guides/keyboard-windows-mac-volume/">Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows →</a><a href="/trackpad/id/">Semua gesture trackpad MacBook, bergerak →</a><a href="/windows-to-mac/id/">Shortcut Windows di Mac. Tekan yang kamu tahu. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie ikon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Kuliah di Universitas Antwerpen. Membuat app untuk Mac, iPad, dan iPhone, serta Hup dan Frostline untuk Mac dan Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

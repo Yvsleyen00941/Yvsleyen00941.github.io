@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>맥에서 윈도우 키보드로 볼륨 조절하는 방법 4가지 — Yorben</title>
+  <meta name="description" content="윈도우 키보드에 볼륨 키가 없어도 맥 음량을 바꿀 수 있습니다. 네 가지 방법과 화면 밝기 조절, 윈도우 키와 Alt 키를 바꾸는 방법을 정리했습니다.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <meta property="og:title" content="윈도우 키보드로 맥 음량을 조절하는 방법">
+  <meta property="og:description" content="윈도우 키보드에 볼륨 키가 없어도 맥 음량을 바꿀 수 있습니다. 네 가지 방법과 화면 밝기 조절, 윈도우 키와 Alt 키를 바꾸는 방법을 정리했습니다.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="윈도우 키보드로 맥 음량을 조절하는 방법">
+  <meta name="twitter:description" content="윈도우 키보드에 볼륨 키가 없어도 맥 음량을 바꿀 수 있습니다. 네 가지 방법과 화면 밝기 조절, 윈도우 키와 Alt 키를 바꾸는 방법을 정리했습니다.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "윈도우 키보드로 맥 음량을 조절하는 방법",
+      "description": "윈도우 키보드에 볼륨 키가 없어도 맥 음량을 바꿀 수 있습니다. 네 가지 방법과 화면 밝기 조절, 윈도우 키와 Alt 키를 바꾸는 방법을 정리했습니다.",
+      "inLanguage": "ko",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "윈도우 키보드로 맥 음량을 조절하는 방법",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "키보드에서 볼륨 키 찾기",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "볼륨 키가 없다면 메뉴 막대에서",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "‘단축어’로 나만의 볼륨 키 만들기",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "트랙패드가 있다면 가장자리를 따라 밀기",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "윈도우 키보드로 밝기 조절하기",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Command와 Option을 제자리에 두기",
+          "url": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "윈도우 키보드로 맥 음량을 조절하는 방법",
+          "item": "https://yorben.me/guides/mac-windows-kibodeu-bolyum/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "윈도우 키보드로 맥 음량을 어떻게 올리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "볼륨 키가 있으면 그 키를 누르고, 필요하면 키보드의 Fn 키와 함께 누르세요. 없다면 제어 센터의 슬라이더를 쓰거나, 단축어 앱의 ‘음량 설정’에 원하는 키 조합을 지정하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "F11과 F12를 눌러도 맥 음량이 바뀌지 않는 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 키보드가 아니면 일반 기능 키로 작동하기 때문입니다. F11은 데스크탑을 보여 줍니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "윈도우 키보드에서 Command 키는 어느 것인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "윈도우 키입니다. Alt는 Option, Ctrl은 Control입니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> 모든 가이드</a>
+    <header class="article-header">
+      <div class="article-kicker">가이드</div>
+      <h1 class="article-title">윈도우 키보드로 맥 음량을 조절하는 방법</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">윈도우 키보드는 맥에서도 잘 되지만, F11과 F12를 눌러도 음량은 바뀌지 않습니다. 볼륨 키가 아예 없는 PC용 키보드도 많습니다. 그래도 음량을 바꾸는 방법을 빠른 것부터 소개합니다.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2027년 1월</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="오른쪽 가장자리에 파란 밀물이 차오른 트랙패드, 음량은 63퍼센트" loading="eager" decoding="async"><figcaption>키보드 옆에 트랙패드가 있다면 가장자리로 음량을 조절할 수 있습니다(Selkie).</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. 키보드에서 볼륨 키 찾기</h2>
+      <p>스피커가 그려진 키나 다이얼은 보통 드라이버 없이도 맥에서 바로 작동합니다. F1~F12와 같은 키에 있다면 키보드 자체의 Fn 키를 누른 채 누르세요. Windows와 Mac을 바꾸는 스위치나 키 조합이 있는 키보드라면 Mac으로 맞추세요. 더 세밀하게 조절하려면 Alt + Shift를 누른 채 볼륨 키를 누르면 됩니다.</p>
+      <p>맥에서 F11만 누르면 데스크탑이 보입니다. 창이 모두 사라져도 고장이 아닙니다. F11을 한 번 더 누르면 돌아옵니다.</p>
+      <h2 id="menubar">2. 볼륨 키가 없다면 메뉴 막대에서</h2>
+      <p>메뉴 막대에서 제어 센터를 클릭하고 사운드 슬라이더를 움직입니다. 자주 쓴다면 사운드를 메뉴 막대에 항상 표시할 수도 있습니다. 시스템 설정에서 고르면 됩니다.</p>
+      <h2 id="shortcuts">3. ‘단축어’로 나만의 볼륨 키 만들기</h2>
+      <p>‘단축어’ 앱은 맥에 이미 들어 있고, 원하는 키 조합에 음량을 지정할 수 있습니다.</p>
+      <ol>
+        <li>단축어를 열고 새 단축어를 만든 다음 <strong>‘음량 설정’</strong> 동작을 추가합니다. 예를 들어 30%로 정합니다.</li>
+        <li>단축어의 세부사항(ⓘ)을 열고 <strong>‘키보드 단축키 추가’</strong>를 클릭한 뒤, 예를 들어 Ctrl + Alt + 3을 누릅니다.</li>
+        <li>더 큰 음량으로 하나 더 만듭니다. 예를 들어 60%를 Ctrl + Alt + 6으로 정합니다.</li>
+      </ol>
+      <p>정해진 음량 대신 올리고 내리고 싶다면 <strong>‘AppleScript 실행’</strong> 동작에 아래 줄을 넣고, 두 번째 단축어에는 + 대신 <code>-</code>를 쓰세요. 먼저 단축어 설정의 ‘고급’에서 <strong>‘스크립트 실행 허용’</strong>을 켜야 합니다.</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>F11과 F12를 그대로 쓰고 싶다면 무료 오픈 소스 프로그램 <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a>로 어떤 키든 볼륨 키로 만들 수 있습니다. 시스템 깊은 곳에서 작동하므로 권한을 여러 개 요청합니다.</p>
+      <h2 id="trackpad">4. 트랙패드가 있다면 가장자리를 따라 밀기</h2>
+      <p>키보드를 맥북에 연결했거나 Magic Trackpad가 있나요? <a href="/selkie/ko/">Selkie</a>를 쓰면 키 하나를 누른 채 한 손가락으로 트랙패드 가장자리를 따라 밀어서 오른쪽은 음량, 왼쪽은 밝기를 조절합니다. 제가 만든 무료 오픈 소스 앱입니다. 누르는 키는 오른쪽 ⌘, 즉 윈도우 키보드의 오른쪽 윈도우 키입니다. 없다면 설정에서 오른쪽 Alt나 오른쪽 Ctrl을 고르세요.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="손가락이 트랙패드 가장자리를 따라 움직이며 음량과 밝기를 바꾸는 모습"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>F 키 하나 없이 음량과 밝기 조절(Selkie, 소리 없음).</figcaption></figure>
+      <p>Selkie는 버전 0.1이고 화면은 영어입니다. macOS 26 이상이 필요하며 Apple 칩이 들어간 맥에서만 시험했습니다. Apple의 공증을 받지 않았으므로 처음에는 시스템 설정 → 개인정보 보호 및 보안에서 <strong>‘그래도 열기’</strong>를 클릭하세요. 마우스만 있다면 Selkie는 쓸 수 없고, 단축어가 더 좋은 방법입니다. <a href="/tide/ko/">먼저 브라우저에서 해 볼 수 있습니다</a>.</p>
+      <h2 id="brightness">5. 윈도우 키보드로 밝기 조절하기</h2>
+      <p><strong>Scroll Lock</strong>을 누르면 어두워지고 <strong>Pause</strong>를 누르면 밝아집니다. 맥은 보통 이 키를 F14와 F15로 받아들이고, macOS는 이를 밝기 조절에 씁니다. 시스템 설정 → 키보드 → 키보드 단축키 → 디스플레이에서 확인할 수 있습니다.</p>
+      <p>내장 디스플레이와 Apple 디스플레이에서 작동합니다. 다른 모니터는 대부분 모니터의 버튼이나 <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> 같은 무료 앱이 필요합니다.</p>
+      <h2 id="swap">6. Command와 Option을 제자리에 두기</h2>
+      <p>맥에서는 윈도우 키가 Command(⌘), Alt 키가 Option(⌥)입니다. Apple 키보드와는 자리가 반대입니다. 바꾸려면 시스템 설정 → 키보드 → 키보드 단축키 → <strong>보조 키</strong>를 열고, 위에서 윈도우 키보드를 고른 다음 Option을 Command로, Command를 Option으로 정하세요.</p>
+      <p>나머지 키가 궁금하다면 <a href="/windows-to-mac/ko/">아는 윈도우 단축키를 눌러 보세요</a>. 맥에서 쓰는 키에 불이 들어옵니다.</p>
+      <h2>자주 묻는 질문</h2>
+      <h3>윈도우 키보드로 맥 음량을 어떻게 올리나요?</h3><p>볼륨 키가 있으면 그 키를 누르고, 필요하면 키보드의 Fn 키와 함께 누르세요. 없다면 제어 센터의 슬라이더를 쓰거나, 단축어 앱의 ‘음량 설정’에 원하는 키 조합을 지정하세요.</p><h3>F11과 F12를 눌러도 맥 음량이 바뀌지 않는 이유는 무엇인가요?</h3><p>Apple 키보드가 아니면 일반 기능 키로 작동하기 때문입니다. F11은 데스크탑을 보여 줍니다.</p><h3>윈도우 키보드에서 Command 키는 어느 것인가요?</h3><p>윈도우 키입니다. Alt는 Option, Ctrl은 Control입니다.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>트랙패드 가장자리로 음량과 밝기를 조절합니다. 무료, macOS 26 이상.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/ko/">Selkie 받기</a><a class="btn btn-glass btn-sm" href="/tide/ko/">브라우저에서 해 보기</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">다른 가이드</h2>
+    <div class="more"><a href="/guides/mac-bolyum-jojeol-andoem/">맥북 음량·밝기 키가 안 될 때 확인할 것 →</a><a href="/guides/mac-bolyum-mise-jojeol/">맥북 볼륨을 미세하게 조절하는 방법 →</a><a href="/trackpad/ko/">맥북 트랙패드 제스처 모음, 전부 움직여요 →</a><a href="/windows-to-mac/ko/">윈도우 단축키, 맥에서는? 아는 키를 눌러 보세요. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-keyboard-on-mac-volume/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclado-windows-mac-volume/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/windows-toetsenbord-mac-volume/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/keyboard-windows-mac-volume/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-windows-keyboard-onryo/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie 아이콘">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>안트베르펜 대학교 학생. 맥, 아이패드, 아이폰 앱과 맥·윈도우용 Hup, Frostline을 만듭니다.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

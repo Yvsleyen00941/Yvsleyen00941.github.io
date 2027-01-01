@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>How to change the volume of a Mac with a Windows keyboard</title>
+      <link>https://yorben.me/guides/windows-keyboard-on-mac-volume/</link>
+      <guid isPermaLink="true">https://yorben.me/guides/windows-keyboard-on-mac-volume/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:30:00 +0000</pubDate>
+      <description>Four ways without volume keys, plus the brightness and the swapped Windows and Alt keys.</description>
+    </item>
+    <item>
       <title>RAM Usage High With Nothing Running? What’s Normal, What Helps</title>
       <link>https://yorben.me/ram-full/</link>
       <guid isPermaLink="true">https://yorben.me/ram-full/</guid>

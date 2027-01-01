@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Windows-toetsenbord op een Mac: volume regelen, 4 manieren — Yorben</title>
+  <meta name="description" content="Geen volumetoetsen op je Windows-toetsenbord? Vier manieren om je Mac toch harder of zachter te zetten, plus helderheid en de omgewisselde Windows- en Alt-toets.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <meta property="og:title" content="Het volume van je Mac regelen met een Windows-toetsenbord">
+  <meta property="og:description" content="Geen volumetoetsen op je Windows-toetsenbord? Vier manieren om je Mac toch harder of zachter te zetten, plus helderheid en de omgewisselde Windows- en Alt-toets.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Het volume van je Mac regelen met een Windows-toetsenbord">
+  <meta name="twitter:description" content="Geen volumetoetsen op je Windows-toetsenbord? Vier manieren om je Mac toch harder of zachter te zetten, plus helderheid en de omgewisselde Windows- en Alt-toets.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Het volume van je Mac regelen met een Windows-toetsenbord",
+      "description": "Geen volumetoetsen op je Windows-toetsenbord? Vier manieren om je Mac toch harder of zachter te zetten, plus helderheid en de omgewisselde Windows- en Alt-toets.",
+      "inLanguage": "nl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/windows-toetsenbord-mac-volume/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Het volume van je Mac regelen met een Windows-toetsenbord",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Zoek volumetoetsen op het toetsenbord",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Geen volumetoetsen? Gebruik de menubalk",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Maak je eigen volumetoetsen met Opdrachten",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Met een trackpad: veeg langs de rand",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Helderheid met een Windows-toetsenbord",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Command en Option op de juiste plaats",
+          "url": "https://yorben.me/guides/windows-toetsenbord-mac-volume/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Het volume van je Mac regelen met een Windows-toetsenbord",
+          "item": "https://yorben.me/guides/windows-toetsenbord-mac-volume/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hoe zet ik het geluid van een Mac harder met een Windows-toetsenbord?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Met de volumetoetsen als het toetsenbord die heeft, zo nodig samen met de eigen Fn-toets. Anders met de schuifregelaar in het Bedieningspaneel, of met een eigen toetscombinatie voor ‘Stel volume in’ in de app Opdrachten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Waarom veranderen F11 en F12 het volume van mijn Mac niet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Op een toetsenbord dat niet van Apple is, zijn dat gewone functietoetsen. F11 toont het bureaublad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welke toets is Command op een Windows-toetsenbord?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De Windows-toets. Alt is Option en Ctrl is Control."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Alle gidsen</a>
+    <header class="article-header">
+      <div class="article-kicker">Gids</div>
+      <h1 class="article-title">Het volume van je Mac regelen met een Windows-toetsenbord</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Een Windows-toetsenbord werkt prima op een Mac, maar F11 en F12 veranderen daar het volume niet, en veel pc-toetsenborden hebben geen volumetoetsen. Zo lukt het toch, de snelste manier eerst.</p>
+      <div class="article-meta"><span>Door Yorben Vander Sleyen</span><span>•</span><span>januari 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="Een trackpad met een blauwe vloed aan de rechterrand, het volume staat op 63 procent" loading="eager" decoding="async"><figcaption>Met een trackpad naast je toetsenbord: het volume aan de rand, met Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. Zoek volumetoetsen op het toetsenbord</h2>
+      <p>Toetsen of een draaiknop met een luidspreker erop werken normaal meteen op een Mac, zonder driver. Delen ze een toets met F1 tot F12? Houd dan de Fn-toets van het toetsenbord zelf ingedrukt. Sommige toetsenborden hebben ook een schakelaar of een toetscombinatie voor Windows en Mac: zet die op Mac. Voor kleinere stapjes houd je Alt + Shift ingedrukt terwijl je op de volumetoets drukt.</p>
+      <p>F11 alleen toont op een Mac het bureaublad. Vliegen al je vensters plots weg, dan is er dus niets kapot. Druk nog eens op F11 en ze komen terug.</p>
+      <h2 id="menubar">2. Geen volumetoetsen? Gebruik de menubalk</h2>
+      <p>Klik in de menubalk op Bedieningspaneel en versleep de schuifregelaar voor het geluid. Gebruik je die vaak, dan kan het geluid altijd in de menubalk staan: dat kies je in Systeeminstellingen.</p>
+      <h2 id="shortcuts">3. Maak je eigen volumetoetsen met Opdrachten</h2>
+      <p>De app Opdrachten staat al op je Mac en kan een volume achter elke toetscombinatie zetten:</p>
+      <ol>
+        <li>Open Opdrachten, maak een nieuwe opdracht en voeg de taak <strong>‘Stel volume in’</strong> toe. Kies een niveau, bijvoorbeeld 30%.</li>
+        <li>Open de details van de opdracht (ⓘ), klik op <strong>‘Voeg toetscombinatie toe’</strong> en druk bijvoorbeeld op Ctrl + Alt + 3.</li>
+        <li>Maak een tweede die harder is, bijvoorbeeld 60% met Ctrl + Alt + 6.</li>
+      </ol>
+      <p>Liever harder en zachter dan vaste niveaus? Gebruik de taak <strong>‘Voer AppleScript uit’</strong> met de regel hieronder, en een tweede opdracht met <code>-</code> in plaats van +. Zet eerst <strong>‘Sta scripts uitvoeren toe’</strong> aan in de instellingen van Opdrachten, bij ‘Geavanceerd’.</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>Wil je F11 en F12 zelf gebruiken, dan kan het gratis en open source <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a> van elke toets een volumetoets maken. Het grijpt diep in het systeem in en vraagt daarom meerdere toestemmingen.</p>
+      <h2 id="trackpad">4. Met een trackpad: veeg langs de rand</h2>
+      <p>Hangt het toetsenbord aan een MacBook, of heb je een Magic Trackpad? Met <a href="/selkie/nl/">Selkie</a> houd je een toets ingedrukt en veeg je met één vinger langs de rand van het trackpad: rechts volume, links helderheid. De app is gratis en open source, en ik heb hem zelf gemaakt. De toets is de rechter-⌘, op jouw toetsenbord dus de rechter Windows-toets. Heeft het er geen? Kies dan de rechter Alt (Alt Gr) of de rechter Ctrl in de instellingen.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Een vinger veegt langs de randen van het trackpad en verandert volume en helderheid"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume en helderheid zonder één F-toets, met Selkie. Zonder geluid.</figcaption></figure>
+      <p>Selkie is versie 0.1, in het Engels, heeft macOS 26 of nieuwer nodig en is alleen getest op Macs met een Apple-chip. De app is niet door Apple goedgekeurd: ga de eerste keer naar Systeeminstellingen → Privacy en beveiliging en klik op <strong>‘Open toch’</strong>. Heb je alleen een muis? Dan heb je niets aan Selkie en is Opdrachten de betere weg. <a href="/tide/nl/">Probeer de beweging eerst in je browser</a>.</p>
+      <h2 id="brightness">5. Helderheid met een Windows-toetsenbord</h2>
+      <p>Druk op <strong>Scroll Lock</strong> voor donkerder en op <strong>Pause</strong> voor lichter. Een Mac ziet die toetsen meestal als F14 en F15, en die gebruikt macOS voor de helderheid. Je kunt het nakijken bij Systeeminstellingen → Toetsenbord → Toetscombinaties → Beeldscherm.</p>
+      <p>Dat werkt voor het ingebouwde scherm en voor schermen van Apple. Voor de meeste andere schermen heb je de knoppen op het scherm nodig, of een gratis app zoals <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>.</p>
+      <h2 id="swap">6. Command en Option op de juiste plaats</h2>
+      <p>Op een Mac is de Windows-toets Command (⌘) en is Alt Option (⌥). Ze liggen net omgekeerd als op een toetsenbord van Apple. Wisselen doe je bij Systeeminstellingen → Toetsenbord → Toetscombinaties → <strong>Speciale toetsen</strong>: kies bovenaan je Windows-toetsenbord en zet Option op Command en Command op Option.</p>
+      <p>En de rest? <a href="/windows-to-mac/nl/">Druk een Windows-sneltoets die je kent</a> en de Mac-versie licht op.</p>
+      <h2>Vragen</h2>
+      <h3>Hoe zet ik het geluid van een Mac harder met een Windows-toetsenbord?</h3><p>Met de volumetoetsen als het toetsenbord die heeft, zo nodig samen met de eigen Fn-toets. Anders met de schuifregelaar in het Bedieningspaneel, of met een eigen toetscombinatie voor ‘Stel volume in’ in de app Opdrachten.</p><h3>Waarom veranderen F11 en F12 het volume van mijn Mac niet?</h3><p>Op een toetsenbord dat niet van Apple is, zijn dat gewone functietoetsen. F11 toont het bureaublad.</p><h3>Welke toets is Command op een Windows-toetsenbord?</h3><p>De Windows-toets. Alt is Option en Ctrl is Control.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume en helderheid aan de rand van je trackpad. Gratis, vanaf macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/nl/">Selkie downloaden</a><a class="btn btn-glass btn-sm" href="/tide/nl/">Probeer het in je browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Meer gidsen</h2>
+    <div class="more"><a href="/guides/volumetoetsen-mac-werken-niet/">Volume- of helderheidstoetsen van je Mac werken niet: dit kun je nakijken →</a><a href="/trackpad/nl/">Alle trackpadgebaren van je MacBook, bewegend →</a><a href="/windows-to-mac/nl/">Windows-sneltoetsen op een Mac. Druk wat je al kent. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-keyboard-on-mac-volume/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclado-windows-mac-volume/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/keyboard-windows-mac-volume/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-windows-keyboard-onryo/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-windows-kibodeu-bolyum/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icoon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student aan de Universiteit Antwerpen. Maakt apps voor Mac, iPad en iPhone, en Hup en Frostline voor Mac en Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

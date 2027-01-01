@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Klawisze głośności w Macu nie działają? 6 rzeczy do sprawdzenia — Yorben</title>
+  <meta name="description" content="Klawisze głośności lub jasności w MacBooku nic nie robią? Sprawdź ustawienie Fn, wyjście dźwięku i monitor. I jak zmienić głośność bez klawiatury.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <meta property="og:title" content="Klawisze głośności lub jasności w Macu nie działają: co sprawdzić">
+  <meta property="og:description" content="Klawisze głośności lub jasności w MacBooku nic nie robią? Sprawdź ustawienie Fn, wyjście dźwięku i monitor. I jak zmienić głośność bez klawiatury.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Klawisze głośności lub jasności w Macu nie działają: co sprawdzić">
+  <meta name="twitter:description" content="Klawisze głośności lub jasności w MacBooku nic nie robią? Sprawdź ustawienie Fn, wyjście dźwięku i monitor. I jak zmienić głośność bez klawiatury.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Klawisze głośności lub jasności w Macu nie działają: co sprawdzić",
+      "description": "Klawisze głośności lub jasności w MacBooku nic nie robią? Sprawdź ustawienie Fn, wyjście dźwięku i monitor. I jak zmienić głośność bez klawiatury.",
+      "inLanguage": "pl",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Klawisze głośności lub jasności w Macu nie działają: co sprawdzić",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Klawisze są ustawione jako F1, F2 itd.",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dźwięk wychodzi z innego urządzenia",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dźwięk wychodzi z monitora przez HDMI lub DisplayPort",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Klawisze jasności i monitor zewnętrzny",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Klawiatura nie jest od Apple",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Uruchom ponownie i sprawdź sam klawisz",
+          "url": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Klawisze głośności lub jasności w Macu nie działają: co sprawdzić",
+          "item": "https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Dlaczego klawisze głośności w Macu działają tylko z Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bo górny rząd jest ustawiony jako standardowe klawisze funkcyjne. Wyłącz „Używaj klawiszy F1, F2 itd. jako standardowych klawiszy funkcyjnych” w Ustawienia systemowe → Klawiatura → Skróty klawiszowe → Klawisze funkcyjne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dlaczego suwak głośności w Macu jest szary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dźwięk idzie do urządzenia, które samo ustawia głośność, zwykle do monitora lub telewizora przez HDMI albo DisplayPort. Zmień ją tam albo wybierz inne wyjście w Ustawienia systemowe → Dźwięk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak zmieniać głośność mniejszymi krokami?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Przytrzymaj Option i Shift, naciskając klawisze głośności. Głośność zmienia się wtedy o ćwierć kroku. Działa to też z jasnością."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Wszystkie poradniki</a>
+    <header class="article-header">
+      <div class="article-kicker">Poradnik</div>
+      <h1 class="article-title">Klawisze głośności lub jasności w Macu nie działają: co sprawdzić</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Zwykle to ustawienie albo monitor, a nie zepsuta klawiatura. Oto co sprawdzić, zaczynając od najbardziej prawdopodobnej przyczyny, i jak w międzyczasie zmieniać głośność bez tych klawiszy.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>Styczeń 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Gładzik ze słońcem na lewej krawędzi, które ustawia jasność ekranu na 40 procent" loading="eager" decoding="async"><figcaption>Bez klawiszy: jasność na lewej krawędzi gładzika, z aplikacją Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>Szybki test</h2>
+      <p>Przytrzymaj <strong>Fn</strong> (lub 🌐) i jeszcze raz naciśnij klawisz głośności. Jeśli teraz działa, to <a href="#fn">ustawienie klawiszy funkcyjnych</a>. Jeśli wskaźnik się rusza, a dźwięk się nie zmienia, albo suwak jest szary, to <a href="#output">wyjście dźwięku</a> lub <a href="#monitor">monitor</a>.</p>
+      <h2 id="fn">1. Klawisze są ustawione jako F1, F2 itd.</h2>
+      <p>macOS może używać górnego rzędu jako zwykłych klawiszy funkcyjnych. Wtedy zmieniają głośność tylko razem z Fn. Aby to zmienić:</p>
+      <ol>
+        <li>W menu Apple otwórz Ustawienia systemowe i kliknij Klawiatura.</li>
+        <li>Kliknij <strong>Skróty klawiszowe</strong>, a potem <strong>Klawisze funkcyjne</strong>.</li>
+        <li>Wyłącz <strong>„Używaj klawiszy F1, F2 itd. jako standardowych klawiszy funkcyjnych”</strong>.</li>
+      </ol>
+      <h2 id="output">2. Dźwięk wychodzi z innego urządzenia</h2>
+      <p>Klawisze zmieniają głośność urządzenia, które właśnie gra. Jeśli Mac jest nadal połączony ze słuchawkami w innym pokoju albo z telewizorem, zmieniasz głośność właśnie tam. Otwórz Ustawienia systemowe → Dźwięk → Wyjście i wybierz właściwe urządzenie. Sprawdź też, czy dźwięk nie jest wyciszony.</p>
+      <h2 id="monitor">3. Dźwięk wychodzi z monitora przez HDMI lub DisplayPort</h2>
+      <p>Przy wielu monitorach i telewizorach macOS wysyła dźwięk na stałym poziomie, a o głośności decyduje monitor. Suwak w ustawieniach dźwięku jest wtedy szary, a klawisze nic nie robią. To nie usterka. Użyj przycisków lub pilota monitora albo wybierz jako wyjście głośniki Maca lub słuchawki.</p>
+      <h2 id="brightness">4. Klawisze jasności i monitor zewnętrzny</h2>
+      <p>Te klawisze działają z wbudowanym ekranem i z monitorami Apple. Większość innych monitorów na nie nie reaguje. Użyj przycisków na monitorze albo darmowej aplikacji <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, która steruje wieloma monitorami przez DDC.</p>
+      <h2 id="keyboard">5. Klawiatura nie jest od Apple</h2>
+      <p>Klawiatury innych firm często mają własny klawisz Fn albo przełącznik Windows/Mac. Jeśli używasz klawiatury do PC, zobacz, <a href="/guides/klawiatura-windows-mac-glosnosc/">jak zmieniać głośność Maca klawiaturą Windows</a>.</p>
+      <h2 id="restart">6. Uruchom ponownie i sprawdź sam klawisz</h2>
+      <p>Jeśli klawisze przestały działać nagle, uruchom Maca ponownie. Wystartuje wtedy od nowa także ta część macOS, która odpowiada za dźwięk. Nadal nic? Sprawdź inną klawiaturę. Jeśli ona działa, w twojej zepsuł się klawisz.</p>
+      <h2>Zmiana głośności bez klawiatury</h2>
+      <ul>
+        <li><strong>Centrum sterowania.</strong> Kliknij je na pasku menu i przeciągnij suwak dźwięku lub ekranu.</li>
+        <li><strong>Ustawienia systemowe → Dźwięk.</strong> Jest tam suwak „Głośność wyjścia”.</li>
+        <li><strong>Gładzik.</strong> Z aplikacją <a href="/selkie/pl/">Selkie</a> przytrzymujesz prawy klawisz ⌘ i przesuwasz palcem po krawędzi gładzika: głośność po prawej, jasność po lewej. Jest darmowa i ma otwarty kod, to moja własna aplikacja. Działa po angielsku, wymaga macOS 26 lub nowszego i gładzika: z samą myszą nie zadziała. Nie potrafi więcej niż macOS, więc monitor ze stałą głośnością pozostaje stały. <a href="/tide/pl/">Wypróbuj gest w przeglądarce</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> ustawia głośność na 40 procent.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Palec przesuwa się po krawędziach gładzika i zmienia głośność oraz jasność"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Głośność i jasność bez klawiszy, z aplikacją Selkie. Bez dźwięku.</figcaption></figure>
+      <h2>Pytania</h2>
+      <h3>Dlaczego klawisze głośności w Macu działają tylko z Fn?</h3><p>Bo górny rząd jest ustawiony jako standardowe klawisze funkcyjne. Wyłącz „Używaj klawiszy F1, F2 itd. jako standardowych klawiszy funkcyjnych” w Ustawienia systemowe → Klawiatura → Skróty klawiszowe → Klawisze funkcyjne.</p><h3>Dlaczego suwak głośności w Macu jest szary?</h3><p>Dźwięk idzie do urządzenia, które samo ustawia głośność, zwykle do monitora lub telewizora przez HDMI albo DisplayPort. Zmień ją tam albo wybierz inne wyjście w Ustawienia systemowe → Dźwięk.</p><h3>Jak zmieniać głośność mniejszymi krokami?</h3><p>Przytrzymaj Option i Shift, naciskając klawisze głośności. Głośność zmienia się wtedy o ćwierć kroku. Działa to też z jasnością.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Głośność i jasność na krawędzi gładzika. Za darmo, od macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/pl/">Pobierz Selkie</a><a class="btn btn-glass btn-sm" href="/tide/pl/">Wypróbuj w przeglądarce</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Więcej poradników</h2>
+    <div class="more"><a href="/guides/klawiatura-windows-mac-glosnosc/">Jak zmieniać głośność Maca klawiaturą Windows →</a><a href="/trackpad/pl/">Wszystkie gesty gładzika MacBooka, animowane →</a><a href="/windows-to-mac/pl/">Skróty z Windows na Macu. Naciśnij ten, który znasz. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie ikona">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Studiuje na Uniwersytecie w Antwerpii. Tworzy aplikacje na Maca, iPada i iPhone’a oraz Hup i Frostline na Maca i Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac Volume Control With a Windows Keyboard: 4 Ways (2027) — Yorben</title>
+  <meta name="description" content="No volume keys on your Windows keyboard? Four ways to turn your Mac up or down anyway, how to change the brightness, and how to swap the Windows and Alt keys.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <meta property="og:title" content="How to change the volume of a Mac with a Windows keyboard">
+  <meta property="og:description" content="No volume keys on your Windows keyboard? Four ways to turn your Mac up or down anyway, how to change the brightness, and how to swap the Windows and Alt keys.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to change the volume of a Mac with a Windows keyboard">
+  <meta name="twitter:description" content="No volume keys on your Windows keyboard? Four ways to turn your Mac up or down anyway, how to change the brightness, and how to swap the Windows and Alt keys.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to change the volume of a Mac with a Windows keyboard",
+      "description": "No volume keys on your Windows keyboard? Four ways to turn your Mac up or down anyway, how to change the brightness, and how to swap the Windows and Alt keys.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/windows-keyboard-on-mac-volume/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "How to change the volume of a Mac with a Windows keyboard",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Look for volume keys on the keyboard",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "No volume keys? Use the menu bar",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Make your own volume keys with Shortcuts",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "With a trackpad: slide along the edge",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Brightness with a Windows keyboard",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Put Command and Option in the right place",
+          "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to change the volume of a Mac with a Windows keyboard",
+          "item": "https://yorben.me/guides/windows-keyboard-on-mac-volume/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I turn up the volume on a Mac with a Windows keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press the volume keys if your keyboard has them, if needed together with its own Fn key. Otherwise drag the sound slider in Control Center, or make your own key combination with Set Volume in the Shortcuts app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why don’t F11 and F12 change the volume on my Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a keyboard that isn’t from Apple they’re ordinary function keys. F11 shows the desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which key is Command on a Windows keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Windows key. Alt is Option, and Ctrl is Control."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> All guides</a>
+    <header class="article-header">
+      <div class="article-kicker">Guide</div>
+      <h1 class="article-title">How to change the volume of a Mac with a Windows keyboard</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">A Windows keyboard works fine on a Mac, but F11 and F12 don’t change the volume there, and many PC keyboards have no volume keys at all. Here’s how to turn it up and down anyway, the quickest way first.</p>
+      <div class="article-meta"><span>By Yorben Vander Sleyen</span><span>•</span><span>January 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="A trackpad with a blue tide on the right edge, the volume at 63 percent" loading="eager" decoding="async"><figcaption>With a trackpad next to your keyboard: the volume on its edge, with Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. Look for volume keys on the keyboard</h2>
+      <p>Keys or a knob with a speaker on it normally work on a Mac straight away, without a driver. Do they share a key with F1 to F12? Then hold the keyboard’s own Fn key. Some keyboards also have a switch or a key combination for Windows and Mac: put it on Mac. For smaller steps, hold Alt + Shift while you press the volume key.</p>
+      <p>F11 on its own shows the desktop on a Mac. So if all your windows fly away, nothing is broken. Press F11 again and they come back.</p>
+      <h2 id="menubar">2. No volume keys? Use the menu bar</h2>
+      <p>Click Control Center in the menu bar and drag the sound slider. If you need it a lot, you can keep Sound in the menu bar all the time: you choose that in System Settings.</p>
+      <h2 id="shortcuts">3. Make your own volume keys with Shortcuts</h2>
+      <p>The Shortcuts app is already on your Mac, and it can put a volume behind any key combination:</p>
+      <ol>
+        <li>Open Shortcuts, make a new shortcut and add the action <strong>Set Volume</strong>. Pick a level, say 30%.</li>
+        <li>Open the details of the shortcut (ⓘ), click <strong>Add Keyboard Shortcut</strong> and press something like Ctrl + Alt + 3.</li>
+        <li>Make a second one for a louder level, say 60% with Ctrl + Alt + 6.</li>
+      </ol>
+      <p>Rather have louder and quieter than fixed levels? Use the action <strong>Run AppleScript</strong> with the line below, and a second shortcut with <code>-</code> instead of +. First turn on <strong>Allow Running Scripts</strong> in the settings of Shortcuts, under Advanced.</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>If you’d rather use F11 and F12 themselves, the free and open-source <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a> can turn any key into a volume key. It goes deep into the system, so it asks for several permissions.</p>
+      <h2 id="trackpad">4. With a trackpad: slide along the edge</h2>
+      <p>Is the keyboard connected to a MacBook, or do you have a Magic Trackpad? With <a href="/selkie/">Selkie</a> you hold a key and slide one finger along the right edge of the trackpad for the volume, or the left edge for the brightness. It’s free and open source, and I made it. The key is the right ⌘, and that’s the right Windows key on your keyboard. Doesn’t yours have one? Pick the right Alt or the right Ctrl in the settings.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="A finger slides along the edges of the trackpad and changes the volume and the brightness"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume and brightness without a single F key, with Selkie. No sound.</figcaption></figure>
+      <p>Selkie is version 0.1, needs macOS 26 or later and has only been tested on Macs with Apple silicon. It isn’t notarized by Apple, so the first time go to System Settings → Privacy &amp; Security and click <strong>Open Anyway</strong>. Only a mouse? Then Selkie can’t help you, and Shortcuts is the better way. <a href="/tide/">Try the slide in your browser</a> first.</p>
+      <h2 id="brightness">5. Brightness with a Windows keyboard</h2>
+      <p>Press <strong>Scroll Lock</strong> for darker and <strong>Pause</strong> for brighter. A Mac usually sees those keys as F14 and F15, and macOS uses F14 and F15 for the brightness. You can check it in System Settings → Keyboard → Keyboard Shortcuts → Display.</p>
+      <p>This works for the built-in screen and for Apple’s displays. For most other monitors you need their own buttons, or a free app like <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>.</p>
+      <h2 id="swap">6. Put Command and Option in the right place</h2>
+      <p>On a Mac, the Windows key is Command (⌘) and Alt is Option (⌥). They sit the other way round than on an Apple keyboard. To swap them, go to System Settings → Keyboard → Keyboard Shortcuts → <strong>Modifier Keys</strong>, choose your Windows keyboard at the top, and set Option to Command and Command to Option.</p>
+      <p>Curious where the rest went? <a href="/windows-to-mac/">Press a Windows shortcut you know</a> and see the Mac version light up.</p>
+      <h2>Questions</h2>
+      <h3>How do I turn up the volume on a Mac with a Windows keyboard?</h3><p>Press the volume keys if your keyboard has them, if needed together with its own Fn key. Otherwise drag the sound slider in Control Center, or make your own key combination with Set Volume in the Shortcuts app.</p><h3>Why don’t F11 and F12 change the volume on my Mac?</h3><p>On a keyboard that isn’t from Apple they’re ordinary function keys. F11 shows the desktop.</p><h3>Which key is Command on a Windows keyboard?</h3><p>The Windows key. Alt is Option, and Ctrl is Control.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume and brightness on the edges of your trackpad. Free, for macOS 26 and later.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/">Get Selkie</a><a class="btn btn-glass btn-sm" href="/tide/">Try it in your browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">More guides</h2>
+    <div class="more"><a href="/guides/mac-volume-keys-not-working/">Mac volume or brightness keys not working: what to check →</a><a href="/guides/mac-volume-smaller-steps/">How to change the Mac volume in smaller steps →</a><a href="/trackpad/">Every MacBook trackpad gesture, animated →</a><a href="/windows-to-mac/">Windows shortcuts on a Mac. Press the one you know. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclado-windows-mac-volume/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/windows-toetsenbord-mac-volume/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/keyboard-windows-mac-volume/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-windows-keyboard-onryo/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-windows-kibodeu-bolyum/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Student at the University of Antwerp. Makes native Mac, iPad and iPhone apps, and Hup and Frostline for Mac and Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

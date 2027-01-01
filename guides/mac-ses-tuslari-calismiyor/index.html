@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac Ses Açma Tuşu Çalışmıyor mu? 6 Çözüm — Yorben</title>
+  <meta name="description" content="Mac’inizdeki ses açma, kapama veya parlaklık tuşları çalışmıyor mu? Fn ayarına, ses çıkışına ve monitöre bakın. Klavye olmadan sesi açmanın yolları da burada.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <meta property="og:title" content="Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli">
+  <meta property="og:description" content="Mac’inizdeki ses açma, kapama veya parlaklık tuşları çalışmıyor mu? Fn ayarına, ses çıkışına ve monitöre bakın. Klavye olmadan sesi açmanın yolları da burada.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli">
+  <meta name="twitter:description" content="Mac’inizdeki ses açma, kapama veya parlaklık tuşları çalışmıyor mu? Fn ayarına, ses çıkışına ve monitöre bakın. Klavye olmadan sesi açmanın yolları da burada.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli",
+      "description": "Mac’inizdeki ses açma, kapama veya parlaklık tuşları çalışmıyor mu? Fn ayarına, ses çıkışına ve monitöre bakın. Klavye olmadan sesi açmanın yolları da burada.",
+      "inLanguage": "tr",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tuşlar F1, F2 vb. olarak ayarlı",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ses başka bir aygıttan çıkıyor",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ses HDMI veya DisplayPort monitöründen çıkıyor",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Parlaklık tuşları ve harici monitör",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Klavye Apple marka değil",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Yeniden başlatın ve tuşun kendisini deneyin",
+          "url": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli",
+          "item": "https://yorben.me/guides/mac-ses-tuslari-calismiyor/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mac’te ses tuşları neden yalnızca Fn ile çalışıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çünkü üst sıra standart işlev tuşları olarak ayarlı. Sistem Ayarları → Klavye → Klavye Kestirmeleri → İşlev Tuşları bölümünde “F1, F2 vb. tuşları standart işlev tuşları olarak kullan” seçeneğini kapatın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mac’te ses sürgüsü neden gri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ses, kendi ses düzeyini belirleyen bir aygıta gidiyor; genellikle HDMI veya DisplayPort ile bağlı bir monitör ya da televizyon. Sesi orada değiştirin veya Sistem Ayarları → Ses bölümünde başka bir çıkış seçin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sesi daha küçük adımlarla ayarlayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ses tuşlarına basarken Option ve Shift tuşlarını basılı tutun. Ses her seferinde çeyrek adım değişir. Parlaklık için de geçerlidir."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tüm rehberler</a>
+    <header class="article-header">
+      <div class="article-kicker">Rehber</div>
+      <h1 class="article-title">Mac’te ses veya parlaklık tuşları çalışmıyor: neleri kontrol etmeli</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Çoğu zaman neden bozuk bir klavye değil, bir ayar veya monitördür. En olası nedenden başlayarak neleri kontrol edeceğiniz ve bu arada sesi tuşlar olmadan nasıl değiştireceğiniz aşağıda.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>Ocak 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Sol kenarındaki güneşle ekran parlaklığını yüzde 40’a ayarlayan bir trackpad" loading="eager" decoding="async"><figcaption>Tuş olmadan: trackpad’in sol kenarında parlaklık, Selkie ile.</figcaption></figure>
+    <main class="article-body">
+<h2>Hızlı deneme</h2>
+      <p><strong>Fn</strong> (veya 🌐) tuşunu basılı tutup ses tuşuna yeniden basın. Şimdi çalışıyorsa neden <a href="#fn">işlev tuşları ayarıdır</a>. Gösterge hareket ediyor ama ses değişmiyorsa ya da sürgü griyse <a href="#output">ses çıkışına</a> veya <a href="#monitor">monitöre</a> bakın.</p>
+      <h2 id="fn">1. Tuşlar F1, F2 vb. olarak ayarlı</h2>
+      <p>macOS en üst sırayı normal işlev tuşları olarak kullanabilir. O zaman sesi yalnızca Fn ile birlikte değiştirirler. Değiştirmek için:</p>
+      <ol>
+        <li>Apple menüsünden Sistem Ayarları’nı açın ve Klavye’yi tıklayın.</li>
+        <li><strong>Klavye Kestirmeleri</strong>’ni, ardından <strong>İşlev Tuşları</strong>’nı tıklayın.</li>
+        <li><strong>“F1, F2 vb. tuşları standart işlev tuşları olarak kullan”</strong> seçeneğini kapatın.</li>
+      </ol>
+      <h2 id="output">2. Ses başka bir aygıttan çıkıyor</h2>
+      <p>Tuşlar o anda ses çıkaran aygıtın sesini değiştirir. Mac’iniz hâlâ başka bir odadaki kulaklığa veya televizyona bağlıysa onun sesini değiştiriyorsunuzdur. Sistem Ayarları → Ses → Çıkış bölümünü açıp doğru aygıtı seçin. Sesin kapalı olmadığına da bakın.</p>
+      <h2 id="monitor">3. Ses HDMI veya DisplayPort monitöründen çıkıyor</h2>
+      <p>Birçok monitör ve televizyonda macOS sesi sabit düzeyde gönderir, ne kadar yüksek olacağına monitör karar verir. Ses ayarlarındaki sürgü bu durumda gri olur ve tuşlar bir şey yapmaz. Bu bir arıza değildir. Monitörün düğmelerini veya kumandasını kullanın ya da çıkış olarak Mac’in hoparlörlerini veya kulaklığı seçin.</p>
+      <h2 id="brightness">4. Parlaklık tuşları ve harici monitör</h2>
+      <p>Bu tuşlar yerleşik ekranda ve Apple monitörlerinde çalışır. Diğer monitörlerin çoğu tepki vermez. Monitörün düğmelerini ya da birçok monitörü DDC ile yöneten <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a> gibi ücretsiz bir uygulamayı kullanın.</p>
+      <h2 id="keyboard">5. Klavye Apple marka değil</h2>
+      <p>Başka markaların klavyelerinde çoğu zaman kendi Fn tuşu veya Windows/Mac anahtarı bulunur. PC klavyesi kullanıyorsanız <a href="/guides/mac-windows-klavye-ses/">Windows klavyeyle Mac’in sesini ayarlama</a> rehberine bakın.</p>
+      <h2 id="restart">6. Yeniden başlatın ve tuşun kendisini deneyin</h2>
+      <p>Tuşlar birden çalışmaz olduysa Mac’i yeniden başlatın. macOS’in sesle ilgilenen kısmı da yeniden başlar. Hâlâ olmuyorsa başka bir klavye deneyin. O çalışıyorsa sizin klavyenizde bir tuş bozulmuştur.</p>
+      <h2>Klavye olmadan sesi açma ve kısma</h2>
+      <ul>
+        <li><strong>Denetim Merkezi.</strong> Menü çubuğundan açıp ses veya ekran sürgüsünü sürükleyin.</li>
+        <li><strong>Sistem Ayarları → Ses.</strong> “Çıkış ses yüksekliği” sürgüsü oradadır.</li>
+        <li><strong>Trackpad.</strong> <a href="/selkie/tr/">Selkie</a> ile sağ ⌘ tuşunu basılı tutup parmağınızı trackpad’in kenarında kaydırırsınız: sağda ses, solda parlaklık. Ücretsiz ve açık kaynaklı, ben yaptım. Arayüzü İngilizcedir; macOS 26 veya sonrası ile bir trackpad gerekir, yalnızca fareyle çalışmaz. macOS’ten fazlasını yapamaz: sesi sabit olan monitör sabit kalır. <a href="/tide/tr/">Önce tarayıcınızda deneyin</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> sesi yüzde 40’a getirir.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Bir parmak trackpad’in kenarlarında kayarak sesi ve parlaklığı değiştiriyor"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Tuşlar olmadan ses ve parlaklık, Selkie ile. Video sessizdir.</figcaption></figure>
+      <h2>Sorular</h2>
+      <h3>Mac’te ses tuşları neden yalnızca Fn ile çalışıyor?</h3><p>Çünkü üst sıra standart işlev tuşları olarak ayarlı. Sistem Ayarları → Klavye → Klavye Kestirmeleri → İşlev Tuşları bölümünde “F1, F2 vb. tuşları standart işlev tuşları olarak kullan” seçeneğini kapatın.</p><h3>Mac’te ses sürgüsü neden gri?</h3><p>Ses, kendi ses düzeyini belirleyen bir aygıta gidiyor; genellikle HDMI veya DisplayPort ile bağlı bir monitör ya da televizyon. Sesi orada değiştirin veya Sistem Ayarları → Ses bölümünde başka bir çıkış seçin.</p><h3>Sesi daha küçük adımlarla ayarlayabilir miyim?</h3><p>Ses tuşlarına basarken Option ve Shift tuşlarını basılı tutun. Ses her seferinde çeyrek adım değişir. Parlaklık için de geçerlidir.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Trackpad’in kenarında ses ve parlaklık. Ücretsiz, macOS 26 ve sonrası.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/tr/">Selkie’yi indir</a><a class="btn btn-glass btn-sm" href="/tide/tr/">Tarayıcıda dene</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Diğer rehberler</h2>
+    <div class="more"><a href="/guides/mac-windows-klavye-ses/">Windows klavyeyle Mac’in sesi nasıl açılır ve kısılır? →</a><a href="/trackpad/tr/">MacBook’un bütün trackpad hareketleri, animasyonlu →</a><a href="/windows-to-mac/tr/">Mac’te Windows kısayolları. Bildiğine bas. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie simgesi">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Anvers Üniversitesi’nde okuyor. Mac, iPad ve iPhone için uygulamalar, Mac ve Windows için Hup ile Frostline’ı yapıyor.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

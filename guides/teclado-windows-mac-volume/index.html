@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Teclado Windows no Mac: como mudar o volume, 4 jeitos (2027) — Yorben</title>
+  <meta name="description" content="Seu teclado Windows não tem teclas de volume? Quatro jeitos de aumentar ou diminuir o som do Mac, mais o brilho e as teclas Windows e Alt trocadas.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <meta property="og:title" content="Como aumentar e diminuir o volume do Mac com um teclado Windows">
+  <meta property="og:description" content="Seu teclado Windows não tem teclas de volume? Quatro jeitos de aumentar ou diminuir o som do Mac, mais o brilho e as teclas Windows e Alt trocadas.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Como aumentar e diminuir o volume do Mac com um teclado Windows">
+  <meta name="twitter:description" content="Seu teclado Windows não tem teclas de volume? Quatro jeitos de aumentar ou diminuir o som do Mac, mais o brilho e as teclas Windows e Alt trocadas.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Como aumentar e diminuir o volume do Mac com um teclado Windows",
+      "description": "Seu teclado Windows não tem teclas de volume? Quatro jeitos de aumentar ou diminuir o som do Mac, mais o brilho e as teclas Windows e Alt trocadas.",
+      "inLanguage": "pt",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/teclado-windows-mac-volume/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Como aumentar e diminuir o volume do Mac com um teclado Windows",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Procure teclas de volume no teclado",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sem teclas de volume? Use a barra de menus",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crie suas próprias teclas com o app Atalhos",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Com um trackpad: deslize pela borda",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Brilho com um teclado Windows",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Coloque Command e Option no lugar certo",
+          "url": "https://yorben.me/guides/teclado-windows-mac-volume/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Como aumentar e diminuir o volume do Mac com um teclado Windows",
+          "item": "https://yorben.me/guides/teclado-windows-mac-volume/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como aumento o volume do Mac com um teclado Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com as teclas de volume, se o teclado tiver, se preciso junto com a tecla Fn dele. Senão, com o controle na Central de Controle ou com uma combinação de teclas sua para “Definir Volume” no app Atalhos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que F11 e F12 não mudam o volume no meu Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em um teclado que não é da Apple, elas são teclas de função comuns. F11 mostra a mesa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a tecla Command em um teclado Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A tecla Windows. Alt é Option e Ctrl é Control."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Todos os guias</a>
+    <header class="article-header">
+      <div class="article-kicker">Guia</div>
+      <h1 class="article-title">Como aumentar e diminuir o volume do Mac com um teclado Windows</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Um teclado Windows funciona bem no Mac, mas lá F11 e F12 não mudam o volume, e muitos teclados de PC não têm teclas de volume. Veja como fazer mesmo assim, começando pelo jeito mais rápido.</p>
+      <div class="article-meta"><span>Por Yorben Vander Sleyen</span><span>•</span><span>Janeiro de 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="Um trackpad com uma maré azul na borda direita, o volume em 63 por cento" loading="eager" decoding="async"><figcaption>Com um trackpad ao lado do teclado: o volume na borda, com o Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. Procure teclas de volume no teclado</h2>
+      <p>Teclas ou um botão giratório com um alto-falante normalmente funcionam no Mac na hora, sem driver. Elas dividem a tecla com F1 a F12? Segure a tecla Fn do próprio teclado. Alguns teclados também têm uma chave ou uma combinação para Windows e Mac: coloque em Mac. Para passos menores, segure Alt + Shift enquanto aperta a tecla de volume.</p>
+      <p>No Mac, F11 sozinha mostra a mesa. Se todas as janelas voarem para fora da tela, nada quebrou. Aperte F11 de novo e elas voltam.</p>
+      <h2 id="menubar">2. Sem teclas de volume? Use a barra de menus</h2>
+      <p>Clique na Central de Controle, na barra de menus, e arraste o controle do som. Se você usa muito, o som pode ficar sempre na barra de menus: isso se escolhe nos Ajustes do Sistema.</p>
+      <h2 id="shortcuts">3. Crie suas próprias teclas com o app Atalhos</h2>
+      <p>O app Atalhos já vem no Mac e pode colocar um volume em qualquer combinação de teclas:</p>
+      <ol>
+        <li>Abra o Atalhos, crie um atalho e adicione a ação <strong>“Definir Volume”</strong>. Escolha um nível, por exemplo 30%.</li>
+        <li>Abra os detalhes do atalho (ⓘ), clique em <strong>“Adicionar Atalho de Teclado”</strong> e aperte, por exemplo, Ctrl + Alt + 3.</li>
+        <li>Crie um segundo mais alto, por exemplo 60% com Ctrl + Alt + 6.</li>
+      </ol>
+      <p>Prefere aumentar e diminuir em vez de níveis fixos? Use a ação <strong>“Executar AppleScript”</strong> com a linha abaixo, e um segundo atalho com <code>-</code> no lugar de +. Antes, ative <strong>“Permitir a Execução de Scripts”</strong> nos ajustes do Atalhos, em “Avançado”.</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>Quer usar as próprias F11 e F12? O <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a>, grátis e de código aberto, transforma qualquer tecla em tecla de volume. Ele mexe fundo no sistema, por isso pede várias permissões.</p>
+      <h2 id="trackpad">4. Com um trackpad: deslize pela borda</h2>
+      <p>O teclado está ligado a um MacBook, ou você tem um Magic Trackpad? Com o <a href="/selkie/pt/">Selkie</a> você segura uma tecla e desliza um dedo pela borda do trackpad: volume à direita, brilho à esquerda. É grátis e de código aberto, e fui eu que fiz. A tecla é a ⌘ direita, ou seja, a tecla Windows direita do seu teclado. Não tem? Escolha o Alt direito (Alt Gr) ou o Ctrl direito nos ajustes.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Um dedo desliza pelas bordas do trackpad e muda o volume e o brilho"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume e brilho sem nenhuma tecla F, com o Selkie. Sem som.</figcaption></figure>
+      <p>O Selkie está na versão 0.1, em inglês, precisa do macOS 26 ou posterior e só foi testado em Macs com chip da Apple. Ele não é autenticado pela Apple: na primeira vez, vá em Ajustes do Sistema → Privacidade e Segurança e clique em <strong>“Abrir Mesmo Assim”</strong>. Só tem mouse? Então o Selkie não ajuda, e o Atalhos é o melhor caminho. <a href="/tide/pt/">Teste antes o gesto no navegador</a>.</p>
+      <h2 id="brightness">5. Brilho com um teclado Windows</h2>
+      <p>Aperte <strong>Scroll Lock</strong> para escurecer e <strong>Pause</strong> para clarear. O Mac costuma ver essas teclas como F14 e F15, que o macOS usa para o brilho. Você pode conferir em Ajustes do Sistema → Teclado → Atalhos de Teclado → Tela.</p>
+      <p>Funciona com a tela integrada e com os monitores da Apple. Para a maioria dos outros, use os botões do monitor ou um app grátis como o <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>.</p>
+      <h2 id="swap">6. Coloque Command e Option no lugar certo</h2>
+      <p>No Mac, a tecla Windows é Command (⌘) e Alt é Option (⌥). Elas ficam trocadas em relação a um teclado da Apple. Para inverter, vá em Ajustes do Sistema → Teclado → Atalhos de Teclado → <strong>Teclas Modificadoras</strong>, escolha no alto o teclado Windows e defina Option como Command e Command como Option.</p>
+      <p>E o resto? <a href="/windows-to-mac/pt/">Aperte um atalho do Windows que você conhece</a> e a versão do Mac acende.</p>
+      <h2>Perguntas</h2>
+      <h3>Como aumento o volume do Mac com um teclado Windows?</h3><p>Com as teclas de volume, se o teclado tiver, se preciso junto com a tecla Fn dele. Senão, com o controle na Central de Controle ou com uma combinação de teclas sua para “Definir Volume” no app Atalhos.</p><h3>Por que F11 e F12 não mudam o volume no meu Mac?</h3><p>Em um teclado que não é da Apple, elas são teclas de função comuns. F11 mostra a mesa.</p><h3>Qual é a tecla Command em um teclado Windows?</h3><p>A tecla Windows. Alt é Option e Ctrl é Control.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume e brilho na borda do trackpad. Grátis, a partir do macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/pt/">Baixar o Selkie</a><a class="btn btn-glass btn-sm" href="/tide/pt/">Testar no navegador</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Mais guias</h2>
+    <div class="more"><a href="/guides/teclas-volume-mac-nao-funcionam/">As teclas de volume ou brilho do Mac não funcionam: o que verificar →</a><a href="/trackpad/pt/">Todos os gestos do trackpad do MacBook, animados →</a><a href="/windows-to-mac/pt/">Atalhos do Windows no Mac. Aperte o que você já sabe. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-keyboard-on-mac-volume/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/windows-toetsenbord-mac-volume/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/keyboard-windows-mac-volume/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-windows-keyboard-onryo/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-windows-kibodeu-bolyum/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie ícone">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Estuda na Universidade de Antuérpia. Cria apps para Mac, iPad e iPhone, e Hup e Frostline para Mac e Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>맥북 음량 조절 안됨? 볼륨·밝기 키가 안 될 때 확인할 6가지 — Yorben</title>
+  <meta name="description" content="맥북 볼륨 키나 밝기 키를 눌러도 반응이 없나요? fn 키 설정, 소리 출력, 모니터를 차례로 확인하세요. 키보드 없이 음량을 조절하는 방법도 있습니다.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <meta property="og:title" content="맥북 음량·밝기 키가 안 될 때 확인할 것">
+  <meta property="og:description" content="맥북 볼륨 키나 밝기 키를 눌러도 반응이 없나요? fn 키 설정, 소리 출력, 모니터를 차례로 확인하세요. 키보드 없이 음량을 조절하는 방법도 있습니다.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="맥북 음량·밝기 키가 안 될 때 확인할 것">
+  <meta name="twitter:description" content="맥북 볼륨 키나 밝기 키를 눌러도 반응이 없나요? fn 키 설정, 소리 출력, 모니터를 차례로 확인하세요. 키보드 없이 음량을 조절하는 방법도 있습니다.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "맥북 음량·밝기 키가 안 될 때 확인할 것",
+      "description": "맥북 볼륨 키나 밝기 키를 눌러도 반응이 없나요? fn 키 설정, 소리 출력, 모니터를 차례로 확인하세요. 키보드 없이 음량을 조절하는 방법도 있습니다.",
+      "inLanguage": "ko",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "맥북 음량·밝기 키가 안 될 때 확인할 것",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "키가 F1, F2로 설정되어 있음",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "소리가 다른 기기에서 나옴",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "소리가 HDMI나 DisplayPort 모니터에서 나옴",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "밝기 키와 외장 모니터",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Apple 키보드가 아님",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "재시동한 뒤 키 자체를 확인하기",
+          "url": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "맥북 음량·밝기 키가 안 될 때 확인할 것",
+          "item": "https://yorben.me/guides/mac-bolyum-jojeol-andoem/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맥북 음량 키가 fn 키와 함께 눌러야만 되는 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "맨 윗줄이 표준 기능 키로 설정되어 있기 때문입니다. 시스템 설정 → 키보드 → 키보드 단축키 → 기능 키에서 ‘F1, F2 등의 키를 표준 기능 키로 사용’을 끄세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "맥 음량 슬라이더가 회색인 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "스스로 음량을 정하는 기기로 소리가 나가고 있기 때문입니다. 대개 HDMI나 DisplayPort로 연결한 모니터나 TV입니다. 그 기기에서 바꾸거나, 시스템 설정 → 사운드에서 다른 출력을 고르세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "음량을 더 세밀하게 조절할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Option과 Shift 키를 누른 채 음량 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 밝기도 마찬가지입니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> 모든 가이드</a>
+    <header class="article-header">
+      <div class="article-kicker">가이드</div>
+      <h1 class="article-title">맥북 음량·밝기 키가 안 될 때 확인할 것</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">대부분 키보드 고장이 아니라 설정이나 모니터 때문입니다. 가능성이 높은 순서대로 확인할 것과, 그동안 키 없이 음량을 바꾸는 방법을 정리했습니다.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>2027년 1월</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="트랙패드 왼쪽 가장자리의 해로 화면 밝기를 40퍼센트로 맞춘 모습" loading="eager" decoding="async"><figcaption>키 없이 트랙패드 왼쪽 가장자리로 밝기를 조절합니다(Selkie).</figcaption></figure>
+    <main class="article-body">
+<h2>먼저 해 볼 것</h2>
+      <p><strong>fn</strong>(또는 🌐) 키를 누른 채 음량 키를 다시 눌러 보세요. 이제 된다면 <a href="#fn">기능 키 설정</a>이 원인입니다. 표시는 움직이는데 소리가 그대로이거나 슬라이더가 회색이면 <a href="#output">소리 출력</a>이나 <a href="#monitor">모니터</a>를 확인하세요.</p>
+      <h2 id="fn">1. 키가 F1, F2로 설정되어 있음</h2>
+      <p>macOS는 맨 윗줄을 일반 기능 키로 쓸 수 있습니다. 그러면 fn 키와 함께 눌러야만 음량이 바뀝니다. 바꾸는 방법은 다음과 같습니다.</p>
+      <ol>
+        <li>Apple 메뉴에서 시스템 설정을 열고 ‘키보드’를 클릭합니다.</li>
+        <li><strong>‘키보드 단축키’</strong>를 클릭한 다음 <strong>‘기능 키’</strong>를 클릭합니다.</li>
+        <li><strong>‘F1, F2 등의 키를 표준 기능 키로 사용’</strong>을 끕니다.</li>
+      </ol>
+      <h2 id="output">2. 소리가 다른 기기에서 나옴</h2>
+      <p>음량 키는 지금 소리가 나는 기기의 음량을 바꿉니다. 다른 방에 있는 헤드폰이나 TV에 아직 연결되어 있다면 그쪽 음량이 바뀝니다. 시스템 설정 → 사운드 → 출력에서 맞는 기기를 고르고, 음소거되어 있지 않은지도 확인하세요.</p>
+      <h2 id="monitor">3. 소리가 HDMI나 DisplayPort 모니터에서 나옴</h2>
+      <p>많은 모니터와 TV에서는 macOS가 소리를 일정한 크기로 보내고, 실제 음량은 모니터가 정합니다. 그러면 사운드 설정의 슬라이더가 회색이 되고 키를 눌러도 바뀌지 않습니다. 고장이 아닙니다. 모니터의 버튼이나 리모컨을 쓰거나, 출력을 Mac 스피커나 헤드폰으로 바꾸세요.</p>
+      <h2 id="brightness">4. 밝기 키와 외장 모니터</h2>
+      <p>밝기 키는 내장 디스플레이와 Apple 디스플레이에서 작동합니다. 다른 모니터는 대부분 반응하지 않습니다. 모니터의 버튼을 쓰거나, DDC로 많은 모니터를 조절하는 무료 앱 <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>을 써 보세요.</p>
+      <h2 id="keyboard">5. Apple 키보드가 아님</h2>
+      <p>다른 회사의 키보드에는 자체 Fn 키나 Windows/Mac 전환 스위치가 있는 경우가 많습니다. PC용 키보드를 쓴다면 <a href="/guides/mac-windows-kibodeu-bolyum/">윈도우 키보드로 맥 음량을 조절하는 방법</a>을 보세요.</p>
+      <h2 id="restart">6. 재시동한 뒤 키 자체를 확인하기</h2>
+      <p>갑자기 안 되기 시작했다면 Mac을 재시동하세요. 소리를 담당하는 macOS의 기능도 함께 다시 시작됩니다. 그래도 안 되면 다른 키보드로 시험해 보세요. 그 키보드로 된다면 원래 키보드의 키가 고장 난 것입니다.</p>
+      <h2>키보드 없이 음량 조절하기</h2>
+      <ul>
+        <li><strong>제어 센터.</strong> 메뉴 막대에서 열고 사운드나 디스플레이 슬라이더를 움직입니다.</li>
+        <li><strong>시스템 설정 → 사운드.</strong> ‘출력 음량’ 슬라이더가 있습니다.</li>
+        <li><strong>트랙패드.</strong> <a href="/selkie/ko/">Selkie</a>를 쓰면 오른쪽 ⌘ 키를 누른 채 트랙패드 가장자리를 따라 밀어서 오른쪽은 음량, 왼쪽은 밝기를 조절합니다. 제가 만든 무료 오픈 소스 앱입니다. 화면은 영어이고 macOS 26 이상과 트랙패드가 필요합니다. 마우스만으로는 쓸 수 없습니다. macOS가 못 바꾸는 음량(음량이 고정된 모니터)은 Selkie도 바꾸지 못합니다. <a href="/tide/ko/">브라우저에서 먼저 해 보기</a>.</li>
+        <li><strong>터미널.</strong> <code>osascript -e "set volume output volume 40"</code>를 입력하면 음량이 40퍼센트가 됩니다.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="손가락이 트랙패드 가장자리를 따라 움직이며 음량과 밝기를 바꾸는 모습"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>키 없이 음량과 밝기 조절(Selkie, 소리 없음).</figcaption></figure>
+      <h2>자주 묻는 질문</h2>
+      <h3>맥북 음량 키가 fn 키와 함께 눌러야만 되는 이유는 무엇인가요?</h3><p>맨 윗줄이 표준 기능 키로 설정되어 있기 때문입니다. 시스템 설정 → 키보드 → 키보드 단축키 → 기능 키에서 ‘F1, F2 등의 키를 표준 기능 키로 사용’을 끄세요.</p><h3>맥 음량 슬라이더가 회색인 이유는 무엇인가요?</h3><p>스스로 음량을 정하는 기기로 소리가 나가고 있기 때문입니다. 대개 HDMI나 DisplayPort로 연결한 모니터나 TV입니다. 그 기기에서 바꾸거나, 시스템 설정 → 사운드에서 다른 출력을 고르세요.</p><h3>음량을 더 세밀하게 조절할 수 있나요?</h3><p>Option과 Shift 키를 누른 채 음량 키를 누르면 한 칸의 4분의 1씩 바뀝니다. 밝기도 마찬가지입니다.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>트랙패드 가장자리로 음량과 밝기를 조절합니다. 무료, macOS 26 이상.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/ko/">Selkie 받기</a><a class="btn btn-glass btn-sm" href="/tide/ko/">브라우저에서 해 보기</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">다른 가이드</h2>
+    <div class="more"><a href="/guides/mac-windows-kibodeu-bolyum/">윈도우 키보드로 맥 음량을 조절하는 방법 →</a><a href="/guides/mac-bolyum-mise-jojeol/">맥북 볼륨을 미세하게 조절하는 방법 →</a><a href="/trackpad/ko/">맥북 트랙패드 제스처 모음, 전부 움직여요 →</a><a href="/windows-to-mac/ko/">윈도우 단축키, 맥에서는? 아는 키를 눌러 보세요. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie 아이콘">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>안트베르펜 대학교 학생. 맥, 아이패드, 아이폰 앱과 맥·윈도우용 Hup, Frostline을 만듭니다.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

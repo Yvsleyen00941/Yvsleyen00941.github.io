@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Como aumentar o volume do MacBook se as teclas não funcionam — Yorben</title>
+  <meta name="description" content="As teclas de volume ou brilho do Mac não fazem nada? Veja o ajuste da tecla Fn, a saída de som e o monitor. E como aumentar o volume sem o teclado.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <meta property="og:title" content="As teclas de volume ou brilho do Mac não funcionam: o que verificar">
+  <meta property="og:description" content="As teclas de volume ou brilho do Mac não fazem nada? Veja o ajuste da tecla Fn, a saída de som e o monitor. E como aumentar o volume sem o teclado.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="As teclas de volume ou brilho do Mac não funcionam: o que verificar">
+  <meta name="twitter:description" content="As teclas de volume ou brilho do Mac não fazem nada? Veja o ajuste da tecla Fn, a saída de som e o monitor. E como aumentar o volume sem o teclado.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "As teclas de volume ou brilho do Mac não funcionam: o que verificar",
+      "description": "As teclas de volume ou brilho do Mac não fazem nada? Veja o ajuste da tecla Fn, a saída de som e o monitor. E como aumentar o volume sem o teclado.",
+      "inLanguage": "pt",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "As teclas de volume ou brilho do Mac não funcionam: o que verificar",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "As teclas estão definidas como F1, F2 e assim por diante",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O som sai por outro aparelho",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "O som sai por um monitor HDMI ou DisplayPort",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "As teclas de brilho e um monitor externo",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "O teclado não é da Apple",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Reinicie e teste a tecla",
+          "url": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "As teclas de volume ou brilho do Mac não funcionam: o que verificar",
+          "item": "https://yorben.me/guides/teclas-volume-mac-nao-funcionam/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que as teclas de volume do Mac só funcionam com Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a fileira de cima está definida como teclas de função padrão. Desative “Usar as teclas F1, F2, etc. como teclas de função padrão” em Ajustes do Sistema → Teclado → Atalhos de Teclado → Teclas de Função."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que o controle de volume do Mac está cinza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O som vai para um aparelho que controla o próprio volume, em geral um monitor ou uma TV por HDMI ou DisplayPort. Mude nele, ou escolha outra saída em Ajustes do Sistema → Som."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como mudar o volume do Mac aos poucos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segure Option e Shift enquanto aperta as teclas de volume. O volume muda um quarto de nível por vez. Vale também para o brilho."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Todos os guias</a>
+    <header class="article-header">
+      <div class="article-kicker">Guia</div>
+      <h1 class="article-title">As teclas de volume ou brilho do Mac não funcionam: o que verificar</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Quase sempre é um ajuste ou o monitor, não um teclado quebrado. Veja o que verificar, começando pelo mais provável, e como mudar o volume sem essas teclas enquanto isso.</p>
+      <div class="article-meta"><span>Por Yorben Vander Sleyen</span><span>•</span><span>Janeiro de 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Um trackpad com um sol na borda esquerda que deixa o brilho da tela em 40 por cento" loading="eager" decoding="async"><figcaption>Sem teclas: o brilho na borda esquerda do trackpad, com o Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>O teste rápido</h2>
+      <p>Segure a tecla <strong>Fn</strong> (ou 🌐) e aperte de novo a tecla de volume. Se agora funcionar, é <a href="#fn">o ajuste das teclas de função</a>. Se o indicador se mexe mas o som não muda, ou se o controle está cinza, é <a href="#output">a saída de som</a> ou <a href="#monitor">o monitor</a>.</p>
+      <h2 id="fn">1. As teclas estão definidas como F1, F2 e assim por diante</h2>
+      <p>O macOS pode usar a fileira de cima como teclas de função comuns. Aí elas só mudam o volume junto com Fn. Para alterar:</p>
+      <ol>
+        <li>No menu Apple, abra Ajustes do Sistema e clique em Teclado.</li>
+        <li>Clique em <strong>Atalhos de Teclado</strong> e depois em <strong>Teclas de Função</strong>.</li>
+        <li>Desative <strong>“Usar as teclas F1, F2, etc. como teclas de função padrão”</strong>.</li>
+      </ol>
+      <h2 id="output">2. O som sai por outro aparelho</h2>
+      <p>As teclas mudam o volume do aparelho que está tocando. Se o Mac ainda está conectado a um fone em outro cômodo ou à TV, é esse volume que muda. Abra Ajustes do Sistema → Som → Saída e escolha o aparelho certo. Veja também se o som não está mudo.</p>
+      <h2 id="monitor">3. O som sai por um monitor HDMI ou DisplayPort</h2>
+      <p>Com muitos monitores e TVs, o macOS envia o som em um nível fixo e é o monitor que decide o volume. O controle em Som fica cinza e as teclas não fazem nada. Não é defeito. Use os botões ou o controle remoto do monitor, ou escolha os alto-falantes do Mac ou um fone como saída.</p>
+      <h2 id="brightness">4. As teclas de brilho e um monitor externo</h2>
+      <p>Essas teclas funcionam com a tela integrada e com os monitores da Apple. A maioria dos outros não responde. Use os botões do monitor, ou um app grátis como o <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, que controla muitos monitores por DDC.</p>
+      <h2 id="keyboard">5. O teclado não é da Apple</h2>
+      <p>Teclados de outras marcas costumam ter a própria tecla Fn ou uma chave Windows/Mac. Se você usa um teclado de PC, veja <a href="/guides/teclado-windows-mac-volume/">como mudar o volume do Mac com um teclado Windows</a>.</p>
+      <h2 id="restart">6. Reinicie e teste a tecla</h2>
+      <p>Se as teclas pararam de repente, reinicie o Mac: a parte do macOS que cuida do som também reinicia. Nada ainda? Teste outro teclado. Se ele funcionar, uma tecla do seu está com defeito.</p>
+      <h2>Aumentar e diminuir o volume sem o teclado</h2>
+      <ul>
+        <li><strong>Central de Controle.</strong> Abra pela barra de menus e arraste o controle do som ou da tela.</li>
+        <li><strong>Ajustes do Sistema → Som.</strong> Ali fica o controle “Volume de saída”.</li>
+        <li><strong>O trackpad.</strong> Com o <a href="/selkie/pt/">Selkie</a> você segura a tecla ⌘ direita e desliza pela borda do trackpad: volume à direita, brilho à esquerda. É grátis e de código aberto, e fui eu que fiz. Está em inglês, precisa do macOS 26 ou posterior e de um trackpad: só com mouse não funciona. Ele não faz mais do que o macOS, então um monitor de volume fixo continua fixo. <a href="/tide/pt/">Teste o gesto no navegador</a>.</li>
+        <li><strong>Terminal.</strong> <code>osascript -e "set volume output volume 40"</code> deixa o volume em 40 por cento.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Um dedo desliza pelas bordas do trackpad e muda o volume e o brilho"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume e brilho sem as teclas, com o Selkie. Sem som.</figcaption></figure>
+      <h2>Perguntas</h2>
+      <h3>Por que as teclas de volume do Mac só funcionam com Fn?</h3><p>Porque a fileira de cima está definida como teclas de função padrão. Desative “Usar as teclas F1, F2, etc. como teclas de função padrão” em Ajustes do Sistema → Teclado → Atalhos de Teclado → Teclas de Função.</p><h3>Por que o controle de volume do Mac está cinza?</h3><p>O som vai para um aparelho que controla o próprio volume, em geral um monitor ou uma TV por HDMI ou DisplayPort. Mude nele, ou escolha outra saída em Ajustes do Sistema → Som.</p><h3>Como mudar o volume do Mac aos poucos?</h3><p>Segure Option e Shift enquanto aperta as teclas de volume. O volume muda um quarto de nível por vez. Vale também para o brilho.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume e brilho na borda do trackpad. Grátis, a partir do macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/pt/">Baixar o Selkie</a><a class="btn btn-glass btn-sm" href="/tide/pt/">Testar no navegador</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Mais guias</h2>
+    <div class="more"><a href="/guides/teclado-windows-mac-volume/">Como aumentar e diminuir o volume do Mac com um teclado Windows →</a><a href="/trackpad/pt/">Todos os gestos do trackpad do MacBook, animados →</a><a href="/windows-to-mac/pt/">Atalhos do Windows no Mac. Aperte o que você já sabe. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tasti-volume-mac-non-funzionano/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie ícone">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Estuda na Universidade de Antuérpia. Cria apps para Mac, iPad e iPhone, e Hup e Frostline para Mac e Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

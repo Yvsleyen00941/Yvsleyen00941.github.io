@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tasti volume Mac non funzionano? 6 cose da controllare — Yorben</title>
+  <meta name="description" content="I tasti del volume o della luminosità del Mac non fanno nulla? Controlla l’impostazione Fn, l’uscita audio e il monitor. E come alzare il volume senza tastiera.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/mac-lautstaerketasten-funktionieren-nicht/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/touches-volume-mac-ne-fonctionnent-plus/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/teclas-volumen-mac-no-funcionan/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclas-volume-mac-nao-funcionam/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/volumetoetsen-mac-werken-niet/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawisze-glosnosci-mac-nie-dzialaja/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-ses-tuslari-calismiyor/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/tombol-volume-macbook-tidak-berfungsi/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-onryo-key-kikanai/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-bolyum-jojeol-andoem/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-yinliang-jian-shiling/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/mac-volume-keys-not-working/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/tasti-volume-mac-non-funzionano/">
+  <meta property="og:title" content="I tasti del volume o della luminosità del Mac non funzionano: cosa controllare">
+  <meta property="og:description" content="I tasti del volume o della luminosità del Mac non fanno nulla? Controlla l’impostazione Fn, l’uscita audio e il monitor. E come alzare il volume senza tastiera.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I tasti del volume o della luminosità del Mac non funzionano: cosa controllare">
+  <meta name="twitter:description" content="I tasti del volume o della luminosità del Mac non fanno nulla? Controlla l’impostazione Fn, l’uscita audio e il monitor. E come alzare il volume senza tastiera.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "I tasti del volume o della luminosità del Mac non funzionano: cosa controllare",
+      "description": "I tasti del volume o della luminosità del Mac non fanno nulla? Controlla l’impostazione Fn, l’uscita audio e il monitor. E come alzare il volume senza tastiera.",
+      "inLanguage": "it",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "I tasti del volume o della luminosità del Mac non funzionano: cosa controllare",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "I tasti sono impostati come F1, F2 e così via",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#fn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Il suono esce da un altro dispositivo",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#output"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Il suono esce da un monitor HDMI o DisplayPort",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#monitor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "I tasti della luminosità e un monitor esterno",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "La tastiera non è di Apple",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#keyboard"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Riavvia e prova il tasto",
+          "url": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/#restart"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "I tasti del volume o della luminosità del Mac non funzionano: cosa controllare",
+          "item": "https://yorben.me/guides/tasti-volume-mac-non-funzionano/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Perché i tasti del volume del Mac funzionano solo con Fn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perché la fila in alto è impostata come tasti funzione standard. Disattiva “Utilizza i tasti F1, F2, ecc. come tasti funzione standard” in Impostazioni di Sistema → Tastiera → Scorciatoie da tastiera → Tasti funzione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Perché il cursore del volume è grigio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il suono va a un dispositivo che regola da solo il volume, di solito un monitor o una TV via HDMI o DisplayPort. Cambialo lì, o scegli un’altra uscita in Impostazioni di Sistema → Suono."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come regolo il volume del Mac a piccoli passi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tieni premuti Opzione e Maiuscole mentre premi i tasti del volume. Il volume cambia di un quarto di tacca alla volta. Vale anche per la luminosità."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Tutte le guide</a>
+    <header class="article-header">
+      <div class="article-kicker">Guida</div>
+      <h1 class="article-title">I tasti del volume o della luminosità del Mac non funzionano: cosa controllare</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Quasi sempre è un’impostazione o il monitor, non una tastiera rotta. Ecco cosa controllare, partendo dalla causa più probabile, e come cambiare il volume nel frattempo senza quei tasti.</p>
+      <div class="article-meta"><span>Yorben Vander Sleyen</span><span>•</span><span>Gennaio 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/brightness.webp" width="1600" height="1000" alt="Un trackpad con un sole sul bordo sinistro che imposta la luminosità dello schermo al 40 per cento" loading="eager" decoding="async"><figcaption>Senza tasti: la luminosità sul bordo sinistro del trackpad, con Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2>La prova veloce</h2>
+      <p>Tieni premuto <strong>Fn</strong> (o 🌐) e premi di nuovo il tasto del volume. Se ora funziona, è <a href="#fn">l’impostazione dei tasti funzione</a>. Se l’indicatore si muove ma il suono non cambia, o se il cursore è grigio, è <a href="#output">l’uscita audio</a> o <a href="#monitor">il monitor</a>.</p>
+      <h2 id="fn">1. I tasti sono impostati come F1, F2 e così via</h2>
+      <p>macOS può usare la fila in alto come normali tasti funzione. In quel caso cambiano il volume solo insieme a Fn. Per modificarlo:</p>
+      <ol>
+        <li>Dal menu Apple apri Impostazioni di Sistema e fai clic su Tastiera.</li>
+        <li>Fai clic su <strong>Scorciatoie da tastiera</strong>, poi su <strong>Tasti funzione</strong>.</li>
+        <li>Disattiva <strong>“Utilizza i tasti F1, F2, ecc. come tasti funzione standard”</strong>.</li>
+      </ol>
+      <h2 id="output">2. Il suono esce da un altro dispositivo</h2>
+      <p>I tasti cambiano il volume del dispositivo che sta suonando. Se il Mac è ancora collegato alle cuffie in un’altra stanza o alla TV, stai regolando quelle. Apri Impostazioni di Sistema → Suono → Uscita e scegli il dispositivo giusto. Controlla anche che l’audio non sia disattivato.</p>
+      <h2 id="monitor">3. Il suono esce da un monitor HDMI o DisplayPort</h2>
+      <p>Con molti monitor e TV macOS manda il suono a un livello fisso, ed è il monitor a decidere il volume. Il cursore nelle impostazioni Suono è grigio e i tasti non fanno nulla. Non è un guasto. Usa i pulsanti o il telecomando del monitor, oppure scegli come uscita gli altoparlanti del Mac o le cuffie.</p>
+      <h2 id="brightness">4. I tasti della luminosità e un monitor esterno</h2>
+      <p>Questi tasti funzionano con lo schermo integrato e con i monitor Apple. Quasi tutti gli altri non reagiscono. Usa i pulsanti del monitor, o un’app gratuita come <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>, che comanda molti monitor via DDC.</p>
+      <h2 id="keyboard">5. La tastiera non è di Apple</h2>
+      <p>Le tastiere di altre marche hanno spesso un proprio tasto Fn o un interruttore Windows/Mac. Se usi una tastiera per PC, guarda <a href="/guides/tastiera-windows-mac-volume/">come cambiare il volume del Mac con una tastiera Windows</a>.</p>
+      <h2 id="restart">6. Riavvia e prova il tasto</h2>
+      <p>Se i tasti hanno smesso all’improvviso, riavvia il Mac: riparte anche la parte di macOS che gestisce il suono. Ancora niente? Prova un’altra tastiera. Se quella funziona, è rotto un tasto della tua.</p>
+      <h2>Alzare e abbassare il volume senza tastiera</h2>
+      <ul>
+        <li><strong>Centro di Controllo.</strong> Aprilo dalla barra dei menu e trascina il cursore del suono o dello schermo.</li>
+        <li><strong>Impostazioni di Sistema → Suono.</strong> Lì c’è il cursore “Volume di uscita”.</li>
+        <li><strong>Il trackpad.</strong> Con <a href="/selkie/it/">Selkie</a> tieni premuto il tasto ⌘ destro e scorri lungo il bordo del trackpad: volume a destra, luminosità a sinistra. È gratuita e open source, e l’ho fatta io. È in inglese, richiede macOS 26 o successivo e serve un trackpad: con il solo mouse non funziona. Non può fare più di macOS, quindi un monitor a volume fisso resta fisso. <a href="/tide/it/">Prova il gesto nel browser</a>.</li>
+        <li><strong>Terminale.</strong> <code>osascript -e "set volume output volume 40"</code> porta il volume al 40 per cento.</li>
+      </ul>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Un dito scorre lungo i bordi del trackpad e cambia volume e luminosità"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume e luminosità senza tasti, con Selkie. Senza audio.</figcaption></figure>
+      <h2>Domande</h2>
+      <h3>Perché i tasti del volume del Mac funzionano solo con Fn?</h3><p>Perché la fila in alto è impostata come tasti funzione standard. Disattiva “Utilizza i tasti F1, F2, ecc. come tasti funzione standard” in Impostazioni di Sistema → Tastiera → Scorciatoie da tastiera → Tasti funzione.</p><h3>Perché il cursore del volume è grigio?</h3><p>Il suono va a un dispositivo che regola da solo il volume, di solito un monitor o una TV via HDMI o DisplayPort. Cambialo lì, o scegli un’altra uscita in Impostazioni di Sistema → Suono.</p><h3>Come regolo il volume del Mac a piccoli passi?</h3><p>Tieni premuti Opzione e Maiuscole mentre premi i tasti del volume. Il volume cambia di un quarto di tacca alla volta. Vale anche per la luminosità.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume e luminosità sul bordo del trackpad. Gratis, da macOS 26.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/it/">Scarica Selkie</a><a class="btn btn-glass btn-sm" href="/tide/it/">Provala nel browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Altre guide</h2>
+    <div class="more"><a href="/guides/tastiera-windows-mac-volume/">Come alzare e abbassare il volume del Mac con una tastiera Windows →</a><a href="/trackpad/it/">Tutti i gesti del trackpad del MacBook, animati →</a><a href="/windows-to-mac/it/">Scorciatoie Windows su Mac. Premi quella che conosci. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/mac-volume-keys-not-working/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/mac-lautstaerketasten-funktionieren-nicht/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/touches-volume-mac-ne-fonctionnent-plus/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/teclas-volumen-mac-no-funcionan/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/teclas-volume-mac-nao-funcionam/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/volumetoetsen-mac-werken-niet/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawisze-glosnosci-mac-nie-dzialaja/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-ses-tuslari-calismiyor/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/tombol-volume-macbook-tidak-berfungsi/" hreflang="id" lang="id" style="color:var(--muted)">Bahasa Indonesia</a> · <a href="/guides/mac-onryo-key-kikanai/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-bolyum-jojeol-andoem/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-yinliang-jian-shiling/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie icona">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Studia all’Università di Anversa. Crea app per Mac, iPad e iPhone, e Hup e Frostline per Mac e Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>

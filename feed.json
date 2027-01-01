@@ -10,6 +10,13 @@
   },
   "items": [
     {
+      "id": "https://yorben.me/guides/windows-keyboard-on-mac-volume/",
+      "url": "https://yorben.me/guides/windows-keyboard-on-mac-volume/",
+      "title": "How to change the volume of a Mac with a Windows keyboard",
+      "content_text": "Four ways without volume keys, plus the brightness and the swapped Windows and Alt keys.",
+      "date_published": "2027-01-01T20:30:00+00:00"
+    },
+    {
       "id": "https://yorben.me/ram-full/",
       "url": "https://yorben.me/ram-full/",
       "title": "RAM Usage High With Nothing Running? What’s Normal, What Helps",

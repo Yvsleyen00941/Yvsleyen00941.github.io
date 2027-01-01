@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Keyboard Windows di Mac: 4 Cara Mengatur Volume (2027) — Yorben</title>
+  <meta name="description" content="Keyboard Windows kamu tidak punya tombol volume? Empat cara mengatur suara Mac, plus kecerahan layar dan tombol Windows serta Alt yang tertukar.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/guides/windows-tastatur-mac-lautstaerke/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/guides/clavier-windows-mac-volume/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/guides/subir-volumen-mac-teclado-windows/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/guides/tastiera-windows-mac-volume/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/guides/teclado-windows-mac-volume/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/guides/windows-toetsenbord-mac-volume/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/guides/klawiatura-windows-mac-glosnosc/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/guides/mac-windows-klavye-ses/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/guides/mac-windows-keyboard-onryo/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/guides/mac-windows-kibodeu-bolyum/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/guides/mac-windows-jianpan-yinliang/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/guides/windows-keyboard-on-mac-volume/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Yorben — apps and guides" href="/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://yorben.me/guides/keyboard-windows-mac-volume/">
+  <meta property="og:title" content="Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows">
+  <meta property="og:description" content="Keyboard Windows kamu tidak punya tombol volume? Empat cara mengatur suara Mac, plus kecerahan layar dan tombol Windows serta Alt yang tertukar.">
+  <meta property="og:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows">
+  <meta name="twitter:description" content="Keyboard Windows kamu tidak punya tombol volume? Empat cara mengatur suara Mac, plus kecerahan layar dan tombol Windows serta Alt yang tertukar.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/selkie.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .article-shell { width: min(840px, 100% - 32px); margin: 0 auto; padding: 48px 0 96px; }
+    @media (min-width: 768px) { .article-shell { width: min(840px, 100% - 64px); padding: 72px 0 120px; } }
+    .back-nav { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--muted); margin-bottom: 32px; transition: color 0.15s; }
+    .back-nav:hover { color: var(--ink); }
+    .article-header { margin-bottom: 40px; border-bottom: 1px solid var(--hairline); padding-bottom: 32px; }
+    .article-kicker { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; }
+    .article-title { font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 16px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: var(--muted); }
+    .article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+    .cta-box { background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid var(--edge); border-radius: var(--r-md); padding: 20px 24px; margin: 32px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; box-shadow: var(--shadow-card); }
+    .cta-box-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .code-box { background: #1C1C1E; color: #F4F4F2; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; border-radius: var(--r-md); padding: 20px; overflow-x: auto; margin: 24px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .code-box code { color: inherit; font-family: inherit; }
+    .article-body { font-size: 17.5px; line-height: 1.7; color: var(--ink-soft); }
+    .article-body h2 { font-size: 24px; font-weight: 600; color: var(--ink); margin: 48px 0 16px; letter-spacing: -0.01em; }
+    .article-body h3 { font-size: 19px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 20px; }
+    .article-body ul { margin: 0 0 24px 20px; list-style: disc; }
+    .article-body li { margin-bottom: 10px; }
+    .article-body strong { color: var(--ink); font-weight: 600; }
+    .article-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    .pill-copy { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; background: rgba(0,0,0,0.05); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); cursor: pointer; user-select: all; transition: background 0.15s; }
+    .pill-copy:hover { background: rgba(0,0,0,0.08); }
+    .author-card { display: flex; align-items: center; gap: 16px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+    .author-info h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+    .author-info p { margin: 0; font-size: 14px; color: var(--muted); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+    .article-body th, .article-body td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 400; }
+    .article-body thead th, .article-body tbody th { color: var(--ink); font-weight: 500; }
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { min-width: 560px; }
+    .guide-shot { margin: 0 0 40px; }
+    .guide-shot img { width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-shot); }
+    .more { display: grid; gap: 10px; margin-top: 16px; }
+    .more a { display: block; padding: 14px 18px; border-radius: 14px; background: var(--glass); border: 1px solid var(--hairline); font-weight: 500; color: var(--ink); text-decoration: none; }
+    .cta-box p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .brew { cursor: pointer; border: 1px solid var(--hairline); background: var(--glass); padding: 6px 12px; border-radius: 8px; font: 13px var(--mono); color: var(--ink); max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+    .article-body ol { margin: 0 0 24px 20px; list-style: decimal; }
+    .guide-shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+    .article-body .guide-shot { margin: 8px 0 32px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows",
+      "description": "Keyboard Windows kamu tidak punya tombol volume? Empat cara mengatur suara Mac, plus kecerahan layar dan tombol Windows serta Alt yang tertukar.",
+      "inLanguage": "id",
+      "author": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Yorben Vander Sleyen",
+        "url": "https://yorben.me"
+      },
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://yorben.me/assets/og/selkie.jpg",
+      "mainEntityOfPage": "https://yorben.me/guides/keyboard-windows-mac-volume/",
+      "about": {
+        "@id": "https://yorben.me/selkie/#app"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cari tombol volume di keyboard",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#keys"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tidak ada tombol volume? Pakai bar menu",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#menubar"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Buat tombol volume sendiri dengan Pintasan",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#shortcuts"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Dengan trackpad: geser di tepinya",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#trackpad"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Kecerahan dengan keyboard Windows",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#brightness"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Taruh Command dan Option di tempat yang benar",
+          "url": "https://yorben.me/guides/keyboard-windows-mac-volume/#swap"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://yorben.me/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows",
+          "item": "https://yorben.me/guides/keyboard-windows-mac-volume/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara membesarkan volume Mac dengan keyboard Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dengan tombol volume kalau keyboardnya punya, bila perlu bersama tombol Fn keyboard itu. Kalau tidak, dengan penggeser di Pusat Kontrol, atau dengan kombinasi tombol sendiri untuk “Atur Volume” di app Pintasan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kenapa F11 dan F12 tidak mengubah volume di Mac saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Di keyboard yang bukan buatan Apple, itu tombol function biasa. F11 menampilkan desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tombol mana yang menjadi Command di keyboard Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tombol Windows. Alt adalah Option, dan Ctrl adalah Control."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="article-shell">
+    <a href="/guides/" class="back-nav"><span aria-hidden="true">←</span> Semua panduan</a>
+    <header class="article-header">
+      <div class="article-kicker">Panduan</div>
+      <h1 class="article-title">Cara membesarkan dan mengecilkan volume Mac dengan keyboard Windows</h1>
+      <p style="font-size:19px;line-height:1.6;color:var(--ink-soft);margin-bottom:18px">Keyboard Windows berfungsi baik di Mac, tetapi di sana F11 dan F12 tidak mengubah volume, dan banyak keyboard PC tidak punya tombol volume. Begini caranya, mulai dari yang paling cepat.</p>
+      <div class="article-meta"><span>Oleh Yorben Vander Sleyen</span><span>•</span><span>Januari 2027</span></div>
+    </header>
+    <figure class="guide-shot"><img src="/assets/work/selkie/volume.webp" width="1600" height="1000" alt="Trackpad dengan air pasang biru di tepi kanan, volume di 63 persen" loading="eager" decoding="async"><figcaption>Dengan trackpad di samping keyboard: volume di tepinya, dengan Selkie.</figcaption></figure>
+    <main class="article-body">
+<h2 id="keys">1. Cari tombol volume di keyboard</h2>
+      <p>Tombol atau kenop bergambar speaker biasanya langsung berfungsi di Mac, tanpa driver. Satu tombol dengan F1 sampai F12? Tahan tombol Fn di keyboard itu. Beberapa keyboard juga punya sakelar atau kombinasi tombol untuk Windows dan Mac: pilih Mac. Untuk langkah yang lebih kecil, tahan Alt + Shift saat menekan tombol volume.</p>
+      <p>Di Mac, F11 saja menampilkan desktop. Jadi kalau semua jendela tiba-tiba terbang, tidak ada yang rusak. Tekan F11 lagi dan semuanya kembali.</p>
+      <h2 id="menubar">2. Tidak ada tombol volume? Pakai bar menu</h2>
+      <p>Klik Pusat Kontrol di bar menu lalu geser penggeser suara. Kalau sering dipakai, suara bisa selalu tampil di bar menu: pilih di Pengaturan Sistem.</p>
+      <h2 id="shortcuts">3. Buat tombol volume sendiri dengan Pintasan</h2>
+      <p>App Pintasan sudah ada di Mac kamu dan bisa menaruh tingkat volume di kombinasi tombol apa pun:</p>
+      <ol>
+        <li>Buka Pintasan, buat pintasan baru, lalu tambahkan tindakan <strong>“Atur Volume”</strong>. Pilih tingkatnya, misalnya 30%.</li>
+        <li>Buka detail pintasan (ⓘ), klik <strong>“Tambah Pintasan Papan Ketik”</strong>, lalu tekan misalnya Ctrl + Alt + 3.</li>
+        <li>Buat satu lagi yang lebih keras, misalnya 60% dengan Ctrl + Alt + 6.</li>
+      </ol>
+      <p>Lebih suka membesarkan dan mengecilkan daripada tingkat tetap? Pakai tindakan <strong>“Jalankan AppleScript”</strong> dengan baris di bawah, dan pintasan kedua dengan <code>-</code> sebagai ganti +. Sebelumnya, nyalakan <strong>“Izinkan Pelaksanaan Skrip”</strong> di pengaturan Pintasan, di bagian “Lanjutan”.</p>
+      <p><code style="overflow-wrap:anywhere">set volume output volume ((output volume of (get volume settings)) + 6)</code></p>
+      <p>Kalau ingin memakai F11 dan F12 itu sendiri, <a href="https://karabiner-elements.pqrs.org/" rel="noopener">Karabiner-Elements</a> yang gratis dan open source bisa mengubah tombol apa pun menjadi tombol volume. App ini masuk cukup dalam ke sistem, jadi meminta beberapa izin.</p>
+      <h2 id="trackpad">4. Dengan trackpad: geser di tepinya</h2>
+      <p>Keyboard terhubung ke MacBook, atau kamu punya Magic Trackpad? Dengan <a href="/selkie/id/">Selkie</a> kamu menahan satu tombol lalu menggeser satu jari di tepi trackpad: volume di kanan, kecerahan di kiri. App ini gratis dan open source, buatan saya sendiri. Tombolnya ⌘ kanan, yaitu tombol Windows kanan di keyboard kamu. Tidak ada? Pilih Alt kanan atau Ctrl kanan di pengaturannya.</p>
+      <figure class="guide-shot"><video style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:var(--shadow-shot)" width="1280" height="800" poster="/assets/work/selkie/video-poster.jpg" muted loop playsinline controls preload="none" aria-label="Satu jari menggeser di tepi trackpad dan mengubah volume serta kecerahan"><source src="/assets/work/selkie/selkie.mp4" type="video/mp4"></video><figcaption>Volume dan kecerahan tanpa satu pun tombol F, dengan Selkie. Tanpa suara.</figcaption></figure>
+      <p>Selkie masih versi 0.1, berbahasa Inggris, perlu macOS 26 atau lebih baru, dan baru dites di Mac dengan chip Apple. App ini tidak dinotarisasi Apple: saat pertama kali, buka Pengaturan Sistem → Privasi &amp; Keamanan lalu klik <strong>“Tetap Buka”</strong>. Hanya punya mouse? Berarti Selkie tidak bisa membantu, dan Pintasan adalah cara yang lebih baik. <a href="/tide/id/">Coba dulu gerakannya di browser</a>.</p>
+      <h2 id="brightness">5. Kecerahan dengan keyboard Windows</h2>
+      <p>Tekan <strong>Scroll Lock</strong> untuk menggelapkan dan <strong>Pause</strong> untuk menerangkan. Mac biasanya membaca tombol itu sebagai F14 dan F15, yang dipakai macOS untuk kecerahan. Kamu bisa mengeceknya di Pengaturan Sistem → Papan Ketik → Pintasan Papan Ketik → Layar.</p>
+      <p>Ini berfungsi untuk layar bawaan dan monitor Apple. Untuk kebanyakan monitor lain, pakai tombol di monitornya atau app gratis seperti <a href="https://github.com/MonitorControl/MonitorControl" rel="noopener">MonitorControl</a>.</p>
+      <h2 id="swap">6. Taruh Command dan Option di tempat yang benar</h2>
+      <p>Di Mac, tombol Windows adalah Command (⌘) dan Alt adalah Option (⌥). Letaknya terbalik dibanding keyboard Apple. Untuk menukarnya, buka Pengaturan Sistem → Papan Ketik → Pintasan Papan Ketik → <strong>Tombol Pengubah</strong>, pilih keyboard Windows di bagian atas, lalu ubah Option menjadi Command dan Command menjadi Option.</p>
+      <p>Lalu sisanya? <a href="/windows-to-mac/id/">Tekan shortcut Windows yang kamu tahu</a> dan versi Mac-nya menyala.</p>
+      <h2>Pertanyaan</h2>
+      <h3>Bagaimana cara membesarkan volume Mac dengan keyboard Windows?</h3><p>Dengan tombol volume kalau keyboardnya punya, bila perlu bersama tombol Fn keyboard itu. Kalau tidak, dengan penggeser di Pusat Kontrol, atau dengan kombinasi tombol sendiri untuk “Atur Volume” di app Pintasan.</p><h3>Kenapa F11 dan F12 tidak mengubah volume di Mac saya?</h3><p>Di keyboard yang bukan buatan Apple, itu tombol function biasa. F11 menampilkan desktop.</p><h3>Tombol mana yang menjadi Command di keyboard Windows?</h3><p>Tombol Windows. Alt adalah Option, dan Ctrl adalah Control.</p>
+    </main>
+    <div class="cta-box">
+      <div>
+        <strong>Selkie</strong>
+        <p>Volume dan kecerahan di tepi trackpad. Gratis, untuk macOS 26 ke atas.</p>
+      </div>
+      <div class="cta-box-actions">
+        <a class="btn btn-ink btn-sm" href="/selkie/id/">Unduh Selkie</a><a class="btn btn-glass btn-sm" href="/tide/id/">Coba di browser</a>
+      </div>
+    </div>
+    <h2 style="font-size:20px;font-weight:600;margin-top:48px">Panduan lainnya</h2>
+    <div class="more"><a href="/guides/tombol-volume-macbook-tidak-berfungsi/">Tombol volume atau kecerahan Mac tidak berfungsi: apa yang perlu dicek →</a><a href="/trackpad/id/">Semua gesture trackpad MacBook, bergerak →</a><a href="/windows-to-mac/id/">Shortcut Windows di Mac. Tekan yang kamu tahu. →</a></div>
+    <!-- langs --><p style="margin:26px 0 0;font-size:14px;line-height:2;color:var(--muted)"><a href="/guides/windows-keyboard-on-mac-volume/" hreflang="en" lang="en" style="color:var(--muted)">English</a> · <a href="/guides/windows-tastatur-mac-lautstaerke/" hreflang="de" lang="de" style="color:var(--muted)">Deutsch</a> · <a href="/guides/clavier-windows-mac-volume/" hreflang="fr" lang="fr" style="color:var(--muted)">Français</a> · <a href="/guides/subir-volumen-mac-teclado-windows/" hreflang="es" lang="es" style="color:var(--muted)">Español</a> · <a href="/guides/tastiera-windows-mac-volume/" hreflang="it" lang="it" style="color:var(--muted)">Italiano</a> · <a href="/guides/teclado-windows-mac-volume/" hreflang="pt" lang="pt" style="color:var(--muted)">Português</a> · <a href="/guides/windows-toetsenbord-mac-volume/" hreflang="nl" lang="nl" style="color:var(--muted)">Nederlands</a> · <a href="/guides/klawiatura-windows-mac-glosnosc/" hreflang="pl" lang="pl" style="color:var(--muted)">Polski</a> · <a href="/guides/mac-windows-klavye-ses/" hreflang="tr" lang="tr" style="color:var(--muted)">Türkçe</a> · <a href="/guides/mac-windows-keyboard-onryo/" hreflang="ja" lang="ja" style="color:var(--muted)">日本語</a> · <a href="/guides/mac-windows-kibodeu-bolyum/" hreflang="ko" lang="ko" style="color:var(--muted)">한국어</a> · <a href="/guides/mac-windows-jianpan-yinliang/" hreflang="zh" lang="zh" style="color:var(--muted)">简体中文</a></p><!-- /langs -->
+    <footer class="author-card">
+      <img class="app-icon" src="/assets/icons/selkie.webp" width="56" height="56" alt="Selkie ikon">
+      <div class="author-info"><h4>Yorben Vander Sleyen</h4><p>Kuliah di Universitas Antwerpen. Membuat app untuk Mac, iPad, dan iPhone, serta Hup dan Frostline untuk Mac dan Windows.</p></div>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+      const label = btn.textContent;
+      navigator.clipboard?.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = label; }, 1600);
+      });
+    }));
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+  <script defer src="/assets/season.js"></script>
+</body>
+</html>
