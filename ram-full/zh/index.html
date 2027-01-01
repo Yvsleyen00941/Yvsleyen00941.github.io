@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>内存占用高、内存不足怎么办？80%、90% 正常吗（Windows 11 和 Mac）</title>
+  <meta name="description" content="没开什么程序，电脑内存占用却很高？拖到你的数字，看看是否正常、是什么占了内存、该关掉哪个程序。适用于 Windows 11、Windows 10 和 Mac。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/ram-full/zh/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/ram-full/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/ram-full/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/ram-full/pt/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/ram-full/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/ram-full/fr/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/ram-full/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/ram-full/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/ram-full/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/ram-full/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/ram-full/id/">
+  <link rel="alternate" hreflang="th" href="https://yorben.me/ram-full/th/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/ram-full/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/ram-full/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/ram-full/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/ram-full/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/ram-full/zh/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="没开什么程序，内存占用却很高？">
+  <meta property="og:description" content="没开什么程序，电脑内存占用却很高？拖到你的数字，看看是否正常、是什么占了内存、该关掉哪个程序。适用于 Windows 11、Windows 10 和 Mac。">
+  <meta property="og:image" content="https://yorben.me/assets/og/ram-full/zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/trackpad/trackpad.css?v=2">
+  <link rel="stylesheet" href="/ram-full/ram.css?v=1">
+  <style>body, .tp, .btn { font-family: Geist, "Noto Sans SC", system-ui, sans-serif !important; }</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"没开什么程序，内存占用却很高？","description":"没开什么程序，电脑内存占用却很高？拖到你的数字，看看是否正常、是什么占了内存、该关掉哪个程序。适用于 Windows 11、Windows 10 和 Mac。","inLanguage":"zh","url":"https://yorben.me/ram-full/zh/","image":"https://yorben.me/assets/og/ram-full/zh.jpg","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"},"datePublished":"2027-01-01","dateModified":"2027-01-01"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"没开什么程序，内存占用却很高？","item":"https://yorben.me/ram-full/zh/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"内存占用 80% 正常吗？","acceptedAnswer":{"@type":"Answer","text":"正常。大约到 90% 才会变慢，因为这时 Windows 会把越来越多的内容挪到硬盘上。在 Mac 上百分比说明不了什么，请看图表的颜色。"}},{"@type":"Question","name":"内存占满会损坏电脑吗？","acceptedAnswer":{"@type":"Answer","text":"不会，什么都不会坏。电脑会变慢；真的一点不剩时，程序可能会自己关闭。所以请先保存工作。"}},{"@type":"Question","name":"需要用内存清理软件吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。它把内容赶出内存，电脑过一会儿又得重新加载。关掉占用太多的程序才真正有用。"}},{"@type":"Question","name":"需要加内存吗？","acceptedAnswer":{"@type":"Answer","text":"只有用着真正需要的程序还每天不够时才需要。先看看能不能加：很多轻薄本，以及所有搭载 Apple 芯片的 Mac，都加不了。"}},{"@type":"Question","name":"什么都没开，还是很满？","acceptedAnswer":{"@type":"Answer","text":"它跟着电脑一起启动了: 聊天、网盘和游戏类程序经常自己启动。把不需要的关掉：Windows 在任务管理器的启动应用里，Mac 在系统设置 → 通用 → 登录项。关了窗口，其实还在运行: 关掉窗口不一定就退出了程序。Windows 请看时钟旁边小箭头里的图标。Mac 请按 ⌘Q。它一直在变大: 有些程序每小时多占一点，而且从不归还，这叫内存泄漏。退出它，重新打开，再更新到最新版本。列表里看不到进程: 驱动程序和 Windows 自身占用的内存，任务管理器不会和应用列在一起。请选“重启”而不是“关机”，因为关机时 Windows 常会保存自己的一部分。还是很高？微软的免费工具 RAMMap 能看出是什么。只开了浏览器: 每个标签页都占内存，包括你忘了的那些。在 Chrome 的设置 → 性能里打开“省内存模式”，不用的标签页就会休眠。"}}]}]}</script>
+</head>
+<body>
+<main class="tp">
+  <nav class="tp-nav"><a href="/"><span aria-hidden="true">←</span> yorben.me</a><a href="/ember/zh/">Ember</a></nav>
+  <h1>没开什么程序，内存占用却很高？</h1>
+  <p class="lead">拖到你现在的占用率，就能看到是否正常，以及怎么办。</p>
+  <section class="gauge" data-os="win">
+    <div>
+      <div class="os"><button type="button" data-os="win" aria-pressed="true">Windows</button><button type="button" data-os="mac" aria-pressed="false">Mac</button></div>
+      <div class="win"><div class="row"><label class="lb" for="pct">占用了多少？</label><output for="pct"><b style="font-weight:inherit">85</b><small>%</small></output></div><input type="range" id="pct" min="30" max="100" value="85"><p class="see">按 <strong>Ctrl + Shift + Esc</strong>。<strong>内存</strong>那一列上方的百分比就是。</p><p class="lb gbl">电脑有多少内存？</p><div class="gb"><button type="button" data-gb="4" aria-pressed="false">4 GB</button><button type="button" data-gb="8" aria-pressed="true">8 GB</button><button type="button" data-gb="16" aria-pressed="false">16 GB</button><button type="button" data-gb="32" aria-pressed="false">32 GB</button></div></div>
+      <div class="mac"><p class="lb">图表是什么颜色？</p><div class="cols"><button type="button" data-col="1" aria-pressed="false"><i style="--c:#34c759"></i>绿色</button><button type="button" data-col="2" aria-pressed="false"><i style="--c:#ffcc00"></i>黄色</button><button type="button" data-col="3" aria-pressed="false"><i style="--c:#ff3b30"></i>红色</button></div><p class="see">按 ⌘ 空格，输入<strong>活动监视器</strong>，打开<strong>内存</strong>。图表在底部的<strong>内存压力</strong>那里。</p></div>
+    </div>
+    <div class="pane"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><div class="water" aria-hidden="true"><svg viewBox="0 0 2400 900" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g44" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c8f8"/><stop offset="1" stop-color="#e9e0fb"/></linearGradient></defs><path d="M0 26q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0V900H0z" fill="url(#g44)"/></svg><svg viewBox="0 0 2400 900" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g30" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bda6f0"/><stop offset="1" stop-color="#d9cbf8"/></linearGradient></defs><path d="M0 20q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0V900H0z" fill="url(#g30)"/></svg></div><div class="say" aria-live="polite"><article id="w1"><h3>这很正常</h3><p>Windows 是故意使用内存的。空着的内存并不会让电脑更快。</p><p>不用管它。只有电脑变慢时才需要继续查。</p></article><article id="w2"><h3>快满了</h3><p>现在开着的还够用。再开一个大程序就会变慢。</p><p>关掉用完的标签页和程序。</p></article><article id="w3"><h3>太满了</h3><p>Windows 正在把一部分内容挪到硬盘上，而硬盘慢得多，所以什么都卡。</p><p>先保存工作，再关掉列表最上面的程序。</p></article><article id="m1"><h3>这很正常</h3><p>macOS 喜欢把内存用满。绿色表示开着的一切都有足够空间。</p><p>不用看 GB 数，颜色才重要。</p></article><article id="m2"><h3>快满了</h3><p>macOS 正在压缩内存，并把一部分内容挪到硬盘上。</p><p>关掉用完的标签页和 App。</p></article><article id="m3"><h3>太满了</h3><p>内存不够开着的所有东西用。你可能还会看到“系统的应用程序内存不足”。</p><p>先保存工作，再退出列表最上面的 App。</p></article></div><p class="size"><span data-g="4">4 GB 是 Windows 11 的最低要求，所以很快就满。</span><span data-g="8">8 GB 上网、写东西够用。标签页一多或玩游戏就会占满。</span><span data-g="16">16 GB 对大多数人绰绰有余。什么都没开却快满了？说明有东西一直占着不放。</span><span data-g="32">32 GB 很少会满。什么都没开却快满了？说明有东西在不断变大。</span></p><p class="free" data-t="还剩大约 {n} GB" style="order:-1"></p></div>
+  </section>
+  <h2>什么都没开，还是很满？</h2>
+  <div class="why"><div><h3>它跟着电脑一起启动了</h3><p>聊天、网盘和游戏类程序经常自己启动。把不需要的关掉：Windows 在任务管理器的启动应用里，Mac 在系统设置 → 通用 → 登录项。</p></div><div><h3>关了窗口，其实还在运行</h3><p>关掉窗口不一定就退出了程序。Windows 请看时钟旁边小箭头里的图标。Mac 请按 ⌘Q。</p></div><div><h3>它一直在变大</h3><p>有些程序每小时多占一点，而且从不归还，这叫内存泄漏。退出它，重新打开，再更新到最新版本。</p></div><div><h3>列表里看不到进程</h3><p>驱动程序和 Windows 自身占用的内存，任务管理器不会和应用列在一起。请选“重启”而不是“关机”，因为关机时 Windows 常会保存自己的一部分。还是很高？微软的免费工具 <a href="https://learn.microsoft.com/sysinternals/downloads/rammap" rel="noopener">RAMMap</a> 能看出是什么。</p></div><div><h3>只开了浏览器</h3><p>每个标签页都占内存，包括你忘了的那些。在 Chrome 的设置 → 性能里打开“省内存模式”，不用的标签页就会休眠。</p></div></div>
+  <section class="heat" id="app"><div><h2>是哪个应用？</h2><p>Windows：按 <strong>Ctrl + Shift + Esc</strong>，点击<strong>内存</strong>。占用最多的就排在最上面。</p><p>Mac：打开<strong>活动监视器</strong>，选择<strong>内存</strong>，再点按<strong>内存</strong>那一列。</p><p><a href="/what-is-this-process/zh/">列表里有不认识的名字？在这里查</a></p><p>不想老是去查？为此我做了 <a href="/ember/zh/">Ember</a>。内存真的不够时，占用最多的 App 窗口里会升起紫色的光，并显示它的名字。还有空间时，它什么也不说。免费、开源，支持 Mac 和 Windows。</p><a class="btn btn-ink btn-sm" href="/ember/zh/">免费下载 Ember</a></div><figure style="margin:0"><a href="/ember/zh/"><img src="/assets/work/ember/memory.webp" width="1600" height="1000" alt="Ember" loading="lazy"></a></figure></section>
+  <h2>常见问题</h2>
+  <div class="qa"><h3>内存占用 80% 正常吗？</h3><p>正常。大约到 90% 才会变慢，因为这时 Windows 会把越来越多的内容挪到硬盘上。在 Mac 上百分比说明不了什么，请看图表的颜色。</p><h3>内存占满会损坏电脑吗？</h3><p>不会，什么都不会坏。电脑会变慢；真的一点不剩时，程序可能会自己关闭。所以请先保存工作。</p><h3>需要用内存清理软件吗？</h3><p>不需要。它把内容赶出内存，电脑过一会儿又得重新加载。关掉占用太多的程序才真正有用。</p><h3>需要加内存吗？</h3><p>只有用着真正需要的程序还每天不够时才需要。先看看能不能加：很多轻薄本，以及所有搭载 Apple 芯片的 Mac，都加不了。</p></div>
+  <p class="also"><a href="/laptop-hot/zh/">笔记本发烫，风扇声音大？</a></p>
+  
+  <nav class="langs" aria-label="Languages"><a href="/ram-full/" hreflang="en" lang="en">English</a> <a href="/ram-full/es/" hreflang="es" lang="es">Español</a> <a href="/ram-full/pt/" hreflang="pt" lang="pt">Português</a> <a href="/ram-full/de/" hreflang="de" lang="de">Deutsch</a> <a href="/ram-full/fr/" hreflang="fr" lang="fr">Français</a> <a href="/ram-full/it/" hreflang="it" lang="it">Italiano</a> <a href="/ram-full/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/ram-full/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/ram-full/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ram-full/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/ram-full/th/" hreflang="th" lang="th">ไทย</a> <a href="/ram-full/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ram-full/ko/" hreflang="ko" lang="ko">한국어</a></nav>
+</main>
+<script src="/ram-full/ram.js?v=1" defer></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

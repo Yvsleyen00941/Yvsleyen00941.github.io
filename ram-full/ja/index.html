@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>メモリ使用率が高い原因と対処法（Windows 11・10、Mac）</title>
+  <meta name="description" content="メモリ使用率が80%や90%。何も開いていないのに高いのはなぜ？ 数字を合わせると、正常かどうか、原因と対処法、閉じるべきアプリがわかります。">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/ram-full/ja/">
+  <link rel="alternate" hreflang="en" href="https://yorben.me/ram-full/">
+  <link rel="alternate" hreflang="es" href="https://yorben.me/ram-full/es/">
+  <link rel="alternate" hreflang="pt" href="https://yorben.me/ram-full/pt/">
+  <link rel="alternate" hreflang="de" href="https://yorben.me/ram-full/de/">
+  <link rel="alternate" hreflang="fr" href="https://yorben.me/ram-full/fr/">
+  <link rel="alternate" hreflang="it" href="https://yorben.me/ram-full/it/">
+  <link rel="alternate" hreflang="nl" href="https://yorben.me/ram-full/nl/">
+  <link rel="alternate" hreflang="pl" href="https://yorben.me/ram-full/pl/">
+  <link rel="alternate" hreflang="tr" href="https://yorben.me/ram-full/tr/">
+  <link rel="alternate" hreflang="id" href="https://yorben.me/ram-full/id/">
+  <link rel="alternate" hreflang="th" href="https://yorben.me/ram-full/th/">
+  <link rel="alternate" hreflang="ja" href="https://yorben.me/ram-full/ja/">
+  <link rel="alternate" hreflang="ko" href="https://yorben.me/ram-full/ko/">
+  <link rel="alternate" hreflang="zh" href="https://yorben.me/ram-full/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://yorben.me/ram-full/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/ram-full/ja/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="何も開いていないのに、メモリ使用率が高い？">
+  <meta property="og:description" content="メモリ使用率が80%や90%。何も開いていないのに高いのはなぜ？ 数字を合わせると、正常かどうか、原因と対処法、閉じるべきアプリがわかります。">
+  <meta property="og:image" content="https://yorben.me/assets/og/ram-full/ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/trackpad/trackpad.css?v=2">
+  <link rel="stylesheet" href="/ram-full/ram.css?v=1">
+  <style>body, .tp, .btn { font-family: Geist, "Noto Sans JP", system-ui, sans-serif !important; }</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"何も開いていないのに、メモリ使用率が高い？","description":"メモリ使用率が80%や90%。何も開いていないのに高いのはなぜ？ 数字を合わせると、正常かどうか、原因と対処法、閉じるべきアプリがわかります。","inLanguage":"ja","url":"https://yorben.me/ram-full/ja/","image":"https://yorben.me/assets/og/ram-full/ja.jpg","author":{"@type":"Person","name":"Yorben Vander Sleyen","url":"https://yorben.me"},"datePublished":"2027-01-01","dateModified":"2027-01-01"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yorben.me/"},{"@type":"ListItem","position":2,"name":"何も開いていないのに、メモリ使用率が高い？","item":"https://yorben.me/ram-full/ja/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"メモリ使用率80%は問題ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。遅くなるのは90%くらいからです。Windowsがディスクに移す量が増えていくためです。Macでは、パーセントよりグラフの色を見てください。"}},{"@type":"Question","name":"メモリがいっぱいだと、どうなりますか？","acceptedAnswer":{"@type":"Answer","text":"壊れることはありません。動作が遅くなり、本当に空きがなくなると、アプリが勝手に終了することがあります。先に作業を保存してください。"}},{"@type":"Question","name":"メモリ解放ソフトは使うべき？","acceptedAnswer":{"@type":"Answer","text":"いいえ。メモリから追い出したものを、パソコンがすぐに読み込み直すことになります。使いすぎているアプリを閉じるほうが効きます。"}},{"@type":"Question","name":"メモリを増やすべき？","acceptedAnswer":{"@type":"Answer","text":"本当に必要なアプリだけで、毎日足りなくなる場合だけです。先に増設できるか確認してください。薄型ノートの多くと、Appleシリコン搭載のすべてのMacでは増設できません。"}},{"@type":"Question","name":"何も開いていないのに、いっぱい？","acceptedAnswer":{"@type":"Answer","text":"パソコンと一緒に起動している: チャット、クラウド、ゲームのアプリは、自動で起動することがよくあります。不要なものはオフにしましょう。Windowsはタスクマネージャーのスタートアップ アプリ、Macはシステム設定 → 一般 → ログイン項目です。閉じたのに、まだ動いている: ウインドウを閉じても、アプリが終了するとは限りません。Windowsでは時計の横の小さな矢印の中を確認してください。Macでは⌘Qを押します。増え続けている: 時間とともに少しずつメモリを取り、返さないアプリがあります。これがメモリリークです。アプリを終了して開き直し、アップデートしてください。一覧に出てこない: ドライバーやWindows自身が使うメモリは、タスクマネージャーのアプリの一覧には出ません。「シャットダウン」ではなく「再起動」を選んでください。シャットダウンでは、Windowsが自分の一部を保存することが多いからです。それでも高いときは、Microsoftの無料ツールRAMMapで中身がわかります。ブラウザーしか開いていない: タブは、忘れているものも含めて1つずつメモリを使います。Chromeの設定 → パフォーマンスで「メモリセーバー」をオンにすると、使っていないタブが休みます。"}}]}]}</script>
+</head>
+<body>
+<main class="tp">
+  <nav class="tp-nav"><a href="/"><span aria-hidden="true">←</span> yorben.me</a><a href="/ember/ja/">Ember</a></nav>
+  <h1>何も開いていないのに、メモリ使用率が高い？</h1>
+  <p class="lead">いまの使用率に合わせてください。正常かどうかと、対処法がわかります。</p>
+  <section class="gauge" data-os="win">
+    <div>
+      <div class="os"><button type="button" data-os="win" aria-pressed="true">Windows</button><button type="button" data-os="mac" aria-pressed="false">Mac</button></div>
+      <div class="win"><div class="row"><label class="lb" for="pct">使用率はどのくらい？</label><output for="pct"><b style="font-weight:inherit">85</b><small>%</small></output></div><input type="range" id="pct" min="30" max="100" value="85"><p class="see"><strong>Ctrl + Shift + Esc</strong>を押します。<strong>メモリ</strong>の列の上にある数字が使用率です。</p><p class="lb gbl">メモリは何GB？</p><div class="gb"><button type="button" data-gb="4" aria-pressed="false">4 GB</button><button type="button" data-gb="8" aria-pressed="true">8 GB</button><button type="button" data-gb="16" aria-pressed="false">16 GB</button><button type="button" data-gb="32" aria-pressed="false">32 GB</button></div></div>
+      <div class="mac"><p class="lb">グラフは何色？</p><div class="cols"><button type="button" data-col="1" aria-pressed="false"><i style="--c:#34c759"></i>緑</button><button type="button" data-col="2" aria-pressed="false"><i style="--c:#ffcc00"></i>黄</button><button type="button" data-col="3" aria-pressed="false"><i style="--c:#ff3b30"></i>赤</button></div><p class="see">⌘ スペースを押し、<strong>アクティビティモニタ</strong>と入力して<strong>メモリ</strong>を開きます。グラフは下の<strong>メモリプレッシャー</strong>にあります。</p></div>
+    </div>
+    <div class="pane"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><div class="water" aria-hidden="true"><svg viewBox="0 0 2400 900" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g44" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c8f8"/><stop offset="1" stop-color="#e9e0fb"/></linearGradient></defs><path d="M0 26q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0q150 -44 300 0q150 44 300 0V900H0z" fill="url(#g44)"/></svg><svg viewBox="0 0 2400 900" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g30" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bda6f0"/><stop offset="1" stop-color="#d9cbf8"/></linearGradient></defs><path d="M0 20q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0q150 -30 300 0q150 30 300 0V900H0z" fill="url(#g30)"/></svg></div><div class="say" aria-live="polite"><article id="w1"><h3>正常です</h3><p>Windowsはわざとメモリを使っています。空いているメモリは、何も速くしてくれません。</p><p>そのままで大丈夫です。パソコンが重いときだけ、先を調べてください。</p></article><article id="w2"><h3>そろそろいっぱいです</h3><p>いま開いているものには、まだ足りています。重いソフトをもう1つ開くと、遅くなります。</p><p>使い終わったタブとソフトを閉じてください。</p></article><article id="w3"><h3>足りていません</h3><p>Windowsがメモリの一部をディスクに移しています。ディスクはずっと遅いので、全体が固まります。</p><p>作業を保存してから、一覧のいちばん上のソフトを閉じてください。</p></article><article id="m1"><h3>正常です</h3><p>macOSはメモリを積極的に使います。緑なら、開いているものすべてに余裕があります。</p><p>GBの数字は気にしなくて大丈夫です。大事なのは色です。</p></article><article id="m2"><h3>そろそろいっぱいです</h3><p>macOSがメモリの中身を圧縮し、一部をディスクに移しています。</p><p>使い終わったタブとアプリを閉じてください。</p></article><article id="m3"><h3>足りていません</h3><p>開いているものすべてには、メモリが足りません。「アプリケーションメモリが不足しています」と表示されることもあります。</p><p>作業を保存してから、一覧のいちばん上のアプリを終了してください。</p></article></div><p class="size"><span data-g="4">4 GBはWindows 11の最低条件なので、すぐにいっぱいになります。</span><span data-g="8">8 GBは、ネットや文書作成には十分です。タブが多いときやゲームでは埋まります。</span><span data-g="16">16 GBは、ほとんどの人に十分です。何も開いていないのにほぼ満杯なら、何かがメモリをつかんだままです。</span><span data-g="32">32 GBが埋まることはめったにありません。何も開いていないのにほぼ満杯なら、何かが増え続けています。</span></p><p class="free" data-t="空きは約{n} GB" style="order:-1"></p></div>
+  </section>
+  <h2>何も開いていないのに、いっぱい？</h2>
+  <div class="why"><div><h3>パソコンと一緒に起動している</h3><p>チャット、クラウド、ゲームのアプリは、自動で起動することがよくあります。不要なものはオフにしましょう。Windowsはタスクマネージャーのスタートアップ アプリ、Macはシステム設定 → 一般 → ログイン項目です。</p></div><div><h3>閉じたのに、まだ動いている</h3><p>ウインドウを閉じても、アプリが終了するとは限りません。Windowsでは時計の横の小さな矢印の中を確認してください。Macでは⌘Qを押します。</p></div><div><h3>増え続けている</h3><p>時間とともに少しずつメモリを取り、返さないアプリがあります。これがメモリリークです。アプリを終了して開き直し、アップデートしてください。</p></div><div><h3>一覧に出てこない</h3><p>ドライバーやWindows自身が使うメモリは、タスクマネージャーのアプリの一覧には出ません。「シャットダウン」ではなく「再起動」を選んでください。シャットダウンでは、Windowsが自分の一部を保存することが多いからです。それでも高いときは、Microsoftの無料ツール<a href="https://learn.microsoft.com/sysinternals/downloads/rammap" rel="noopener">RAMMap</a>で中身がわかります。</p></div><div><h3>ブラウザーしか開いていない</h3><p>タブは、忘れているものも含めて1つずつメモリを使います。Chromeの設定 → パフォーマンスで「メモリセーバー」をオンにすると、使っていないタブが休みます。</p></div></div>
+  <section class="heat" id="app"><div><h2>どのアプリのせい？</h2><p>Windows：<strong>Ctrl + Shift + Esc</strong>を押し、<strong>メモリ</strong>をクリックします。いちばん多く使っているものが上に来ます。</p><p>Mac：<strong>アクティビティモニタ</strong>を開き、<strong>メモリ</strong>を選んで<strong>メモリ</strong>の列をクリックします。</p><p><a href="/what-is-this-process/ja/">一覧に知らない名前がある？ ここで調べる</a></p><p>何度も確認するのは面倒ですか？ そのために<a href="/ember/ja/">Ember</a>を作りました。メモリが本当に足りなくなると、いちばん多く使っているアプリのウインドウに紫の光が立ちのぼり、名前が表示されます。余裕があるうちは何も出ません。無料のオープンソースで、MacとWindowsに対応。</p><a class="btn btn-ink btn-sm" href="/ember/ja/">Emberを無料でダウンロード</a></div><figure style="margin:0"><a href="/ember/ja/"><img src="/assets/work/ember/memory.webp" width="1600" height="1000" alt="Ember" loading="lazy"></a></figure></section>
+  <h2>よくある質問</h2>
+  <div class="qa"><h3>メモリ使用率80%は問題ですか？</h3><p>いいえ。遅くなるのは90%くらいからです。Windowsがディスクに移す量が増えていくためです。Macでは、パーセントよりグラフの色を見てください。</p><h3>メモリがいっぱいだと、どうなりますか？</h3><p>壊れることはありません。動作が遅くなり、本当に空きがなくなると、アプリが勝手に終了することがあります。先に作業を保存してください。</p><h3>メモリ解放ソフトは使うべき？</h3><p>いいえ。メモリから追い出したものを、パソコンがすぐに読み込み直すことになります。使いすぎているアプリを閉じるほうが効きます。</p><h3>メモリを増やすべき？</h3><p>本当に必要なアプリだけで、毎日足りなくなる場合だけです。先に増設できるか確認してください。薄型ノートの多くと、Appleシリコン搭載のすべてのMacでは増設できません。</p></div>
+  <p class="also"><a href="/laptop-hot/ja/">ノートパソコンが熱い、うるさい？</a></p>
+  
+  <nav class="langs" aria-label="Languages"><a href="/ram-full/" hreflang="en" lang="en">English</a> <a href="/ram-full/es/" hreflang="es" lang="es">Español</a> <a href="/ram-full/pt/" hreflang="pt" lang="pt">Português</a> <a href="/ram-full/de/" hreflang="de" lang="de">Deutsch</a> <a href="/ram-full/fr/" hreflang="fr" lang="fr">Français</a> <a href="/ram-full/it/" hreflang="it" lang="it">Italiano</a> <a href="/ram-full/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/ram-full/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/ram-full/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ram-full/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/ram-full/th/" hreflang="th" lang="th">ไทย</a> <a href="/ram-full/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/ram-full/zh/" hreflang="zh" lang="zh">简体中文</a></nav>
+</main>
+<script src="/ram-full/ram.js?v=1" defer></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script>
+</body>
+</html>

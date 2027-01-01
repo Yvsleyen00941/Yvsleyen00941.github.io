@@ -9,6 +9,13 @@
     <atom:link href="https://yorben.me/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>RAM Usage High With Nothing Running? What’s Normal, What Helps</title>
+      <link>https://yorben.me/ram-full/</link>
+      <guid isPermaLink="true">https://yorben.me/ram-full/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:40:00 +0000</pubDate>
+      <description>Is 80% memory usage bad? Drag to your number and see if it’s normal, what fills your memory with nothing open, and which app to close. Windows and Mac.</description>
+    </item>
+    <item>
       <title>Free Slidr alternatives for Mac (2027)</title>
       <link>https://yorben.me/guides/slidr-alternatives-mac/</link>
       <guid isPermaLink="true">https://yorben.me/guides/slidr-alternatives-mac/</guid>
