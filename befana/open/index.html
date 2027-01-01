@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it" class="ny is-open">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>🧹 È arrivata la Befana per te</title>
+  <meta name="description" content="Apri il link e guarda chi passa sopra i tetti. Ancora meglio con l’audio.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#060914">
+  <link rel="canonical" href="https://yorben.me/befana/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yorben.me/befana/open/">
+  <meta property="og:site_name" content="yorben.me">
+  <meta property="og:title" content="🧹 È arrivata la Befana per te">
+  <meta property="og:description" content="Apri il link e guarda chi passa sopra i tetti. Ancora meglio con l’audio.">
+  <meta property="og:image" content="https://yorben.me/assets/og/befana-open.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="È arrivata la Befana per te">
+  <meta name="twitter:description" content="Apri il link e guarda chi passa sopra i tetti. Ancora meglio con l’audio.">
+  <meta name="twitter:image" content="https://yorben.me/assets/og/befana-open.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/befana/style.css?v=8ccaf55a">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="big" id="big" aria-hidden="true"></div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="top">
+      <a class="home" href="/befana/">yorben.me/befana</a>
+      <span class="gap"></span>
+      <span id="clock"></span>
+      <button class="chip" id="sound" type="button" aria-pressed="false"><span>Attiva l’audio</span></button>
+      
+      <button class="chip" id="leave" type="button">Chiudi</button>
+    </div>
+    <div class="envelope" id="envelope">
+      <p id="who">Qualcuno ti ha mandato la Befana</p>
+      <p class="whom" id="whom"></p>
+      <button class="btnx" id="light" type="button">Falla passare</button>
+    </div>
+    <div class="answers">
+      <button class="btnx" id="back" type="button">Mandala a qualcun altro</button>
+      <button class="btnx soft" id="other" type="button">Mandala a qualcun altro</button>
+      <button class="btnx soft" id="again" type="button">Guarda di nuovo</button>
+      <a class="btnx soft" id="tovideo" href="/befana/video/">Fanne un video per il tuo stato</a>
+    </div>
+    <div class="panel" id="panel">
+      <h2 class="ttl">Manda la Befana a chi vuoi tu</h2>
+      <p class="lead">Scrivi un nome: lei passa sulla scopa e il nome esplode nel cielo. Poi manda il link.</p>
+      <form id="form" autocomplete="off">
+        <div class="row">
+          <label>Per<input name="to" maxlength="24" placeholder="Nonna" enterkeyhint="next"></label>
+          <label class="wide">Messaggio<input name="m" maxlength="60" placeholder="Buona Befana" enterkeyhint="next"></label>
+          <label>Da<input name="from" maxlength="24" placeholder="Il tuo nome" enterkeyhint="done"></label>
+          <div class="go"><button class="btnx" type="submit" id="send">Copia il link</button><a class="btnx soft" id="chat" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></div>
+        </div>
+        <p class="all">Lascia vuoto il nome e un solo link va bene per tutti: storia, stato o gruppo.</p>
+        <p class="under"><span id="out" aria-live="polite"></span><a id="peek" href="/befana/open/" target="_blank" rel="noopener">Guarda cosa riceveranno</a></p>
+      </form>
+    </div>
+  </main>
+  <script>window.WISH = {"theme": "befana", "noyear": true, "emoji": "🧹", "chat": "whatsapp", "hello": "Buona Befana", "copied": "Link copiato. Incollalo in una chat.", "sent": "Mandata. Ne mandiamo un’altra?", "send": "Manda", "soundOn": "Attiva l’audio", "soundOff": "Togli l’audio", "count": "{t} a Capodanno", "countDays": "{d} giorni {t} a Capodanno", "until": "al {y}", "shareFrom": "{from} ti ha mandato la Befana", "shareSomeone": "Qualcuno ti ha mandato la Befana", "openFrom": "{from} ti ha mandato la Befana", "openSomeone": "Qualcuno ti ha mandato la Befana", "openFor": "Per {to}", "back": "Mandala anche a {from}", "lang": "it", "home": "/befana/", "open": true};</script>
+  <script src="/befana/fireworks.js?v=e09f87d5"></script>
+  <script src="/befana/ui.js?v=c5371d52"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
