@@ -14,9 +14,9 @@
   <script>
     // A typo in the address, a missing piece at the end, or the language in the wrong place: go to the page that was meant.
     (function() {
-      var names = ['ember','cockpit','tape','rime','needle','veil','frostline','selkie','waybill','hup','birthday','new-year','lunar-new-year','let-it-snow','santa','snow','snowfield','tide','volume','slider','trackpad','coffee','guides','articles'];
+      var names = ['ember','cockpit','tape','rime','needle','veil','frostline','selkie','waybill','hup','birthday','new-year','lunar-new-year','let-it-snow','santa','snow','snowfield','tide','volume','slider','trackpad','coffee','guides','articles','apps','writing','work-with-me','privacy','cairn','aerocommand','home-hub'];
       var langs = ['ar','de','es','fr','hi','id','it','ja','ko','nl','pl','pt','ru','sv','tr','uk','vi','zh'];
-      var same = { newyear: 'new-year', 'happy-new-year': 'new-year', ny: 'new-year', countdown: 'new-year', lunar: 'lunar-new-year', 'chinese-new-year': 'lunar-new-year', letitsnow: 'let-it-snow', bday: 'birthday', 'happy-birthday': 'birthday', guide: 'guides', article: 'articles', 'ko-fi': 'coffee', kofi: 'coffee', trackpads: 'trackpad', christmas: 'let-it-snow' };
+      var same = { newyear: 'new-year', 'happy-new-year': 'new-year', ny: 'new-year', countdown: 'new-year', lunar: 'lunar-new-year', 'chinese-new-year': 'lunar-new-year', letitsnow: 'let-it-snow', bday: 'birthday', 'happy-birthday': 'birthday', guide: 'guides', article: 'articles', 'ko-fi': 'coffee', kofi: 'coffee', app: 'apps', work: 'work-with-me', hire: 'work-with-me', services: 'work-with-me', contact: 'work-with-me', blog: 'writing', homehub: 'home-hub', trackpads: 'trackpad', christmas: 'let-it-snow' };
       function far(a, b) { // letters that differ, a swapped pair counts once
         var d = [], i, j;
         for (i = 0; i <= a.length; i++) { d[i] = [i]; for (j = 1; j <= b.length; j++) d[i][j] = i ? 0 : j; }
@@ -75,7 +75,7 @@
     </div>
 
     <div>
-      <a class="btn btn-glass" href="/">← Home</a> <a class="btn btn-glass" href="/new-year/">A wish in fireworks</a>
+      <a class="btn btn-glass" href="/">← Home</a> <a class="btn btn-glass" href="/apps/">All apps</a>
     </div>
   </div>
 

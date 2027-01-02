@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home Hub, a calm living-room dashboard on an old iPad</title>
+  <meta name="description" content="Home Hub is a calm living-room dashboard on a 2014 iPad that I designed and built: weather, trains, music, solar and the family calendar. A private project.">
+  <meta name="author" content="Yorben Vander Sleyen">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://yorben.me/home-hub/">
+  <meta name="theme-color" content="#F4F4F2">
+  <meta name="color-scheme" content="light">
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Yorben: writing" href="https://yorben.me/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="Yorben: writing (JSON)" href="https://yorben.me/feed.json">
+  <link rel="alternate" type="text/markdown" title="LLM Context (llms.txt)" href="https://yorben.me/llms.txt">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yorben">
+  <meta property="og:url" content="https://yorben.me/home-hub/">
+  <meta property="og:title" content="Home Hub, a calm living-room dashboard on an old iPad">
+  <meta property="og:description" content="Home Hub is a calm living-room dashboard on a 2014 iPad that I designed and built: weather, trains, music, solar and the family calendar. A private project.">
+  <meta property="og:image" content="https://yorben.me/assets/work/homehub/day.webp">
+  <meta property="og:image:alt" content="Home Hub on an iPad Air 2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Home Hub, a calm living-room dashboard on an old iPad">
+  <meta name="twitter:description" content="Home Hub is a calm living-room dashboard on a 2014 iPad that I designed and built: weather, trains, music, solar and the family calendar. A private project.">
+  <meta name="twitter:image" content="https://yorben.me/assets/work/homehub/day.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=20270102">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yorben.me/#person",
+      "name": "Yorben Vander Sleyen",
+      "url": "https://yorben.me/",
+      "jobTitle": "Designer and developer",
+      "description": "Designs and builds apps, websites and dashboards, and is available for freelance projects.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Antwerp, Belgium"
+      },
+      "knowsAbout": [
+        "App design",
+        "Web development",
+        "Dashboards",
+        "SwiftUI",
+        "User interface design"
+      ],
+      "sameAs": [
+        "https://github.com/Yvsleyen00941",
+        "https://x.com/SleyenVander"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yorben.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Apps",
+          "item": "https://yorben.me/apps/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Home Hub",
+          "item": "https://yorben.me/home-hub/"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yorben.me/#homehub",
+      "name": "Home Hub",
+      "url": "https://yorben.me/home-hub/",
+      "description": "Home Hub is a calm living-room dashboard on a 2014 iPad that I designed and built: weather, trains, music, solar and the family calendar. A private project.",
+      "image": "https://yorben.me/assets/work/homehub/day.webp",
+      "genre": "Smart home",
+      "creator": {
+        "@id": "https://yorben.me/#person"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBFBF9"/><stop offset=".55" stop-color="#DCDCDA"/><stop offset="1" stop-color="#C3C3C1"/></linearGradient>
+      <symbol id="mark" viewBox="0 0 64 64">
+        <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#silver)"/>
+        <rect x="2.5" y="2.5" width="59" height="59" rx="16.5" fill="none" stroke="#fff" stroke-opacity=".9"/>
+        <path d="M21 17.5 32.6 36.2M43.5 17.5 26.5 49" fill="none" stroke="#1C1C1E" stroke-width="6.4" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="Main">
+      <a href="/" class="brand" aria-label="Yorben, home">
+        <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="brand-word">Yorben<span class="dot">.</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="/apps/">Apps</a>
+        <a href="/work-with-me/">Work with me</a>
+        <a href="/writing/">Writing</a>
+        <a href="/#about">About</a>
+      </div>
+      <div class="nav-end">
+        <a class="btn btn-ink btn-sm" href="/#contact">Contact</a>
+        <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14M5 15h14"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <article class="detail app-page shell c-hub">
+      <header class="detail-head">
+        <img class="app-icon lg" src="/assets/icons/homehub.webp" width="256" height="256" alt="Home Hub app icon">
+        <div>
+          <h1 class="detail-title">Home Hub</h1>
+          <p class="detail-tag">A calm screen for the living room.</p>
+        </div>
+      </header>
+      <p class="detail-intro">Home Hub turns an old iPad beside the fireplace into a quiet screen for the whole house: the time, the weather, the trains, the music and what’s going on at home.</p>
+      <div class="detail-meta"><span class="chip">iPad Air 2 · iOS 15</span><span class="chip">SwiftUI</span><span class="chip">Private project</span></div>
+      <figure class="shot shot-hero media-ipad"><img src="/assets/work/homehub/day-1000.webp" srcset="/assets/work/homehub/day-480.webp 480w, /assets/work/homehub/day-720.webp 720w, /assets/work/homehub/day-1000.webp 1000w, /assets/work/homehub/day.webp 2000w" sizes="(max-width: 840px) 92vw, 840px" width="2000" height="1500" alt="Home Hub during the day" decoding="async"><figcaption>The whole screen: time, weather, music and the house.</figcaption></figure>
+      <ul class="facts">
+        <li><strong>The house at a glance.</strong> Sonos, the TV, the PlayStation, solar panels and the dryer.</li>
+        <li><strong>Out and about.</strong> Rain radar, trains, bin days and the family calendar.</li>
+        <li><strong>Calm by default.</strong> Alerts come and go as pop-ups. Goals get the whole screen.</li>
+        <li><strong>On old hardware.</strong> Runs on a 2014 iPad at about 2% CPU and 20 MB.</li>
+      </ul>
+      <div class="shots">
+        <div class="shot-row"><figure class="shot media-ipad" style="--ar: 2.332"><img src="/assets/work/homehub/rain.webp" width="1800" height="772" alt="Rain warning pop-up in the fireside look" loading="lazy" decoding="async"><figcaption>Rain in ten minutes: a pop-up, then gone.</figcaption></figure></div>
+        <div class="shot-row"><figure class="shot media-ipad" style="--ar: 1.333"><img src="/assets/work/homehub/fire.webp" width="1800" height="1350" alt="Home Hub fireside look" loading="lazy" decoding="async"><figcaption>The fireside look for evenings.</figcaption></figure><figure class="shot media-ipad" style="--ar: 1.966"><img src="/assets/work/homehub/tiles.webp" width="1140" height="580" alt="Status tiles for football, solar and dryer" loading="lazy" decoding="async"><figcaption>Small tiles: the match, solar, the dryer.</figcaption></figure></div>
+      </div>
+      <div class="detail-foot">
+        <p class="built">Built with SwiftUI for iOS 15 and the local APIs of the devices in the house. Home Hub is private, so there is no download.</p>
+        <a class="next" href="/cairn/">Next: Cairn <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
+    <section id="contact" class="section shell">
+      <div class="contact glass" data-reveal>
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="title">Want something like this?</h2>
+          <p class="sub">I can design and build it for you. Tell me what you have in mind.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-ink" href="mailto:yorben.vander.sleyen@icloud.com?subject=Hi%20Yorben">Send an email</a>
+          <button class="btn btn-glass" type="button" data-copy="yorben.vander.sleyen@icloud.com">Copy address</button>
+          <a class="btn btn-glass" href="https://github.com/Yvsleyen00941" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer shell">
+    <span class="footer-brand"><svg class="brand-mark sm" aria-hidden="true"><use href="#mark"/></svg>Yorben Vander Sleyen · Antwerp</span>
+    <nav class="footer-links" aria-label="More pages">
+      <a href="/apps/">Apps</a>
+      <a href="/work-with-me/">Work with me</a>
+      <a href="/writing/">Writing</a>
+      <a href="/guides/">Guides</a>
+      <a href="/uses.html">/uses</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="https://github.com/Yvsleyen00941" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://ko-fi.com/yorbenvandersleyen" target="_blank" rel="noopener">Buy me a coffee</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/script.js?v=20270102"></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a0b22985e364760aff75a8e9f5f2784"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

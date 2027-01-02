@@ -1,22 +1,20 @@
 # yorben.me
 
-Personal site of Yorben Vander Sleyen: native apps for iPhone, iPad and Mac.
+Site of Yorben Vander Sleyen, who designs and builds apps, websites and dashboards near Antwerp.
 
-- **Ember** (macOS, Windows): a short light on the app that makes the computer hot or fills its memory.
-- **Frostline** (macOS, Windows): snow piles up on your windows, and a little red plow comes to clear it.
-- **Selkie** (macOS): the edges of the trackpad are sliders for volume and brightness.
-- **Veil** (macOS): everything freezes over except the one or two apps you're working in.
-- **Rime** (macOS, iPadOS): a PDF reader where everything but the page freezes over.
-- **Cockpit** (macOS and Windows): the whole day in one window.
-- **Cairn** (iPhone): every market in one portfolio.
-- **Tape** (macOS): a stock ticker in the empty corner beside the Dock.
-- **Needle** (macOS): what's playing, in the corner on the Dock's other side.
-- **AeroCommand** (iPad): an airline tycoon on a satellite globe.
-- **Waybill** (iPad): a logistics idle game in toy-scale 3D.
-- **Home Hub** (iPad Air 2): the calm screen in the living room.
+- `/`: who, four apps, what's live now, services, contact. Short on purpose.
+- `/apps/`: all thirteen apps, in five groups.
+- `/work-with-me/`: services, and how a first project goes.
+- `/writing/`: the long technical articles.
+- `/privacy/`: what the site counts.
+- `/guides/`: short how-tos for Mac and Windows.
 
-Plain HTML, CSS and JavaScript, hosted on GitHub Pages. Each project opens in a sheet
-that can be linked directly, for example `yorben.me/#cairn`.
+Every app has its own page, for example `/ember/` or `/cairn/`. Old links such as `yorben.me/#cairn` go there by themselves.
+
+Plain HTML, CSS and JavaScript, hosted on GitHub Pages. `style.css` is shared by nearly every page, `script.js` only by the pages listed above and the pages of the three private apps.
+
+On the homepage, a card under "Live now" can have `data-from` and `data-until` (a date with a time and zone): it comes and goes by itself.
 
 Screenshots live in `assets/work/<project>/` as WebP, captured from the apps with their
-demo data (simulators and Cockpit's `--shots` mode), never from personal accounts.
+demo data (simulators and Cockpit's `--shots` mode), never from personal accounts. Files that end in a number,
+such as `cover-480.webp`, are the same picture at that width, for phones.
