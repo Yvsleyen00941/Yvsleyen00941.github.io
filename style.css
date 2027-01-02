@@ -106,12 +106,6 @@ ul { padding: 0; list-style: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--muted); }
-.live-dot {
-  width: 8px; height: 8px; border-radius: 50%; background: var(--mint);
-  box-shadow: 0 0 0 4px rgba(47, 207, 150, 0.18);
-  animation: pulse 2.8s var(--ease) infinite;
-}
-@keyframes pulse { 50% { box-shadow: 0 0 0 7px rgba(47, 207, 150, 0.06); } }
 
 /* ---------- Navigation ---------- */
 .nav-wrap { position: sticky; top: 0; z-index: 50; width: min(1200px, 100% - 24px); margin: 0 auto; padding-top: 12px; }
@@ -465,7 +459,6 @@ ul { padding: 0; list-style: none; }
 .app-nav > div { flex-wrap: wrap; justify-content: flex-end; }
 
 /* ---------- The calm pages (January 2027): homepage, /apps/, /writing/, /work-with-me/, /privacy/ ---------- */
-.eyebrow .live-dot, .small-title .live-dot { flex: none; margin-left: 4px; }
 .home .hero { min-height: min(700px, calc(100svh - 210px)); padding-block: 48px 32px; }
 .home .display { font-size: clamp(40px, 4.7vw, 68px); line-height: 1.02; }
 .section-small { padding-top: clamp(56px, 7vw, 96px); }
