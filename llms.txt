@@ -185,5 +185,6 @@ brew install --cask hup
 ## Developer & Links
 - Website: https://yorben.me
 - GitHub: https://github.com/Yvsleyen00941
+- LinkedIn: https://www.linkedin.com/in/yorben-vander-sleyen-1957232a5
 - RSS Feed: https://yorben.me/feed.xml
 - Full Documentation: https://yorben.me/llms-full.txt
