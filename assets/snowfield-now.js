@@ -1,32 +1,3 @@
-// Until New Year's Eve, midnight in Brussels, the pill on the homepage is the race to 4,000 downloads.
-(function () {
-  var pill = document.querySelector('.new-pill[data-santa-link]'), end = Date.UTC(2026, 11, 31, 23);
-  if (!pill || Date.now() > end) return;
-  var title = pill.querySelector('[data-santa-title]'), badge = pill.querySelector('b:not([data-santa-title])');
-  function show(n) { title.textContent = n >= 4000 ? '4,000 downloads before 2027. Made it!' : n ? n.toLocaleString('en-US') + ' of 4,000 downloads before 2027' : 'Racing to 4,000 downloads before 2027'; }
-  pill.href = '/4000/'; if (badge) badge.textContent = 'Live';
-  pill.removeAttribute('data-santa-link'); show(0);
-  fetch('https://raw.githubusercontent.com/Yvsleyen00941/Yvsleyen00941.github.io/count/count.json').then(function (r) { return r.json(); }).then(function (d) {
-    show(Object.keys(d.apps).reduce(function (t, a) { return t + d.apps[a]; }, d.store));
-  }).catch(function () {});
-})();
-// The card with the name in fireworks: New Year until 3 January, birthdays the rest of the year until December.
-(function () {
-  var now = new Date(), card = document.querySelector('.wish');
-  if (!card || now.getMonth() === 11 || now.getMonth() === 0 && now.getDate() < 4) return;
-  var form = card.querySelector('form'), other = card.querySelector('[data-other-wish]');
-  if (now.getMonth() === 0 && now.getFullYear() === 2027 || now.getMonth() === 1 && now.getDate() < 8 && now.getFullYear() === 2027) {
-    card.querySelector('picture source').srcset = 'assets/og/lunar-new-year/en.jpg'; card.querySelector('picture img').src = 'assets/work/lunar-new-year.jpg';
-    card.querySelector('a').href = '/lunar-new-year/'; form.setAttribute('action', '/lunar-new-year/');
-    card.querySelector('h2').textContent = 'Send a red envelope for Lunar New Year.';
-    if (other) other.parentNode.textContent = 'Type a name and send the link. They pick one of three envelopes, their name lights up over the old town, and they draw their luck for the year. Free, in six languages.';
-    return;
-  }
-  card.querySelector('picture source').srcset = 'assets/og/birthday/en.jpg'; card.querySelector('picture img').src = 'assets/work/birthday.jpg';
-  card.querySelector('a').href = '/birthday/'; form.setAttribute('action', '/birthday/');
-  card.querySelector('h2').textContent = 'Write a birthday wish in fireworks.';
-  if (other) { other.parentNode.textContent = 'Type a name and send the link. They blow out the candles first, then their name explodes in the sky. Free, in 15 languages.'; form.insertAdjacentHTML('beforebegin', '<p>Or <a href="/birthday/video/">make it a video</a>, with the song on a music box.</p>'); }
-})();
 // Fills [data-snowfield] with how the day goes on yorben.me/snowfield/. Without an answer the page keeps its own words.
 (function () {
   var spots = document.querySelectorAll('[data-snowfield]');

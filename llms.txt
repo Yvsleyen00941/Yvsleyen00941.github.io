@@ -1,6 +1,13 @@
-# Yorben Vander Sleyen — Native Apple Ecosystem & Desktop Software
+# Yorben Vander Sleyen, designer and developer of apps, websites and dashboards
 
-> High-performance, distraction-free native desktop utilities for macOS and cross-platform desktop environments. The Mac apps are built in Swift, SwiftUI, AppKit and native C/C++ backends with zero webviews and minimal memory footprints; Frostline and Hup, for Mac and Windows, are built with Electron. Zero tracking throughout.
+> Yorben Vander Sleyen designs and builds apps, websites and dashboards near Antwerp, Belgium, and is available for freelance projects. Also the maker of thirteen apps of their own: the Mac apps are built in Swift and SwiftUI; Frostline and Hup, for Mac and Windows, are built with Electron. The apps have no ads and no tracking.
+
+## Work with Yorben
+- [Services and how a project starts](https://yorben.me/work-with-me/): websites, web apps, dashboards, native Apple apps (iPhone, iPad, Mac) and UI design, for startups and small companies. In Dutch and English. Available for freelance projects. Contact: yorben.vander.sleyen@icloud.com
+- [All apps](https://yorben.me/apps/): thirteen apps in five groups (utilities, finance, study, games, home), ten of them free to download.
+- [Writing](https://yorben.me/writing/): technical articles about how the apps are made.
+- Private projects, without a download: [Cairn](https://yorben.me/cairn/) (iPhone portfolio tracker), [AeroCommand](https://yorben.me/aerocommand/) (iPad airline game), [Home Hub](https://yorben.me/home-hub/) (living-room iPad screen).
+- [Privacy](https://yorben.me/privacy/): what this site counts and what it doesn't.
 
 ## Core Applications
 
@@ -127,7 +134,7 @@
 ## Comparisons
 - [Free Slidr alternatives for Mac (2027)](https://yorben.me/guides/slidr-alternatives-mac/): apps that put volume and brightness on the trackpad edges. Slidr costs $4.99 (macOS 12+). Free, with the code on GitHub: Selkie (MIT, macOS 26+, only while you hold right Command, no permissions), SlideSense (MIT, macOS 13+), Slidge (no license given, macOS 14+, Apple silicon), Ledge (MIT, macOS 14+), EdgePad (MIT, macOS 13+).
 - [Free BetterTouchTool alternatives for Mac (2026)](https://yorben.me/guides/free-bettertouchtool-alternatives/): nine free, open-source apps compared. Own gestures: OpenGestures (GPL-3.0, macOS 14+), Jitouch Modern (GPL-3.0). Trackpad edges for volume and brightness: Selkie (MIT, macOS 26+, only while you hold a key), SlideSense (MIT, macOS 13+), Ledge (MIT, macOS 14+), TocaPad, Nook, Kinara, EdgePad (all MIT). BetterTouchTool itself costs $15.
-- [The best snow apps for Mac (2026)](https://yorben.me/guides/best-snow-apps-mac/): twelve snow apps for Mac compared. Free with snow on top of every window: Frostline (open source, macOS 12+, Intel and Apple silicon, also for Windows), Snow Now (App Store, macOS 14+), Warm Mittens (App Store, macOS 13+), Snowy (GitHub, macOS 14+). Free, stays behind windows: Let It Snow Desktop. Paid: iSnow $1.99, Let It Snow $4.99, Weatherling $1.99.
+- [The best snow apps for Mac (2026)](https://yorben.me/guides/best-snow-apps-mac/): twelve snow apps for Mac compared. Free with snow on top of every window: Frostline (open source, macOS 12+, Intel and Apple silicon, also for Windows), Snow Now (App Store, macOS 14+), Warm Mittens (App Store, macOS 13+), Snowy (GitHub, macOS 14+), Snow Globe (App Store, macOS 13+). Free, stays behind windows: Let It Snow Desktop. Paid: iSnow $1.99, Flurries $3.99, Weatherling $1.99.
 - [The best snow apps for Windows 11 and 10 (2026)](https://yorben.me/guides/best-snow-apps-windows-11/): nine compared. Free in the Microsoft Store with snow on open windows: Frostline (open source, with snowplows, also for Mac; winget install 9NZHKQNK4CG5 -s msstore), Snowpane, Desktop Hygge. Portable and back to Windows 7, without piling up: DesktopSnowOK. Paid in the Store: Snow for Windows $0.99, Snowy Desktop $1.99 (free on GitHub).
 - [The best free HazeOver alternatives for Mac (2026)](https://yorben.me/guides/hazeover-alternatives/): free alternatives to HazeOver ($4.99). Soft dim: Dimmer (MIT, macOS 14+), Dimsum (MIT, macOS 13+), Blurred (App Store, macOS 12+). Covers everything including the Dock and menu bar, one or two apps stay clear: Veil (MIT, macOS 26+, no permissions).
 - [The best now playing widgets and apps for Mac (2026)](https://yorben.me/guides/best-now-playing-apps-mac/): seven compared. Beside the Dock: Needle (free, MIT, macOS 26+, Spotify, Apple Music, browsers). Around the notch: boring.notch (free, GPL-3.0). Desktop widgets: Silicio (free). Apple Music only: Music Widget (free). Paid: Sleeve from $5.99, Tuneful $4.99.
@@ -178,5 +185,6 @@ brew install --cask hup
 ## Developer & Links
 - Website: https://yorben.me
 - GitHub: https://github.com/Yvsleyen00941
+- LinkedIn: https://www.linkedin.com/in/yorben-vander-sleyen-1957232a5
 - RSS Feed: https://yorben.me/feed.xml
 - Full Documentation: https://yorben.me/llms-full.txt

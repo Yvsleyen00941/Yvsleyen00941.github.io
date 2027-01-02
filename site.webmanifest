@@ -1,7 +1,7 @@
 {
-  "name": "Yorben Vander Sleyen — Apps for iPhone, iPad and Mac",
+  "name": "Yorben Vander Sleyen",
   "short_name": "Yorben",
-  "description": "Native apps for iPhone, iPad, Mac and Windows: Frostline, Veil, Rime, Cockpit, Tape, Needle, Waybill, AeroCommand and Home Hub.",
+  "description": "Designer and developer of apps, websites and dashboards, near Antwerp.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F4F4F2",
@@ -18,63 +18,72 @@
       "type": "image/png"
     }
   ],
-  "categories": ["utilities", "productivity", "finance", "developer"],
+  "categories": [
+    "utilities",
+    "productivity",
+    "finance",
+    "developer"
+  ],
   "shortcuts": [
+    {
+      "name": "All apps",
+      "short_name": "Apps",
+      "description": "Thirteen apps, designed and built by Yorben",
+      "url": "/apps/",
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Work with me",
+      "short_name": "Work",
+      "description": "Websites, web apps, dashboards, Apple apps and UI design",
+      "url": "/work-with-me/",
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
     {
       "name": "Cockpit",
       "short_name": "Cockpit",
       "description": "Unified macOS & Windows Productivity HUD",
       "url": "/cockpit/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Tape",
-      "short_name": "Tape",
-      "description": "Stock Ticker Beside the Dock",
-      "url": "/tape/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Needle",
-      "short_name": "Needle",
-      "description": "Now Playing Album Art Companion",
-      "url": "/needle/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Rime",
-      "short_name": "Rime",
-      "description": "Distraction-Free Focus PDF Reader",
-      "url": "/rime/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
     },
     {
       "name": "Ember",
       "short_name": "Ember",
       "description": "See Which App Makes Your Computer Hot",
       "url": "/ember/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Selkie",
-      "short_name": "Selkie",
-      "description": "Trackpad Edges as Volume & Brightness Sliders",
-      "url": "/selkie/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
-    },
-    {
-      "name": "Veil",
-      "short_name": "Veil",
-      "description": "Freezes Everything but Two Apps",
-      "url": "/veil/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
     },
     {
       "name": "Frostline",
       "short_name": "Frostline",
       "description": "Snow on Your Windows, With a Little Plow",
       "url": "/frostline/",
-      "icons": [{ "src": "/favicon.svg", "sizes": "any" }]
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
     }
   ]
 }
